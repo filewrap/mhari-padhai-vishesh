@@ -206,9 +206,9 @@
       "id": "ghurid",
       "name_hi": "ग़ोरी",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 21
     },
     {
       "id": "mamluk",
