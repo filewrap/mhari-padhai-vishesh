@@ -1,0 +1,123 @@
+{
+  "id": "khalji",
+  "name_hi": "खलजी वंश (दिल्ली सल्तनत)",
+  "name_en": "Khalji Dynasty (Delhi Sultanate)",
+  "group": "outside",
+  "origin_summary_en": "Khalaj tribe long domiciled in Afghanistan, claimed Turkic origin, Afghanized in customs, regarded as non-Turk/Afghan by Delhi's old Turkic nobility; deep ethnic origin (Hephthalite/Saka/Sogdian/Oghuz) disputed. Founder Jalaluddin Firuz Khalji, former top Mamluk commander, took throne 13 June 1290 (Khalji revolution).",
+  "origin_disputed": true,
+  "founder": "Jalal-ud-Din Firuz Khalji",
+  "branches": [
+    {
+      "id": "khalji-main",
+      "name_hi": "मुख्य खलजी सुल्तान",
+      "name_en": "Main Khalji sultans",
+      "area": "Delhi Sultanate; Rajasthan campaigns Ranthambore, Chittor, Siwana, Jalore, Jaisalmer (disputed date)",
+      "period": "1290-1320",
+      "person_count": 4,
+      "persons": [
+        {
+          "id": "jalaluddin-khalji",
+          "name_hi": "जलालुद्दीन फ़िरोज़ खलजी",
+          "name_en": "Jalal-ud-Din Firuz Khalji",
+          "reign_start": "1290",
+          "reign_end": "1296",
+          "notable": true
+        },
+        {
+          "id": "alauddin-khalji",
+          "name_hi": "अलाउद्दीन खलजी",
+          "name_en": "Alauddin Khalji",
+          "reign_start": "1296",
+          "reign_end": "1316",
+          "notable": true
+        },
+        {
+          "id": "shihabuddin-omar",
+          "name_hi": "शिहाबुद्दीन उमर",
+          "name_en": "Shihabuddin Omar",
+          "reign_start": "1316",
+          "reign_end": "1316",
+          "notable": true
+        },
+        {
+          "id": "qutbuddin-mubarak-shah",
+          "name_hi": "क़ुतुबुद्दीन मुबारक शाह",
+          "name_en": "Qutbuddin Mubarak Shah",
+          "reign_start": "1316",
+          "reign_end": "1320",
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "khalji-expanded",
+      "name_hi": "विस्तारित सूची — कार्यवाहक व अपहर्ता",
+      "name_en": "Expanded list - acting sultan and usurper",
+      "area": "Delhi",
+      "period": "1296 and 1320",
+      "person_count": 2,
+      "persons": [
+        {
+          "id": "ruknuddin-ibrahim",
+          "name_hi": "रुकनुद्दीन इब्राहीम",
+          "name_en": "Ruknuddin Ibrahim",
+          "reign_start": "1296",
+          "reign_end": "1296",
+          "notable": false
+        },
+        {
+          "id": "khusrau-khan",
+          "name_hi": "नासिरुद्दीन खुसरो शाह (खुसरो ख़ान)",
+          "name_en": "Nasir-ud-Din Khusrau Shah (Khusrau Khan)",
+          "reign_start": "1320",
+          "reign_end": "1320",
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 6,
+  "golden_period": "Alauddin Khalji (1296-1316): Mongol defence, standing cash-paid army, dagh-chehra, Delhi market price control, 50% land revenue in core region, Deccan tribute campaigns by Malik Kafur, Siri, Hauz Khas, Alai Darwaza. Scope caveat: reforms Delhi/core-centric, not uniform empire-wide; collapsed after his death.",
+  "connections": [
+    "No verified Khalji marriage into a Rajasthan Rajput house; Padmini and Piroja are later legends",
+    "Kamala Devi of Gujarat Vaghela captured 1299 into Alauddin's harem (tradition, romance details disputed); daughter Deval Devi married Khizr Khan",
+    "Jhatyapali, daughter of Ramachandra of Devagiri, married Alauddin (date disputed), mother of Shihabuddin Omar",
+    "Alauddin married Jalaluddin's daughter Malika-i-Jahan",
+    "Ranthambore 1301 annexed, Ulugh Khan governor; Jhain renamed Shahr-i Nau",
+    "Chittor 1303 renamed Khizrabad for Khizr Khan, Malik Shahin administrator, then Maldev Sonagara vassal; recovered by Rana Hammir Sisodia c.1326",
+    "Siwana 1308 renamed Khayrabad, Kamaluddin Gurg governor",
+    "Jalore 1311 to Kamaluddin Gurg iqta; Jalalabad renaming is later tradition, weaker evidence; restored to Marwar only 1704",
+    "Jaisalmer siege date disputed (1294/95, c.1299, c.1308); garrison about 2 years then dismantled/abandoned, Bhati Duda restored",
+    "Ajmer and Nagaur: existing Sultanate garrisons strengthened, tribute model for other Rajput states, not direct administration everywhere",
+    "Mongol invasions repelled: Kili 1299, Delhi 1302-03, Amroha 1305, Ravi 1306",
+    "End: Mubarak Shah murdered 9 July 1320 by Khusrau Khan; Khusrau killed by Ghazi Malik who became Ghiyasuddin Tughlaq, September 1320"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Khalji_Dynasty",
+    "https://www.britannica.com/topic/Khalji-dynasty",
+    "https://en.wikipedia.org/wiki/Jalal-ud-Din_Khalji",
+    "https://en.wikipedia.org/wiki/Alauddin_Khilji",
+    "https://en.wikipedia.org/wiki/Siege_of_Ranthambore_(1301)",
+    "https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1303)",
+    "https://en.wikipedia.org/wiki/Siege_of_Siwana",
+    "https://en.wikipedia.org/wiki/Alauddin_Khalji%27s_conquest_of_Jalore",
+    "https://en.wikipedia.org/wiki/Rani_Padmini",
+    "https://en.wikipedia.org/wiki/Kanhadade_Prabandha",
+    "https://en.wikipedia.org/wiki/Khusrau_Khan",
+    "https://en.wikipedia.org/wiki/List_of_office-holders_in_India"
+  ],
+  "verified": true,
+  "uncertain": [
+    "Jaisalmer siege exact year and second saka conflation",
+    "Padmini existence/jauhar 1303 - legend, earliest Padmavat c.1540",
+    "Piroja - fictional, Kanhadade Prabandha 1455",
+    "Khalaj deep ethnic origin",
+    "Kamala Devi/Deval Devi romance details",
+    "Mubarak Shah death date lists 1 May vs 9 July 1320 (9 July preferred)",
+    "Shihabuddin Omar exact age",
+    "Siwana defender clan identity (Paramara vs Chauhan connection)",
+    "Jalore Jalalabad renaming contemporary evidence",
+    "Exact recovery years Ranthambore and Siwana",
+    "Alauddin army/revenue figures from Barani, scope overstated in textbooks"
+  ]
+}
