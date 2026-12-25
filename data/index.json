@@ -1,6 +1,102 @@
 {
   "persons": [
     {
+      "id": "bahlul-lodi",
+      "name_hi": "बहलोल लोदी",
+      "name_en": "Bahlul Lodi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "लोदी वंश (दिल्ली सल्तनत)",
+      "branch": "दिल्ली लोदी",
+      "reign_start": "1451",
+      "reign_end": "1489",
+      "capital_hi": "दिल्ली",
+      "father": "मलिक काला ख़ान लोदी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "शम्स ख़ातून",
+        "सुनार की पुत्री (नाम विवादित — अंबा/हीमा/ज़ेबा/ज़र्रीना)"
+      ],
+      "sons": [
+        "ख़्वाजा बायज़ीद",
+        "बरबक शाह",
+        "निज़ाम ख़ान (सिकंदर लोदी)",
+        "मुबारक ख़ान",
+        "आलम ख़ान",
+        "जमाल ख़ान",
+        "याक़ूब ख़ान",
+        "फ़तह ख़ान",
+        "मूसा ख़ान",
+        "जलाल ख़ान"
+      ],
+      "daughters": [
+        "ताज मुरस्सा (परंपरा)",
+        "आयशा बीबी",
+        "सुभान बीबी"
+      ],
+      "predecessor": "अलाउद्दीन आलम शाह (सैयद वंश)",
+      "successor": "सिकंदर लोदी (निज़ाम ख़ान)",
+      "verified": true,
+      "file": "data/dynasties/lodi/persons/bahlul-lodi.md"
+    },
+    {
+      "id": "ibrahim-lodi",
+      "name_hi": "इब्राहीम लोदी",
+      "name_en": "Ibrahim Lodi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "लोदी वंश (दिल्ली सल्तनत)",
+      "branch": "दिल्ली लोदी",
+      "reign_start": "1517",
+      "reign_end": "1526",
+      "capital_hi": "आगरा (दिल्ली का सिंहासन)",
+      "father": "सिकंदर लोदी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "जलाल ख़ान लोदी"
+      ],
+      "daughters": [
+        "अज्ञात नाम — बंगाल के नासिरुद्दीन नुसरत शाह से विवाह"
+      ],
+      "predecessor": "सिकंदर लोदी",
+      "successor": "कोई नहीं — लोदी वंश का अंतिम सुल्तान; दिल्ली बाबर के पास गई",
+      "verified": true,
+      "file": "data/dynasties/lodi/persons/ibrahim-lodi.md"
+    },
+    {
+      "id": "sikandar-lodi",
+      "name_hi": "सिकंदर लोदी",
+      "name_en": "Sikandar Lodi",
+      "childhood_name_hi": "निज़ाम ख़ान",
+      "dynasty": "लोदी वंश (दिल्ली सल्तनत)",
+      "branch": "दिल्ली लोदी",
+      "reign_start": "1489",
+      "reign_end": "1517",
+      "capital_hi": "दिल्ली, फिर आगरा (लगभग 1505–06 से प्रभावी राजधानी)",
+      "father": "बहलोल लोदी",
+      "mother": "सुनार की पुत्री (नाम विवादित — अंबा/हीमा/ज़ीबा/ज़र्रीना)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "इब्राहीम लोदी",
+        "जलाल ख़ान लोदी",
+        "मह्मूद ख़ान लोदी",
+        "इस्माईल ख़ान लोदी",
+        "हुसैन ख़ान लोदी",
+        "दौलत ख़ान लोदी",
+        "बुरहान लोदी"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री नाम से नहीं मिली"
+      ],
+      "predecessor": "बहलोल लोदी",
+      "successor": "इब्राहीम लोदी",
+      "verified": true,
+      "file": "data/dynasties/lodi/persons/sikandar-lodi.md"
+    },
+    {
       "id": "ashoka",
       "name_hi": "अशोक",
       "name_en": "Ashoka",
@@ -669,6 +765,309 @@
       "successor": "",
       "verified": true,
       "file": "data/dynasties/songara-chauhan/persons/viramadeva.md"
+    },
+    {
+      "id": "aftab-ali-khan-tonk",
+      "name_hi": "आफ़ताब अली खाँ",
+      "name_en": "Aftab Ali Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-titular-heads",
+      "reign_start": "1994 (विवादित; कुछ स्रोतों में 1993)",
+      "reign_end": "वर्तमान",
+      "capital_hi": "कोई राजधानी नहीं (नाममात्र प्रमुख; टोंक से संबंध, दिल्ली में निवास की सूचना)",
+      "father": "मुहम्मद मासूम अली खाँ",
+      "mother": "ज्ञात नहीं",
+      "spouse": [
+        "अज़रा बेगम"
+      ],
+      "sons": [
+        "मुहम्मद जुनैद अली खाँ"
+      ],
+      "daughters": [
+        "आलिया बेगम",
+        "अमरीन बेगम"
+      ],
+      "predecessor": "मुहम्मद मासूम अली खाँ",
+      "successor": "कोई नहीं (वर्तमान नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/aftab-ali-khan-tonk.md"
+    },
+    {
+      "id": "amir-khan-tonk",
+      "name_hi": "मुहम्मद अमीर खाँ",
+      "name_en": "Muhammad Amir Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-ruling-nawabs",
+      "reign_start": "1806",
+      "reign_end": "1834",
+      "capital_hi": "टोंक (प्रमुख निवास; प्रारंभिक आधार सिरोंज — राजधानी परिवर्तन की निश्चित तिथि विवादित)",
+      "father": "मुहम्मद हयात खाँ",
+      "mother": "ज्ञात नहीं",
+      "spouse": [
+        "पहली पत्नी — सिरोंज के पूर्व आमिल मुनव्वर खाँ की बहन (नाम ज्ञात नहीं)",
+        "दूसरी पत्नी — कर्नल नवाब मुहम्मद अयाज़ खाँ अखुंद की पुत्री (नाम ज्ञात नहीं)"
+      ],
+      "sons": [
+        "मुहम्मद वज़ीर खाँ",
+        "हाफ़िज़ मुहम्मद इबादुल्लाह खाँ",
+        "मुहम्मद जमाल खाँ",
+        "मुहम्मद कमाल खाँ",
+        "मुहम्मद जलाल खाँ",
+        "अब्दुल करीम खाँ",
+        "अहमद यार खाँ",
+        "मुहम्मद बख़्त बुलंद खाँ",
+        "अहमद अली खाँ",
+        "मुहम्मद अकरम खाँ",
+        "मुहम्मद मुनीर खाँ"
+      ],
+      "daughters": [
+        "हुकुम बेगम",
+        "गूब्हाना बेगम",
+        "गुलशन बेगम",
+        "फ़ातिमा बेगम",
+        "फ़ैज़ बेगम",
+        "अशरफ़ बेगम",
+        "रहमत बेगम",
+        "बशारत बेगम",
+        "एक पुत्री — नाम ज्ञात नहीं"
+      ],
+      "predecessor": "कोई नहीं — संस्थापक",
+      "successor": "मुहम्मद वज़ीर खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/amir-khan-tonk.md"
+    },
+    {
+      "id": "faruq-ali-khan-tonk",
+      "name_hi": "मुहम्मद फ़ारूक़ अली खाँ",
+      "name_en": "Muhammad Faruq Ali Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-ruling-nawabs",
+      "reign_start": "1947",
+      "reign_end": "1948",
+      "capital_hi": "टोंक",
+      "father": "मुहम्मद इब्राहीम अली खाँ",
+      "mother": "हाजिरा बेगम",
+      "spouse": [
+        "ज्ञात नहीं"
+      ],
+      "sons": [
+        "ज्ञात नहीं"
+      ],
+      "daughters": [
+        "ज्ञात नहीं"
+      ],
+      "predecessor": "मुहम्मद सआदत अली खाँ",
+      "successor": "मुहम्मद इस्माईल अली खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/faruq-ali-khan-tonk.md"
+    },
+    {
+      "id": "ibrahim-ali-khan-tonk",
+      "name_hi": "मुहम्मद इब्राहीम अली खाँ",
+      "name_en": "Muhammad Ibrahim Ali Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-ruling-nawabs",
+      "reign_start": "1867",
+      "reign_end": "1930",
+      "capital_hi": "टोंक",
+      "father": "मुहम्मद अली खाँ",
+      "mother": "साहिबज़ादा अहमद अली खाँ की पुत्री (नाम ज्ञात नहीं)",
+      "spouse": [
+        "लाडली बेगम",
+        "हाजिरा बेगम",
+        "मैमूना बेगम",
+        "मुल्का जमीलुज़्ज़मानी बेगम",
+        "अमीरुज़्ज़मानी बेगम",
+        "मुबारकुज़्ज़मानी बेगम"
+      ],
+      "sons": [
+        "अब्दुल हाफ़िज़ खाँ",
+        "सआदत अली खाँ",
+        "अब्दुल रशीद खाँ",
+        "फ़ारूक़ अली खाँ",
+        "इस्माईल अली खाँ",
+        "मासूम अली खाँ",
+        "याक़ूब अली खाँ",
+        "अन्य पुत्र — कुल संख्या विवादित"
+      ],
+      "daughters": [
+        "ख़लीलुज़्ज़मानी बेगम",
+        "ख़ुसरौउज़्ज़मानी बेगम",
+        "एक पुत्री — मृत्यु 1912, नाम ज्ञात नहीं",
+        "बूटी बेगम",
+        "नूरुन्निसा बेगम",
+        "मुनव्वरुन्निसा बेगम",
+        "अन्य पुत्रियाँ — नाम ज्ञात नहीं"
+      ],
+      "predecessor": "मुहम्मद अली खाँ",
+      "successor": "मुहम्मद सआदत अली खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/ibrahim-ali-khan-tonk.md"
+    },
+    {
+      "id": "ismail-ali-khan-tonk",
+      "name_hi": "मुहम्मद इस्माईल अली खाँ",
+      "name_en": "Muhammad Ismail Ali Khan",
+      "childhood_name_hi": "नन्हे मियाँ",
+      "dynasty": "tonk",
+      "branch": "tonk-ruling-nawabs",
+      "reign_start": "1948",
+      "reign_end": "1949",
+      "capital_hi": "टोंक",
+      "father": "मुहम्मद इब्राहीम अली खाँ",
+      "mother": "मुल्का जमील-उज़-ज़मानी बेगम",
+      "spouse": [
+        "मुल्का अज़ीज़-उज़-ज़मानी बेगम"
+      ],
+      "sons": [
+        "सात स्वाभाविक पुत्र — नाम ज्ञात नहीं, उत्तराधिकार-क्रम में नहीं"
+      ],
+      "daughters": [
+        "ज्ञात नहीं"
+      ],
+      "predecessor": "मुहम्मद फ़ारूक़ अली खाँ",
+      "successor": "मुहम्मद मासूम अली खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/ismail-ali-khan-tonk.md"
+    },
+    {
+      "id": "masoom-ali-khan-tonk",
+      "name_hi": "मुहम्मद मासूम अली खाँ",
+      "name_en": "Muhammad Masoom Ali Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-titular-heads",
+      "reign_start": "1974",
+      "reign_end": "1994 (विवादित; कुछ स्रोतों में 1993)",
+      "capital_hi": "कोई राजधानी नहीं (नाममात्र प्रमुख; निवास टोंक)",
+      "father": "मुहम्मद इब्राहीम अली खाँ",
+      "mother": "मुबारक-उज़-ज़मानी बेगम",
+      "spouse": [
+        "ज्ञात नहीं"
+      ],
+      "sons": [
+        "आफ़ताब अली खाँ",
+        "हमीद अली खाँ"
+      ],
+      "daughters": [
+        "ज्ञात नहीं"
+      ],
+      "predecessor": "मुहम्मद इस्माईल अली खाँ",
+      "successor": "आफ़ताब अली खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/masoom-ali-khan-tonk.md"
+    },
+    {
+      "id": "muhammad-ali-khan-tonk",
+      "name_hi": "मुहम्मद अली खाँ",
+      "name_en": "Muhammad Ali Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-ruling-nawabs",
+      "reign_start": "1864",
+      "reign_end": "1867",
+      "capital_hi": "टोंक",
+      "father": "मुहम्मद वज़ीर खाँ",
+      "mother": "ज्ञात नहीं",
+      "spouse": [
+        "साहिबज़ादा अहमद अली खाँ की पुत्री (नाम ज्ञात नहीं)"
+      ],
+      "sons": [
+        "मुहम्मद इब्राहीम अली खाँ",
+        "हाफ़िज़ मुहम्मद इसहाक़ खाँ",
+        "अब्दुस्समद खाँ",
+        "हाफ़िज़ हाजी अब्दुर्रहीम खाँ",
+        "हाजी अब्दुल वहाब खाँ",
+        "हाफ़िज़ मुहम्मद सिद्दीक़ खाँ",
+        "अब्दुल हमीद खाँ",
+        "शफ़ीउल्लाह खाँ",
+        "मुहम्मद रफ़ीक़ खाँ"
+      ],
+      "daughters": [
+        "शम्सुज़्ज़मानी बेगम",
+        "रिफ़ाक़तुज़्ज़मानी बेगम (अस्तित्व/पहचान अनिश्चित)",
+        "रुक़ैया बेगम",
+        "उमितूर बेगम",
+        "एक पुत्री — नाम ज्ञात नहीं",
+        "दो अन्य पुत्रियाँ — नाम ज्ञात नहीं"
+      ],
+      "predecessor": "मुहम्मद वज़ीर खाँ",
+      "successor": "मुहम्मद इब्राहीम अली खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/muhammad-ali-khan-tonk.md"
+    },
+    {
+      "id": "saadat-ali-khan-tonk",
+      "name_hi": "मुहम्मद सआदत अली खाँ",
+      "name_en": "Muhammad Saadat Ali Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-ruling-nawabs",
+      "reign_start": "1930",
+      "reign_end": "1947",
+      "capital_hi": "टोंक",
+      "father": "मुहम्मद इब्राहीम अली खाँ",
+      "mother": "लाडली बेगम",
+      "spouse": [
+        "मुल्का सैदुज़्ज़मानी बेगम",
+        "अमीना बेगम",
+        "अमीरुज़्ज़मानी बेगम",
+        "फ़िरदौसुज़्ज़मानी बेगम (पहचान अनिश्चित)",
+        "एक अन्य पत्नी — नाम ज्ञात नहीं"
+      ],
+      "sons": [
+        "सादिक़ अली खाँ",
+        "मज़हर अली खाँ",
+        "मुहम्मद अली खाँ",
+        "मुबारक अली खाँ",
+        "साबिर अली खाँ",
+        "मुमताज़ अली खाँ"
+      ],
+      "daughters": [
+        "सैदुन्निसा बेगम (एकल असत्यापित स्रोत)"
+      ],
+      "predecessor": "मुहम्मद इब्राहीम अली खाँ",
+      "successor": "मुहम्मद फ़ारूक़ अली खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/saadat-ali-khan-tonk.md"
+    },
+    {
+      "id": "wazir-muhammad-khan-tonk",
+      "name_hi": "मुहम्मद वज़ीर खाँ",
+      "name_en": "Muhammad Wazir Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "tonk",
+      "branch": "tonk-ruling-nawabs",
+      "reign_start": "1834",
+      "reign_end": "1864",
+      "capital_hi": "टोंक (सिरोंज से राजधानी परिवर्तन का दावा विवादित)",
+      "father": "मुहम्मद अमीर खाँ",
+      "mother": "ज्ञात नहीं",
+      "spouse": [
+        "सरदार बापू साहिब सिंधिया की पुत्री (नाम ज्ञात नहीं)",
+        "अन्य पत्नियाँ — नाम ज्ञात नहीं"
+      ],
+      "sons": [
+        "मुहम्मद अली खाँ",
+        "फ़ैज़ मुहम्मद खाँ",
+        "नासिर मुहम्मद खाँ",
+        "नज़ीर मुहम्मद खाँ",
+        "अब्दुल्लाह खाँ",
+        "मुहम्मद उबैदुल्लाह खाँ",
+        "मुहम्मद अब्दुर्रहमान खाँ"
+      ],
+      "daughters": [
+        "औलिया बेगम",
+        "अन्य पुत्रियाँ — नाम ज्ञात नहीं"
+      ],
+      "predecessor": "मुहम्मद अमीर खाँ",
+      "successor": "मुहम्मद अली खाँ",
+      "verified": true,
+      "file": "data/dynasties/tonk/persons/wazir-muhammad-khan-tonk.md"
     }
   ]
 }

@@ -1,6 +1,201 @@
 {
   "connections": [
     {
+      "from": "bahlul-lodi",
+      "to_name": "मलिक काला ख़ान लोदी",
+      "type": "father"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "अलाउद्दीन आलम शाह (सैयद वंश)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "सिकंदर लोदी (निज़ाम ख़ान)",
+      "type": "successor"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "शम्स ख़ातून",
+      "type": "spouse"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "सुनार की पुत्री (नाम विवादित — अंबा/हीमा/ज़ेबा/ज़र्रीना)",
+      "type": "spouse"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "ख़्वाजा बायज़ीद",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "बरबक शाह",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "निज़ाम ख़ान (सिकंदर लोदी)",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "मुबारक ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "आलम ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "जमाल ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "याक़ूब ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "फ़तह ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "मूसा ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "जलाल ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "ताज मुरस्सा (परंपरा)",
+      "type": "daughter"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "आयशा बीबी",
+      "type": "daughter"
+    },
+    {
+      "from": "bahlul-lodi",
+      "to_name": "सुभान बीबी",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-lodi",
+      "to_name": "सिकंदर लोदी",
+      "type": "father"
+    },
+    {
+      "from": "ibrahim-lodi",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ibrahim-lodi",
+      "to_name": "सिकंदर लोदी",
+      "type": "predecessor"
+    },
+    {
+      "from": "ibrahim-lodi",
+      "to_name": "कोई नहीं — लोदी वंश का अंतिम सुल्तान; दिल्ली बाबर के पास गई",
+      "type": "successor"
+    },
+    {
+      "from": "ibrahim-lodi",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-lodi",
+      "to_name": "जलाल ख़ान लोदी",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-lodi",
+      "to_name": "अज्ञात नाम — बंगाल के नासिरुद्दीन नुसरत शाह से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "बहलोल लोदी",
+      "type": "father"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "सुनार की पुत्री (नाम विवादित — अंबा/हीमा/ज़ीबा/ज़र्रीना)",
+      "type": "mother"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "बहलोल लोदी",
+      "type": "predecessor"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "इब्राहीम लोदी",
+      "type": "successor"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "इब्राहीम लोदी",
+      "type": "son"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "जलाल ख़ान लोदी",
+      "type": "son"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "मह्मूद ख़ान लोदी",
+      "type": "son"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "इस्माईल ख़ान लोदी",
+      "type": "son"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "हुसैन ख़ान लोदी",
+      "type": "son"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "दौलत ख़ान लोदी",
+      "type": "son"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "बुरहान लोदी",
+      "type": "son"
+    },
+    {
+      "from": "sikandar-lodi",
+      "to_name": "अज्ञात — कोई पुत्री नाम से नहीं मिली",
+      "type": "daughter"
+    },
+    {
       "from": "ashoka",
       "to_name": "बिंदुसार",
       "type": "father"
@@ -889,6 +1084,666 @@
       "from": "viramadeva",
       "to_name": "कान्हड़देव",
       "type": "predecessor"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "मुहम्मद मासूम अली खाँ",
+      "type": "father"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "मुहम्मद मासूम अली खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "कोई नहीं (वर्तमान नाममात्र प्रमुख)",
+      "type": "successor"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "अज़रा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "मुहम्मद जुनैद अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "आलिया बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "aftab-ali-khan-tonk",
+      "to_name": "अमरीन बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद हयात खाँ",
+      "type": "father"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "कोई नहीं — संस्थापक",
+      "type": "predecessor"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद वज़ीर खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "पहली पत्नी — सिरोंज के पूर्व आमिल मुनव्वर खाँ की बहन (नाम ज्ञात नहीं)",
+      "type": "spouse"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "दूसरी पत्नी — कर्नल नवाब मुहम्मद अयाज़ खाँ अखुंद की पुत्री (नाम ज्ञात नहीं)",
+      "type": "spouse"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद वज़ीर खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "हाफ़िज़ मुहम्मद इबादुल्लाह खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद जमाल खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद कमाल खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद जलाल खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "अब्दुल करीम खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "अहमद यार खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद बख़्त बुलंद खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "अहमद अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद अकरम खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "मुहम्मद मुनीर खाँ",
+      "type": "son"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "हुकुम बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "गूब्हाना बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "गुलशन बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "फ़ातिमा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "फ़ैज़ बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "अशरफ़ बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "रहमत बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "बशारत बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "amir-khan-tonk",
+      "to_name": "एक पुत्री — नाम ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "faruq-ali-khan-tonk",
+      "to_name": "मुहम्मद इब्राहीम अली खाँ",
+      "type": "father"
+    },
+    {
+      "from": "faruq-ali-khan-tonk",
+      "to_name": "हाजिरा बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "faruq-ali-khan-tonk",
+      "to_name": "मुहम्मद सआदत अली खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "faruq-ali-khan-tonk",
+      "to_name": "मुहम्मद इस्माईल अली खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "faruq-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "spouse"
+    },
+    {
+      "from": "faruq-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "son"
+    },
+    {
+      "from": "faruq-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मुहम्मद अली खाँ",
+      "type": "father"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "साहिबज़ादा अहमद अली खाँ की पुत्री (नाम ज्ञात नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मुहम्मद अली खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मुहम्मद सआदत अली खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "लाडली बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "हाजिरा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मैमूना बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मुल्का जमीलुज़्ज़मानी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "अमीरुज़्ज़मानी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मुबारकुज़्ज़मानी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "अब्दुल हाफ़िज़ खाँ",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "सआदत अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "अब्दुल रशीद खाँ",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "फ़ारूक़ अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "इस्माईल अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मासूम अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "याक़ूब अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "अन्य पुत्र — कुल संख्या विवादित",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "ख़लीलुज़्ज़मानी बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "ख़ुसरौउज़्ज़मानी बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "एक पुत्री — मृत्यु 1912, नाम ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "बूटी बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "नूरुन्निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "मुनव्वरुन्निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ali-khan-tonk",
+      "to_name": "अन्य पुत्रियाँ — नाम ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "ismail-ali-khan-tonk",
+      "to_name": "मुहम्मद इब्राहीम अली खाँ",
+      "type": "father"
+    },
+    {
+      "from": "ismail-ali-khan-tonk",
+      "to_name": "मुल्का जमील-उज़-ज़मानी बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "ismail-ali-khan-tonk",
+      "to_name": "मुहम्मद फ़ारूक़ अली खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "ismail-ali-khan-tonk",
+      "to_name": "मुहम्मद मासूम अली खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "ismail-ali-khan-tonk",
+      "to_name": "मुल्का अज़ीज़-उज़-ज़मानी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "ismail-ali-khan-tonk",
+      "to_name": "सात स्वाभाविक पुत्र — नाम ज्ञात नहीं, उत्तराधिकार-क्रम में नहीं",
+      "type": "son"
+    },
+    {
+      "from": "ismail-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "मुहम्मद इब्राहीम अली खाँ",
+      "type": "father"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "मुबारक-उज़-ज़मानी बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "मुहम्मद इस्माईल अली खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "आफ़ताब अली खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "spouse"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "आफ़ताब अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "हमीद अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "masoom-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "मुहम्मद वज़ीर खाँ",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "मुहम्मद वज़ीर खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "मुहम्मद इब्राहीम अली खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "साहिबज़ादा अहमद अली खाँ की पुत्री (नाम ज्ञात नहीं)",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "मुहम्मद इब्राहीम अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "हाफ़िज़ मुहम्मद इसहाक़ खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "अब्दुस्समद खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "हाफ़िज़ हाजी अब्दुर्रहीम खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "हाजी अब्दुल वहाब खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "हाफ़िज़ मुहम्मद सिद्दीक़ खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "अब्दुल हमीद खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "शफ़ीउल्लाह खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "मुहम्मद रफ़ीक़ खाँ",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "शम्सुज़्ज़मानी बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "रिफ़ाक़तुज़्ज़मानी बेगम (अस्तित्व/पहचान अनिश्चित)",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "रुक़ैया बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "उमितूर बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "एक पुत्री — नाम ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-ali-khan-tonk",
+      "to_name": "दो अन्य पुत्रियाँ — नाम ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मुहम्मद इब्राहीम अली खाँ",
+      "type": "father"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "लाडली बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मुहम्मद इब्राहीम अली खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मुहम्मद फ़ारूक़ अली खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मुल्का सैदुज़्ज़मानी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "अमीना बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "अमीरुज़्ज़मानी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "फ़िरदौसुज़्ज़मानी बेगम (पहचान अनिश्चित)",
+      "type": "spouse"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "एक अन्य पत्नी — नाम ज्ञात नहीं",
+      "type": "spouse"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "सादिक़ अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मज़हर अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मुहम्मद अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मुबारक अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "साबिर अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "मुमताज़ अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "saadat-ali-khan-tonk",
+      "to_name": "सैदुन्निसा बेगम (एकल असत्यापित स्रोत)",
+      "type": "daughter"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "मुहम्मद अमीर खाँ",
+      "type": "father"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "मुहम्मद अमीर खाँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "मुहम्मद अली खाँ",
+      "type": "successor"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "सरदार बापू साहिब सिंधिया की पुत्री (नाम ज्ञात नहीं)",
+      "type": "spouse"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "अन्य पत्नियाँ — नाम ज्ञात नहीं",
+      "type": "spouse"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "मुहम्मद अली खाँ",
+      "type": "son"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "फ़ैज़ मुहम्मद खाँ",
+      "type": "son"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "नासिर मुहम्मद खाँ",
+      "type": "son"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "नज़ीर मुहम्मद खाँ",
+      "type": "son"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "अब्दुल्लाह खाँ",
+      "type": "son"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "मुहम्मद उबैदुल्लाह खाँ",
+      "type": "son"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "मुहम्मद अब्दुर्रहमान खाँ",
+      "type": "son"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "औलिया बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "wazir-muhammad-khan-tonk",
+      "to_name": "अन्य पुत्रियाँ — नाम ज्ञात नहीं",
+      "type": "daughter"
     }
   ]
 }
