@@ -2696,6 +2696,756 @@
       "type": "daughter"
     },
     {
+      "from": "amoghavarsha-i",
+      "to_name": "गोविंद तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "अज्ञात (पिता की मुख्य रानी गमुंडब्बे थीं)",
+      "type": "mother"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "गोविंद तृतीय (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "कृष्ण द्वितीय (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "असगव्वे",
+      "type": "spouse"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "कृष्ण द्वितीय (राजा बने)",
+      "type": "son"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "चंद्रब्बलाब्बे — पश्चिमी गंग बूतुग प्रथम से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "रेवकनिम्मडि — गंग राजकुमार एरेयंग से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "amoghavarsha-i",
+      "to_name": "शंखा — पल्लव नंदिवर्मन तृतीय से विवाह (पहचान पर मत)",
+      "type": "daughter"
+    },
+    {
+      "from": "amoghavarsha-ii",
+      "to_name": "इंद्र तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "amoghavarsha-ii",
+      "to_name": "अज्ञात (पिता की पत्नी कलचुरि राजकुमारी विजाम्बा थीं; इनकी माता होना अलग से प्रमाणित नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "amoghavarsha-ii",
+      "to_name": "इंद्र तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "amoghavarsha-ii",
+      "to_name": "गोविंद चतुर्थ",
+      "type": "successor"
+    },
+    {
+      "from": "amoghavarsha-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "amoghavarsha-ii",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "amoghavarsha-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "जगत्तुंग",
+      "type": "father"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "गोविंदांबा (कलचुरि राजकुमारी, जगत्तुंग की दूसरी पत्नी)",
+      "type": "mother"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "गोविंद चतुर्थ",
+      "type": "predecessor"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "कृष्ण तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "कुंदकादेवी (कंदकादेवी, त्रिपुरी कलचुरि राजकुमारी)",
+      "type": "spouse"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "कृष्ण तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "जगत्तुंग तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "खोट्टिग",
+      "type": "son"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "निरुपम",
+      "type": "son"
+    },
+    {
+      "from": "amoghavarsha-iii",
+      "to_name": "रेवकनिम्मडी — पश्चिमी गंग बूतुग द्वितीय से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "धवल",
+      "type": "father"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "धवल",
+      "type": "predecessor"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "dantidurga",
+      "to_name": "इंद्र द्वितीय (अल्तेकर की गणना में इंद्र प्रथम)",
+      "type": "father"
+    },
+    {
+      "from": "dantidurga",
+      "to_name": "भवनागा (गुजरात की चालुक्य राजकुमारी)",
+      "type": "mother"
+    },
+    {
+      "from": "dantidurga",
+      "to_name": "इंद्र द्वितीय (सामंत-काल); साम्राज्यवादी वंश के संस्थापक",
+      "type": "predecessor"
+    },
+    {
+      "from": "dantidurga",
+      "to_name": "कृष्ण प्रथम (चाचा)",
+      "type": "successor"
+    },
+    {
+      "from": "dantidurga",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "dantidurga",
+      "to_name": "कोई पुत्र प्रमाणित नहीं; पुत्रहीन मृत्यु की परंपरा",
+      "type": "son"
+    },
+    {
+      "from": "dantidurga",
+      "to_name": "पुत्री (नाम विवादित, बाद की परंपरा में रेवा) — पल्लव नंदिवर्मन द्वितीय से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "dhavala",
+      "to_name": "मम्मट",
+      "type": "father"
+    },
+    {
+      "from": "dhavala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dhavala",
+      "to_name": "मम्मट",
+      "type": "predecessor"
+    },
+    {
+      "from": "dhavala",
+      "to_name": "बलप्रसाद",
+      "type": "successor"
+    },
+    {
+      "from": "dhavala",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "dhavala",
+      "to_name": "बलप्रसाद",
+      "type": "son"
+    },
+    {
+      "from": "dhavala",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "कृष्ण प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "गोविंद द्वितीय (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "गोविंद तृतीय (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "शीलमहादेवी (पूर्वी चालुक्य विष्णुवर्धन चतुर्थ की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "स्तंभ रणावलोक (कंबरस) — गंगवाड़ी के उपराजा",
+      "type": "son"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "कर्क सुवर्णवर्ष — खानदेश प्रशासक",
+      "type": "son"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "गोविंद तृतीय (राजा बने)",
+      "type": "son"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "इंद्र — लाट (गुजरात) शाखा के संस्थापक",
+      "type": "son"
+    },
+    {
+      "from": "dhruva",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "govinda-ii",
+      "to_name": "कृष्ण प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "govinda-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "govinda-ii",
+      "to_name": "कृष्ण प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "govinda-ii",
+      "to_name": "ध्रुव धारावर्ष (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "govinda-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "govinda-ii",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "govinda-ii",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "govinda-iii",
+      "to_name": "ध्रुव धारावर्ष",
+      "type": "father"
+    },
+    {
+      "from": "govinda-iii",
+      "to_name": "शीलमहादेवी (पूर्वी चालुक्य विष्णुवर्धन चतुर्थ की पुत्री)",
+      "type": "mother"
+    },
+    {
+      "from": "govinda-iii",
+      "to_name": "ध्रुव धारावर्ष (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "govinda-iii",
+      "to_name": "अमोघवर्ष प्रथम (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "govinda-iii",
+      "to_name": "गमुंडब्बे (मुख्य रानी)",
+      "type": "spouse"
+    },
+    {
+      "from": "govinda-iii",
+      "to_name": "अमोघवर्ष प्रथम (राजा बने)",
+      "type": "son"
+    },
+    {
+      "from": "govinda-iii",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "govinda-iv",
+      "to_name": "इंद्र तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "govinda-iv",
+      "to_name": "अज्ञात (पिता की पत्नी कलचुरि राजकुमारी विजाम्बा थीं; इनकी माता होना अलग से प्रमाणित नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "govinda-iv",
+      "to_name": "अमोघवर्ष द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "govinda-iv",
+      "to_name": "अमोघवर्ष तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "govinda-iv",
+      "to_name": "वीरमादेवी (चोल परांतक प्रथम की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "govinda-iv",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "govinda-iv",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "harivarma",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "harivarma",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "harivarma",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "harivarma",
+      "to_name": "विदग्ध",
+      "type": "successor"
+    },
+    {
+      "from": "harivarma",
+      "to_name": "रुचि",
+      "type": "spouse"
+    },
+    {
+      "from": "harivarma",
+      "to_name": "विदग्ध",
+      "type": "son"
+    },
+    {
+      "from": "harivarma",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "जगत्तुंग (कृष्ण द्वितीय के पुत्र, राजा नहीं बने)",
+      "type": "father"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "लक्ष्मी (कलचुरि रणविग्रह की पुत्री)",
+      "type": "mother"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "कृष्ण द्वितीय (दादा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "अमोघवर्ष द्वितीय (ज्येष्ठ पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "विजंबा (कलचुरि/चेदि राजकुमारी)",
+      "type": "spouse"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "अमोघवर्ष द्वितीय (राजा बने)",
+      "type": "son"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "गोविंद चतुर्थ (राजा बने)",
+      "type": "son"
+    },
+    {
+      "from": "indra-iii",
+      "to_name": "रेवकनिम्मडी — वेमुलवाडा चालुक्य अरकेसरी द्वितीय से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "indra-iv",
+      "to_name": "विवादित — मुख्यधारा के अनुसार कृष्ण तृतीय का नाम अज्ञात पुत्र",
+      "type": "father"
+    },
+    {
+      "from": "indra-iv",
+      "to_name": "विवादित — मारसिंह द्वितीय की बहन बताई जाती हैं, नाम निश्चित नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "indra-iv",
+      "to_name": "कर्क द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "indra-iv",
+      "to_name": "कोई राष्ट्रकूट उत्तराधिकारी नहीं; वास्तविक सत्ता तैलप द्वितीय (पश्चिमी चालुक्य)",
+      "type": "successor"
+    },
+    {
+      "from": "indra-iv",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "indra-iv",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "indra-iv",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "karka-ii",
+      "to_name": "निरुपम",
+      "type": "father"
+    },
+    {
+      "from": "karka-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "karka-ii",
+      "to_name": "खोट्टिग अमोघवर्ष",
+      "type": "predecessor"
+    },
+    {
+      "from": "karka-ii",
+      "to_name": "इंद्र चतुर्थ (दावेदार)",
+      "type": "successor"
+    },
+    {
+      "from": "karka-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "karka-ii",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "karka-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "khottiga",
+      "to_name": "अमोघवर्ष तृतीय (बद्दिग)",
+      "type": "father"
+    },
+    {
+      "from": "khottiga",
+      "to_name": "अज्ञात (कुंदकादेवी होना अलग से प्रमाणित नहीं; कुछ विवरणों में कृष्ण तृतीय के सौतेले भाई बताए गए हैं)",
+      "type": "mother"
+    },
+    {
+      "from": "khottiga",
+      "to_name": "कृष्ण तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "khottiga",
+      "to_name": "कर्क द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "khottiga",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "khottiga",
+      "to_name": "कोई पुत्र प्रमाणित नहीं — कन्नरदेव/कृष्ण चतुर्थ का दुर्बल-आधारित विवादित दावा",
+      "type": "son"
+    },
+    {
+      "from": "khottiga",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "अज्ञात (दंतिदुर्ग के चाचा)",
+      "type": "father"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "दंतिदुर्ग (भतीजा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "गोविंद द्वितीय (ज्येष्ठ पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "गोविंद द्वितीय (राजा बने)",
+      "type": "son"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "ध्रुव धारावर्ष (राजा बने)",
+      "type": "son"
+    },
+    {
+      "from": "krishna-i",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "krishna-ii",
+      "to_name": "अमोघवर्ष प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "krishna-ii",
+      "to_name": "अज्ञात (पिता की रानी असगव्वे थीं)",
+      "type": "mother"
+    },
+    {
+      "from": "krishna-ii",
+      "to_name": "अमोघवर्ष प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishna-ii",
+      "to_name": "इंद्र तृतीय (पौत्र, जगत्तुंग के पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "krishna-ii",
+      "to_name": "महादेवी (चेदि के हैहय/कलचुरि राजा कोक्कल्ल की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "krishna-ii",
+      "to_name": "जगत्तुंग — सिंहासन से पहले मृत्यु, राजा नहीं बने",
+      "type": "son"
+    },
+    {
+      "from": "krishna-ii",
+      "to_name": "पुत्री (इलंगोन पिच्चि से पहचान का मत) — चोल आदित्य प्रथम से विवाह, पुत्र कन्नरदेव",
+      "type": "daughter"
+    },
+    {
+      "from": "krishna-iii",
+      "to_name": "अमोघवर्ष तृतीय (बद्दिग)",
+      "type": "father"
+    },
+    {
+      "from": "krishna-iii",
+      "to_name": "कुंदकादेवी (कलचुरि राजकुमारी)",
+      "type": "mother"
+    },
+    {
+      "from": "krishna-iii",
+      "to_name": "अमोघवर्ष तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishna-iii",
+      "to_name": "खोट्टिग",
+      "type": "successor"
+    },
+    {
+      "from": "krishna-iii",
+      "to_name": "चेदी (कलचुरि) राजकुमारी, नाम अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "krishna-iii",
+      "to_name": "नाम अज्ञात पुत्र (पिता से पहले मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "krishna-iii",
+      "to_name": "बिज्जब्बे — मरुलदेव (बूतुग द्वितीय और रेवकनिम्मडी के ज्येष्ठ पुत्र) से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "mammata",
+      "to_name": "विदग्ध",
+      "type": "father"
+    },
+    {
+      "from": "mammata",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mammata",
+      "to_name": "विदग्ध",
+      "type": "predecessor"
+    },
+    {
+      "from": "mammata",
+      "to_name": "धवल",
+      "type": "successor"
+    },
+    {
+      "from": "mammata",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "mammata",
+      "to_name": "धवल",
+      "type": "son"
+    },
+    {
+      "from": "mammata",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "vidagdha",
+      "to_name": "हरिवर्मा",
+      "type": "father"
+    },
+    {
+      "from": "vidagdha",
+      "to_name": "रुचि (संभावित — हरिवर्मा की पत्नी के रूप में प्रमाणित, माता के रूप में शब्दशः स्पष्ट नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "vidagdha",
+      "to_name": "हरिवर्मा",
+      "type": "predecessor"
+    },
+    {
+      "from": "vidagdha",
+      "to_name": "मम्मट",
+      "type": "successor"
+    },
+    {
+      "from": "vidagdha",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vidagdha",
+      "to_name": "मम्मट",
+      "type": "son"
+    },
+    {
+      "from": "vidagdha",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
       "from": "alam-shah-sayyid",
       "to_name": "मुहम्मद शाह",
       "type": "father"

@@ -139,9 +139,10 @@
       "id": "rashtrakuta",
       "name_hi": "राष्ट्रकूट",
       "group": "india",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 20
+      "person_count": 20,
+      "person_files": 20
     },
     {
       "id": "jat-houses",
