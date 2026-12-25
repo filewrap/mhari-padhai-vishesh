@@ -19,7 +19,7 @@ successor: "महाराजा जोरावर सिंह"
 verified: true
 sources: ["https://www.royalark.net/India/bikaner5.htm", "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_S2018.1.84/", "https://en.wikipedia.org/wiki/Rathore_dynasty"]
 ---
-# महाराजा सुजान सिंह
+# महाराजा [सुजान सिंह](../../guhila-sisodia/persons/shahpura-sujan-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -27,7 +27,7 @@ sources: ["https://www.royalark.net/India/bikaner5.htm", "https://asia.si.edu/ex
 - पिता: [महाराजा अनूप सिंह](rathore-bikaner-maharaja-anup-singh.md)।
 - माता: राजावतजी महारानी, नाम अज्ञात; वे 1700 ईस्वी में कुछ समय संरक्षिका भी रहीं।
 - पत्नी/पति: डूंगरपुर के महारावल [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की पुत्री, नाम अज्ञात, विवाह लगभग 1720 ईस्वी।
-- पुत्र: [महाराजा जोरावर सिंह](rathore-bikaner-maharaja-zorawar-singh.md), जो बीकानेर के शासक बने; और महाराज अभय सिंह, जिनके वंशज हुए परंतु वे शासक नहीं बने।
+- पुत्र: [महाराजा जोरावर सिंह](rathore-bikaner-maharaja-zorawar-singh.md), जो बीकानेर के शासक बने; और महाराज अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), जिनके वंशज हुए परंतु वे शासक नहीं बने।
 - पुत्री: प्रमाण नहीं मिला, इसलिए विवाह और आगे की कड़ी अज्ञात है।
 - पूर्ववर्ती शासक: बड़े सौतेले भाई [महाराजा स्वरूप सिंह](rathore-bikaner-maharaja-swarup-singh.md)।
 - उत्तराधिकारी: पुत्र [महाराजा जोरावर सिंह](rathore-bikaner-maharaja-zorawar-singh.md)।
@@ -40,7 +40,7 @@ sources: ["https://www.royalark.net/India/bikaner5.htm", "https://asia.si.edu/ex
 
 ## क्या किया
 - मुगल सम्राट औरंगजेब के आदेश पर दक्कन में लगभग 10 वर्ष रहे; बीकानेर की मुगल सेवा परंपरा जारी रखी।
-- जोधपुर के [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md) और नागौर के बख्त सिंह के आक्रमणों का सफल प्रतिरोध किया और राज्य की सीमा बचाई।
+- जोधपुर के [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md) और नागौर के बख्त [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के आक्रमणों का सफल प्रतिरोध किया और राज्य की सीमा बचाई।
 - दरबारी चित्रकला में दक्कनी प्रभाव बना रहा; इनके चित्रों से बीकानेर चित्रशैली की परिपक्वता दिखती है।
 
 ## निर्माण कार्य

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang2.htm", "https://rajputs.net/view/kishangarh"]
 ---
 
-# रूप सिंह
+# रूप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -33,7 +33,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - पूर्ववर्ती शासक: [हरि सिंह](rathore-kishangarh-hari-singh.md)।
 - उत्तराधिकारी: [मान सिंह](rathore-kishangarh-man-singh.md)।
 
-ये भर मल के पुत्र और [हरि सिंह](rathore-kishangarh-hari-singh.md) के गोद लिए उत्तराधिकारी थे। पुत्र [मान सिंह](rathore-kishangarh-man-singh.md) गद्दी पर बैठे। पुत्री चारुमती का विवाह 1660 ईस्वी में मेवाड़ के महाराणा राज सिंह प्रथम से हुआ; उनकी संतान का निश्चित विवरण यहाँ नहीं मिला। पुत्री अमृता बाई का विवाह 1661 ईस्वी में शाहजादा बहादुर शाह प्रथम से हुआ और दो पुत्र बताए गए हैं, जिनके नाम इस विवरण में नहीं मिले।
+ये भर मल के पुत्र और [हरि सिंह](rathore-kishangarh-hari-singh.md) के गोद लिए उत्तराधिकारी थे। पुत्र [मान सिंह](rathore-kishangarh-man-singh.md) गद्दी पर बैठे। पुत्री चारुमती का विवाह 1660 ईस्वी में मेवाड़ के महाराणा [राज सिंह प्रथम](../../guhila-sisodia/persons/mewar-main-raj-singh-i.md) से हुआ; उनकी संतान का निश्चित विवरण यहाँ नहीं मिला। पुत्री अमृता बाई का विवाह 1661 ईस्वी में शाहजादा बहादुर शाह प्रथम से हुआ और दो पुत्र बताए गए हैं, जिनके नाम इस विवरण में नहीं मिले।
 
 ## शासनकाल
 - कब से कब तक: 1643 से 1658 ईस्वी।

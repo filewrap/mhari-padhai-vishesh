@@ -19,7 +19,7 @@ successor: "कृष्णदेव तृतीय"
 verified: true
 sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/inscriptionsoftheparamarasofchandravati48.html", "https://jainqq.org/explore/520768/51", "https://en.wikipedia.org/wiki/dilwara", "https://rajras.in/ras/pre/rajasthan/history/medieval/parmar-dynasty/"]
 ---
-# सोमसिंह
+# सोम[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -54,7 +54,7 @@ sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/in
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-किसी निश्चित युद्ध का प्रमाण नहीं मिला। उनके अंतिम वर्ष 1236 ई. के चन्द्रावती स्मारक-शिलालेख युद्ध-मृत्यु दर्ज करते हैं, पर वह सोमसिंह की अपनी मृत्यु का प्रमाण नहीं है।
+किसी निश्चित युद्ध का प्रमाण नहीं मिला। उनके अंतिम वर्ष 1236 ई. के चन्द्रावती स्मारक-शिलालेख युद्ध-मृत्यु दर्ज करते हैं, पर वह सोम[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की अपनी मृत्यु का प्रमाण नहीं है।
 
 ## संरक्षण
 जैन धर्म के प्रति उदारता का संकेत लूण वसही प्रतिष्ठा से मिलता है, पर मंदिर उनके बनवाए नहीं थे; कवि-संरक्षण का निश्चित प्रमाण नहीं मिला।

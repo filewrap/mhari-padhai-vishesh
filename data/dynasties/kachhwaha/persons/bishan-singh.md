@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jaipur_State"]
 ---
 
-# बिशन सिंह
+# बिशन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

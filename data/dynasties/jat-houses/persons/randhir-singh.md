@@ -20,7 +20,7 @@ verified: true
 sources: ["https://royalark.net/India/bharat3.htm", "https://www.bharatpuronline.com/rulers_bharatpur.html", "https://www.indianetzone.com/princes_maharajas_princely_state_bharatpur"]
 ---
 
-# रणधीर सिंह
+# रणधीर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

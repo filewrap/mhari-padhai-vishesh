@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.edgepedia.org/siege-of-jaisalmer-1295", "https://en.wikipedia.org/wiki/Jaisalmer_Fort", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल मूलराज सिंह प्रथम
+# रावल मूल[राज सिंह प्रथम](../../guhila-sisodia/persons/mewar-main-raj-singh-i.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

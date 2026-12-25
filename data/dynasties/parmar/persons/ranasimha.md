@@ -19,7 +19,7 @@ successor: "धारावर्ष"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://indike.org/pramana/inp.epigraphy.central.paramara.fragmentary-grant-of-paramaras-of-abu"]
 ---
-# रणसिंह
+# रण[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -54,7 +54,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-मालवा की सेना से पर्णा नदी पर युद्ध: रणसिंह के 1161 ई. के शिलालेख में मालवा की विशाल सेना को हराने का दावा है, परंतु रोहेड़ा शिलालेख का वही श्लोक [धारावर्ष](dharavarsha.md) की विजय भी पढ़ा जा सकता है — विजेता कौन, विवादित है। युद्ध के बाद [धारावर्ष](dharavarsha.md) ने अपना राज्य पुनः पाया; संधि/कर का प्रमाण नहीं मिला।
+मालवा की सेना से पर्णा नदी पर युद्ध: रण[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के 1161 ई. के शिलालेख में मालवा की विशाल सेना को हराने का दावा है, परंतु रोहेड़ा शिलालेख का वही श्लोक [धारावर्ष](dharavarsha.md) की विजय भी पढ़ा जा सकता है — विजेता कौन, विवादित है। युद्ध के बाद [धारावर्ष](dharavarsha.md) ने अपना राज्य पुनः पाया; संधि/कर का प्रमाण नहीं मिला।
 
 ## संरक्षण
 ब्राह्मणों को दान देकर धार्मिक संरक्षण दिया (नीचे दान देखें); कवि-संरक्षण का प्रमाण नहीं मिला।

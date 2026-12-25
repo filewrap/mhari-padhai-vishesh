@@ -19,7 +19,7 @@ successor: "महारावल जसवंत सिंह"
 verified: true
 sources: ["https://rajputs.net/view/jaisalmer", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-37/", "https://jainqq.org/pagetext/Jain_Lekh_Sangraha_Part_3/009680/52", "https://www.whatisindia.com/issues/rajastan/rajasthan_jaisalmer.html", "https://www.academia.edu/117719325/The_Imperial_Connections_of_the_Thar_Desert_Environment_Power_and_Political_Alliances"]
 ---
-# महारावल अमर सिंह
+# महारावल [अमर सिंह](../../guhila-sisodia/persons/shahpura-amar-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात। खोजे गए स्रोतों में बचपन का अलग नाम नहीं मिला।
@@ -27,7 +27,7 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://en.wikipedia.org/wiki/J
 - पिता: [रावल सबल सिंह](sabal.md)।
 - माता: अज्ञात।
 - पत्नी/पति: नाम अज्ञात पत्नी।
-- पुत्र: [महारावल जसवंत सिंह](jaswant.md);महाराज [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md);महाराज दीप सिंह;अन्य पुत्र (टॉड के अनुसार कुल 8 पुत्र, शेष के नाम प्रमाणित नहीं)। ज्येष्ठ पुत्र [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) आगे महारावल बने। जैन लेख-संग्रह अमर सिंह को सबल सिंह का दूसरा पुत्र बताता है।
+- पुत्र: [महारावल जसवंत सिंह](jaswant.md);महाराज [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md);महाराज दीप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md);अन्य पुत्र (टॉड के अनुसार कुल 8 पुत्र, शेष के नाम प्रमाणित नहीं)। ज्येष्ठ पुत्र [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) आगे महारावल बने। जैन लेख-संग्रह [अमर सिंह](../../guhila-sisodia/persons/shahpura-amar-singh.md) को सबल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) का दूसरा पुत्र बताता है।
 - पुत्री: नाम अज्ञात पुत्री (मेवाड़ के महाराणा [राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md) से विवाह);नाम अज्ञात पुत्री (जोधपुर के [महाराजा अजीत सिंह](../../rathore/persons/rathore-marwar-maharaja-ajit-singh.md) से विवाह);नाम अज्ञात पुत्री (बनेड़ा के राजा सूर्य मल से विवाह)। पुत्रियों की संतान का स्पष्ट प्रमाण खोजे गए स्रोतों में नहीं मिला।
 - पूर्ववर्ती शासक: [रावल सबल सिंह](sabal.md)।
 - उत्तराधिकारी: [महारावल जसवंत सिंह](jaswant.md)।

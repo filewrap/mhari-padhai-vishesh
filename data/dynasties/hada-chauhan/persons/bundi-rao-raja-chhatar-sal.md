@@ -25,10 +25,10 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: कुंवर गोपीनाथ सिंह
+- पिता: कुंवर [गोपीनाथ](../../guhila-sisodia/persons/dungarpur-gopinath.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राव राजा भावसिंह](bundi-rao-raja-bhao-singh.md), कुंवर [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md), कुंवर [भगवंत सिंह](../../jat-houses/persons/bhagwant-singh.md), कुंवर भरत सिंह
+- पुत्र: [राव राजा भावसिंह](bundi-rao-raja-bhao-singh.md), कुंवर [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md), कुंवर [भगवंत सिंह](../../jat-houses/persons/bhagwant-singh.md), कुंवर भरत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: महारानी गंगा कँवर, रानी लक्ष्मण कँवर
 - पूर्ववर्ती शासक: [राव राजा रतनसिंह](bundi-rao-raja-ratan-singh.md) (दादा)
 - उत्तराधिकारी: [राव राजा भावसिंह](bundi-rao-raja-bhao-singh.md)
@@ -40,9 +40,9 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला; शासनारंभ वर्ष 1632 पंजिका के अनुसार है।
 
 ## क्या किया
-- दादा के बाद शासक बने क्योंकि पिता गोपीनाथ पहले ही मर चुके थे।
+- दादा के बाद शासक बने क्योंकि पिता [गोपीनाथ](../../guhila-sisodia/persons/dungarpur-gopinath.md) पहले ही मर चुके थे।
 - शाहजहाँ के विश्वस्त सेनापति और दारा शिकोह द्वारा दिल्ली के सूबेदार बनाए गए।
-- पुत्र भावसिंह शासक बने; पुत्री गंगा कँवर का विवाह मेवाड़ के महाराणा राजसिंह प्रथम से हुआ; उनसे महाराणा अमर सिंह द्वितीय हुए, अमर सिंह द्वितीय की पुत्री चंद्र कँवर का विवाह जयपुर के सवाई जयसिंह द्वितीय से हुआ — इस प्रकार यह विवाह-संबंध मेवाड़ से जयपुर तक आगे बढ़ा। लक्ष्मण कँवर का विवाह खंडेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) से हुआ, उनकी संतान का निश्चित विवरण नहीं मिला।
+- पुत्र भावसिंह शासक बने; पुत्री गंगा कँवर का विवाह मेवाड़ के महाराणा राजसिंह प्रथम से हुआ; उनसे महाराणा [अमर सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-amar-singh-ii.md) हुए, [अमर सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-amar-singh-ii.md) की पुत्री चंद्र कँवर का विवाह जयपुर के सवाई जयसिंह द्वितीय से हुआ — इस प्रकार यह विवाह-संबंध मेवाड़ से जयपुर तक आगे बढ़ा। लक्ष्मण कँवर का विवाह खंडेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) से हुआ, उनकी संतान का निश्चित विवरण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: छत्र महल व रंगमहल बूँदी गढ़ महल में बनवाए।

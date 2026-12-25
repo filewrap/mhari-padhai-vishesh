@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# सरदार सिंह
+# सरदार [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://royalark.net/India/bharat3.htm", "https://www.bharatpuronline.com/rulers_bharatpur.html", "https://www.indianetzone.com/fall_bharatpur"]
 ---
 
-# बलदेव सिंह
+# बलदेव [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -56,7 +56,7 @@ sources: ["https://royalark.net/India/bharat3.htm", "https://www.bharatpuronline
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-- [दुर्जन साल](durjan-sal.md) और माधो सिंह के विद्रोह से आंतरिक संघर्ष हुआ; बड़े युद्ध का प्रमाण नहीं मिला। मृत्यु के बाद यही विवाद अंग्रेज आक्रमण का कारण बना, क्षमा/संधि नहीं हुई।
+- [दुर्जन साल](durjan-sal.md) और [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) के विद्रोह से आंतरिक संघर्ष हुआ; बड़े युद्ध का प्रमाण नहीं मिला। मृत्यु के बाद यही विवाद अंग्रेज आक्रमण का कारण बना, क्षमा/संधि नहीं हुई।
 
 ## संरक्षण
 - संरक्षण देने का प्रमाण नहीं मिला।

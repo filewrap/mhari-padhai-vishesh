@@ -44,7 +44,7 @@ sources: ["https://en.wikipedia.org/wiki/Udayaditya", "https://en.wikipedia.org/
 - कलचुरि कर्ण को मालवा से बाहर किया।
 - गुहिल, कलचुरि, वाघेला और चालुक्य पड़ोसियों से वैवाहिक संबंध बनाए।
 - पुत्र [लक्ष्मदेव](lakshmadeva.md) और [नरवर्मन](naravarman.md) क्रम से राजा बने; जगदेव राजा नहीं बने।
-- पुत्री श्यामलादेवी का विवाह मेवाड़ गुहिल विजयसिंह से हुआ; उनकी पुत्री [अल्हणदेव](../../chauhan-ajmer/persons/alhanadeva.md)ी का विवाह त्रिपुरी कलचुरि गायकर्ण से हुआ, जिससे परमार-कलचुरि शांति बनी और [अल्हणदेव](../../chauhan-ajmer/persons/alhanadeva.md)ी के पुत्र [नरसिंह](../../kachhwaha/persons/narsingh.md) और जयसिंह कलचुरि राजा बने।
+- पुत्री श्यामलादेवी का विवाह मेवाड़ गुहिल [विजयसिंह](../../guhila-sisodia/persons/early-guhila-vijayasimha.md) से हुआ; उनकी पुत्री [अल्हणदेव](../../chauhan-ajmer/persons/alhanadeva.md)ी का विवाह त्रिपुरी कलचुरि गायकर्ण से हुआ, जिससे परमार-कलचुरि शांति बनी और [अल्हणदेव](../../chauhan-ajmer/persons/alhanadeva.md)ी के पुत्र [नरसिंह](../../kachhwaha/persons/narsingh.md) और [जयसिंह](../../guhila-sisodia/persons/sisoda-rana-chiefs-jayasimha.md) कलचुरि राजा बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

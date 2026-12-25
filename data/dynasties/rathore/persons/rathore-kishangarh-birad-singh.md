@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm", "https://rajputs.net/view/kishangarh"]
 ---
 
-# बिरद सिंह
+# बिरद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -33,7 +33,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 - पूर्ववर्ती शासक: [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md)।
 - उत्तराधिकारी: [प्रताप सिंह](rathore-kishangarh-pratap-singh.md)।
 
-ये [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) के ज्येष्ठ पुत्र थे। पुत्र [प्रताप सिंह](rathore-kishangarh-pratap-singh.md) शासक हुए। एक पुत्री का विवाह 1777 ईस्वी में मेवाड़ के हमीर सिंह द्वितीय से हुआ और संतान नहीं हुई; दूसरी का विवाह 1773 ईस्वी में बूंदी के अजीत सिंह से हुआ और संतान हुई; स्वरूप कँवर का विवाह प्रतापगढ़ के [सावंत सिंह](rathore-kishangarh-sawant-singh.md) से हुआ और संतान हुई, जिनके नाम यहाँ नहीं मिले।
+ये [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) के ज्येष्ठ पुत्र थे। पुत्र [प्रताप सिंह](rathore-kishangarh-pratap-singh.md) शासक हुए। एक पुत्री का विवाह 1777 ईस्वी में मेवाड़ के [हमीर सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-hamir-singh-ii.md) से हुआ और संतान नहीं हुई; दूसरी का विवाह 1773 ईस्वी में बूंदी के अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से हुआ और संतान हुई; स्वरूप कँवर का विवाह प्रतापगढ़ के [सावंत सिंह](rathore-kishangarh-sawant-singh.md) से हुआ और संतान हुई, जिनके नाम यहाँ नहीं मिले।
 
 ## शासनकाल
 - कब से कब तक: 1781 से 1788 ईस्वी।

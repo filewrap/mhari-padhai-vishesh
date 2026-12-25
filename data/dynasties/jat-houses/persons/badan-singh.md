@@ -20,12 +20,12 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Badan_Singh", "https://royalark.net/India/bharat2.htm", "https://artsandculture.google.com/story/fgWhQiRJ6RdWLQ", "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm"]
 ---
 
-# बदन सिंह
+# बदन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: वर्ष अज्ञात।
-- पिता: एक वंशावली में भाव सिंह। [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) को पिता कहने वाला मत और [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) को बदन सिंह का बड़ा भाई कहने वाला मत परस्पर विरोधी वंशावलियां हैं; दोनों एक साथ सत्य नहीं हो सकते, इसलिए विवादित रखा गया है।
+- पिता: एक वंशावली में भाव [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)। [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) को पिता कहने वाला मत और [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) को बदन सिंह का बड़ा भाई कहने वाला मत परस्पर विरोधी वंशावलियां हैं; दोनों एक साथ सत्य नहीं हो सकते, इसलिए विवादित रखा गया है।
 - माता: अज्ञात।
 - पत्नी/पति: देवकी रानी प्रमुख नाम है; कुल 25 रानियों का उल्लेख मिलता है।
 - पुत्र: [प्रताप सिंह](../../rathore/persons/rathore-kishangarh-pratap-singh.md) वैर के राजा बने। [सूरज मल](suraj-mal.md) उत्तराधिकारी बने; उन्हें बदन सिंह का पुत्र भी कहा जाता है और बड़े भाई [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) व देवकी के पुत्र तथा बदन सिंह के दत्तक/सौतेले पुत्र के रूप में भी वर्णित किया जाता है। अन्य अनेक पुत्रों के नाम वंशावली में हैं, पर वे भरतपुर के राजा नहीं बने।
@@ -77,7 +77,7 @@ sources: ["https://en.wikipedia.org/wiki/Badan_Singh", "https://royalark.net/Ind
 ## विवादित बातें और किंवदंतियां
 - मृत्यु/उत्तराधिकार वर्ष 1755 या 1756 विवादित है।
 - [सूरज मल](suraj-mal.md) से जैविक संबंध पर स्रोत भिन्न हैं; दत्तक/सौतेला वर्णन भी मिलता है।
-- पिता का नाम भाव सिंह/[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) भिन्न मिलता है; [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) को पिता कहने वाला मत और रूप सिंह को बड़ा भाई कहने वाला मत परस्पर विरोधी वंशावलियां हैं।
+- पिता का नाम भाव सिंह/[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) भिन्न मिलता है; [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) को पिता कहने वाला मत और [रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) को बड़ा भाई कहने वाला मत परस्पर विरोधी वंशावलियां हैं।
 - बलचंद से यादव वंश-दावा अप्रमाणित दरबारी किंवदंती है।
 
 ## स्रोत

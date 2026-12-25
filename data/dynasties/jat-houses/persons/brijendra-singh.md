@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.jatland.com/home/Brijendra_Singh", "https://www.edgepedia.org/brijendra-singh", "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm", "https://scroll.in/article/print/1059050"]
 ---
 
-# ब्रजेन्द्र सिंह
+# ब्रजेन्द्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -28,7 +28,7 @@ sources: ["https://www.jatland.com/home/Brijendra_Singh", "https://www.edgepedia
 - पिता: [किशन सिंह](kishan-singh-bharatpur.md)।
 - माता: राजेंद्र कौर।
 - पत्नी/पति: पहली पत्नी मैसूर के युवराज कंठीरव नर[सिंहराज](../../chauhan-ajmer/persons/simharaja.md)ा वाडियार की पुत्री जया चामुंडा अम्मानी अवरु, विवाह 18 जून 1941; दूसरी पत्नी विदेह कौर, विवाह 1961, तलाक 1972।
-- पुत्र: विश्वेन्द्र सिंह, जो शासक नहीं, परिवार-प्रमुख और बाद में सांसद/विधायक बने।
+- पुत्र: विश्वेन्द्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), जो शासक नहीं, परिवार-प्रमुख और बाद में सांसद/विधायक बने।
 - पुत्री: पर्वत कौर का विवाह हरजिंद्र सिंह से, रेणुका कौर का पिसावा के महेंद्र सिंह तोमर से, दीर्घ कौर का नाभा के हनुवंत सिंह से और गंगा/रोहिणी कौर का फरीदकोट के रविंदर सिंह ग्रेवाल से बताया जाता है; पुष्पेंद्र कौर के विवाह का प्रमाण नहीं मिला। संतान-श्रृंखला का पूरा प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [किशन सिंह](kishan-singh-bharatpur.md)।
 - उत्तराधिकारी: कोई शासक नहीं; भरतपुर भारत में विलीन हुआ।

@@ -20,12 +20,12 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang5.htm"]
 ---
 
-# सुमेर सिंह
+# सुमेर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 27 जनवरी 1929 ईस्वी, जोरावरपुरा।
-- पिता: बुद्ध सिंह, जोरावरपुरा (जन्म से); [यज्ञ नारायण सिंह](rathore-kishangarh-yagya-narayan-singh.md) (गोद से)।
+- पिता: बुद्ध [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), जोरावरपुरा (जन्म से); [यज्ञ नारायण सिंह](rathore-kishangarh-yagya-narayan-singh.md) (गोद से)।
 - माता: अज्ञात (जन्म से); अंकरण बाई (गोद लेने वाली वरिष्ठ महारानी)।
 - पत्नी/पति: गीता कुमारी (पालिताना)।
 - पुत्र: ब्रिज[राज सिंह](rathore-kishangarh-raj-singh.md), [पृथ्वीराज सिंह](../../jhala/persons/prithviraj-singh.md)।

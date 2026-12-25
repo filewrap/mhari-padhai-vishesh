@@ -20,7 +20,7 @@ verified: true
 sources: ["https://royalark.net/India/bharat3.htm", "https://indica.akshara.ink/archives/imperial-gazetteer-1907/imperialgazettee08grea?part=4", "https://www.bharatpuronline.com/rulers_bharatpur.html"]
 ---
 
-# नवल सिंह
+# नवल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात; [निहाल सिंह](nihal-singh-dholpur.md) रूप भी मिलता है।

@@ -20,10 +20,10 @@ verified: true
 sources: ["https://royalark.net/India/bharat3.htm", "https://www.bharatpuronline.com/rulers_bharatpur.html", "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm"]
 ---
 
-# केहरी सिंह
+# केहरी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात; नाम का केशरी सिंह रूप भी मिलता है, पर बचपन का नाम प्रमाणित नहीं।
+- बचपन का नाम: अज्ञात; नाम का केशरी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) रूप भी मिलता है, पर बचपन का नाम प्रमाणित नहीं।
 - जन्म: सितंबर 1766, डीग बताया जाता है।
 - पिता: [रतन सिंह](ratan-singh-bharatpur.md)।
 - माता: अज्ञात।

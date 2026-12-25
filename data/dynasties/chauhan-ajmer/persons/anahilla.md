@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - राज्याभिषेक: वर्ष और विधि अज्ञात
 
 ## क्या किया
-- वंश के सबसे सफल राजाओं में एक, राज्य का विस्तार किया। सिंहासन के समय राज्य लगभग 700 गाँवों का कहा गया है।
+- वंश के सबसे सफल राजाओं में एक, राज्य का विस्तार किया। [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)ासन के समय राज्य लगभग 700 गाँवों का कहा गया है।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

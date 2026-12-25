@@ -20,7 +20,7 @@ verified: true
 sources: ["https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-36/", "https://archive.org/stream/in.ernet.dli.2015.460171/2015.460171.District-Gazetteer_djvu.txt", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल घड़सी सिंह
+# रावल घड़सी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

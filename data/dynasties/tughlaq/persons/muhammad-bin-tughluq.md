@@ -107,5 +107,5 @@ sources: ["https://www.britannica.com/biography/Muhammad-ibn-Tughluq", "https://
 - [मुहम्मद](../../ghaznavid/persons/muhammad.md) बिन तुग़लक़: https://www.britannica.com/biography/Muhammad-ibn-Tughluq
 - [मुहम्मद](../../ghaznavid/persons/muhammad.md) बिन तुग़लक़: https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq
 - सिंगोली का युद्ध: https://en.wikipedia.org/wiki/Battle_of_Singoli
-- हम्मीर सिंह: https://en.wikipedia.org/wiki/Hammir_Singh
+- [हम्मीर सिंह](../../guhila-sisodia/persons/mewar-main-hammir-singh.md): https://en.wikipedia.org/wiki/Hammir_Singh
 - जहाँपनाह: https://en.wikipedia.org/wiki/Jahanpanah

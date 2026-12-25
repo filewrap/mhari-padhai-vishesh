@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Ajit_Singh_of_Marwar", "https://www.sahapedia.org/the-urban-history-of-jodhpur", "https://www.rbsesolutions.com/class-7-social-science-chapter-20-english-medium/"]
 ---
 
-# महाराजा अजीत सिंह
+# महाराजा अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Ajit_Singh_of_Marwar", "https://www.sah
 - पिता: [महाराजा जसवंत सिंह प्रथम](rathore-marwar-maharaja-jaswant-singh-i.md)।
 - माता: जादमजी (नाम के रूपों में अंतर मिलता है)।
 - पत्नी/पति: कल्याण कुंवर, अनूप कुंवर, अन्य रानियां (पूरी सूची विवादित)।
-- पुत्र: [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md), [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md), आनंद सिंह, अन्य पुत्र।
+- पुत्र: [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md), [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md), आनंद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), अन्य पुत्र।
 - पुत्री: इंदिरा कुंवर, अन्य पुत्रियां (पूरी सूची अज्ञात)।
 - पूर्ववर्ती शासक: [महाराजा जसवंत सिंह प्रथम](rathore-marwar-maharaja-jaswant-singh-i.md)।
 - उत्तराधिकारी: [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md)।

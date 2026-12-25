@@ -24,7 +24,7 @@ sources:
   - "https://infolog.in/provinces/kotah"
 ---
 
-# राव माधो सिंह
+# राव [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -32,7 +32,7 @@ sources:
 - पिता: [राव राजा रतनसिंह](bundi-rao-raja-ratan-singh.md) (बूँदी)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राव मुकुंद सिंह](kota-rao-mukund-singh.md), मोहन सिंह (पलायथा), कन्ही [राम](../../solanki/persons/rama-vaghela.md) (कोयला), झुंझार सिंह (कोटरा), [राव किशोर सिंह प्रथम](kota-rao-kishor-singh-1.md)
+- पुत्र: [राव मुकुंद सिंह](kota-rao-mukund-singh.md), मोहन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (पलायथा), कन्ही [राम](../../solanki/persons/rama-vaghela.md) (कोयला), झुंझार [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (कोटरा), [राव किशोर सिंह प्रथम](kota-rao-kishor-singh-1.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: कोई नहीं (कोटा के संस्थापक; पहले बूँदी के अधीन प्रांतीय शासन था)
 - उत्तराधिकारी: [राव मुकुंद सिंह](kota-rao-mukund-singh.md)

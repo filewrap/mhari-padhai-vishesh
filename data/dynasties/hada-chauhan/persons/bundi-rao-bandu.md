@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [राव बीरू](bundi-rao-biru.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राव नारायणदास](bundi-rao-narayan-das.md), राव निर्बुध (नरबद सिंह)
+- पुत्र: [राव नारायणदास](bundi-rao-narayan-das.md), राव निर्बुध (नरबद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md))
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव बीरू](bundi-rao-biru.md)
 - उत्तराधिकारी: [राव नारायणदास](bundi-rao-narayan-das.md)
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - बूँदी के छठे राव रहे।
-- पुत्र नारायणदास शासक बने; छोटे पुत्र निर्बुध की पुत्रियाँ लखू देवी व कर्णावती मेवाड़ के महाराणा संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) (राणा सांगा) से ब्याही गईं और निर्बुध के पुत्र सुर्जन सिंह आगे चलकर शासक बने।
+- पुत्र नारायणदास शासक बने; छोटे पुत्र निर्बुध की पुत्रियाँ लखू देवी व कर्णावती मेवाड़ के महाराणा संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) ([राणा सांगा](../../guhila-sisodia/persons/mewar-main-rana-sanga.md)) से ब्याही गईं और निर्बुध के पुत्र सुर्जन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) आगे चलकर शासक बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -72,7 +72,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - समाधि/छतरी: ऊपर के विवरण के अनुसार; निश्चित प्रमाण न होने पर अज्ञात माना जाए।
 
 ## विवादित बातें और किंवदंतियां
-- पोती कर्णावती का विवाह राणा सांगा से हुआ, पुत्र [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) व उदयसिंह द्वितीय हुए, पोता महाराणा प्रताप हुआ और कर्णावती ने 8 मार्च 1535 को चित्तौड़ में जौहर किया; [हुमायूँ](../../mughal/persons/humayun.md) को राखी भेजने की कथा किंवदंती है, सिद्ध तथ्य नहीं। भाइयों के विद्रोह की कथा परंपरा है।
+- पोती कर्णावती का विवाह [राणा सांगा](../../guhila-sisodia/persons/mewar-main-rana-sanga.md) से हुआ, पुत्र [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) व उदयसिंह द्वितीय हुए, पोता [महाराणा प्रताप](../../guhila-sisodia/persons/mewar-main-maharana-pratap.md) हुआ और कर्णावती ने 8 मार्च 1535 को चित्तौड़ में जौहर किया; [हुमायूँ](../../mughal/persons/humayun.md) को राखी भेजने की कथा किंवदंती है, सिद्ध तथ्य नहीं। भाइयों के विद्रोह की कथा परंपरा है।
 - हाड़ा उत्पत्ति की हरराज परंपरा और अस्थिपाल कथा, तथा बूँदी स्थापना 1241/42 बनाम लगभग 1341/42, विवादित हैं और तथ्य से अलग रखी गई हैं।
 
 ## स्रोत

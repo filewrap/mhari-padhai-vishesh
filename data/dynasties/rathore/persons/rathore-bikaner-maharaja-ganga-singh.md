@@ -19,12 +19,12 @@ successor: "महाराजा सादुल सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Ganga_Singh", "https://www.royalark.net/India/bikaner9.htm", "https://historiamag.com/its-time-to-remember-ganga-singh-maharaja-reformer-statesman/", "https://www.patrika.com/opinion/birth-anniversary-of-bikaner-maharaj-ganga-singh-6463113"]
 ---
-# महाराजा गंगा सिंह
+# महाराजा गंगा [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 13 अक्टूबर 1880 ईस्वी, बीकानेर, विजयादशमी के दिन।
-- पिता: महाराज लाल सिंह; दत्तक पिता बड़े भाई [महाराजा डूंगर सिंह](rathore-bikaner-maharaja-dungar-singh.md)।
+- पिता: महाराज लाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md); दत्तक पिता बड़े भाई [महाराजा डूंगर सिंह](rathore-bikaner-maharaja-dungar-singh.md)।
 - माता: महारानी चंद्रावती।
 - पत्नी/पति: महारानी वल्लभ कँवर, तंवरजी महारानी और महारानी अजब कँवर।
 - पुत्र: [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की मृत्यु जन्म के दिन हुई; [महाराजा सादुल सिंह](rathore-bikaner-maharaja-sadul-singh.md) शासक बने; बि[जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) छत्रगढ़ के महाराज बने, बीकानेर के शासक नहीं; वीर सिंह शासक नहीं बने।

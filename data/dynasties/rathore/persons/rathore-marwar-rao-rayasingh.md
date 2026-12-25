@@ -20,7 +20,7 @@ verified: true
 sources: ["https://archive.org/stream/dli.csl.6635/6635_djvu.txt", "https://jainqq.org/pagetext/Indian_Antiquary_Vol_62/032554/40", "http://en.wikipedia.org/wiki/Chandrasen_Rathore"]
 ---
 
-# राव रायसिंह
+# राव राय[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

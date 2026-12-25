@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पिता: [अल्हणदेव](alhanadeva.md)
 - माता: अनल्लदेवी
 - पत्नी/पति: महिबलादेवी, जल्हणदेवी
-- पुत्र: [जयतसिंह](jayatasimha-nadol.md), सोधलदेव, कुमारसिंह, सिंहविक्रम
+- पुत्र: [जयतसिंह](jayatasimha-nadol.md), सोधलदेव, कुमार[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)विक्रम
 - पुत्री: शृंगारदेवी, लल्हणदेवी
 - पूर्ववर्ती शासक: [अल्हणदेव](alhanadeva.md)
 - उत्तराधिकारी: [जयतसिंह](jayatasimha-nadol.md)

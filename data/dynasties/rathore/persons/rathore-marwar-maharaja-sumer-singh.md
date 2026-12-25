@@ -32,7 +32,7 @@ sources: ["https://en.wikipedia.org/wiki/Sumer_Singh_of_Jodhpur", "https://www.w
 - पुत्री: किशोर कुंवर।
 - पूर्ववर्ती शासक: [महाराजा सरदार सिंह](rathore-marwar-maharaja-sardar-singh.md)।
 - उत्तराधिकारी: [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md)।
-- कोई पुत्र नहीं था; भाई उम्मेद सिंह राजा बने।
+- कोई पुत्र नहीं था; भाई [उम्मेद सिंह](../../guhila-sisodia/persons/banswara-umaid-singh.md) राजा बने।
 
 ## शासनकाल
 - कब से कब तक: 1911-1918 ईस्वी।

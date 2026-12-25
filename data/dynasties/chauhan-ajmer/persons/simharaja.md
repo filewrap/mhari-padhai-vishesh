@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Chauhan_dynasty", "http://indike.org/pramana/ins.general.sharma-1959.c13", "https://www.chiefacoins.com/Database/Countries/Chahamana.htm", "https://rajedu.in/rajasthan/1_history/5_chauhan_dynasty/1_ajmer", "https://exhibits.jioinstitute.edu.in/spotlight/harshnath-temple/feature/the-harshnath-temple-and-the-question-of-patronage-kings-ascetics-traders-and-the-salt-network"]
 ---
 
-# सिंहराज
+# [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)राज
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -51,7 +51,7 @@ sources: ["https://en.wikipedia.org/wiki/Chauhan_dynasty", "http://indike.org/pr
 - किला/दुर्ग: प्रमाण नहीं मिला
 - झील/तालाब/बावड़ी/कुआं: प्रमाण नहीं मिला
 - नगर/स्थान बसाया: प्रमाण नहीं मिला
-- अन्य: हर्षनाथ मन्दिर के लिए 4 गाँव दिए — सिंहगोष्ठ, त्रैलकलकक, ईशानकूप और कंसपल्लिका (नामों के पाठ में भेद मिलता है)
+- अन्य: हर्षनाथ मन्दिर के लिए 4 गाँव दिए — [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)गोष्ठ, त्रैलकलकक, ईशानकूप और कंसपल्लिका (नामों के पाठ में भेद मिलता है)
 
 ## जीर्णोद्धार (मरम्मत/पुनर्निर्माण)
 - हर्षदेव मन्दिर का विस्तार और जीर्णोद्धार-जैसा कार्य किया; शिखर पर अण्डक स्थापित किया।

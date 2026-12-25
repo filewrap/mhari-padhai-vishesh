@@ -23,7 +23,7 @@ sources:
   - "https://www.incredibleindia.gov.in/en/rajasthan/bikaner/junagarh-fort"
 ---
 
-# राजा राय सिंह
+# राजा [राय सिंह](../../guhila-sisodia/persons/pratapgarh-rai-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,7 +31,7 @@ sources:
 - पिता: [राव कल्याण मल](rathore-bikaner-rao-kalyan-mal.md)
 - माता: रैणावती
 - पत्नी/पति: जसवंत देवी, गंगा देवी, ध्रुपद देवी, भान देवी, छत्र देवी, जसोदा देवी, अमोलक देवी
-- पुत्र: भूपत सिंह, [राजा दलपत सिंह](rathore-bikaner-raja-dalpat-singh.md), [राजा सूर सिंह](rathore-bikaner-raja-sur-singh.md), हणवंत सिंह, [किशन सिंह](rathore-kishangarh-kishan-singh.md)
+- पुत्र: भूपत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [राजा दलपत सिंह](rathore-bikaner-raja-dalpat-singh.md), [राजा सूर सिंह](rathore-bikaner-raja-sur-singh.md), हणवंत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [किशन सिंह](rathore-kishangarh-kishan-singh.md)
 - पुत्री: सुजस देवी, यश देवी, देव देवी
 - पूर्ववर्ती शासक: [राव कल्याण मल](rathore-bikaner-rao-kalyan-mal.md)
 - उत्तराधिकारी: [राजा दलपत सिंह](rathore-bikaner-raja-dalpat-singh.md)
@@ -47,8 +47,8 @@ sources:
 - गुजरात, मालवा, दक्कन, काबुल और कंधार अभियानों में सेवा की।
 - जोधपुर के प्रशासक, लाहौर के संयुक्त सूबेदार और बुरहानपुर के सूबेदार रहे।
 - अकाल में भारी दान के कारण राजपूताना का कर्ण कहे गए।
-- पुत्र दलपत सिंह और सूर सिंह दोनों शासक बने।
-- पुत्री सुजस देवी का विवाह [जहाँगीर](../../mughal/persons/jahangir.md) से हुआ; उनसे बादशाह नहीं हुआ। यश देवी का विवाह बांधवगढ़ के वीरभद्र से और देव देवी का हलवद के राणा राय सिंह से हुआ।
+- पुत्र [दलपत सिंह](../../guhila-sisodia/persons/pratapgarh-dalpat-singh.md) और सूर सिंह दोनों शासक बने।
+- पुत्री सुजस देवी का विवाह [जहाँगीर](../../mughal/persons/jahangir.md) से हुआ; उनसे बादशाह नहीं हुआ। यश देवी का विवाह बांधवगढ़ के वीरभद्र से और देव देवी का हलवद के राणा [राय सिंह](../../guhila-sisodia/persons/pratapgarh-rai-singh.md) से हुआ।
 - राज कुंवरी इनकी सगी बहन नहीं, चचेरी बहन थीं।
 
 ## निर्माण कार्य

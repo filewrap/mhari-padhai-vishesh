@@ -24,7 +24,7 @@ sources:
   - "https://infolog.in/provinces/kotah"
 ---
 
-# महाराव अर्जुन सिंह
+# महाराव अर्जुन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -45,7 +45,7 @@ sources:
 
 ## क्या किया
 - भीम सिंह प्रथम के बड़े पुत्र; निःसंतान मरे।
-- मृत्यु के बाद छोटे भाई श्याम सिंह और [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) में गृहयुद्ध हुआ; [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) जीते, श्याम सिंह मारे गए और कोटा ने [राम](../../solanki/persons/rama-vaghela.md)पुरा-भानपुरा खो दिए।
+- मृत्यु के बाद छोटे भाई श्याम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) में गृहयुद्ध हुआ; [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) जीते, श्याम सिंह मारे गए और कोटा ने [राम](../../solanki/persons/rama-vaghela.md)पुरा-भानपुरा खो दिए।
 - कोई पुत्र गद्दी पर नहीं बैठा।
 
 ## निर्माण कार्य

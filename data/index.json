@@ -6838,6 +6838,4780 @@
       "file": "data/dynasties/ghurid/persons/shams-al-din-muhammad-masud.md"
     },
     {
+      "id": "banswara-agar-singh-ugra-sen",
+      "name_hi": "अगर सिंह / उग्रसेन",
+      "name_en": "Agar Singh / Ugra Sen",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1590",
+      "reign_end": "1614",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "कल्याण सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "उदय सिंह प्रथम"
+      ],
+      "daughters": [
+        "जसरूप दे — विवाह 1627 में नागौर के राव अमर सिंह से (द्वितीय पत्नी); 1644 में सती; संतान अज्ञात"
+      ],
+      "predecessor": "ठाकुर मान सिंह चौहान (असत्यापित)",
+      "successor": "उदय सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-agar-singh-ugra-sen.md"
+    },
+    {
+      "id": "banswara-ajab-singh",
+      "name_hi": "अजब सिंह",
+      "name_en": "Ajab Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1688",
+      "reign_end": "1706",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "कुशल सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "भीम सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कुशल सिंह",
+      "successor": "भीम सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-ajab-singh.md"
+    },
+    {
+      "id": "banswara-bahadur-singh",
+      "name_hi": "बहादुर सिंह",
+      "name_en": "Bahadur Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1838",
+      "reign_end": "1844",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "बख्तावर सिंह (खंडू, जन्म-पिता) / राम सिंह (तेजपुर, दत्तक पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "लक्ष्मण सिंह (दत्तक पुत्र)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "भवानी सिंह",
+      "successor": "लक्ष्मण सिंह (दत्तक पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-bahadur-singh.md"
+    },
+    {
+      "id": "banswara-bhawani-singh",
+      "name_hi": "भवानी सिंह",
+      "name_en": "Bhawani Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1819",
+      "reign_end": "1838",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "उम्मेद सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "राज कंवर (आउवा के ठाकुर बख्तावर सिंह की पुत्री)",
+        "अन्य पत्नियाँ (नाम अज्ञात)"
+      ],
+      "sons": [
+        "अज्ञात (जीवित पुत्र नहीं)"
+      ],
+      "daughters": [
+        "एक पुत्री (जन्म 1826, नाम/विवाह अज्ञात)"
+      ],
+      "predecessor": "उम्मेद सिंह",
+      "successor": "बहादुर सिंह (दत्तक उत्तराधिकारी)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-bhawani-singh.md"
+    },
+    {
+      "id": "banswara-bhim-singh",
+      "name_hi": "भीम सिंह",
+      "name_en": "Bhim Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1706",
+      "reign_end": "1712",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "अजब सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "बिशन सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अजब सिंह",
+      "successor": "बिशन सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-bhim-singh.md"
+    },
+    {
+      "id": "banswara-bijai-singh",
+      "name_hi": "बिजय सिंह",
+      "name_en": "Bijai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1786",
+      "reign_end": "1816",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "पृथ्वी सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गंगा कंवर राठौड़ (सैलाना के राजा जसवंत सिंह प्रथम की पुत्री, उम्मेद सिंह की माता)",
+        "चेरावल ठाकुर की पुत्री (विवाह 1793)"
+      ],
+      "sons": [
+        "उम्मेद सिंह (एकमात्र पुत्र)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "पृथ्वी सिंह",
+      "successor": "उम्मेद सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-bijai-singh.md"
+    },
+    {
+      "id": "banswara-bishan-singh",
+      "name_hi": "बिशन सिंह",
+      "name_en": "Bishan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1712",
+      "reign_end": "1737",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "भीम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (विवाह का उल्लेख, नाम अज्ञात)"
+      ],
+      "sons": [
+        "उदय सिंह द्वितीय",
+        "पृथ्वी सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "भीम सिंह",
+      "successor": "उदय सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-bishan-singh.md"
+    },
+    {
+      "id": "banswara-chandraveer-singh",
+      "name_hi": "चंद्रवीर सिंह",
+      "name_en": "Chandraveer Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1944",
+      "reign_end": "1948",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "पृथ्वी सिंह द्वितीय",
+      "mother": "आनंद कुंवरबा (सिरोही)",
+      "spouse": [
+        "सज्जन कुंवरबा (ध्रांगध्रा के महाराजा घनश्यामसिंहजी की पुत्री)",
+        "विजय कुंवरबा",
+        "तीसरी मुख्य पत्नी (नाम अज्ञात)",
+        "गौण पत्नियाँ भी बताई गई हैं"
+      ],
+      "sons": [
+        "सूर्यवीर सिंह (नाममात्र उत्तराधिकारी)",
+        "हनुमंत सिंह (क्रिकेटर)",
+        "भवानीप्रताप सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "बलवंत प्रताप कुमारी — विवाह 1965, अमलेटा (रतलाम) के महाराज रामेंद्र सिंह से; संतान अज्ञात",
+        "जनकनंदिनी कुमारी (1935-1974)",
+        "अन्य पुत्रियाँ (कुल संतान 18 बताई गई, गौण पत्नियों की संतान सहित)"
+      ],
+      "predecessor": "पृथ्वी सिंह द्वितीय",
+      "successor": "कोई शासक उत्तराधिकारी नहीं (राज्य विलीन); नाममात्र प्रमुख सूर्यवीर सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-chandraveer-singh.md"
+    },
+    {
+      "id": "banswara-jagmal-das",
+      "name_hi": "जगमाल दास",
+      "name_en": "Jagmal Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1527",
+      "reign_end": "1544",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "उदय सिंह प्रथम (डूंगरपुर/वागड़)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "लच्छी बाई (ईडर)"
+      ],
+      "sons": [
+        "जय सिंह",
+        "खानादेव (संशोधित वंशावली अनुसार)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई नहीं (बाँसवाड़ा के प्रथम शासक)",
+      "successor": "जय सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-jagmal-das.md"
+    },
+    {
+      "id": "banswara-jai-singh",
+      "name_hi": "जय सिंह",
+      "name_en": "Jai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1544",
+      "reign_end": "1550",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "जगमाल दास",
+      "mother": "अज्ञात (लच्छी बाई हो सकती हैं, प्रमाण नहीं)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "प्रताप सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जगमाल दास",
+      "successor": "प्रताप सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-jai-singh.md"
+    },
+    {
+      "id": "banswara-kalyan-singh-non-ruler-in-corrected-genealogy-disputed",
+      "name_hi": "कल्याण सिंह (संशोधित वंशावली में अशासक, विवादित)",
+      "name_en": "Kalyan Singh (non-ruler in corrected genealogy, disputed)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "खानादेव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अगर सिंह / उग्रसेन"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अज्ञात (अशासक, विवादित)",
+      "successor": "अज्ञात (अशासक, विवादित)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-kalyan-singh-non-ruler-in-corrected-genealogy-disputed.md"
+    },
+    {
+      "id": "banswara-khanadeo-non-ruler-in-corrected-genealogy-disputed",
+      "name_hi": "खानादेव (संशोधित वंशावली में अशासक, विवादित)",
+      "name_en": "Khanadeo (non-ruler in corrected genealogy, disputed)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "जगमाल दास (संशोधित वंशावली) / प्रताप सिंह (पुरानी सूची)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कल्याण सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अज्ञात (अशासक, विवादित)",
+      "successor": "अज्ञात (अशासक, विवादित)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-khanadeo-non-ruler-in-corrected-genealogy-disputed.md"
+    },
+    {
+      "id": "banswara-kushal-singh",
+      "name_hi": "कुशल सिंह",
+      "name_en": "Kushal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1660",
+      "reign_end": "1688",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "समर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अजब सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "समर सिंह",
+      "successor": "अजब सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-kushal-singh.md"
+    },
+    {
+      "id": "banswara-lakshman-singh",
+      "name_hi": "लक्ष्मण सिंह",
+      "name_en": "Lakshman Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1844",
+      "reign_end": "1905",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "बख्तावर सिंह (सुरपुर, जन्म-पिता) / बहादुर सिंह (दत्तक पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "पाल (ईडर) के राजा की पुत्री",
+        "मानिका कंवर (सिरोही के महाराजा शिव सिंह की पुत्री, विवाह 1860)",
+        "तेज कंवर (नामली, रतलाम)",
+        "बोर्डेरा/गुजरात व अन्य ठिकानों की पुत्रियाँ (कुल 12 विवाह बताए गए)"
+      ],
+      "sons": [
+        "शंभू सिंह",
+        "सूर्य सिंह (सुरपुर दत्तक)",
+        "सवाई सिंह (सरगोद)",
+        "सज्जन सिंह (तेजपुर)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "बहादुर सिंह",
+      "successor": "शंभू सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-lakshman-singh.md"
+    },
+    {
+      "id": "banswara-man-singh-official-list-omission-disputed",
+      "name_hi": "मान सिंह (आधिकारिक सूची में नहीं, विवादित)",
+      "name_en": "Man Singh (official-list omission, disputed)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1579",
+      "reign_end": "1583",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "प्रताप सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "प्रताप सिंह",
+      "successor": "ठाकुर मान सिंह चौहान (अपहर्ता, असत्यापित)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-man-singh-official-list-omission-disputed.md"
+    },
+    {
+      "id": "banswara-pratap-singh",
+      "name_hi": "प्रताप सिंह",
+      "name_en": "Pratap Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1550",
+      "reign_end": "1579",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "जय सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "मान सिंह (विवादित, आधिकारिक सूची में नहीं)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जय सिंह",
+      "successor": "मान सिंह (आधिकारिक सूची में नहीं, विवादित)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-pratap-singh.md"
+    },
+    {
+      "id": "banswara-prithvi-singh-ii",
+      "name_hi": "पृथ्वी सिंह द्वितीय",
+      "name_en": "Prithvi Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1913",
+      "reign_end": "1944",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "शंभू सिंह",
+      "mother": "केसर कंवर राठौड़",
+      "spouse": [
+        "आनंद कुंवरबा (सिरोही के महाराव केसरी सिंह की पुत्री, मृत्यु 24 दिसंबर 1909)",
+        "दांता के महाराणा जशवंतसिंहजी की पुत्री (मृत्यु 25 मार्च 1916)",
+        "प्रवीण कंवर (मालिया)",
+        "दौलत कंवर (जोधपुर)"
+      ],
+      "sons": [
+        "चंद्रवीर सिंह",
+        "राजेंद्र सिंह (मृत्यु 1916)",
+        "नरपत सिंह"
+      ],
+      "daughters": [
+        "अंबा कुंवरी — विवाह 27 जनवरी 1928, चरखारी के महाराजा अरिमर्दन सिंह से; संतान अज्ञात",
+        "कोमल कुमारी — विवाह 21 फरवरी 1930, बिसाऊ के रावल रघुबीर सिंह से; संतान अज्ञात",
+        "सूरज कंवर — विवाह 4 फरवरी 1937, टिहरी-गढ़वाल के महाराजा मानवेंद्र शाह से; संतान अज्ञात",
+        "मोहन कुंवर — विवाह 1949, जसवां के राजा चैन सिंह से; संतान अज्ञात",
+        "श्री कुमारी — विवाह लभोवा के राजा जितेंद्र सिंह झाला से; पुत्र प्रताप सिंह झाला",
+        "अन्य पुत्रियाँ (कुल 7-8 बताई गईं)"
+      ],
+      "predecessor": "शंभू सिंह",
+      "successor": "चंद्रवीर सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-prithvi-singh-ii.md"
+    },
+    {
+      "id": "banswara-prithvi-singh",
+      "name_hi": "पृथ्वी सिंह",
+      "name_en": "Prithvi Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1746",
+      "reign_end": "1786",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "बिशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सूंठ के राणा बख्त सिंह की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "बिजय सिंह",
+        "बख्तावर सिंह (खंडू)",
+        "खुशाल सिंह (सुरपुर)",
+        "राम सिंह (तेजपुर, दत्तक धारा)",
+        "एक और पुत्र (कुल 5 पुत्र बताए गए)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उदय सिंह द्वितीय",
+      "successor": "बिजय सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-prithvi-singh.md"
+    },
+    {
+      "id": "banswara-samar-singh",
+      "name_hi": "समर सिंह",
+      "name_en": "Samar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1615",
+      "reign_end": "1660",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "उदय सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कुशल सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उदय सिंह प्रथम",
+      "successor": "कुशल सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-samar-singh.md"
+    },
+    {
+      "id": "banswara-shambhu-singh",
+      "name_hi": "शंभू सिंह",
+      "name_en": "Shambhu Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1905",
+      "reign_end": "1913",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "लक्ष्मण सिंह",
+      "mother": "लाल कंवर (बोर्डेरा)",
+      "spouse": [
+        "सूरजकुंवर (गामरा के ठाकुर खुमान सिंह चौहान की बहन, विवाह 1890)",
+        "कृष्णा कंवर (मंडार, सिरोही के ठाकुर फतेह सिंह की पुत्री)",
+        "अन्य 7 पत्नियाँ (कुल 9 बताए गए)"
+      ],
+      "sons": [
+        "पृथ्वी सिंह द्वितीय",
+        "गुलाब सिंह",
+        "लाल सिंह",
+        "मदन सिंह",
+        "छत्र सिंह",
+        "किशोर सिंह",
+        "शंकर सिंह",
+        "सवाई राज सिंह"
+      ],
+      "daughters": [
+        "2 पुत्रियाँ (नाम/विवाह अज्ञात)"
+      ],
+      "predecessor": "लक्ष्मण सिंह",
+      "successor": "पृथ्वी सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-shambhu-singh.md"
+    },
+    {
+      "id": "banswara-thakur-man-singh-chauhan-usurper-unverified",
+      "name_hi": "ठाकुर मान सिंह चौहान (अपहर्ता, असत्यापित)",
+      "name_en": "Thakur Man Singh Chauhan (usurper, unverified)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1583",
+      "reign_end": "1590",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मान सिंह (विवादित)",
+      "successor": "अगर सिंह / उग्रसेन",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-thakur-man-singh-chauhan-usurper-unverified.md"
+    },
+    {
+      "id": "banswara-udai-singh-i",
+      "name_hi": "उदय सिंह प्रथम",
+      "name_en": "Udai Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1614",
+      "reign_end": "1615",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "अगर सिंह / उग्रसेन",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "समर सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अगर सिंह / उग्रसेन",
+      "successor": "समर सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-udai-singh-i.md"
+    },
+    {
+      "id": "banswara-udai-singh-ii",
+      "name_hi": "उदय सिंह द्वितीय",
+      "name_en": "Udai Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1737",
+      "reign_end": "1746",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "बिशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात (पुत्र शासक नहीं बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "बिशन सिंह",
+      "successor": "पृथ्वी सिंह (भाई)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-udai-singh-ii.md"
+    },
+    {
+      "id": "banswara-umaid-singh",
+      "name_hi": "उम्मेद सिंह",
+      "name_en": "Umaid Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "banswara",
+      "reign_start": "1816",
+      "reign_end": "1819",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "बिजय सिंह",
+      "mother": "गंगा कंवर राठौड़",
+      "spouse": [
+        "6 पत्नियाँ बताई गई हैं, नाम अज्ञात"
+      ],
+      "sons": [
+        "भवानी सिंह",
+        "चंदन सिंह (अल्पायु में मृत्यु)",
+        "दीप सिंह (अल्पायु में मृत्यु)"
+      ],
+      "daughters": [
+        "गुलाब कंवर (अल्पायु में मृत्यु)",
+        "हेम कंवर (अल्पायु में मृत्यु)",
+        "लाल कंवर",
+        "फतेह कंवर",
+        "इनमें से एक का विवाह ईडर के युवराज उम्मेदसिंह गंभीरसिंह से, कौन-सी अज्ञात"
+      ],
+      "predecessor": "बिजय सिंह",
+      "successor": "भवानी सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/banswara-umaid-singh.md"
+    },
+    {
+      "id": "dungarpur-askaran-singh",
+      "name_hi": "आसकरण सिंह",
+      "name_en": "Askaran Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1549",
+      "reign_end": "1580",
+      "capital_hi": "डूंगरपुर",
+      "father": "पृथ्वीराज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "पोहपमवती बाई (जोधपुर के राव मालदेव की पुत्री)"
+      ],
+      "sons": [
+        "सहसमल"
+      ],
+      "daughters": [
+        "अज्ञात नाम (अकबर से विवाह का वंशावली-मत)"
+      ],
+      "predecessor": "पृथ्वीराज सिंह (dungarpur-prithviraj-singh)",
+      "successor": "सहसमल (dungarpur-sahasmal)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-askaran-singh.md"
+    },
+    {
+      "id": "dungarpur-bairisal",
+      "name_hi": "बैरीसाल",
+      "name_en": "Bairisal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1783",
+      "reign_end": "1789",
+      "capital_hi": "डूंगरपुर",
+      "father": "शिव सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "शुभ कुमारी (मेड़ताना के ठाकुर सरदार सिंह की बहन)"
+      ],
+      "sons": [
+        "फतेह सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "शिव सिंह (dungarpur-shiv-singh)",
+      "successor": "फतेह सिंह (dungarpur-fateh-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-bairisal.md"
+    },
+    {
+      "id": "dungarpur-bhachund",
+      "name_hi": "भूचण्ड",
+      "name_en": "Bhachund",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1303",
+      "reign_end": "1331",
+      "capital_hi": "डूंगरपुर",
+      "father": "वीर सिंह देव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "डूंगर सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "वीर सिंह देव (dungarpur-vir-singh-dev)",
+      "successor": "डूंगर सिंह (dungarpur-dungar-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-bhachund.md"
+    },
+    {
+      "id": "dungarpur-bijai-singh",
+      "name_hi": "विजय सिंह",
+      "name_en": "Bijai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1898",
+      "reign_end": "1918",
+      "capital_hi": "डूंगरपुर",
+      "father": "खुमान सिंह (युवराज)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "देवेंद्र कंवर (सैलाना के राजा की पुत्री)"
+      ],
+      "sons": [
+        "लक्ष्मण सिंह",
+        "वीरभद्र सिंह",
+        "नागेंद्र सिंह",
+        "प्रद्युम्न सिंह"
+      ],
+      "daughters": [
+        "रमा कुमारी"
+      ],
+      "predecessor": "उदय सिंह द्वितीय (dungarpur-udai-singh-ii)",
+      "successor": "लक्ष्मण सिंह (dungarpur-lakshman-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-bijai-singh.md"
+    },
+    {
+      "id": "dungarpur-devapaladeva",
+      "name_hi": "देवपालदेव",
+      "name_en": "Devapaladeva",
+      "childhood_name_hi": "देदा / देदू (उपनाम)",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1251",
+      "reign_end": "1278",
+      "capital_hi": "गलियाकोट / बड़ौदा (मतभेद)",
+      "father": "सीहड़ देव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "वीर सिंह देव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जय सिंह देव / विजय सिंहदेव (dungarpur-jay-singh-deo-vijay-singhdev)",
+      "successor": "वीर सिंह देव (dungarpur-vir-singh-dev)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-devapaladeva.md"
+    },
+    {
+      "id": "dungarpur-dungar-singh",
+      "name_hi": "डूंगर सिंह",
+      "name_en": "Dungar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1331",
+      "reign_end": "1361",
+      "capital_hi": "डूंगरपुर",
+      "father": "भूचण्ड",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "करण सिंह प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "भूचण्ड (dungarpur-bhachund)",
+      "successor": "करण सिंह प्रथम (dungarpur-karan-singh-i)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-dungar-singh.md"
+    },
+    {
+      "id": "dungarpur-fateh-singh",
+      "name_hi": "फतेह सिंह",
+      "name_en": "Fateh Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1789",
+      "reign_end": "1808",
+      "capital_hi": "डूंगरपुर",
+      "father": "बैरीसाल",
+      "mother": "शुभ कुमारी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "जसवंत सिंह द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "बैरीसाल (dungarpur-bairisal)",
+      "successor": "जसवंत सिंह द्वितीय (dungarpur-jaswant-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-fateh-singh.md"
+    },
+    {
+      "id": "dungarpur-gangadas",
+      "name_hi": "गंगादास",
+      "name_en": "Gangadas",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1479",
+      "reign_end": "1497",
+      "capital_hi": "डूंगरपुर",
+      "father": "सोमदास",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "उदय सिंह प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सोमदास (dungarpur-somdas)",
+      "successor": "उदय सिंह प्रथम (dungarpur-udai-singh-i)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-gangadas.md"
+    },
+    {
+      "id": "dungarpur-girdhardas",
+      "name_hi": "गिरधरदास",
+      "name_en": "Girdhardas",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1657",
+      "reign_end": "1659",
+      "capital_hi": "डूंगरपुर",
+      "father": "पुंजराज",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "जसवंत सिंह प्रथम",
+        "केशरी सिंह (साबली)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "पुंजराज (dungarpur-punja-punjaraj)",
+      "successor": "जसवंत सिंह प्रथम (dungarpur-jaswant-singh-i)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-girdhardas.md"
+    },
+    {
+      "id": "dungarpur-gopinath",
+      "name_hi": "गोपीनाथ",
+      "name_en": "Gopinath",
+      "childhood_name_hi": "गैपा रावल (उपनाम)",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1423",
+      "reign_end": "1447",
+      "capital_hi": "डूंगरपुर",
+      "father": "प्रताप सिंह (पाता रावल)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "सोमदास"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "प्रताप सिंह (पाता रावल) (dungarpur-pratap-singh-pata-rawal)",
+      "successor": "सोमदास (dungarpur-somdas)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-gopinath.md"
+    },
+    {
+      "id": "dungarpur-jaswant-singh-i",
+      "name_hi": "जसवंत सिंह प्रथम",
+      "name_en": "Jaswant Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1659",
+      "reign_end": "1691",
+      "capital_hi": "डूंगरपुर",
+      "father": "गिरधरदास",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "खुमान सिंह",
+        "फतेह सिंह (नांदली)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "गिरधरदास (dungarpur-girdhardas)",
+      "successor": "खुमान सिंह (dungarpur-khuman-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-jaswant-singh-i.md"
+    },
+    {
+      "id": "dungarpur-jaswant-singh-ii",
+      "name_hi": "जसवंत सिंह द्वितीय",
+      "name_en": "Jaswant Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1808",
+      "reign_end": "1825",
+      "capital_hi": "डूंगरपुर",
+      "father": "फतेह सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात नाम"
+      ],
+      "sons": [],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "फतेह सिंह (dungarpur-fateh-singh)",
+      "successor": "उदय सिंह द्वितीय (dungarpur-udai-singh-ii; बीच में दलपत सिंह संरक्षक, 1825-1852 ई.)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-jaswant-singh-ii.md"
+    },
+    {
+      "id": "dungarpur-jay-singh-deo-vijay-singhdev",
+      "name_hi": "जय सिंह देव / विजय सिंहदेव",
+      "name_en": "Jay Singh Deo / Vijay Singhdev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1248",
+      "reign_end": "1251",
+      "capital_hi": "बड़ौदा (वटपद्रक)",
+      "father": "सीहड़ देव",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सीहड़ देव (dungarpur-sihaddev)",
+      "successor": "देवपालदेव (dungarpur-devapaladeva)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-jay-singh-deo-vijay-singhdev.md"
+    },
+    {
+      "id": "dungarpur-jayat-singh",
+      "name_hi": "जयत सिंह",
+      "name_en": "Jayat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1209",
+      "reign_end": "1218",
+      "capital_hi": "बड़ौदा (वटपद्रक)",
+      "father": "सामंत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सामंत सिंह (dungarpur-samant-singh)",
+      "successor": "सीहड़ देव (dungarpur-sihaddev)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-jayat-singh.md"
+    },
+    {
+      "id": "dungarpur-jaykrishna-uncertain",
+      "name_hi": "जयकृष्ण (अनिश्चित)",
+      "name_en": "Jaykrishna (uncertain)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1384",
+      "reign_end": "1386",
+      "capital_hi": "डूंगरपुर",
+      "father": "करण सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "करण सिंह प्रथम (dungarpur-karan-singh-i)",
+      "successor": "महीपाल सिंह प्रथम (अनिश्चित) (dungarpur-mahipal-singh-i-uncertain)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-jaykrishna-uncertain.md"
+    },
+    {
+      "id": "dungarpur-kanhad-deo",
+      "name_hi": "कान्हड़देव",
+      "name_en": "Kanhad Deo",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1398",
+      "reign_end": "1403",
+      "capital_hi": "डूंगरपुर",
+      "father": "करण सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "प्रताप सिंह (पाता रावल)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महीपाल सिंह प्रथम (अनिश्चित) (dungarpur-mahipal-singh-i-uncertain)",
+      "successor": "प्रताप सिंह (पाता रावल) (dungarpur-pratap-singh-pata-rawal)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-kanhad-deo.md"
+    },
+    {
+      "id": "dungarpur-karan-singh-i",
+      "name_hi": "करण सिंह प्रथम",
+      "name_en": "Karan Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1361",
+      "reign_end": "1384",
+      "capital_hi": "डूंगरपुर",
+      "father": "डूंगर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "जयकृष्ण (अनिश्चित)",
+        "महीपाल सिंह प्रथम (अनिश्चित)",
+        "कान्हड़देव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "डूंगर सिंह (dungarpur-dungar-singh)",
+      "successor": "जयकृष्ण (अनिश्चित) (dungarpur-jaykrishna-uncertain)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-karan-singh-i.md"
+    },
+    {
+      "id": "dungarpur-karan-singh-ii",
+      "name_hi": "करण सिंह द्वितीय",
+      "name_en": "Karan Singh II",
+      "childhood_name_hi": "करमसी (उपनाम)",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1604",
+      "reign_end": "1609",
+      "capital_hi": "डूंगरपुर",
+      "father": "सहसमल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "प्राणमती (जोधपुर के राजा उदय सिंह की पुत्री)"
+      ],
+      "sons": [
+        "पुंजराज"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सहसमल (dungarpur-sahasmal)",
+      "successor": "पुंजराज (dungarpur-punja-punjaraj)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-karan-singh-ii.md"
+    },
+    {
+      "id": "dungarpur-khuman-singh",
+      "name_hi": "खुमान सिंह",
+      "name_en": "Khuman Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1691",
+      "reign_end": "1700",
+      "capital_hi": "डूंगरपुर",
+      "father": "जसवंत सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राम सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जसवंत सिंह प्रथम (dungarpur-jaswant-singh-i)",
+      "successor": "राम सिंह (dungarpur-ram-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-khuman-singh.md"
+    },
+    {
+      "id": "dungarpur-lakshman-singh",
+      "name_hi": "लक्ष्मण सिंह",
+      "name_en": "Lakshman Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1918",
+      "reign_end": "1948",
+      "capital_hi": "डूंगरपुर",
+      "father": "विजय सिंह",
+      "mother": "देवेंद्र कंवर",
+      "spouse": [
+        "ब्रजराज कंवर (भिंगा)",
+        "मनहर कंवर (किशनगढ़)"
+      ],
+      "sons": [
+        "महिपाल सिंह",
+        "जय सिंह",
+        "राज सिंह"
+      ],
+      "daughters": [
+        "राजेंद्र कंवर",
+        "सुशीला कंवर",
+        "हेमंत कंवर",
+        "कृष्णा कंवर"
+      ],
+      "predecessor": "विजय सिंह (dungarpur-bijai-singh)",
+      "successor": "कोई नहीं (विलय के बाद शासक नहीं; नाममात्र महिपाल सिंह)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-lakshman-singh.md"
+    },
+    {
+      "id": "dungarpur-mahipal-singh-i-uncertain",
+      "name_hi": "महीपाल सिंह प्रथम (अनिश्चित)",
+      "name_en": "Mahipal Singh I (uncertain)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1386",
+      "reign_end": "1398",
+      "capital_hi": "डूंगरपुर",
+      "father": "करण सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जयकृष्ण (अनिश्चित) (dungarpur-jaykrishna-uncertain)",
+      "successor": "कान्हड़देव (dungarpur-kanhad-deo)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-mahipal-singh-i-uncertain.md"
+    },
+    {
+      "id": "dungarpur-pratap-singh-pata-rawal",
+      "name_hi": "प्रताप सिंह (पाता रावल)",
+      "name_en": "Pratap Singh (Pata Rawal)",
+      "childhood_name_hi": "पाता रावल (उपनाम)",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1403",
+      "reign_end": "1423",
+      "capital_hi": "डूंगरपुर",
+      "father": "कान्हड़देव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "गोपीनाथ"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कान्हड़देव (dungarpur-kanhad-deo)",
+      "successor": "गोपीनाथ (dungarpur-gopinath)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-pratap-singh-pata-rawal.md"
+    },
+    {
+      "id": "dungarpur-prithviraj-singh",
+      "name_hi": "पृथ्वीराज सिंह",
+      "name_en": "Prithviraj Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1527",
+      "reign_end": "1549",
+      "capital_hi": "डूंगरपुर",
+      "father": "उदय सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "आसकरण सिंह",
+        "अखराज"
+      ],
+      "daughters": [
+        "लक्ष्मी बाई"
+      ],
+      "predecessor": "उदय सिंह प्रथम (dungarpur-udai-singh-i)",
+      "successor": "आसकरण सिंह (dungarpur-askaran-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-prithviraj-singh.md"
+    },
+    {
+      "id": "dungarpur-punja-punjaraj",
+      "name_hi": "पुंजराज",
+      "name_en": "Punja / Punjaraj",
+      "childhood_name_hi": "पूंजा (उपनाम)",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1609",
+      "reign_end": "1657",
+      "capital_hi": "डूंगरपुर",
+      "father": "करण सिंह द्वितीय",
+      "mother": "प्राणमती",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "गिरधरदास"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "करण सिंह द्वितीय (dungarpur-karan-singh-ii)",
+      "successor": "गिरधरदास (dungarpur-girdhardas)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-punja-punjaraj.md"
+    },
+    {
+      "id": "dungarpur-ram-singh",
+      "name_hi": "राम सिंह",
+      "name_en": "Ram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1700",
+      "reign_end": "1728",
+      "capital_hi": "डूंगरपुर",
+      "father": "खुमान सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात नाम के 3 ज्येष्ठ पुत्र",
+        "शिव सिंह"
+      ],
+      "daughters": [
+        "अज्ञात नाम"
+      ],
+      "predecessor": "खुमान सिंह (dungarpur-khuman-singh)",
+      "successor": "शिव सिंह (dungarpur-shiv-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-ram-singh.md"
+    },
+    {
+      "id": "dungarpur-sahasmal",
+      "name_hi": "सहसमल",
+      "name_en": "Sahasmal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1580",
+      "reign_end": "1604",
+      "capital_hi": "डूंगरपुर",
+      "father": "आसकरण सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "करण सिंह द्वितीय"
+      ],
+      "daughters": [
+        "जसौदा बाई"
+      ],
+      "predecessor": "आसकरण सिंह (dungarpur-askaran-singh)",
+      "successor": "करण सिंह द्वितीय (dungarpur-karan-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-sahasmal.md"
+    },
+    {
+      "id": "dungarpur-samant-singh",
+      "name_hi": "सामंत सिंह",
+      "name_en": "Samant Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1179",
+      "reign_end": "1192",
+      "capital_hi": "बड़ौदा (वटपद्रक)",
+      "father": "महाप सिंह / करण सिंह (मतभेद)",
+      "mother": "अज्ञात (चौहान रानी, नाम अज्ञात)",
+      "spouse": [
+        "पृथा कुमारी (अजमेर के सोमेश्वर द्वितीय की पुत्री, वंशावली-मत)"
+      ],
+      "sons": [
+        "जयत सिंह",
+        "सीहड़ देव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई नहीं (शाखा के प्रथम शासक)",
+      "successor": "जयत सिंह (dungarpur-jayat-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-samant-singh.md"
+    },
+    {
+      "id": "dungarpur-shiv-singh",
+      "name_hi": "शिव सिंह",
+      "name_en": "Shiv Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1728",
+      "reign_end": "1783",
+      "capital_hi": "डूंगरपुर",
+      "father": "राम सिंह",
+      "mother": "अज्ञात (प्रिय रानी, नाम अज्ञात)",
+      "spouse": [
+        "ज्ञान कंवर (स्मृति-निर्माण से जुड़ी)"
+      ],
+      "sons": [
+        "बैरीसाल"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राम सिंह (dungarpur-ram-singh)",
+      "successor": "बैरीसाल (dungarpur-bairisal)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-shiv-singh.md"
+    },
+    {
+      "id": "dungarpur-sihaddev",
+      "name_hi": "सीहड़ देव",
+      "name_en": "Sihaddev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1218",
+      "reign_end": "1248",
+      "capital_hi": "बड़ौदा (वटपद्रक)",
+      "father": "सामंत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "जय सिंह देव / विजय सिंहदेव",
+        "देवपालदेव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जयत सिंह (dungarpur-jayat-singh)",
+      "successor": "जय सिंह देव / विजय सिंहदेव (dungarpur-jay-singh-deo-vijay-singhdev)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-sihaddev.md"
+    },
+    {
+      "id": "dungarpur-somdas",
+      "name_hi": "सोमदास",
+      "name_en": "Somdas",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1447",
+      "reign_end": "1479",
+      "capital_hi": "डूंगरपुर",
+      "father": "गोपीनाथ",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "गंगादास"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "गोपीनाथ (dungarpur-gopinath)",
+      "successor": "गंगादास (dungarpur-gangadas)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-somdas.md"
+    },
+    {
+      "id": "dungarpur-udai-singh-i",
+      "name_hi": "उदय सिंह प्रथम",
+      "name_en": "Udai Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1497",
+      "reign_end": "1527",
+      "capital_hi": "डूंगरपुर",
+      "father": "गंगादास",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "पृथ्वीराज सिंह",
+        "जगमाल दास (बाँसवाड़ा के प्रथम शासक)",
+        "परसराम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "गंगादास (dungarpur-gangadas)",
+      "successor": "पृथ्वीराज सिंह (dungarpur-prithviraj-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-udai-singh-i.md"
+    },
+    {
+      "id": "dungarpur-udai-singh-ii",
+      "name_hi": "उदय सिंह द्वितीय",
+      "name_en": "Udai Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1846",
+      "reign_end": "1898",
+      "capital_hi": "डूंगरपुर",
+      "father": "जसवंत सिंह (साबली, जैविक पिता); दलपत सिंह (दत्तक पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "उम्मेद कंवर (सिरोही के महाराव शिव सिंह की पुत्री)",
+        "शिव कंवर (मोटागांव, बाँसवाड़ा)"
+      ],
+      "sons": [
+        "खुमान सिंह (युवराज, पिता से पहले मृत्यु)"
+      ],
+      "daughters": [
+        "शृंगार कंवर"
+      ],
+      "predecessor": "जसवंत सिंह द्वितीय (dungarpur-jaswant-singh-ii; बीच में दलपत सिंह संरक्षक, 1825-1852 ई.)",
+      "successor": "विजय सिंह (dungarpur-bijai-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-udai-singh-ii.md"
+    },
+    {
+      "id": "dungarpur-vir-singh-dev",
+      "name_hi": "वीर सिंह देव",
+      "name_en": "Vir Singh Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "dungarpur",
+      "reign_start": "1278",
+      "reign_end": "1303",
+      "capital_hi": "बड़ौदा (वटपद्रक)",
+      "father": "देवपालदेव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "भूचण्ड"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "देवपालदेव (dungarpur-devapaladeva)",
+      "successor": "भूचण्ड (dungarpur-bhachund)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/dungarpur-vir-singh-dev.md"
+    },
+    {
+      "id": "early-guhila-allata",
+      "name_hi": "अल्लट",
+      "name_en": "Allata",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "951",
+      "reign_end": "971",
+      "capital_hi": "आहड़ (नागदा से स्थानांतरण का श्रेय प्रायः अल्लट को; कुछ मत शक्तिकुमार को)",
+      "father": "भर्तृपट्ट द्वितीय",
+      "mother": "महालक्ष्मी (राष्ट्रकूट)",
+      "spouse": [
+        "हरियादेवी (हूण राजकुमारी)"
+      ],
+      "sons": [
+        "नरावाहन"
+      ],
+      "daughters": [],
+      "predecessor": "भर्तृपट्ट द्वितीय",
+      "successor": "नरावाहन",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-allata.md"
+    },
+    {
+      "id": "early-guhila-ambaprasada",
+      "name_hi": "अम्बाप्रसाद",
+      "name_en": "Ambaprasada",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "993",
+      "reign_end": "1007",
+      "capital_hi": "आहड़/नागदा",
+      "father": "शक्तिकुमार",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "शुचिवर्मन (उत्तराधिकारी; संबंध विवादित)"
+      ],
+      "daughters": [],
+      "predecessor": "शक्तिकुमार",
+      "successor": "शुचिवर्मन",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-ambaprasada.md"
+    },
+    {
+      "id": "early-guhila-aparajita",
+      "name_hi": "अपराजित",
+      "name_en": "Aparajita",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "661",
+      "reign_end": "688",
+      "capital_hi": "नागदा",
+      "father": "शिलादित्य",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "महेन्द्र द्वितीय"
+      ],
+      "daughters": [],
+      "predecessor": "शिलादित्य",
+      "successor": "महेन्द्र द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-aparajita.md"
+    },
+    {
+      "id": "early-guhila-ari-singh-i",
+      "name_hi": "अरिसिंह प्रथम",
+      "name_en": "Ari Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1116",
+      "reign_end": "1138",
+      "capital_hi": "नागदा/आहड़",
+      "father": "वैरिसिंह द्वितीय (पंजी में अलग प्रविष्टि नहीं)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "चोड़ / चौड़ सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "विजयसिंह",
+      "successor": "चोड़ / चौड़ सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-ari-singh-i.md"
+    },
+    {
+      "id": "early-guhila-bhartripatta-i",
+      "name_hi": "भर्तृपट्ट प्रथम",
+      "name_en": "Bhartripatta I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "793",
+      "reign_end": "813",
+      "capital_hi": "नागदा",
+      "father": "मट्टट",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "मट्टट",
+      "successor": "सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-bhartripatta-i.md"
+    },
+    {
+      "id": "early-guhila-bhartripatta-ii",
+      "name_hi": "भर्तृपट्ट द्वितीय",
+      "name_en": "Bhartripatta II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "942",
+      "reign_end": "951",
+      "capital_hi": "नागदा",
+      "father": "खुम्माण तृतीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "महालक्ष्मी (राष्ट्रकूट राजकुमारी)"
+      ],
+      "sons": [
+        "अल्लट"
+      ],
+      "daughters": [],
+      "predecessor": "खुम्माण तृतीय",
+      "successor": "अल्लट",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-bhartripatta-ii.md"
+    },
+    {
+      "id": "early-guhila-bhoja",
+      "name_hi": "भोज",
+      "name_en": "Bhoja",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "586",
+      "reign_end": "606",
+      "capital_hi": "नागदा",
+      "father": "गुहिल / गुहदत्त",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "महेन्द्र प्रथम"
+      ],
+      "daughters": [],
+      "predecessor": "गुहिल / गुहदत्त",
+      "successor": "महेन्द्र प्रथम",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-bhoja.md"
+    },
+    {
+      "id": "early-guhila-choda-chaudh-singh",
+      "name_hi": "चोड़ / चौड़ सिंह",
+      "name_en": "Choda / Chaudh Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1138",
+      "reign_end": "1148",
+      "capital_hi": "नागदा/आहड़",
+      "father": "अरिसिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "विक्रम सिंह (कुछ मतों में भाई)"
+      ],
+      "daughters": [],
+      "predecessor": "अरिसिंह प्रथम",
+      "successor": "विक्रम सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-choda-chaudh-singh.md"
+    },
+    {
+      "id": "early-guhila-guhil-guhadatta",
+      "name_hi": "गुहिल / गुहदत्त",
+      "name_en": "Guhil / Guhadatta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "566",
+      "reign_end": "586",
+      "capital_hi": "नागदा (परंपरागत; निश्चित प्रमाण नहीं)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "भोज"
+      ],
+      "daughters": [],
+      "predecessor": "कोई नहीं (वंश-संस्थापक)",
+      "successor": "भोज",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-guhil-guhadatta.md"
+    },
+    {
+      "id": "early-guhila-jaitra-singh",
+      "name_hi": "जैत्र सिंह",
+      "name_en": "Jaitra Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1213",
+      "reign_end": "1252",
+      "capital_hi": "चित्तौड़ (स्थायी राजधानी); पहले नागदा",
+      "father": "पद्म सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "तेज सिंह",
+        "सीहड़/सिल्हड़ (वागड़ में शासन माना जाता है)"
+      ],
+      "daughters": [],
+      "predecessor": "पद्म सिंह",
+      "successor": "तेज सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-jaitra-singh.md"
+    },
+    {
+      "id": "early-guhila-kalabhoja-bappa-rawal-identity-disputed",
+      "name_hi": "कालभोज / बप्पा रावल (पहचान विवादित)",
+      "name_en": "Kalabhoja / Bappa Rawal (identity disputed)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "728",
+      "reign_end": "753",
+      "capital_hi": "नागदा; परंपरा में चित्तौड़ (निश्चित नहीं)",
+      "father": "महेन्द्र द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "खुम्माण प्रथम"
+      ],
+      "daughters": [],
+      "predecessor": "महेन्द्र द्वितीय",
+      "successor": "खुम्माण प्रथम",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-kalabhoja-bappa-rawal-identity-disputed.md"
+    },
+    {
+      "id": "early-guhila-khummana-i",
+      "name_hi": "खुम्माण प्रथम",
+      "name_en": "Khummana I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "753",
+      "reign_end": "773",
+      "capital_hi": "नागदा",
+      "father": "कालभोज / बप्पा रावल (पहचान विवादित)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "मट्टट"
+      ],
+      "daughters": [],
+      "predecessor": "कालभोज / बप्पा रावल (पहचान विवादित)",
+      "successor": "मट्टट",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-khummana-i.md"
+    },
+    {
+      "id": "early-guhila-khummana-ii",
+      "name_hi": "खुम्माण द्वितीय",
+      "name_en": "Khummana II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "828",
+      "reign_end": "853",
+      "capital_hi": "नागदा",
+      "father": "सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "महायक"
+      ],
+      "daughters": [],
+      "predecessor": "सिंह",
+      "successor": "महायक",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-khummana-ii.md"
+    },
+    {
+      "id": "early-guhila-khummana-iii",
+      "name_hi": "खुम्माण तृतीय",
+      "name_en": "Khummana III",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "878",
+      "reign_end": "926",
+      "capital_hi": "नागदा",
+      "father": "महायक",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "भर्तृपट्ट द्वितीय"
+      ],
+      "daughters": [],
+      "predecessor": "महायक",
+      "successor": "भर्तृपट्ट द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-khummana-iii.md"
+    },
+    {
+      "id": "early-guhila-kirtivarman",
+      "name_hi": "कीर्तिवर्मन",
+      "name_en": "Kirtivarman",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1035",
+      "reign_end": "1051",
+      "capital_hi": "आहड़/नागदा",
+      "father": "शक्तिकुमार (कुछ सूचियों में यशोवर्मन नाम)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "योगराज"
+      ],
+      "daughters": [],
+      "predecessor": "नरावर्मन",
+      "successor": "योगराज",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-kirtivarman.md"
+    },
+    {
+      "id": "early-guhila-kshema-singh",
+      "name_hi": "क्षेम सिंह",
+      "name_en": "Kshema Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1168",
+      "reign_end": "1172",
+      "capital_hi": "नागदा/आहड़",
+      "father": "रणसिंह / कर्ण",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "सामन्त सिंह",
+        "कुमार सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "रणसिंह / कर्ण",
+      "successor": "सामन्त सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-kshema-singh.md"
+    },
+    {
+      "id": "early-guhila-kumara-singh",
+      "name_hi": "कुमार सिंह",
+      "name_en": "Kumara Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1179",
+      "reign_end": "1191",
+      "capital_hi": "नागदा/आहड़ (चित्तौड़ सहित)",
+      "father": "क्षेम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "मथन सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "सामन्त सिंह",
+      "successor": "मथन सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-kumara-singh.md"
+    },
+    {
+      "id": "early-guhila-mahayaka",
+      "name_hi": "महायक",
+      "name_en": "Mahayaka",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "853",
+      "reign_end": "878",
+      "capital_hi": "नागदा",
+      "father": "खुम्माण द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "खुम्माण तृतीय"
+      ],
+      "daughters": [],
+      "predecessor": "खुम्माण द्वितीय",
+      "successor": "खुम्माण तृतीय",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-mahayaka.md"
+    },
+    {
+      "id": "early-guhila-mahendra-i",
+      "name_hi": "महेन्द्र प्रथम",
+      "name_en": "Mahendra I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "606",
+      "reign_end": "626",
+      "capital_hi": "नागदा",
+      "father": "भोज",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "नाग / नागादित्य"
+      ],
+      "daughters": [],
+      "predecessor": "भोज",
+      "successor": "नाग / नागादित्य",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-mahendra-i.md"
+    },
+    {
+      "id": "early-guhila-mahendra-ii",
+      "name_hi": "महेन्द्र द्वितीय",
+      "name_en": "Mahendra II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "688",
+      "reign_end": "716",
+      "capital_hi": "नागदा",
+      "father": "अपराजित",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "कालभोज"
+      ],
+      "daughters": [],
+      "predecessor": "अपराजित",
+      "successor": "कालभोज / बप्पा रावल (पहचान विवादित)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-mahendra-ii.md"
+    },
+    {
+      "id": "early-guhila-mathana-singh",
+      "name_hi": "मथन सिंह",
+      "name_en": "Mathana Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1191",
+      "reign_end": "1211",
+      "capital_hi": "नागदा/आहड़",
+      "father": "कुमार सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "पद्म सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "कुमार सिंह",
+      "successor": "पद्म सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-mathana-singh.md"
+    },
+    {
+      "id": "early-guhila-mattata",
+      "name_hi": "मट्टट",
+      "name_en": "Mattata",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "773",
+      "reign_end": "793",
+      "capital_hi": "नागदा",
+      "father": "खुम्माण प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "भर्तृपट्ट प्रथम"
+      ],
+      "daughters": [],
+      "predecessor": "खुम्माण प्रथम",
+      "successor": "भर्तृपट्ट प्रथम",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-mattata.md"
+    },
+    {
+      "id": "early-guhila-naga-nagaditya",
+      "name_hi": "नाग / नागादित्य",
+      "name_en": "Naga / Nagaditya",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "626",
+      "reign_end": "646",
+      "capital_hi": "नागदा",
+      "father": "महेन्द्र प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "शिलादित्य"
+      ],
+      "daughters": [],
+      "predecessor": "महेन्द्र प्रथम",
+      "successor": "शिलादित्य",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-naga-nagaditya.md"
+    },
+    {
+      "id": "early-guhila-naravahana",
+      "name_hi": "नरावाहन",
+      "name_en": "Naravahana",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "971",
+      "reign_end": "973",
+      "capital_hi": "आहड़",
+      "father": "अल्लट",
+      "mother": "अज्ञात",
+      "spouse": [
+        "चाहमान राजा जेजय की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "शालिवाहन"
+      ],
+      "daughters": [],
+      "predecessor": "अल्लट",
+      "successor": "शालिवाहन",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-naravahana.md"
+    },
+    {
+      "id": "early-guhila-naravarman",
+      "name_hi": "नरावर्मन",
+      "name_en": "Naravarman",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1021",
+      "reign_end": "1035",
+      "capital_hi": "आहड़/नागदा",
+      "father": "शक्तिकुमार",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "कीर्तिवर्मन"
+      ],
+      "daughters": [],
+      "predecessor": "शुचिवर्मन",
+      "successor": "कीर्तिवर्मन",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-naravarman.md"
+    },
+    {
+      "id": "early-guhila-padma-singh",
+      "name_hi": "पद्म सिंह",
+      "name_en": "Padma Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1211",
+      "reign_end": "1213",
+      "capital_hi": "नागदा/आहड़",
+      "father": "मथन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "जैत्र सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "मथन सिंह",
+      "successor": "जैत्र सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-padma-singh.md"
+    },
+    {
+      "id": "early-guhila-ranasimha-karna",
+      "name_hi": "रणसिंह / कर्ण",
+      "name_en": "Ranasimha / Karna",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1158",
+      "reign_end": "1168",
+      "capital_hi": "नागदा/आहड़ (चित्तौड़ चौलुक्य अधिकार में रहा)",
+      "father": "विक्रम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "क्षेम सिंह",
+        "राहप (सिसोदा राणा शाखा के संस्थापक)",
+        "महानसिंह (पिता से पहले मृत्यु मानी जाती है)"
+      ],
+      "daughters": [],
+      "predecessor": "विक्रम सिंह",
+      "successor": "क्षेम सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-ranasimha-karna.md"
+    },
+    {
+      "id": "early-guhila-ratan-singh",
+      "name_hi": "रत्नसिंह / रावल रतन सिंह",
+      "name_en": "Ratan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1302",
+      "reign_end": "1303",
+      "capital_hi": "चित्तौड़",
+      "father": "समर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "पद्मिनी (पद्मावत परंपरा; समकालीन प्रमाण नहीं)",
+        "नागमती (पद्मावत परंपरा)"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "समर सिंह",
+      "successor": "कोई नहीं (रावल शाखा समाप्त)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-ratan-singh.md"
+    },
+    {
+      "id": "early-guhila-samanta-singh",
+      "name_hi": "सामन्त सिंह",
+      "name_en": "Samanta Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1172",
+      "reign_end": "1179",
+      "capital_hi": "नागदा/आहड़; बाद में वागड़ (बारोडा/बड़ौदा क्षेत्र)",
+      "father": "क्षेम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "क्षेम सिंह",
+      "successor": "कुमार सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-samanta-singh.md"
+    },
+    {
+      "id": "early-guhila-samara-singh",
+      "name_hi": "समर सिंह",
+      "name_en": "Samara Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1273",
+      "reign_end": "1302",
+      "capital_hi": "चित्तौड़",
+      "father": "तेज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "रत्नसिंह / रावल रतन सिंह",
+        "कुंभकर्ण (नेपाल जाने की परंपरा; विवादित)"
+      ],
+      "daughters": [],
+      "predecessor": "तेज सिंह",
+      "successor": "रत्नसिंह / रावल रतन सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-samara-singh.md"
+    },
+    {
+      "id": "early-guhila-shaktikumara",
+      "name_hi": "शक्तिकुमार",
+      "name_en": "Shaktikumara",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "977",
+      "reign_end": "993",
+      "capital_hi": "आहड़ (अघाटपुर)",
+      "father": "शालिवाहन",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "अम्बाप्रसाद",
+        "शुचिवर्मन",
+        "नरावर्मन",
+        "कीर्तिवर्मन (कुछ सूचियों में)"
+      ],
+      "daughters": [],
+      "predecessor": "शालिवाहन",
+      "successor": "अम्बाप्रसाद",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-shaktikumara.md"
+    },
+    {
+      "id": "early-guhila-shalivahana",
+      "name_hi": "शालिवाहन",
+      "name_en": "Shalivahana",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "973",
+      "reign_end": "977",
+      "capital_hi": "आहड़",
+      "father": "नरावाहन",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "शक्तिकुमार"
+      ],
+      "daughters": [],
+      "predecessor": "नरावाहन",
+      "successor": "शक्तिकुमार",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-shalivahana.md"
+    },
+    {
+      "id": "early-guhila-shiladitya",
+      "name_hi": "शिलादित्य",
+      "name_en": "Shiladitya",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "646",
+      "reign_end": "661",
+      "capital_hi": "नागदा",
+      "father": "नाग / नागादित्य",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "अपराजित"
+      ],
+      "daughters": [],
+      "predecessor": "नाग / नागादित्य",
+      "successor": "अपराजित",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-shiladitya.md"
+    },
+    {
+      "id": "early-guhila-shuchivarman",
+      "name_hi": "शुचिवर्मन",
+      "name_en": "Shuchivarman",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1007",
+      "reign_end": "1021",
+      "capital_hi": "आहड़/नागदा",
+      "father": "शक्तिकुमार (कुछ सूचियों में; कुंभलगढ़ सूची में अनंतवर्मन नाम आता है)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "नरावर्मन"
+      ],
+      "daughters": [],
+      "predecessor": "अम्बाप्रसाद",
+      "successor": "नरावर्मन",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-shuchivarman.md"
+    },
+    {
+      "id": "early-guhila-simha",
+      "name_hi": "सिंह",
+      "name_en": "Simha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "813",
+      "reign_end": "828",
+      "capital_hi": "नागदा",
+      "father": "भर्तृपट्ट प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "खुम्माण द्वितीय"
+      ],
+      "daughters": [],
+      "predecessor": "भर्तृपट्ट प्रथम",
+      "successor": "खुम्माण द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-simha.md"
+    },
+    {
+      "id": "early-guhila-teja-singh",
+      "name_hi": "तेज सिंह",
+      "name_en": "Teja Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1260",
+      "reign_end": "1273",
+      "capital_hi": "चित्तौड़",
+      "father": "जैत्र सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जयतल्लादेवी"
+      ],
+      "sons": [
+        "समर सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "जैत्र सिंह",
+      "successor": "समर सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-teja-singh.md"
+    },
+    {
+      "id": "early-guhila-vairata",
+      "name_hi": "वैरट",
+      "name_en": "Vairata",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1068",
+      "reign_end": "1088",
+      "capital_hi": "आहड़/नागदा",
+      "father": "अल्लट की कनिष्ठ शाखा के वंशज (पिता का नाम अज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "वंशपाल / हंसपाल",
+        "विजयसिंह"
+      ],
+      "daughters": [],
+      "predecessor": "योगराज",
+      "successor": "वंशपाल / हंसपाल",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-vairata.md"
+    },
+    {
+      "id": "early-guhila-vairisimha",
+      "name_hi": "वैरिसिंह",
+      "name_en": "Vairisimha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1103",
+      "reign_end": "1107",
+      "capital_hi": "आहड़/नागदा",
+      "father": "वंशपाल / हंसपाल",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "अरिसिंह प्रथम (वैरिसिंह द्वितीय के माध्यम से; क्रम विवादित)"
+      ],
+      "daughters": [],
+      "predecessor": "वंशपाल / हंसपाल",
+      "successor": "विजयसिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-vairisimha.md"
+    },
+    {
+      "id": "early-guhila-vamshapala-hansapala",
+      "name_hi": "वंशपाल / हंसपाल",
+      "name_en": "Vamshapala / Hansapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1088",
+      "reign_end": "1103",
+      "capital_hi": "आहड़/नागदा",
+      "father": "वैरट",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "वैरिसिंह"
+      ],
+      "daughters": [],
+      "predecessor": "वैरट",
+      "successor": "वैरिसिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-vamshapala-hansapala.md"
+    },
+    {
+      "id": "early-guhila-vijayasimha",
+      "name_hi": "विजयसिंह",
+      "name_en": "Vijayasimha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1107",
+      "reign_end": "1116",
+      "capital_hi": "आहड़/नागदा",
+      "father": "वैरट",
+      "mother": "अज्ञात",
+      "spouse": [
+        "श्यामलादेवी (परमार राजा उदयादित्य की पुत्री)"
+      ],
+      "sons": [
+        "वैरिसिंह द्वितीय (पंजी में अलग प्रविष्टि नहीं)"
+      ],
+      "daughters": [
+        "अल्हणदेवी — विवाह कलचुरि राजा गयाकर्ण से; संतान का निश्चित विवरण पहुँचे स्रोतों में नहीं मिला; आगे कलचुरि वंश से संबंध बना।"
+      ],
+      "predecessor": "वैरिसिंह",
+      "successor": "अरिसिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-vijayasimha.md"
+    },
+    {
+      "id": "early-guhila-vikrama-singh",
+      "name_hi": "विक्रम सिंह",
+      "name_en": "Vikrama Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1148",
+      "reign_end": "1158",
+      "capital_hi": "नागदा/आहड़",
+      "father": "चोड़ (अबू शिलेख) या चोड़ के बड़े भाई (कुंभलगढ़ शिलेख) — विवादित",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "रणसिंह / कर्ण"
+      ],
+      "daughters": [],
+      "predecessor": "चोड़ / चौड़ सिंह",
+      "successor": "रणसिंह / कर्ण",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-vikrama-singh.md"
+    },
+    {
+      "id": "early-guhila-yogaraja",
+      "name_hi": "योगराज",
+      "name_en": "Yogaraja",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "early-guhila",
+      "reign_start": "1051",
+      "reign_end": "1068",
+      "capital_hi": "आहड़/नागदा",
+      "father": "कीर्तिवर्मन",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "कीर्तिवर्मन",
+      "successor": "वैरट",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/early-guhila-yogaraja.md"
+    },
+    {
+      "id": "mewar-main-amar-singh-i",
+      "name_hi": "अमर सिंह प्रथम",
+      "name_en": "Amar Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1597",
+      "reign_end": "1620",
+      "capital_hi": "चावंड, फिर उदयपुर",
+      "father": "महाराणा प्रताप",
+      "mother": "अजबदे पँवार",
+      "spouse": [
+        "गंगा बाई राठौड़",
+        "अन्य रानियाँ"
+      ],
+      "sons": [
+        "कर्ण सिंह द्वितीय (शासक बना)",
+        "सूरजमल",
+        "भीम सिंह",
+        "अर्जुन सिंह",
+        "रतन सिंह",
+        "बाघ सिंह (वंशावली)"
+      ],
+      "daughters": [
+        "केसर कंवर (सिरोही के राव सुरतान देवड़ा प्रथम से विवाह)"
+      ],
+      "predecessor": "महाराणा प्रताप (mewar-main-maharana-pratap)",
+      "successor": "कर्ण सिंह द्वितीय (mewar-main-karan-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-amar-singh-i.md"
+    },
+    {
+      "id": "mewar-main-amar-singh-ii",
+      "name_hi": "अमर सिंह द्वितीय",
+      "name_en": "Amar Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1698",
+      "reign_end": "1710",
+      "capital_hi": "उदयपुर",
+      "father": "जय सिंह",
+      "mother": "बूंदी वंश की रानी (नाम अज्ञात)",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "संग्राम सिंह द्वितीय (शासक बना)"
+      ],
+      "daughters": [
+        "चंद्र कंवर (जयपुर के सवाई जय सिंह द्वितीय से विवाह, 1708 ई.)"
+      ],
+      "predecessor": "जय सिंह (mewar-main-jai-singh)",
+      "successor": "संग्राम सिंह द्वितीय (mewar-main-sangram-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-amar-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-ari-singh-ii",
+      "name_hi": "अरि सिंह द्वितीय",
+      "name_en": "Ari Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1762",
+      "reign_end": "1772",
+      "capital_hi": "उदयपुर",
+      "father": "संग्राम सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "झाली सरदार कंवर (गोगुंदा के कान्हा सिंह की पुत्री)"
+      ],
+      "sons": [
+        "हमीर सिंह द्वितीय (शासक बना)",
+        "भीम सिंह (शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राज सिंह द्वितीय (mewar-main-raj-singh-ii)",
+      "successor": "हमीर सिंह द्वितीय (mewar-main-hamir-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-ari-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-banvir-singh-usurper",
+      "name_hi": "बनवीर सिंह (अपहर्ता)",
+      "name_en": "Banvir Singh (usurper)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1536",
+      "reign_end": "1540",
+      "capital_hi": "चित्तौड़",
+      "father": "पृथ्वीराज (रायमल के पुत्र, 'उड़ना राजकुमार') — दासी-पुत्र बताया जाता है",
+      "mother": "अज्ञात (दासी बताई जाती है)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "विक्रमादित्य सिंह (mewar-main-vikramaditya-singh)",
+      "successor": "उदय सिंह द्वितीय (mewar-main-udai-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-banvir-singh-usurper.md"
+    },
+    {
+      "id": "mewar-main-bhim-singh",
+      "name_hi": "भीम सिंह",
+      "name_en": "Bhim Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1778",
+      "reign_end": "1828",
+      "capital_hi": "उदयपुर",
+      "father": "अरि सिंह द्वितीय",
+      "mother": "झाली सरदार कंवर (गोगुंदा के कान्हा सिंह की पुत्री)",
+      "spouse": [
+        "अक्षय कंवर राठौड़ (ईडर)",
+        "रूप कंवर झाला (ध्रांगध्रा)",
+        "रतन कंवर राठौड़ (रतलाम)",
+        "गुलाब कंवर राठौड़ (ईडर)",
+        "अन्य रानियाँ (कुल अनेक)"
+      ],
+      "sons": [
+        "अमर सिंह (कम आयु में मृत्यु)",
+        "जवान सिंह (शासक बना)",
+        "उम्मेद सिंह (कम आयु में मृत्यु)",
+        "पृथ्वी सिंह (कम आयु में मृत्यु)"
+      ],
+      "daughters": [
+        "कृष्णा कुमारी (1810 ई. में विष से मृत्यु)",
+        "अजब कंवर (बीकानेर के रतन सिंह से विवाह)",
+        "रूप कंवर (जैसलमेर के गज सिंह से विवाह)"
+      ],
+      "predecessor": "हमीर सिंह द्वितीय (mewar-main-hamir-singh-ii)",
+      "successor": "जवान सिंह (mewar-main-jawan-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-bhim-singh.md"
+    },
+    {
+      "id": "mewar-main-bhupal-singh",
+      "name_hi": "भूपाल सिंह",
+      "name_en": "Bhupal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1930",
+      "reign_end": "1948",
+      "capital_hi": "उदयपुर",
+      "father": "फतेह सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "कोई जैविक पुत्र नहीं; भगवत सिंह दत्तक उत्तराधिकारी (रजिस्ट्री में शासक के रूप में नहीं)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "फतेह सिंह (mewar-main-fateh-singh)",
+      "successor": "कोई शासक नहीं — 1948-1949 ई. में मेवाड़ भारत में मिला; भगवत सिंह नाममात्र महाराणा बने",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-bhupal-singh.md"
+    },
+    {
+      "id": "mewar-main-fateh-singh",
+      "name_hi": "फतेह सिंह",
+      "name_en": "Fateh Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1884",
+      "reign_end": "1930",
+      "capital_hi": "उदयपुर",
+      "father": "दल सिंह (शिवरती वंश)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "भूपाल सिंह (जैविक पुत्र/उत्तराधिकारी; शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सज्जन सिंह (mewar-main-sajjan-singh)",
+      "successor": "भूपाल सिंह (mewar-main-bhupal-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-fateh-singh.md"
+    },
+    {
+      "id": "mewar-main-hamir-singh-ii",
+      "name_hi": "हमीर सिंह द्वितीय",
+      "name_en": "Hamir Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1772",
+      "reign_end": "1778",
+      "capital_hi": "उदयपुर",
+      "father": "अरि सिंह द्वितीय",
+      "mother": "झाली सरदार कंवर",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई नहीं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अरि सिंह द्वितीय (mewar-main-ari-singh-ii)",
+      "successor": "भीम सिंह (mewar-main-bhim-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-hamir-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-hammir-singh",
+      "name_hi": "हम्मीर सिंह",
+      "name_en": "Hammir Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1326",
+      "reign_end": "1364",
+      "capital_hi": "चित्तौड़",
+      "father": "अरिसिंह (सिसोदा राणा प्रमुख; 1303 ई. में चित्तौड़ में वीरगति की परंपरा)",
+      "mother": "उर्मिला चंदाणा चौहान (वंशावली)",
+      "spouse": [
+        "सोंगरी रानी (जालोर के मालदेव सोनगरा की पुत्री, परंपरा)"
+      ],
+      "sons": [
+        "क्षेत्र सिंह (शासक बना)",
+        "लूणा",
+        "खंगार",
+        "वरिसाल (वंशावली)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल रतन सिंह (1302-1303 ई.) के बाद चित्तौड़ दिल्ली/सोनगरा अधिकार में; सिसोदा प्रमुख अजय सिंह",
+      "successor": "क्षेत्र सिंह (mewar-main-kshetra-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-hammir-singh.md"
+    },
+    {
+      "id": "mewar-main-jagat-singh-i",
+      "name_hi": "जगत सिंह प्रथम",
+      "name_en": "Jagat Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1628",
+      "reign_end": "1652",
+      "capital_hi": "उदयपुर",
+      "father": "कर्ण सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "राज सिंह प्रथम (शासक बना)",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कर्ण सिंह द्वितीय (mewar-main-karan-singh-ii)",
+      "successor": "राज सिंह प्रथम (mewar-main-raj-singh-i)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-jagat-singh-i.md"
+    },
+    {
+      "id": "mewar-main-jagat-singh-ii",
+      "name_hi": "जगत सिंह द्वितीय",
+      "name_en": "Jagat Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1734",
+      "reign_end": "1751",
+      "capital_hi": "उदयपुर",
+      "father": "संग्राम सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "प्रताप सिंह द्वितीय (शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "संग्राम सिंह द्वितीय (mewar-main-sangram-singh-ii)",
+      "successor": "प्रताप सिंह द्वितीय (mewar-main-pratap-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-jagat-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-jai-singh",
+      "name_hi": "जय सिंह",
+      "name_en": "Jai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1680",
+      "reign_end": "1698",
+      "capital_hi": "उदयपुर",
+      "father": "राज सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण (बूंदी वंश की रानी से अमर सिंह द्वितीय)",
+        "प्रिय रानी, जिसके लिए जयसमंद किनारे महल बनाया"
+      ],
+      "sons": [
+        "अमर सिंह द्वितीय (शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राज सिंह प्रथम (mewar-main-raj-singh-i)",
+      "successor": "अमर सिंह द्वितीय (mewar-main-amar-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-jai-singh.md"
+    },
+    {
+      "id": "mewar-main-jawan-singh",
+      "name_hi": "जवान सिंह",
+      "name_en": "Jawan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1828",
+      "reign_end": "1838",
+      "capital_hi": "उदयपुर",
+      "father": "भीम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "कोई उत्तराधिकारी नहीं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "भीम सिंह (mewar-main-bhim-singh)",
+      "successor": "सरदार सिंह (mewar-main-sardar-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-jawan-singh.md"
+    },
+    {
+      "id": "mewar-main-karan-singh-ii",
+      "name_hi": "कर्ण सिंह द्वितीय",
+      "name_en": "Karan Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1620",
+      "reign_end": "1628",
+      "capital_hi": "उदयपुर",
+      "father": "अमर सिंह प्रथम",
+      "mother": "गंगा बाई राठौड़ (विवरण)",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "जगत सिंह प्रथम (शासक बना)",
+        "गरिब दास",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अमर सिंह प्रथम (mewar-main-amar-singh-i)",
+      "successor": "जगत सिंह प्रथम (mewar-main-jagat-singh-i)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-karan-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-kshetra-singh",
+      "name_hi": "क्षेत्र सिंह",
+      "name_en": "Kshetra Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1364",
+      "reign_end": "1382",
+      "capital_hi": "चित्तौड़",
+      "father": "हम्मीर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "लाखा सिंह (शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "हम्मीर सिंह (mewar-main-hammir-singh)",
+      "successor": "लाखा सिंह (mewar-main-lakha-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-kshetra-singh.md"
+    },
+    {
+      "id": "mewar-main-lakha-singh",
+      "name_hi": "लाखा सिंह",
+      "name_en": "Lakha Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1382",
+      "reign_end": "1421",
+      "capital_hi": "चित्तौड़",
+      "father": "क्षेत्र सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "हंसा बाई राठौड़ (मंडोर के राव चूंडा की पुत्री)",
+        "अन्य रानियाँ (नाम अज्ञात/अपूर्ण)"
+      ],
+      "sons": [
+        "चूंडा (ज्येष्ठ; सिंहासन त्यागा, शासक नहीं बना)",
+        "मोकल सिंह (हंसा बाई से; शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "क्षेत्र सिंह (mewar-main-kshetra-singh)",
+      "successor": "मोकल सिंह (mewar-main-mokal-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-lakha-singh.md"
+    },
+    {
+      "id": "mewar-main-maharana-pratap",
+      "name_hi": "महाराणा प्रताप",
+      "name_en": "Maharana Pratap",
+      "childhood_name_hi": "कीका",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1572",
+      "reign_end": "1597",
+      "capital_hi": "गोगुंदा, फिर चावंड; उदयपुर क्षेत्र",
+      "father": "उदय सिंह द्वितीय",
+      "mother": "जयवंता बाई सोनगरा",
+      "spouse": [
+        "अजबदे पँवार (बिजोलिया)",
+        "सोलंकिनी फूल बाई",
+        "चंपा बाई झाला",
+        "जसोबाई चौहान",
+        "अन्य रानियाँ (कुल 11 विवाहों का विवरण)"
+      ],
+      "sons": [
+        "अमर सिंह प्रथम (ज्येष्ठ; शासक बना)",
+        "भगवान दास",
+        "सहसा मल",
+        "गोपाल सिंह",
+        "अन्य पुत्र (कुल 17 पुत्रों का विवरण)"
+      ],
+      "daughters": [
+        "अज्ञात/अपूर्ण विवरण"
+      ],
+      "predecessor": "उदय सिंह द्वितीय (mewar-main-udai-singh-ii)",
+      "successor": "अमर सिंह प्रथम (mewar-main-amar-singh-i)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-maharana-pratap.md"
+    },
+    {
+      "id": "mewar-main-mokal-singh",
+      "name_hi": "मोकल सिंह",
+      "name_en": "Mokal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1421",
+      "reign_end": "1433",
+      "capital_hi": "चित्तौड़",
+      "father": "लाखा सिंह",
+      "mother": "हंसा बाई राठौड़",
+      "spouse": [
+        "सौभाग्य देवी परमार/सांखला (रूण के जैतमाल सांखला की पुत्री)"
+      ],
+      "sons": [
+        "राणा कुंभा (शासक बना)",
+        "अन्य पुत्र (कुल 7 पुत्रों का विवरण)"
+      ],
+      "daughters": [
+        "कम से कम 1 पुत्री (नाम अज्ञात)"
+      ],
+      "predecessor": "लाखा सिंह (mewar-main-lakha-singh)",
+      "successor": "राणा कुंभा (mewar-main-rana-kumbha)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-mokal-singh.md"
+    },
+    {
+      "id": "mewar-main-pratap-singh-ii",
+      "name_hi": "प्रताप सिंह द्वितीय",
+      "name_en": "Pratap Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1751",
+      "reign_end": "1754",
+      "capital_hi": "उदयपुर",
+      "father": "जगत सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सोहाग कंवर राठौड़ (जोधपुर, 1740 ई.)",
+        "जयपुर के महाराजा जय सिंह की पुत्री",
+        "इंदर कंवर (सिरोही के मानसिंह तृतीय की पुत्री)"
+      ],
+      "sons": [
+        "राज सिंह द्वितीय (शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जगत सिंह द्वितीय (mewar-main-jagat-singh-ii)",
+      "successor": "राज सिंह द्वितीय (mewar-main-raj-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-pratap-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-raj-singh-i",
+      "name_hi": "राज सिंह प्रथम",
+      "name_en": "Raj Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1652",
+      "reign_end": "1680",
+      "capital_hi": "उदयपुर",
+      "father": "जगत सिंह प्रथम",
+      "mother": "जाना देवी (मेड़तिया राठौड़ राज सिंह की पुत्री)",
+      "spouse": [
+        "चारुमती किशनगढ़ (रूपनगर की राजकुमारी)",
+        "रामरस दे (त्रिमुखी बावड़ी बनवाई)",
+        "अन्य रानियाँ"
+      ],
+      "sons": [
+        "जय सिंह (शासक बना)",
+        "भीम सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जगत सिंह प्रथम (mewar-main-jagat-singh-i)",
+      "successor": "जय सिंह (mewar-main-jai-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-raj-singh-i.md"
+    },
+    {
+      "id": "mewar-main-raj-singh-ii",
+      "name_hi": "राज सिंह द्वितीय",
+      "name_en": "Raj Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1754",
+      "reign_end": "1762",
+      "capital_hi": "उदयपुर",
+      "father": "प्रताप सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई जीवित पुत्र नहीं/अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "प्रताप सिंह द्वितीय (mewar-main-pratap-singh-ii)",
+      "successor": "अरि सिंह द्वितीय (mewar-main-ari-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-raj-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-rana-kumbha",
+      "name_hi": "राणा कुंभा",
+      "name_en": "Rana Kumbha",
+      "childhood_name_hi": "कुंभकर्ण",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1433",
+      "reign_end": "1468",
+      "capital_hi": "चित्तौड़",
+      "father": "मोकल सिंह",
+      "mother": "सौभाग्य देवी सांखला/परमार (रूण के जैतमाल सांखला की पुत्री)",
+      "spouse": [
+        "कनक देई गौर",
+        "अपरम देई तोमर",
+        "हर देई हाड़ा (बूंदी)",
+        "नवरंग देई",
+        "अपूर्व देई राठौड़",
+        "सुहाग देई परमार",
+        "मान देई चौहान"
+      ],
+      "sons": [
+        "उदय सिंह प्रथम (शासक बना; पिता की हत्या की)",
+        "राणा रायमल (शासक बना)",
+        "अन्य पुत्र (कुल 14 संतानों का विवरण)"
+      ],
+      "daughters": [
+        "रामा बाई (जूनागढ़/गिरनार से विवाह का विवरण)",
+        "अन्य पुत्रियाँ अज्ञात"
+      ],
+      "predecessor": "मोकल सिंह (mewar-main-mokal-singh)",
+      "successor": "उदय सिंह प्रथम (mewar-main-udai-singh-i)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-rana-kumbha.md"
+    },
+    {
+      "id": "mewar-main-rana-raimal",
+      "name_hi": "राणा रायमल",
+      "name_en": "Rana Raimal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1473",
+      "reign_end": "1508",
+      "capital_hi": "चित्तौड़",
+      "father": "राणा कुंभा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "श्रृंगार कंवर राठौड़ (राव जोधा की पुत्री)"
+      ],
+      "sons": [
+        "पृथ्वीराज (ज्येष्ठ, 'उड़ना राजकुमार'; शासक नहीं बना)",
+        "जयमल",
+        "राणा सांगा (शासक बना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उदय सिंह प्रथम (mewar-main-udai-singh-i)",
+      "successor": "राणा सांगा (mewar-main-rana-sanga)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-rana-raimal.md"
+    },
+    {
+      "id": "mewar-main-rana-sanga",
+      "name_hi": "राणा सांगा",
+      "name_en": "Rana Sanga",
+      "childhood_name_hi": "संग्राम सिंह",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1508",
+      "reign_end": "1527",
+      "capital_hi": "चित्तौड़",
+      "father": "राणा रायमल",
+      "mother": "रतन कंवर (झाला वंश का विवरण)",
+      "spouse": [
+        "कंवर बाई सोलंकिनी",
+        "धन बाई राठौड़ (मारवाड़)",
+        "कर्णावती हाड़ा (बूंदी)",
+        "लाखू देवी हाड़ा (बूंदी, कर्णावती की बहन)"
+      ],
+      "sons": [
+        "भोजराज (ज्येष्ठ, मीराबाई के पति; पिता से पहले मृत्यु, शासक नहीं बना)",
+        "रतन सिंह द्वितीय (शासक बना)",
+        "विक्रमादित्य सिंह (शासक बना)",
+        "उदय सिंह द्वितीय (शासक बना)",
+        "अन्य पुत्र (कुल 7 पुत्रों का विवरण)"
+      ],
+      "daughters": [
+        "अज्ञात/अपूर्ण विवरण"
+      ],
+      "predecessor": "राणा रायमल (mewar-main-rana-raimal)",
+      "successor": "रतन सिंह द्वितीय (mewar-main-ratan-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-rana-sanga.md"
+    },
+    {
+      "id": "mewar-main-ratan-singh-ii",
+      "name_hi": "रतन सिंह द्वितीय",
+      "name_en": "Ratan Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1528",
+      "reign_end": "1531",
+      "capital_hi": "चित्तौड़",
+      "father": "राणा सांगा",
+      "mother": "धन बाई राठौड़ (मारवाड़)",
+      "spouse": [
+        "सुजा बाई हाड़ा (बूंदी)",
+        "गुमान कंवर (जावस)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राणा सांगा (mewar-main-rana-sanga)",
+      "successor": "विक्रमादित्य सिंह (mewar-main-vikramaditya-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-ratan-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-sajjan-singh",
+      "name_hi": "सज्जन सिंह",
+      "name_en": "Sajjan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1874",
+      "reign_end": "1884",
+      "capital_hi": "उदयपुर",
+      "father": "शक्ति सिंह (बागोर वंश)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "कोई नहीं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "शंभू सिंह (mewar-main-shambhu-singh)",
+      "successor": "फतेह सिंह (mewar-main-fateh-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-sajjan-singh.md"
+    },
+    {
+      "id": "mewar-main-sangram-singh-ii",
+      "name_hi": "संग्राम सिंह द्वितीय",
+      "name_en": "Sangram Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1710",
+      "reign_end": "1734",
+      "capital_hi": "उदयपुर",
+      "father": "अमर सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "जगत सिंह द्वितीय (शासक बना)",
+        "नाथ सिंह (बागोर)",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अमर सिंह द्वितीय (mewar-main-amar-singh-ii)",
+      "successor": "जगत सिंह द्वितीय (mewar-main-jagat-singh-ii)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-sangram-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-sardar-singh",
+      "name_hi": "सरदार सिंह",
+      "name_en": "Sardar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1838",
+      "reign_end": "1842",
+      "capital_hi": "उदयपुर",
+      "father": "शिवदान सिंह (बागोर वंश; संग्राम सिंह द्वितीय के पुत्र नाथ सिंह के वंशज)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई नहीं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जवान सिंह (mewar-main-jawan-singh)",
+      "successor": "स्वरूप सिंह (mewar-main-swarup-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-sardar-singh.md"
+    },
+    {
+      "id": "mewar-main-shambhu-singh",
+      "name_hi": "शंभू सिंह",
+      "name_en": "Shambhu Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1861",
+      "reign_end": "1874",
+      "capital_hi": "उदयपुर",
+      "father": "शेर सिंह (बागोर वंश)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "कोई नहीं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "स्वरूप सिंह (mewar-main-swarup-singh)",
+      "successor": "सज्जन सिंह (mewar-main-sajjan-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-shambhu-singh.md"
+    },
+    {
+      "id": "mewar-main-swarup-singh",
+      "name_hi": "स्वरूप सिंह",
+      "name_en": "Swarup Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1842",
+      "reign_end": "1861",
+      "capital_hi": "उदयपुर",
+      "father": "शिवदान सिंह (बागोर वंश)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात/अपूर्ण"
+      ],
+      "sons": [
+        "कोई जीवित पुत्र नहीं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सरदार सिंह (mewar-main-sardar-singh)",
+      "successor": "शंभू सिंह (mewar-main-shambhu-singh)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-swarup-singh.md"
+    },
+    {
+      "id": "mewar-main-udai-singh-i",
+      "name_hi": "उदय सिंह प्रथम",
+      "name_en": "Udai Singh I",
+      "childhood_name_hi": "ऊदा",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1468",
+      "reign_end": "1473",
+      "capital_hi": "चित्तौड़",
+      "father": "राणा कुंभा",
+      "mother": "अज्ञात (कुंभा की रानियों में से एक)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राणा कुंभा (mewar-main-rana-kumbha)",
+      "successor": "राणा रायमल (mewar-main-rana-raimal)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-udai-singh-i.md"
+    },
+    {
+      "id": "mewar-main-udai-singh-ii",
+      "name_hi": "उदय सिंह द्वितीय",
+      "name_en": "Udai Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1540",
+      "reign_end": "1572",
+      "capital_hi": "चित्तौड़, फिर उदयपुर (1559 ई. से नई राजधानी)",
+      "father": "राणा सांगा",
+      "mother": "कर्णावती हाड़ा (बूंदी)",
+      "spouse": [
+        "जयवंता बाई सोनगरा (पाली के अखैराज की पुत्री; प्रताप की माता)",
+        "सज्जा बाई सोलंकिनी",
+        "वीर बाई झाला",
+        "लक्ष्मी बाई झाला",
+        "अन्य रानियाँ"
+      ],
+      "sons": [
+        "महाराणा प्रताप (ज्येष्ठ; शासक बना)",
+        "शक्ति सिंह",
+        "जगमाल",
+        "सागर सिंह",
+        "अन्य पुत्र (कुल अनेक)"
+      ],
+      "daughters": [
+        "अज्ञात/अपूर्ण विवरण"
+      ],
+      "predecessor": "बनवीर सिंह (अपहर्ता) (mewar-main-banvir-singh-usurper)",
+      "successor": "महाराणा प्रताप (mewar-main-maharana-pratap)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-udai-singh-ii.md"
+    },
+    {
+      "id": "mewar-main-vikramaditya-singh",
+      "name_hi": "विक्रमादित्य सिंह",
+      "name_en": "Vikramaditya Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "mewar-main",
+      "reign_start": "1531",
+      "reign_end": "1536",
+      "capital_hi": "चित्तौड़",
+      "father": "राणा सांगा",
+      "mother": "कर्णावती हाड़ा (बूंदी)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई नहीं/अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रतन सिंह द्वितीय (mewar-main-ratan-singh-ii)",
+      "successor": "बनवीर सिंह (अपहर्ता) (mewar-main-banvir-singh-usurper)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/mewar-main-vikramaditya-singh.md"
+    },
+    {
+      "id": "pratapgarh-bagh-singh",
+      "name_hi": "बाघ सिंह",
+      "name_en": "Bagh Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1530",
+      "reign_end": "1535",
+      "capital_hi": "देवगढ़ (देवलिया)",
+      "father": "सूरजमल",
+      "mother": "श्रांतगर कुंवरी",
+      "spouse": [
+        "अज्ञात (5 पत्नियाँ बताई गई हैं)"
+      ],
+      "sons": [
+        "राय सिंह",
+        "जेतमल सिंह",
+        "बरमल सिंह",
+        "कान्हा सिंह",
+        "कानजी सिंह (अंबीरामा व बड़ी सकथली जागीर)",
+        "मानजी सिंह"
+      ],
+      "daughters": [
+        "राम कुंवरी (विवाह अज्ञात)",
+        "श्याम कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "सूरजमल",
+      "successor": "राय सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-bagh-singh.md"
+    },
+    {
+      "id": "pratapgarh-bhanu-singh",
+      "name_hi": "भानु सिंह",
+      "name_en": "Bhanu Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1593",
+      "reign_end": "1597",
+      "capital_hi": "देवलिया (देवगढ़)",
+      "father": "तेज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "भगवती कुंवरी (ईडर के राव नारायणदास की पुत्री)"
+      ],
+      "sons": [
+        "कोई पुत्र नहीं (निःसंतान मृत्यु)"
+      ],
+      "daughters": [
+        "प्रमाण नहीं मिला"
+      ],
+      "predecessor": "तेज सिंह",
+      "successor": "सिंहा सिंह (छोटा भाई)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-bhanu-singh.md"
+    },
+    {
+      "id": "pratapgarh-dalpat-singh",
+      "name_hi": "दलपत सिंह",
+      "name_en": "Dalpat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1844",
+      "reign_end": "1864",
+      "capital_hi": "प्रतापगढ़",
+      "father": "दीप सिंह",
+      "mother": "कुशलगढ़वाली राणी (नाम अज्ञात)",
+      "spouse": [
+        "दौलत कुंवरी (नामली, रतलाम)",
+        "मोती कुंवरी (कुशलगढ़)",
+        "केसर कुंवरी (कुशलगढ़)",
+        "कल्याण कुंवरी (केरान्या, बांसदा)"
+      ],
+      "sons": [
+        "उदय सिंह"
+      ],
+      "daughters": [
+        "प्रमाण नहीं मिला"
+      ],
+      "predecessor": "सावंत सिंह (दादा)",
+      "successor": "उदय सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-dalpat-singh.md"
+    },
+    {
+      "id": "pratapgarh-gopal-singh",
+      "name_hi": "गोपाल सिंह",
+      "name_en": "Gopal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1721",
+      "reign_end": "1756",
+      "capital_hi": "प्रतापगढ़",
+      "father": "पृथ्वी सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (11 पत्नियाँ बताई गई हैं)"
+      ],
+      "sons": [
+        "बख्तावर सिंह",
+        "सालिम सिंह",
+        "रतन सिंह",
+        "जैत सिंह"
+      ],
+      "daughters": [
+        "सूरज कुंवरी (विवाह अज्ञात)",
+        "अजान कुंवरी (विवाह अज्ञात)",
+        "अज्ञात नाम — विवाह चड़ावड़ के राजा से बताया गया है, आगे का विवरण अज्ञात"
+      ],
+      "predecessor": "उम्मेद सिंह",
+      "successor": "सालिम सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-gopal-singh.md"
+    },
+    {
+      "id": "pratapgarh-hari-singh",
+      "name_hi": "हरि सिंह",
+      "name_en": "Hari Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1628",
+      "reign_end": "1673",
+      "capital_hi": "देवलिया (देवगढ़)",
+      "father": "जसवंत सिंह",
+      "mother": "चंपा कुंवरी चौहान",
+      "spouse": [
+        "मनभावनदे हाड़ी",
+        "जस कुंवरी झाली",
+        "अनूप कुंवरी राठौड़ (मेड़ता)",
+        "अजब कुंवरी गोद",
+        "आनंद कुंवरी राठौड़",
+        "सहित 10 पत्नियाँ बताई गई हैं"
+      ],
+      "sons": [
+        "प्रताप सिंह",
+        "अमर सिंह (सकथली जागीर)",
+        "मोखम सिंह (सालिमगढ़ जागीर)",
+        "माधव सिंह (अचलावदा जागीर)",
+        "आनंद सिंह"
+      ],
+      "daughters": [
+        "कल्याण कुंवरी — विवाह बीकानेर के कुंवर (बाद में महाराजा) अनूप सिंह राठौड़ से; संतान व आगे का विवरण प्रमाण सहित नहीं मिला",
+        "सोभाया कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "जसवंत सिंह",
+      "successor": "प्रताप सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-hari-singh.md"
+    },
+    {
+      "id": "pratapgarh-jaswant-singh",
+      "name_hi": "जसवंत सिंह",
+      "name_en": "Jaswant Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1628",
+      "reign_end": "1628",
+      "capital_hi": "देवलिया (देवगढ़)",
+      "father": "सिंहा सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "चंदा कुंवरी सहित 8 पत्नियाँ बताई गई हैं"
+      ],
+      "sons": [
+        "हरि सिंह",
+        "महा सिंह",
+        "मान सिंह (अरनोद जागीर)",
+        "केसरी सिंह (झांतला जागीर)",
+        "उदय सिंह"
+      ],
+      "daughters": [
+        "रूप कुंवरी (विवाह अज्ञात)",
+        "सूरज कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "सिंहा सिंह",
+      "successor": "हरि सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-jaswant-singh.md"
+    },
+    {
+      "id": "pratapgarh-khem-karan",
+      "name_hi": "क्षेमकर्ण",
+      "name_en": "Khem Karan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1437",
+      "reign_end": "1473",
+      "capital_hi": "सादड़ी / कांठल",
+      "father": "महाराणा मोकल (मेवाड़)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (4 पत्नियाँ बताई गई हैं, नाम प्रमाण नहीं मिला)"
+      ],
+      "sons": [
+        "सूरजमल",
+        "रणवीर सिंह",
+        "शेखगर सिंह",
+        "रायसल सिंह"
+      ],
+      "daughters": [
+        "पेप कुंवरी (विवाह व आगे का विवरण अज्ञात)"
+      ],
+      "predecessor": "कोई नहीं (शाखा के संस्थापक-पुरुष)",
+      "successor": "सूरजमल",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-khem-karan.md"
+    },
+    {
+      "id": "pratapgarh-pahar-singh-ruler-status-disputed",
+      "name_hi": "पहाड़ सिंह (शासक-स्थिति विवादित)",
+      "name_en": "Pahar Singh (ruler status disputed)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1718",
+      "reign_end": "1718",
+      "capital_hi": "प्रतापगढ़",
+      "father": "पृथ्वी सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "संग्राम सिंह"
+      ],
+      "daughters": [
+        "प्रमाण नहीं मिला"
+      ],
+      "predecessor": "पृथ्वी सिंह",
+      "successor": "संग्राम सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-pahar-singh-ruler-status-disputed.md"
+    },
+    {
+      "id": "pratapgarh-pratap-singh",
+      "name_hi": "प्रताप सिंह",
+      "name_en": "Pratap Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1673",
+      "reign_end": "1708",
+      "capital_hi": "देवलिया, फिर प्रतापगढ़ (1698 ई. से)",
+      "father": "हरि सिंह",
+      "mother": "मनभावनदे हाड़ी",
+      "spouse": [
+        "प्रेम कुंवरी (बीकानेर के पदम सिंह की पुत्री)",
+        "धर्म कुंवरी गोद (अजमेर के ठाकुर विट्ठलदास की पुत्री)",
+        "विजय कुंवरी (ठाकुर सबल सिंह कछवाहा की पुत्री)",
+        "सहित 10 पत्नियाँ बताई गई हैं"
+      ],
+      "sons": [
+        "पृथ्वी सिंह",
+        "कीर्ति सिंह",
+        "भीम सिंह",
+        "दौलत सिंह",
+        "इंदर सिंह"
+      ],
+      "daughters": [
+        "बाने कुंवरी (विवाह अज्ञात)",
+        "सौभाग्य कुंवरी (विवाह अज्ञात)",
+        "फूल कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "हरि सिंह",
+      "successor": "पृथ्वी सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-pratap-singh.md"
+    },
+    {
+      "id": "pratapgarh-prithvi-singh",
+      "name_hi": "पृथ्वी सिंह",
+      "name_en": "Prithvi Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1708",
+      "reign_end": "1718",
+      "capital_hi": "प्रतापगढ़",
+      "father": "प्रताप सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "विजय कुंवरी (बीकानेर के कुंवर पदम सिंह की पुत्री) सहित 9 पत्नियाँ"
+      ],
+      "sons": [
+        "पहाड़ सिंह",
+        "उम्मेद सिंह",
+        "पदम सिंह",
+        "कल्याण सिंह",
+        "गोपाल सिंह",
+        "गुमान सिंह"
+      ],
+      "daughters": [
+        "कल्याण कुंवरी (विवाह अज्ञात)",
+        "अनूप कुंवरी — विवाह जोधपुर के महाराजा अजीत सिंह से; संतान व आगे का विवरण प्रमाण सहित नहीं मिला",
+        "पदम कुंवरी (विवाह अज्ञात)",
+        "रतन कुंवरी (विवाह अज्ञात)",
+        "सूरज कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "प्रताप सिंह",
+      "successor": "पहाड़ सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-prithvi-singh.md"
+    },
+    {
+      "id": "pratapgarh-raghunath-singh",
+      "name_hi": "रघुनाथ सिंह",
+      "name_en": "Raghunath Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1890",
+      "reign_end": "1929",
+      "capital_hi": "प्रतापगढ़",
+      "father": "कुशल सिंह (अरनोद; जैविक पिता), उदय सिंह (गोद लेने वाले पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "उगम कुंवरी (खवासा, पिसांगन के ठाकुर की पुत्री)",
+        "केसर कुंवरी (सेमलिया, सैलाना के महाराज भवानी सिंह की पुत्री)",
+        "व्रज कुंवरी (पहली पत्नी की बहन)"
+      ],
+      "sons": [
+        "प्रताप सिंह (मृत्यु 1890)",
+        "मान सिंह (1886-1918)",
+        "गोवर्धन सिंह (अरनोद जागीर)"
+      ],
+      "daughters": [
+        "वल्लभ कुंवरी — विवाह बीकानेर के महाराजा गंगा सिंह से, मृत्यु 19 अगस्त 1906, संतान का विवरण प्रमाण सहित नहीं मिला",
+        "राज कुंवरी — विवाह 1909 ई. में सैलाना के महाराजा दिलीप सिंह से, आगे का विवरण अज्ञात"
+      ],
+      "predecessor": "उदय सिंह",
+      "successor": "राम सिंह द्वितीय (पौत्र)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-raghunath-singh.md"
+    },
+    {
+      "id": "pratapgarh-rai-singh",
+      "name_hi": "राय सिंह",
+      "name_en": "Rai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1535",
+      "reign_end": "1552",
+      "capital_hi": "देवगढ़ (देवलिया)",
+      "father": "बाघ सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "विक्रम सिंह बीका",
+        "उदयकरण सिंह",
+        "आसकरण सिंह",
+        "पूर्णमल सिंह"
+      ],
+      "daughters": [
+        "किशन कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "बाघ सिंह",
+      "successor": "विक्रम सिंह बीका",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-rai-singh.md"
+    },
+    {
+      "id": "pratapgarh-ram-singh-ii",
+      "name_hi": "राम सिंह द्वितीय",
+      "name_en": "Ram Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1929",
+      "reign_end": "1948",
+      "capital_hi": "प्रतापगढ़",
+      "father": "मान सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "राज कुंवरी (सीकर के राव राजा माधो सिंह की पुत्री)",
+        "मेघराज कुमारी (डुमराँव के महाराजा केशव प्रसाद सिंह की पुत्री)",
+        "महेंद्र कुमारी (ध्रांगध्रा के महाराजा घनश्यामसिंह की पुत्री)"
+      ],
+      "sons": [
+        "प्राकराम सिंह",
+        "रणजीत सिंह",
+        "दुर्गाप्रतापसिंह",
+        "अम्बिका प्रताप सिंह (1949 से नाममात्र प्रमुख)"
+      ],
+      "daughters": [
+        "देवेंद्र कुमारी — विवाह चंबा के राजा लक्ष्मण सिंह से, 3 पुत्र व 2 पुत्रियाँ बताई गई हैं",
+        "इंदिरा कुमारी — विवाह वासना (गुजरात) में बताया गया है",
+        "उर्मिला कुमारी — विवाह दतिया के महाराजकुमार बलराम सिंह से",
+        "कुसुम कुमारी — विवाह देवास में",
+        "कुमुद कुमारी — विवाह बिहट के राव साहब वीरेंद्र सिंह से, संतान बताई गई है",
+        "कनक कुमारी (विवाह बताया गया है, विवरण अज्ञात)",
+        "इला कुमारी — विवाह बिलखा के कुमार रणजीत सिंह से, संतान बताई गई है",
+        "यशवंत कुमारी — विवाह बदनोर के ठाकुर रघुराज सिंह से, संतान बताई गई है",
+        "महेश्वरी देवी — विवाह कोटा के महाराव बृजराज सिंह से (बाद में तलाक बताया गया है)"
+      ],
+      "predecessor": "रघुनाथ सिंह (दादा)",
+      "successor": "अम्बिका प्रताप सिंह (नाममात्र प्रमुख, शासक नहीं)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-ram-singh-ii.md"
+    },
+    {
+      "id": "pratapgarh-salim-singh",
+      "name_hi": "सालिम सिंह",
+      "name_en": "Salim Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1756",
+      "reign_end": "1774",
+      "capital_hi": "प्रतापगढ़",
+      "father": "गोपाल सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "कुंदन कुंवरी (आमझर के ठाकुर लाल सिंह राठौड़ की पुत्री) सहित 11 पत्नियाँ"
+      ],
+      "sons": [
+        "सावंत सिंह",
+        "रोड़ सिंह",
+        "विजय सिंह",
+        "गज सिंह",
+        "लाल सिंह (अरनोद जागीर; इन्हीं के वंश से रघुनाथ सिंह गोद आए)",
+        "मेहताब सिंह"
+      ],
+      "daughters": [
+        "माया कुंवरी (विवाह अज्ञात)",
+        "रूप कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "गोपाल सिंह",
+      "successor": "सावंत सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-salim-singh.md"
+    },
+    {
+      "id": "pratapgarh-sangram-singh",
+      "name_hi": "संग्राम सिंह",
+      "name_en": "Sangram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1718",
+      "reign_end": "1719",
+      "capital_hi": "प्रतापगढ़",
+      "father": "पहाड़ सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई पुत्र नहीं (निःसंतान मृत्यु)"
+      ],
+      "daughters": [
+        "प्रमाण नहीं मिला"
+      ],
+      "predecessor": "पहाड़ सिंह",
+      "successor": "उम्मेद सिंह (चाचा)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-sangram-singh.md"
+    },
+    {
+      "id": "pratapgarh-sawant-singh",
+      "name_hi": "सावंत सिंह",
+      "name_en": "Sawant Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1774",
+      "reign_end": "1844",
+      "capital_hi": "प्रतापगढ़",
+      "father": "सालिम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "स्वरूप कुंवरी (किशनगढ़ के महाराजा बहादुर सिंह की पुत्री)",
+        "दौलत कुंवरी (मेड़ता के राठौड़ सरदार की पुत्री)",
+        "गुलाब कुंवर (नामली, रतलाम के ठाकुर तेज सिंह की पुत्री)",
+        "दौलत कुंवर (नामली के ठाकुर फतेह सिंह की पुत्री)",
+        "सहित 8 पत्नियाँ"
+      ],
+      "sons": [
+        "पदम सिंह",
+        "दीप सिंह",
+        "सरदार सिंह"
+      ],
+      "daughters": [
+        "प्राण कुंवरी — विवाह ईडर के युवराज उम्मेदसिंह से, आगे का विवरण अज्ञात",
+        "चिमन कुंवरी — विवाह 1821 ई. में लुनावाड़ा के राणा फतेहसिंह सोलंकी से, आगे का विवरण अज्ञात",
+        "अजब कुंवरी (विवाह अज्ञात)",
+        "चंदन कुंवरी (विवाह अज्ञात)",
+        "तख्त कुंवरी (विवाह अज्ञात)",
+        "रतन कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "सालिम सिंह",
+      "successor": "दलपत सिंह (पौत्र)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-sawant-singh.md"
+    },
+    {
+      "id": "pratapgarh-singha-singh",
+      "name_hi": "सिंहा सिंह",
+      "name_en": "Singha Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1597",
+      "reign_end": "1628",
+      "capital_hi": "देवलिया (देवगढ़)",
+      "father": "तेज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (13 पत्नियाँ बताई गई हैं)"
+      ],
+      "sons": [
+        "जसवंत सिंह",
+        "जगन्नाथ सिंह",
+        "महाव सिंह"
+      ],
+      "daughters": [
+        "सदा कुंवरी (विवाह अज्ञात)",
+        "राज कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "भानु सिंह (बड़ा भाई)",
+      "successor": "जसवंत सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-singha-singh.md"
+    },
+    {
+      "id": "pratapgarh-suraj-mal",
+      "name_hi": "सूरजमल",
+      "name_en": "Suraj Mal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1473",
+      "reign_end": "1530",
+      "capital_hi": "कांठल, फिर देवगढ़ (देवलिया)",
+      "father": "क्षेमकर्ण",
+      "mother": "अज्ञात",
+      "spouse": [
+        "श्रांतगर कुंवरी",
+        "तख्त कुंवरी",
+        "जादव कुंवरी",
+        "अन्य 2 रानियाँ (नाम अज्ञात; ओझा अनुसार कुल 5 रानियाँ)"
+      ],
+      "sons": [
+        "बाघ सिंह",
+        "रणधीर सिंह",
+        "सहसमल सिंह (धमोतर जागीर)",
+        "रणमल सिंह (कल्याणपुरा जागीर, रणमलोत शाखा के पूर्वज)",
+        "काला सिंह",
+        "राजघर सिंह",
+        "जागोजी सिंह"
+      ],
+      "daughters": [
+        "प्रमाण नहीं मिला"
+      ],
+      "predecessor": "क्षेमकर्ण",
+      "successor": "बाघ सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-suraj-mal.md"
+    },
+    {
+      "id": "pratapgarh-tej-singh",
+      "name_hi": "तेज सिंह",
+      "name_en": "Tej Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1563",
+      "reign_end": "1593",
+      "capital_hi": "देवलिया (देवगढ़)",
+      "father": "विक्रम सिंह बीका",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (6 पत्नियाँ बताई गई हैं)"
+      ],
+      "sons": [
+        "भानु सिंह",
+        "सिंहा सिंह"
+      ],
+      "daughters": [
+        "प्रमाण नहीं मिला"
+      ],
+      "predecessor": "विक्रम सिंह बीका",
+      "successor": "भानु सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-tej-singh.md"
+    },
+    {
+      "id": "pratapgarh-udai-singh",
+      "name_hi": "उदय सिंह",
+      "name_en": "Udai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1864",
+      "reign_end": "1890",
+      "capital_hi": "प्रतापगढ़",
+      "father": "दलपत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "स्वरूप कुंवरी (नामली के ठाकुर तख्त सिंह की पुत्री)",
+        "जुहार कुंवरी (सैलाना के राजा दुलह सिंह की पुत्री)",
+        "फूल कुंवरी (सैलाना के राजा दुलह सिंह की पुत्री)"
+      ],
+      "sons": [
+        "हमीर सिंह (1865-1869)",
+        "अर्जुन सिंह (1887, अल्पायु में मृत्यु)",
+        "रघुनाथ सिंह (गोद लिए पुत्र)"
+      ],
+      "daughters": [
+        "प्रमाण नहीं मिला"
+      ],
+      "predecessor": "दलपत सिंह",
+      "successor": "रघुनाथ सिंह (गोद लिए पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-udai-singh.md"
+    },
+    {
+      "id": "pratapgarh-ummed-singh",
+      "name_hi": "उम्मेद सिंह",
+      "name_en": "Ummed Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1719",
+      "reign_end": "1721",
+      "capital_hi": "प्रतापगढ़",
+      "father": "पृथ्वी सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "केसर कुंवरी (ठाकुर कुशल सिंह अजावत कछवाहा की पुत्री) सहित 4 पत्नियाँ"
+      ],
+      "sons": [
+        "सालिम सिंह (ओझा अनुक्रमणिका अनुसार पुत्र; वंशावली में केवल पुत्री दर्ज)"
+      ],
+      "daughters": [
+        "अमृत कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "संग्राम सिंह",
+      "successor": "गोपाल सिंह (छोटा भाई)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-ummed-singh.md"
+    },
+    {
+      "id": "pratapgarh-vikram-singh-bika",
+      "name_hi": "विक्रम सिंह बीका",
+      "name_en": "Vikram Singh Bika",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "pratapgarh",
+      "reign_start": "1552",
+      "reign_end": "1563",
+      "capital_hi": "कांठल, फिर देवलिया (देवगढ़)",
+      "father": "राय सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (4 पत्नियाँ बताई गई हैं)"
+      ],
+      "sons": [
+        "तेज सिंह",
+        "सुरजन सिंह (रायपुर जागीर)",
+        "सरदूल सिंह (सिद्धपुरा व वेरागाँव जागीर)",
+        "किशन दास (झांतला जागीर)"
+      ],
+      "daughters": [
+        "किशन कुंवरी (विवाह अज्ञात)",
+        "लाल कुंवरी (विवाह अज्ञात)"
+      ],
+      "predecessor": "राय सिंह",
+      "successor": "तेज सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/pratapgarh-vikram-singh-bika.md"
+    },
+    {
+      "id": "shahpura-amar-singh",
+      "name_hi": "अमर सिंह",
+      "name_en": "Amar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1796",
+      "reign_end": "1827",
+      "capital_hi": "शाहपुरा",
+      "father": "भीम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "माधो सिंह",
+        "रणजीत सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "भीम सिंह",
+      "successor": "माधो सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-amar-singh.md"
+    },
+    {
+      "id": "shahpura-bharat-singh",
+      "name_hi": "भारत सिंह",
+      "name_en": "Bharat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1685",
+      "reign_end": "1729",
+      "capital_hi": "शाहपुरा",
+      "father": "दौलत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गुलाब कंवर (खंडेला)"
+      ],
+      "sons": [
+        "उमेद सिंह प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "दौलत सिंह",
+      "successor": "उमेद सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-bharat-singh.md"
+    },
+    {
+      "id": "shahpura-bhim-singh",
+      "name_hi": "भीम सिंह",
+      "name_en": "Bhim Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1774",
+      "reign_end": "1796",
+      "capital_hi": "शाहपुरा",
+      "father": "राम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अमर सिंह",
+        "छत्र सिंह (अमर सिंह के भाई के रूप में उल्लेख; पुत्र होना अनिश्चित)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राम सिंह",
+      "successor": "अमर सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-bhim-singh.md"
+    },
+    {
+      "id": "shahpura-daulat-singh",
+      "name_hi": "दौलत सिंह",
+      "name_en": "Daulat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1664",
+      "reign_end": "1685",
+      "capital_hi": "शाहपुरा",
+      "father": "सुजान सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "भारत सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "हिम्मत सिंह (भतीजा)",
+      "successor": "भारत सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-daulat-singh.md"
+    },
+    {
+      "id": "shahpura-himmat-singh",
+      "name_hi": "हिम्मत सिंह",
+      "name_en": "Himmat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1658",
+      "reign_end": "1664",
+      "capital_hi": "शाहपुरा",
+      "father": "फतेह सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात (वंशज गंगवास और बरलियावास के जागीरदार बताए जाते हैं)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सुजान सिंह (दादा)",
+      "successor": "दौलत सिंह (चाचा)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-himmat-singh.md"
+    },
+    {
+      "id": "shahpura-jagat-singh",
+      "name_hi": "जगत सिंह",
+      "name_en": "Jagat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1845",
+      "reign_end": "1853",
+      "capital_hi": "शाहपुरा",
+      "father": "माधो सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई नहीं (निःसंतान मृत्यु)"
+      ],
+      "daughters": [
+        "कोई नहीं दर्ज"
+      ],
+      "predecessor": "माधो सिंह",
+      "successor": "लक्ष्मण सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-jagat-singh.md"
+    },
+    {
+      "id": "shahpura-lakshman-singh",
+      "name_hi": "लक्ष्मण सिंह",
+      "name_en": "Lakshman Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1853",
+      "reign_end": "1869",
+      "capital_hi": "शाहपुरा",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रूप कंवर (राव लक्ष्मण सिंह, पारसोली की पुत्री)",
+        "चूंडावत रावत तेज सिंह (आठाना) की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "नाहर सिंह (गोद लिए गए, 1869)"
+      ],
+      "daughters": [
+        "कोई नहीं दर्ज"
+      ],
+      "predecessor": "जगत सिंह",
+      "successor": "नाहर सिंह (गोद लिए गए)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-lakshman-singh.md"
+    },
+    {
+      "id": "shahpura-madho-singh",
+      "name_hi": "माधो सिंह",
+      "name_en": "Madho Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1827",
+      "reign_end": "1845",
+      "capital_hi": "शाहपुरा",
+      "father": "अमर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "डिग्गी ठिकाने की राजकुमारी (नाम अज्ञात)"
+      ],
+      "sons": [
+        "जगत सिंह"
+      ],
+      "daughters": [
+        "नाम अज्ञात (किशनगढ़ के महाराजा पृथ्वी सिंह से विवाह)"
+      ],
+      "predecessor": "अमर सिंह",
+      "successor": "जगत सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-madho-singh.md"
+    },
+    {
+      "id": "shahpura-nahar-singh",
+      "name_hi": "नाहर सिंह",
+      "name_en": "Nahar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1870",
+      "reign_end": "1932",
+      "capital_hi": "शाहपुरा",
+      "father": "धीरत सिंह (धनोप) — जैविक; लक्ष्मण सिंह — गोद लेने वाले पिता",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ठाकुर राम सिंह (बघेरा, जयपुर) की पुत्री (विवाह 1870)",
+        "ठाकुर छत्तर साल (मकसूदनगढ़) की पुत्री (विवाह 1874)",
+        "स्वरूप कंवरबा (कुमार हरिसिंहजी रणमलजी, सोखड़ा-ध्रांगध्रा की पुत्री, विवाह 1889)",
+        "महारावल छोटा उदयपुर की बहन (विवाह 1893)"
+      ],
+      "sons": [
+        "उमेद सिंह द्वितीय",
+        "सरदार सिंह"
+      ],
+      "daughters": [
+        "दो पुत्रियाँ (नाम अज्ञात, द्वितीय पत्नी से)"
+      ],
+      "predecessor": "लक्ष्मण सिंह (गोद लेने वाले पिता)",
+      "successor": "उमेद सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-nahar-singh.md"
+    },
+    {
+      "id": "shahpura-ram-singh",
+      "name_hi": "राम सिंह",
+      "name_en": "Ram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1769",
+      "reign_end": "1774",
+      "capital_hi": "शाहपुरा",
+      "father": "उद्योत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "भीम सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उमेद सिंह प्रथम (दादा)",
+      "successor": "भीम सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-ram-singh.md"
+    },
+    {
+      "id": "shahpura-sudarshan-dev-singh",
+      "name_hi": "सुदर्शनदेव सिंह",
+      "name_en": "Sudarshan Dev Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1947",
+      "reign_end": "1948",
+      "capital_hi": "शाहपुरा",
+      "father": "उमेद सिंह द्वितीय",
+      "mother": "द्वितीय पत्नी (रालावता की राजकुमारी, नाम अज्ञात)",
+      "spouse": [
+        "हर्षवंत कंवरबा (महाराणा घनश्यामसिंहजी अजितसिंहजी, ध्रांगध्रा की पुत्री)"
+      ],
+      "sons": [
+        "इंद्रजीत सिंह"
+      ],
+      "daughters": [
+        "महेन्द्र कुमारी (जन्म 1936, विवाह 1961 में ठाकुर अमरजीत सिंह, गुमानपुरा से)"
+      ],
+      "predecessor": "उमेद सिंह द्वितीय",
+      "successor": "कोई नहीं (राज्य का राजस्थान संघ में विलय, 1948)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-sudarshan-dev-singh.md"
+    },
+    {
+      "id": "shahpura-sujan-singh",
+      "name_hi": "सुजान सिंह",
+      "name_en": "Sujan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "null",
+      "reign_end": "1658",
+      "capital_hi": "शाहपुरा (फूलिया परगना)",
+      "father": "सूरजमल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "फतेह सिंह",
+        "दौलत सिंह (चतुर्थ पुत्र)",
+        "अन्य पुत्र (नाम अज्ञात, धर्मत में साथ मारे गए)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सूरजमल",
+      "successor": "हिम्मत सिंह (पौत्र, फतेह सिंह के पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-sujan-singh.md"
+    },
+    {
+      "id": "shahpura-suraj-mal",
+      "name_hi": "सूरजमल",
+      "name_en": "Suraj Mal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1629",
+      "reign_end": "null",
+      "capital_hi": "फूलिया / शाहपुरा",
+      "father": "अमर सिंह प्रथम (महाराणा, मेवाड़)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "सुजान सिंह",
+        "वीरमदेव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई नहीं (शाहपुरा शाखा का आरंभ, संस्थापक-स्थिति विवादित)",
+      "successor": "सुजान सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-suraj-mal.md"
+    },
+    {
+      "id": "shahpura-umaid-singh-i",
+      "name_hi": "उमेद सिंह प्रथम",
+      "name_en": "Umaid Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1729",
+      "reign_end": "1769",
+      "capital_hi": "शाहपुरा",
+      "father": "भारत सिंह",
+      "mother": "गुलाब कंवर (खंडेला) — माता के रूप में निश्चित प्रमाण नहीं",
+      "spouse": [
+        "राव शिव सिंह (सीकर) की पुत्री (अन्य पत्नियाँ भी बताई जाती हैं)"
+      ],
+      "sons": [
+        "उद्योत सिंह",
+        "ज़ालिम सिंह",
+        "रणजीत सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "भारत सिंह",
+      "successor": "राम सिंह (पौत्र, उद्योत सिंह के पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-umaid-singh-i.md"
+    },
+    {
+      "id": "shahpura-umaid-singh-ii",
+      "name_hi": "उमेद सिंह द्वितीय",
+      "name_en": "Umaid Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "shahpura",
+      "reign_start": "1932",
+      "reign_end": "1947",
+      "capital_hi": "शाहपुरा",
+      "father": "नाहर सिंह",
+      "mother": "ठाकुर छत्तर साल (मकसूदनगढ़) की पुत्री (नाम अज्ञात)",
+      "spouse": [
+        "सूरज कंवर (राजा अजित सिंह, खेतड़ी की पुत्री, विवाह 1894, मृत्यु 1913)",
+        "राजा सामवत सिंहजी (रालावता, किशनगढ़) की पुत्री (विवाह 1914, नाम अज्ञात)"
+      ],
+      "sons": [
+        "सुदर्शनदेव सिंह"
+      ],
+      "daughters": [
+        "प्रथम पत्नी से एक पुत्री (नाम अज्ञात)",
+        "द्वितीय पत्नी से दो पुत्रियाँ, जिनमें एक का विवाह भदावर के महाराजा महेंद्र मान सिंह से हुआ (नाम अज्ञात)"
+      ],
+      "predecessor": "नाहर सिंह",
+      "successor": "सुदर्शनदेव सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/shahpura-umaid-singh-ii.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-ajay-singh",
+      "name_hi": "अजय सिंह",
+      "name_en": "Ajay Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "केलवाड़ा / सिसोदा",
+      "father": "लक्ष्मण सिंह (सिसोदा)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "सज्जन सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "लक्ष्मण सिंह (सिसोदा)",
+      "successor": "हम्मीर सिंह (भतीजा)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-ajay-singh.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-arisimha",
+      "name_hi": "अरिसिंह",
+      "name_en": "Arisimha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "1303",
+      "capital_hi": "सिसोदा",
+      "father": "लक्ष्मण सिंह (सिसोदा)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "उर्मिला"
+      ],
+      "sons": [
+        "हम्मीर सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "कोई नहीं (सिसोदा प्रमुख नहीं बने; पिता लक्ष्मण सिंह प्रमुख थे)",
+      "successor": "कोई नहीं (पुत्र हम्मीर सिंह चाचा अजय सिंह के बाद प्रमुख बने)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-arisimha.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-bhimasimha",
+      "name_hi": "भीमसिंह",
+      "name_en": "Bhimasimha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "भुवनसिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "जयसिंह"
+      ],
+      "daughters": [],
+      "predecessor": "भुवनसिंह",
+      "successor": "जयसिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-bhimasimha.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-bhuvanasimha",
+      "name_hi": "भुवनसिंह",
+      "name_en": "Bhuvanasimha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "पृथ्वीपाल (पाठभेद)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "भीमसिंह"
+      ],
+      "daughters": [],
+      "predecessor": "पृथ्वीपाल (पाठभेद)",
+      "successor": "भीमसिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-bhuvanasimha.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-dinakara",
+      "name_hi": "दिनकर",
+      "name_en": "Dinakara",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "नरपति",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "जसकर्ण"
+      ],
+      "daughters": [],
+      "predecessor": "नरपति",
+      "successor": "जसकर्ण",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-dinakara.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-jasakarna",
+      "name_hi": "जसकर्ण",
+      "name_en": "Jasakarna",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "दिनकर",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "नागपाल"
+      ],
+      "daughters": [],
+      "predecessor": "दिनकर",
+      "successor": "नागपाल",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-jasakarna.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-jayasimha",
+      "name_hi": "जयसिंह",
+      "name_en": "Jayasimha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "भीमसिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "लक्ष्मण सिंह (सिसोदा)"
+      ],
+      "daughters": [],
+      "predecessor": "भीमसिंह",
+      "successor": "लक्ष्मण सिंह (सिसोदा)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-jayasimha.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-karnapala-punyapala",
+      "name_hi": "कर्णपाल / पुण्यपाल",
+      "name_en": "Karnapala / Punyapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "नागपाल",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "पृथ्वीपाल (पाठभेद)"
+      ],
+      "daughters": [],
+      "predecessor": "नागपाल",
+      "successor": "पृथ्वीपाल (पाठभेद)",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-karnapala-punyapala.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-lakshman-singh-of-sisoda",
+      "name_hi": "लक्ष्मण सिंह (सिसोदा)",
+      "name_en": "Lakshman Singh of Sisoda",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "1303",
+      "capital_hi": "सिसोदा",
+      "father": "जयसिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "अरिसिंह",
+        "अजय सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "जयसिंह",
+      "successor": "अजय सिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-lakshman-singh-of-sisoda.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-nagapala",
+      "name_hi": "नागपाल",
+      "name_en": "Nagapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "जसकर्ण",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "कर्णपाल / पुण्यपाल"
+      ],
+      "daughters": [],
+      "predecessor": "जसकर्ण",
+      "successor": "कर्णपाल / पुण्यपाल",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-nagapala.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-narapati",
+      "name_hi": "नरपति",
+      "name_en": "Narapati",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "राहप",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "दिनकर"
+      ],
+      "daughters": [],
+      "predecessor": "राहप",
+      "successor": "दिनकर",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-narapati.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-prithvipala-variant-entry",
+      "name_hi": "पृथ्वीपाल (पाठभेद)",
+      "name_en": "Prithvipala (variant entry)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "कर्णपाल / पुण्यपाल",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "भुवनसिंह"
+      ],
+      "daughters": [],
+      "predecessor": "कर्णपाल / पुण्यपाल",
+      "successor": "भुवनसिंह",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-prithvipala-variant-entry.md"
+    },
+    {
+      "id": "sisoda-rana-chiefs-rahapa",
+      "name_hi": "राहप",
+      "name_en": "Rahapa",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "guhila-sisodia",
+      "branch": "sisoda-rana-chiefs",
+      "reign_start": "null",
+      "reign_end": "null",
+      "capital_hi": "सिसोदा",
+      "father": "रणसिंह / कर्ण",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "नरपति"
+      ],
+      "daughters": [],
+      "predecessor": "कोई नहीं (सिसोदा राणा शाखा के संस्थापक)",
+      "successor": "नरपति",
+      "verified": true,
+      "file": "data/dynasties/guhila-sisodia/persons/sisoda-rana-chiefs-rahapa.md"
+    },
+    {
       "id": "adityasena",
       "name_hi": "आदित्यसेन",
       "name_en": "Adityasena",
@@ -10787,6 +15561,666 @@
       "successor": "अपोलोफानेस",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/zoilos-ii.md"
+    },
+    {
+      "id": "alwar-tej-singh",
+      "name_hi": "महाराजा तेज सिंह प्रभाकर",
+      "name_en": "Maharaja Tej Singh Prabhakar",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "matsya-union",
+      "reign_start": "1937",
+      "reign_end": "1948",
+      "capital_hi": "अलवर",
+      "father": "गंगा सिंह",
+      "mother": "हवा कंवर",
+      "spouse": [
+        "चांद कंवर"
+      ],
+      "sons": [
+        "प्रताप सिंह",
+        "यशवंत सिंह"
+      ],
+      "daughters": [
+        "प्रताप कंवर",
+        "भान कंवर",
+        "मान कंवर"
+      ],
+      "predecessor": "जय सिंह",
+      "successor": "कोई शासक नहीं; अलवर मत्स्य संघ में मिला, नाममात्र उत्तराधिकारी पौत्र जितेंद्र सिंह (2009)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/alwar-tej-singh.md"
+    },
+    {
+      "id": "banswara-chandraveer-singh",
+      "name_hi": "महारावल चंद्रवीर सिंह",
+      "name_en": "Maharawal Chandraveer Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1944",
+      "reign_end": "1948",
+      "capital_hi": "बाँसवाड़ा",
+      "father": "पृथ्वी सिंह द्वितीय",
+      "mother": "आनंद कुंवरबा",
+      "spouse": [
+        "सज्जन कुंवरबा",
+        "विजय कुंवरबा"
+      ],
+      "sons": [
+        "सूर्यवीर सिंह",
+        "हनुमंत सिंह",
+        "भवानीप्रताप सिंह"
+      ],
+      "daughters": [
+        "बलवंत प्रताप कुमारी",
+        "जनकनंदिनी कुमारी"
+      ],
+      "predecessor": "पृथ्वी सिंह द्वितीय",
+      "successor": "कोई शासक नहीं; बाँसवाड़ा राजस्थान संघ में मिला, नाममात्र प्रमुख पुत्र सूर्यवीर सिंह",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/banswara-chandraveer-singh.md"
+    },
+    {
+      "id": "bharatpur-brijendra-singh",
+      "name_hi": "महाराजा बृजेन्द्र सिंह",
+      "name_en": "Maharaja Brijendra Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "matsya-union",
+      "reign_start": "1929",
+      "reign_end": "1948",
+      "capital_hi": "भरतपुर",
+      "father": "किशन सिंह",
+      "mother": "राजेंद्र कौर",
+      "spouse": [
+        "जया चामुंडा अम्मानी अवरु",
+        "विदेह कौर"
+      ],
+      "sons": [
+        "विश्वेन्द्र सिंह"
+      ],
+      "daughters": [
+        "पर्वत कौर",
+        "पुष्पेंद्र कौर",
+        "रेणुका कौर",
+        "दीर्घ कौर",
+        "गंगा कौर"
+      ],
+      "predecessor": "किशन सिंह",
+      "successor": "कोई शासक नहीं; भरतपुर मत्स्य संघ में मिला, परिवार-प्रमुख पुत्र विश्वेन्द्र सिंह",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/bharatpur-brijendra-singh.md"
+    },
+    {
+      "id": "bikaner-sadul-singh",
+      "name_hi": "महाराजा सादुल सिंह",
+      "name_en": "Maharaja Sadul Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "greater-rajasthan-four",
+      "reign_start": "1943",
+      "reign_end": "1949",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा गंगा सिंह",
+      "mother": "महारानी वल्लभ कंवरजी",
+      "spouse": [
+        "महारानी सुदर्शन प्रसाद कंवरजी (रीवा)"
+      ],
+      "sons": [
+        "करणी सिंह (नाममात्र उत्तराधिकारी बने)",
+        "अमर सिंह"
+      ],
+      "daughters": [
+        "सुशीला कुमारी (मेवाड़ के महाराणा भगवत सिंह से विवाह, 2 पुत्र और 1 पुत्री)"
+      ],
+      "predecessor": "महाराजा गंगा सिंह",
+      "successor": "करणी सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/bikaner-sadul-singh.md"
+    },
+    {
+      "id": "bundi-bahadur-singh",
+      "name_hi": "महाराव बहादुर सिंह",
+      "name_en": "Maharao Bahadur Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1945",
+      "reign_end": "1948",
+      "capital_hi": "बूँदी",
+      "father": "महाराज धनुर्धर सिंह (कापरेण); दत्तक पिता महाराव राजा ईश्वरी सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गुलाब कुंवरबा (रतलाम के महाराजा सज्जन सिंह की पुत्री)"
+      ],
+      "sons": [
+        "रणजीत सिंह"
+      ],
+      "daughters": [
+        "महेंद्र कुमारी"
+      ],
+      "predecessor": "महाराव राजा ईश्वरी सिंह",
+      "successor": "रणजीत सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/bundi-bahadur-singh.md"
+    },
+    {
+      "id": "dholpur-udai-bhan-singh",
+      "name_hi": "महाराज-राणा उदय भान सिंह",
+      "name_en": "Maharaj-Rana Udai Bhan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "matsya-union",
+      "reign_start": "1911",
+      "reign_end": "1948",
+      "capital_hi": "धौलपुर",
+      "father": "निहाल सिंह",
+      "mother": "हरबंस कौर",
+      "spouse": [
+        "मलवेंदर कौर"
+      ],
+      "sons": [],
+      "daughters": [
+        "उर्मिला देवी"
+      ],
+      "predecessor": "राम सिंह",
+      "successor": "कोई शासक नहीं; धौलपुर मत्स्य संघ में मिला, नाममात्र उत्तराधिकारी दत्तक पौत्र हेमंत सिंह",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/dholpur-udai-bhan-singh.md"
+    },
+    {
+      "id": "dungarpur-laxman-singh",
+      "name_hi": "महारावल लक्ष्मण सिंह",
+      "name_en": "Maharawal Laxman Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1918",
+      "reign_end": "1948",
+      "capital_hi": "डूंगरपुर",
+      "father": "महारावल विजय सिंह",
+      "mother": "देवेंद्र कंवरजी (सैलाना के महाराजा जसवंत सिंह द्वितीय की पुत्री)",
+      "spouse": [
+        "ब्रजराज कुंवरी (भिंगा)",
+        "मनहर कंवरजी (किशनगढ़)"
+      ],
+      "sons": [
+        "महिपाल सिंह",
+        "जय सिंह",
+        "राज सिंह"
+      ],
+      "daughters": [
+        "राजेंद्र कंवरजी",
+        "सुशीला कंवरजी",
+        "हेमंत कंवरजी",
+        "कृष्णा कंवरजी"
+      ],
+      "predecessor": "महारावल विजय सिंह",
+      "successor": "महिपाल सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/dungarpur-laxman-singh.md"
+    },
+    {
+      "id": "jaipur-man-singh-ii",
+      "name_hi": "महाराजा सवाई मान सिंह द्वितीय",
+      "name_en": "Maharaja Sawai Man Singh II",
+      "childhood_name_hi": "मोर मुकुट सिंह",
+      "dynasty": "integration",
+      "branch": "greater-rajasthan-four",
+      "reign_start": "1922",
+      "reign_end": "1949",
+      "capital_hi": "जयपुर",
+      "father": "ठाकुर सवाई सिंह (ईसरदा, जैविक पिता); महाराजा सवाई माधो सिंह द्वितीय (दत्तक पिता)",
+      "mother": "सुगन कुंवर (कोटला)",
+      "spouse": [
+        "महारानी मरुधर कंवर (जोधपुर)",
+        "महारानी किशोर कंवर (जोधपुर)",
+        "महारानी गायत्री देवी (कूच बिहार)"
+      ],
+      "sons": [
+        "भवानी सिंह (नाममात्र उत्तराधिकारी बने)",
+        "जय सिंह",
+        "पृथ्वीराज सिंह",
+        "जगत सिंह"
+      ],
+      "daughters": [
+        "प्रेम कुमारी (बारिया के महारावल से विवाह, 1 पुत्री)"
+      ],
+      "predecessor": "महाराजा सवाई माधो सिंह द्वितीय",
+      "successor": "भवानी सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/jaipur-man-singh-ii.md"
+    },
+    {
+      "id": "jaisalmer-girdhar-singh",
+      "name_hi": "महारावल गिरधर सिंह",
+      "name_en": "Maharawal Girdhar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "greater-rajasthan-four",
+      "reign_start": "1949",
+      "reign_end": "1949",
+      "capital_hi": "जैसलमेर",
+      "father": "महारावल जवाहर सिंह",
+      "mother": "महारानी लक्ष्मी कंवर",
+      "spouse": [
+        "महारानी दमयंती देवी (नरसिंहगढ़)",
+        "महारानी हवा कंवर (अमरकोट)"
+      ],
+      "sons": [
+        "रघुनाथ सिंह (नाममात्र उत्तराधिकारी बने)",
+        "चंद्रवीर सिंह"
+      ],
+      "daughters": [
+        "हर्षा कुमारी (जोधपुर के महाराज हरि सिंह से विवाह, संतान हुई)",
+        "सुगन कंवर देवी (विजयनगर के महाराव प्रताप सिंह से विवाह, संतान हुई)",
+        "रुक्मणी देवी (राजपीपला के महाराणा रघुबीर सिंह से विवाह, 1 पुत्र और 1 पुत्री)",
+        "हेमंत देवी (लीमड़ी के ठाकुर छत्रसाल से विवाह, संतान हुई)"
+      ],
+      "predecessor": "महारावल जवाहर सिंह",
+      "successor": "रघुनाथ सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/jaisalmer-girdhar-singh.md"
+    },
+    {
+      "id": "jaisalmer-jawahir-singh",
+      "name_hi": "महारावल जवाहर सिंह",
+      "name_en": "Maharawal Jawahir Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "greater-rajasthan-four",
+      "reign_start": "1914",
+      "reign_end": "1949",
+      "capital_hi": "जैसलमेर",
+      "father": "ठाकुर सरदार सिंह (जैविक पिता); ठाकुर मान सिंह (एटा, दत्तक पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "महारानी लक्ष्मी कंवर",
+        "महारानी यदु कंवर (अमरकोट)",
+        "महारानी कल्याण कंवर (बूँदी)"
+      ],
+      "sons": [
+        "गिरधर सिंह (उत्तराधिकारी बने)",
+        "हुकुम सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "महारावल शालिवाहन सिंह",
+      "successor": "महारावल गिरधर सिंह",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/jaisalmer-jawahir-singh.md"
+    },
+    {
+      "id": "jhalawar-harish-chandra-singh",
+      "name_hi": "महाराज राणा हरिशचंद्र सिंह",
+      "name_en": "Maharaj Rana Harish Chandra Singh",
+      "childhood_name_hi": "वीरेंद्र सिंह",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1943",
+      "reign_end": "1948",
+      "capital_hi": "झालावाड़",
+      "father": "महाराज राणा राजेंद्र सिंह",
+      "mother": "हीरा कुंवरबा / महेंद्र कुमारी (नाम विवादित)",
+      "spouse": [
+        "इला देवी (जुब्बल)"
+      ],
+      "sons": [
+        "इंद्रजीत सिंह",
+        "दूसरे पुत्र का नाम असत्यापित"
+      ],
+      "daughters": [],
+      "predecessor": "महाराज राणा राजेंद्र सिंह",
+      "successor": "इंद्रजीत सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/jhalawar-harish-chandra-singh.md"
+    },
+    {
+      "id": "jodhpur-hanwant-singh",
+      "name_hi": "महाराजा हनवंत सिंह",
+      "name_en": "Maharaja Hanwant Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "greater-rajasthan-four",
+      "reign_start": "1947",
+      "reign_end": "1949",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा उम्मेद सिंह",
+      "mother": "महारानी बदन कंवर (ओसियाँ)",
+      "spouse": [
+        "महारानी कृष्णा कुमारी (ध्रांगध्रा)",
+        "ज़ुबैदा बेगम (विद्या रानी)"
+      ],
+      "sons": [
+        "गज सिंह द्वितीय (नाममात्र उत्तराधिकारी बने)",
+        "हुकुम सिंह"
+      ],
+      "daughters": [
+        "चंद्रेश्वरी कुमारी (कांगड़ा-लंबाग्राओं के आदित्य देव चंद कटोच से विवाह, 1 पुत्र)",
+        "शैलेश कुमारी (बाँसवाड़ा के महाराज गंगा सिंह से विवाह)"
+      ],
+      "predecessor": "महाराजा उम्मेद सिंह",
+      "successor": "गज सिंह द्वितीय (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/jodhpur-hanwant-singh.md"
+    },
+    {
+      "id": "karauli-ganesh-pal-deo",
+      "name_hi": "महाराजा गणेश पाल देव",
+      "name_en": "Maharaja Ganesh Pal Deo",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "matsya-union",
+      "reign_start": "1947",
+      "reign_end": "1948",
+      "capital_hi": "करौली",
+      "father": "भोम पाल देव",
+      "mother": "तंवरजी",
+      "spouse": [
+        "चौहानजी",
+        "जस कंवर"
+      ],
+      "sons": [
+        "ब्रिजेंद्र पाल देव",
+        "सुरेंद्र पाल देव"
+      ],
+      "daughters": [
+        "ब्रिजराजनंदिनी देवी"
+      ],
+      "predecessor": "भोम पाल देव",
+      "successor": "कोई शासक नहीं; करौली मत्स्य संघ में मिली, नाममात्र प्रमुख पौत्र कृष्ण चंद्र पाल देव (1984)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/karauli-ganesh-pal-deo.md"
+    },
+    {
+      "id": "kishangarh-sumer-singh",
+      "name_hi": "महाराजा सुमेर सिंह",
+      "name_en": "Maharaja Sumer Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1939",
+      "reign_end": "1948",
+      "capital_hi": "किशनगढ़",
+      "father": "ठाकुर बुध सिंह (जोरावरपुरा); दत्तक-पक्ष महाराजा यज्ञ नारायण सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गीता कुमारी (पालिताना)"
+      ],
+      "sons": [
+        "ब्रजराज सिंह",
+        "पृथ्वीराज सिंह"
+      ],
+      "daughters": [
+        "श्री कुमारी",
+        "नंदिनी कुमारी"
+      ],
+      "predecessor": "महाराजा यज्ञ नारायण सिंह",
+      "successor": "ब्रजराज सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/kishangarh-sumer-singh.md"
+    },
+    {
+      "id": "kota-bhim-singh-ii",
+      "name_hi": "महाराव भीम सिंह द्वितीय",
+      "name_en": "Maharao Bhim Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1940",
+      "reign_end": "1948",
+      "capital_hi": "कोटा",
+      "father": "महाराव उमेद सिंह द्वितीय",
+      "mother": "गुलाब कंवर (ईसरदा की राजकुमारी)",
+      "spouse": [
+        "शिवकुमारी (बीकानेर)"
+      ],
+      "sons": [
+        "ब्रज्राज सिंह"
+      ],
+      "daughters": [
+        "इंदिरा कुमारी",
+        "भुवनेश्वरी कुमारी"
+      ],
+      "predecessor": "महाराव उमेद सिंह द्वितीय",
+      "successor": "ब्रज्राज सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/kota-bhim-singh-ii.md"
+    },
+    {
+      "id": "kushalgarh-harendra-singh",
+      "name_hi": "राव हरेंद्र सिंह",
+      "name_en": "Rao Harendra Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "",
+      "reign_end": "1948",
+      "capital_hi": "कुशलगढ़",
+      "father": "युवराज बृजबिहारी सिंह",
+      "mother": "अज्ञात (खजुरगाँव में विवाह; नाम प्रमाणित नहीं मिला)",
+      "spouse": [
+        "महाराजकुमारी जयवंत कुंवरबा (ध्रांगध्रा)",
+        "राजकुमारी निरंजना देवी (बारिया)"
+      ],
+      "sons": [
+        "मानवेंद्र सिंह (नाममात्र उत्तराधिकारी)",
+        "इंद्रजीत सिंह"
+      ],
+      "daughters": [
+        "प्रसन्यता कुमारी"
+      ],
+      "predecessor": "राव रंजीत सिंह (दादा)",
+      "successor": "कोई शासक नहीं (ठिकाने का विलय); नाममात्र उत्तराधिकारी मानवेंद्र सिंह",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/kushalgarh-harendra-singh.md"
+    },
+    {
+      "id": "lawa-head-unverified",
+      "name_hi": "लावा के अंतिम प्रमुख (नाम असत्यापित)",
+      "name_en": "Lawa last head (name unverified)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "",
+      "reign_end": "1948",
+      "capital_hi": "लावा",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "अज्ञात (अंतिम स्पष्ट दस्तावेज़ी राजा राव बहादुर राजा मंगल सिंह, उत्तराधिकार मई 1892)",
+      "successor": "कोई नहीं (ठिकाने का विलय)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/lawa-head-unverified.md"
+    },
+    {
+      "id": "mewar-bhupal-singh",
+      "name_hi": "महाराणा भूपाल सिंह",
+      "name_en": "Maharana Bhupal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "mewar",
+      "reign_start": "1930",
+      "reign_end": "1948",
+      "capital_hi": "उदयपुर",
+      "father": "महाराणा फ़तेह सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "आऊवा के ठाकुर की बहन (विवाह मार्च 1910, मृत्यु जून 1910)",
+        "अचरोल के ठाकुर केशरी सिंह की पुत्री (विवाह फरवरी 1911)",
+        "खुड़ाला (मेवाड़) के ठाकुर की पुत्री (विवाह 17 जनवरी 1928, मृत्यु 3 जनवरी 1973)"
+      ],
+      "sons": [
+        "भगवत सिंह (गोद लिए पुत्र; नाममात्र उत्तराधिकारी)"
+      ],
+      "daughters": [],
+      "predecessor": "महाराणा फ़तेह सिंह (पिता)",
+      "successor": "कोई शासक नहीं (मेवाड़ का विलय); नाममात्र उत्तराधिकारी भगवत सिंह",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/mewar-bhupal-singh.md"
+    },
+    {
+      "id": "neemrana-rajendra-singh",
+      "name_hi": "राजा राजेन्द्र सिंह",
+      "name_en": "Raja Rajendra Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "matsya-union",
+      "reign_start": "1945",
+      "reign_end": "1948",
+      "capital_hi": "नीमराना",
+      "father": "उमराव सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "चंद्रिका कंवर"
+      ],
+      "sons": [],
+      "daughters": [
+        "सुनीता सिंह"
+      ],
+      "predecessor": "उमराव सिंह",
+      "successor": "कोई शासक नहीं; नीमराना मत्स्य संघ में मिला, नाममात्र उत्तराधिकार लंबे अंतराल के बाद केशव सिंह को बताया जाता है",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/neemrana-rajendra-singh.md"
+    },
+    {
+      "id": "pratapgarh-ram-singh",
+      "name_hi": "महारावत राम सिंह",
+      "name_en": "Maharawat Ram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1929",
+      "reign_end": "1948",
+      "capital_hi": "प्रतापगढ़",
+      "father": "महाराजकुमार मान सिंह",
+      "mother": "चंद्र कुमारी (शेखावत चांदकुंवरी)",
+      "spouse": [
+        "राज कुंवरी (सीकर)",
+        "मेघराज कुमारी (डुमराँव)",
+        "महेंद्र कुमारी (ध्रांगध्रा)"
+      ],
+      "sons": [
+        "अंबिका प्रताप सिंह",
+        "प्रकरम सिंह",
+        "रणजीत सिंह",
+        "दुर्गाप्रताप सिंह"
+      ],
+      "daughters": [
+        "देवेंद्र कुमारी",
+        "इंदिरा कुमारी",
+        "उर्मिला कुमारी",
+        "कुसुम कुमारी",
+        "कुमुद कुमारी",
+        "कनक कुमारी",
+        "इला कुमारी",
+        "यशवंत कुमारी",
+        "महेश्वरी देवी"
+      ],
+      "predecessor": "महारावत रघुनाथ सिंह (दादा)",
+      "successor": "अंबिका प्रताप सिंह (नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/pratapgarh-ram-singh.md"
+    },
+    {
+      "id": "shahpura-sudarshan-dev-singh",
+      "name_hi": "राजाधिराज सुदर्शन देव सिंह",
+      "name_en": "Rajadhiraj Sudarshan Dev Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1947",
+      "reign_end": "1948",
+      "capital_hi": "शाहपुरा",
+      "father": "राजाधिराज उम्मेद सिंह द्वितीय",
+      "mother": "अज्ञात (रालोता, किशनगढ़ के राजा सामंत सिंह की पुत्री; नाम प्रमाणित नहीं मिला)",
+      "spouse": [
+        "रानी हर्षवंत कुंवरबा (ध्रांगध्रा के महाराणा घनश्यामसिंहजी की पुत्री)"
+      ],
+      "sons": [
+        "इंद्रजीत सिंह (नाममात्र उत्तराधिकारी)"
+      ],
+      "daughters": [
+        "महेंद्र कुमारी",
+        "मृदुल कुमारी"
+      ],
+      "predecessor": "राजाधिराज उम्मेद सिंह द्वितीय",
+      "successor": "कोई शासक नहीं (रियासत का विलय); नाममात्र उत्तराधिकारी इंद्रजीत सिंह",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/shahpura-sudarshan-dev-singh.md"
+    },
+    {
+      "id": "sirohi-tej-ram-singh",
+      "name_hi": "महाराव तेज राम सिंह",
+      "name_en": "Maharao Tej Ram Singh",
+      "childhood_name_hi": "तेज सिंह",
+      "dynasty": "integration",
+      "branch": "sirohi",
+      "reign_start": "1946",
+      "reign_end": "1950",
+      "capital_hi": "सिरोही",
+      "father": "राज साहिबान भोपाल सिंह (मंडार, जैविक पिता); महाराव सरूप राम सिंह (दत्तक पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी रूप देवी (समुजा, जालोर)"
+      ],
+      "sons": [
+        "सुमेर सिंह",
+        "महावीर सिंह"
+      ],
+      "daughters": [
+        "बादल कुंवर (रावटी के महाराज नरेंद्र सिंह से विवाह, 2 पुत्र और 1 पुत्री)"
+      ],
+      "predecessor": "महाराव सरूप राम सिंह",
+      "successor": "अभय सिंह (भारत सरकार द्वारा मान्यता प्राप्त)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/sirohi-tej-ram-singh.md"
+    },
+    {
+      "id": "tonk-faruq-ali-khan",
+      "name_hi": "नवाब मुहम्मद फ़ारूक़ अली ख़ान",
+      "name_en": "Nawab Muhammad Faruq Ali Khan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1947",
+      "reign_end": "1948",
+      "capital_hi": "टोंक",
+      "father": "नवाब मुहम्मद इब्राहीम अली ख़ान",
+      "mother": "हाजिरा बेगम साहिबा",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "नवाब मुहम्मद सआदत अली ख़ान (बड़े सौतेले भाई)",
+      "successor": "नवाब मुहम्मद इस्माइल अली ख़ान (छोटे सौतेले भाई)",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/tonk-faruq-ali-khan.md"
+    },
+    {
+      "id": "tonk-ismail-ali-khan",
+      "name_hi": "नवाब मुहम्मद इस्माइल अली ख़ान",
+      "name_en": "Nawab Muhammad Ismail Ali Khan",
+      "childhood_name_hi": "नन्हे मियाँ",
+      "dynasty": "integration",
+      "branch": "rajasthan-union",
+      "reign_start": "1948",
+      "reign_end": "1948",
+      "capital_hi": "टोंक",
+      "father": "नवाब मुहम्मद इब्राहीम अली ख़ान",
+      "mother": "मुल्का जमील-उज़-ज़मानी बेगम साहिबा",
+      "spouse": [
+        "मुल्का अज़ीज़-उज़-ज़मानी बेगम साहिबा"
+      ],
+      "sons": [
+        "7 पुत्र (नाम प्रमाणित नहीं मिले; उत्तराधिकार-क्रम में नहीं थे)"
+      ],
+      "daughters": [],
+      "predecessor": "नवाब मुहम्मद फ़ारूक़ अली ख़ान (बड़े सौतेले भाई)",
+      "successor": "कोई शासक नहीं (रियासत का विलय); नाममात्र उत्तराधिकारी मुहम्मद मासूम अली ख़ान",
+      "verified": true,
+      "file": "data/dynasties/integration/persons/tonk-ismail-ali-khan.md"
     },
     {
       "id": "aasal-dev",

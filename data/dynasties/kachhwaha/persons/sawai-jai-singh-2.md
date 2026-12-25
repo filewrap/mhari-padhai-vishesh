@@ -28,8 +28,8 @@ sources: ["https://en.wikipedia.org/wiki/Sawai_Jai_Singh", "https://citypalace.o
 - पिता: [बिशन सिंह](bishan-singh.md)
 - माता: इंद्र कुंवरी (कुछ सूचियों में नाम भिन्न)
 - पत्नी/पति: अनेक रानियाँ, जिनमें चंद्र कुंवरी (मेवाड़) प्रमुख
-- पुत्र: शिव सिंह (पहले मृत्यु); [ईश्वरी सिंह](ishwari-singh.md) (जयपुर के शासक बने); [माधो सिंह प्रथम](madho-singh-1.md) (जयपुर के शासक बने)
-- पुत्री: विचित्र कुंवरी (मारवाड़ के अभय सिंह से विवाह); किशन कुंवरी (बूंदी के दलेल सिंह से विवाह)
+- पुत्र: [शिव सिंह](../../guhila-sisodia/persons/dungarpur-shiv-singh.md) (पहले मृत्यु); [ईश्वरी सिंह](ishwari-singh.md) (जयपुर के शासक बने); [माधो सिंह प्रथम](madho-singh-1.md) (जयपुर के शासक बने)
+- पुत्री: विचित्र कुंवरी (मारवाड़ के अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से विवाह); किशन कुंवरी (बूंदी के दलेल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से विवाह)
 - पूर्ववर्ती शासक: [बिशन सिंह](bishan-singh.md)
 - उत्तराधिकारी: [ईश्वरी सिंह](ishwari-singh.md)
 

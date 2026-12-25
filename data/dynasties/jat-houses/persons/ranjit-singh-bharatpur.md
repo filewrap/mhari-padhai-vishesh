@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Ranjit_Singh_of_Bharatpur", "https://royalark.net/India/bharat3.htm", "https://en.Wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bharatpur", "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm"]
 ---
 
-# रणजीत सिंह
+# रणजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Ranjit_Singh_of_Bharatpur", "https://ro
 - पिता: [सूरज मल](suraj-mal.md)।
 - माता: खेत कुमारी; कुछ विवरण रानी किशोरी को माता/मध्यस्थ कहते हैं, इसलिए विवादित रखा गया है।
 - पत्नी/पति: अज्ञात।
-- पुत्र: रणधीर, बलदेव, लछमन और पृथ्वी/हरदेव सिंह। रणधीर और बलदेव राजा बने; लछमन के पुत्र [दुर्जन साल](durjan-sal.md) ने बाद में गद्दी हड़पी।
+- पुत्र: रणधीर, बलदेव, लछमन और पृथ्वी/हरदेव [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)। रणधीर और बलदेव राजा बने; लछमन के पुत्र [दुर्जन साल](durjan-sal.md) ने बाद में गद्दी हड़पी।
 - पुत्री: अज्ञात; विवाह-श्रृंखला का प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [केहरी सिंह](kehri-singh.md); [नवल सिंह](nawal-singh.md) संरक्षक रहे।
 - उत्तराधिकारी: [रणधीर सिंह](randhir-singh.md)।

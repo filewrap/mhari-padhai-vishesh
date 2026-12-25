@@ -19,7 +19,7 @@ successor: "राजा सरदार सिंह बहादुर"
 verified: true
 sources: ["https://rajputs.net/view/khetri", "https://api.sci.gov.in/supremecourt/2016/41174/41174_2016_6_1501_16451_Judgement_28-Aug-2019.pdf"]
 ---
-# राजा अमर सिंह बहादुर
+# राजा [अमर सिंह](../../guhila-sisodia/persons/shahpura-amar-singh.md) बहादुर
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।

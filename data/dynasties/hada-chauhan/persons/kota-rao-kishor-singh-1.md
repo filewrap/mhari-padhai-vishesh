@@ -32,7 +32,7 @@ sources:
 - पिता: [राव माधो सिंह](kota-rao-madho-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राव बिशन सिंह](kota-rao-bishan-singh.md), हरनाथ सिंह, [राव [राम](../../solanki/persons/rama-vaghela.md) सिंह प्रथम](kota-rao-ram-singh-1.md), अर्जुन सिंह
+- पुत्र: [राव बिशन सिंह](kota-rao-bishan-singh.md), हरनाथ [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [राव [राम](../../solanki/persons/rama-vaghela.md) सिंह प्रथम](kota-rao-ram-singh-1.md), अर्जुन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव प्रेम सिंह](kota-rao-prem-singh.md)
 - उत्तराधिकारी: [राव बिशन सिंह](kota-rao-bishan-singh.md)
@@ -44,7 +44,7 @@ sources:
 - राज्याभिषेक: भतीजे प्रेम सिंह के हटाए जाने पर 1683/84 में गद्दी; पहले सांगोद की जागीर थी
 
 ## क्या किया
-- माधो सिंह के सबसे छोटे पुत्र; धरमत में गंभीर घायल होकर भी बचे (42 घावों की बात एक स्रोत में है)।
+- [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) के सबसे छोटे पुत्र; धरमत में गंभीर घायल होकर भी बचे (42 घावों की बात एक स्रोत में है)।
 - दक्कन में मुगल सेना के प्रमुख सेनापतियों में रहे; मनसब 2500 जात/3000 सवार तक; औरंगज़ेब से शाही नक्कारे मिले।
 - दक्षिण से कोटा के दक्षिण-पूर्व गाँवों में बुनकर लाने की बात इनसे और पुत्र [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) से जोड़ी जाती है।
 - पुत्रों में [बिशन सिंह](../../kachhwaha/persons/bishan-singh.md) (विवादित) और [राम](../../solanki/persons/rama-vaghela.md) सिंह प्रथम गद्दी पर बैठे; हरनाथ सिंह भाईयों के युद्ध में मारे गए।

@@ -20,13 +20,13 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jayasimha_Siddharaja", "https://en.wikipedia.org/wiki/Chaulukya_dynasty", "https://allaboutgujarat.in/history/solanki-era/", "https://en.wikipedia.org/wiki/Kirti_Toran"]
 ---
 
-# जयसिंह सिद्धराज
+# [जयसिंह](../../guhila-sisodia/persons/sisoda-rana-chiefs-jayasimha.md) सिद्धराज
 
 ## परिचय
-- बचपन का नाम: अज्ञात; "जयसिंह" नाम और बाद में धारण की गई "सिद्धराज" उपाधि ही ज्ञात है। मेरुतुंग की तीन वर्ष की आयु में सिंहासन पर बैठने और 7 जनवरी 1094 को राज्याभिषेक की कथा बाद की परंपरा है, तथ्य नहीं।
+- बचपन का नाम: अज्ञात; "जय[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)" नाम और बाद में धारण की गई "सिद्धराज" उपाधि ही ज्ञात है। मेरुतुंग की तीन वर्ष की आयु में [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)ासन पर बैठने और 7 जनवरी 1094 को राज्याभिषेक की कथा बाद की परंपरा है, तथ्य नहीं।
 - जन्म: अज्ञात; पालनपुर में जन्म की लोककथा का ऐतिहासिक प्रमाण नहीं है।
 - पिता: [कर्ण प्रथम](karna-i.md)।
-- माता: मयणल्लदेवी, कदंब राजकुमारी; जयसिंह के अल्पवयस्क होने पर संरक्षिका रहीं।
+- माता: मयणल्लदेवी, कदंब राजकुमारी; [जयसिंह](../../guhila-sisodia/persons/sisoda-rana-chiefs-jayasimha.md) के अल्पवयस्क होने पर संरक्षिका रहीं।
 - पत्नी/पति: लीलावतीदेवी।
 - पुत्र: कोई ज्ञात पुत्र नहीं; पुत्रहीन मृत्यु ही [कुमारपाल](kumarapala.md) के उत्तराधिकार का कारण बनी।
 - पुत्री: कांचनदेवी; विवाह शाकंभरी के चाहमान राजा अर्णोराज से हुआ। आगे की शृंखला पूर्ण रूप से: कांचनदेवी + अर्णोराज → पुत्र [सोमेश्वर](../../chauhan-ajmer/persons/someshvara.md) (चौलुक्य दरबार में जयसिंह के संरक्षण में पला) → [सोमेश्वर](../../chauhan-ajmer/persons/someshvara.md) के पुत्र [पृथ्वीराज तृतीय](../../chauhan-ajmer/persons/prithviraja-3.md) और [हरिराज](../../chauhan-ajmer/persons/hariraja.md)। इस प्रकार [पृथ्वीराज तृतीय](../../chauhan-ajmer/persons/prithviraja-3.md) जयसिंह का परनाती (पुत्री के पुत्र का पुत्र) था।

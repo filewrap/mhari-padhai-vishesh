@@ -20,10 +20,10 @@ verified: true
 sources: ["https://www.royalark.net/India/alwar3.htm", "https://en.wikipedia.org/wiki/Alwar_State", "https://www.indiaofthepast.org/node/414", "https://www.chiefacoins.com/Database/Countries/Alwar.htm"]
 ---
 
-# शिवदान सिंह
+# शिवदान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात। उन्हें श्योदान सिंह और शिवदान सिंह दोनों लिखा जाता है।
+- बचपन का नाम: अज्ञात। उन्हें श्योदान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और शिवदान सिंह दोनों लिखा जाता है।
 - जन्म: सितंबर 1845, नगर महल, अलवर में।
 - पिता: [विनय सिंह](vinay-singh-alwar.md)।
 - माता: राठौड़जी रानी साहिबा।

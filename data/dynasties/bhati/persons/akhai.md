@@ -20,19 +20,19 @@ verified: true
 sources: ["https://rajputs.net/view/jaisalmer", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-37/", "https://archive.org/stream/TheImperialGazetteerOfIndia-Volume14/TheImperialGazetteerOfIndia-Volume14_djvu.txt", "https://en.wikipedia.org/wiki/Jaisalmer_State"]
 ---
 
-# महारावल अखै सिंह
+# महारावल अखै [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: जगत सिंह (टॉड के अनुसार; पूर्ववर्ती बुध सिंह से संबंध विवादित)
+- पिता: [जगत सिंह](../../guhila-sisodia/persons/shahpura-jagat-singh.md) (टॉड के अनुसार; पूर्ववर्ती बुध [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से संबंध विवादित)
 - माता: अज्ञात
 - पत्नी/पति: जोधपुर के [महाराजा अजीत सिंह](../../rathore/persons/rathore-marwar-maharaja-ajit-singh.md) की पुत्री (नाम अज्ञात); अन्य पत्नियां (नाम अज्ञात)
 - पुत्र: [महारावल मूलराज सिंह द्वितीय](mulraj-2.md); पदम सिंह (टोटा); खुशाल सिंह; [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) (लाठी के गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) द्वारा गोद)
 - पुत्री: अज्ञात नाम — जोधपुर-नागौर के महाराज बख्त सिंह से विवाह; अज्ञात नाम — बीकानेर के [महाराजा गज सिंह](../../rathore/persons/rathore-bikaner-maharaja-gaj-singh.md) से विवाह; अज्ञात नाम — बीकानेर के कुंवर [राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md) से विवाह
 - पूर्ववर्ती शासक: [महारावल बुध सिंह](budh.md)
 - उत्तराधिकारी: [महारावल मूलराज सिंह द्वितीय](mulraj-2.md)
-- पुत्रों में मूलराज सिंह द्वितीय शासक बने।
+- पुत्रों में मूल[राज सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-raj-singh-ii.md) शासक बने।
 
 ## शासनकाल
 - कब से कब तक: 1722-1762
@@ -75,7 +75,7 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://novel.plus/book/annals-
 - समाधि/छतरी: छतरी का पक्का प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-पिता के विषय में टॉड जगत सिंह को पिता बताते हैं और बुध सिंह को भाई; कुछ सूचियां बुध सिंह को पूर्ववर्ती मात्र रखती हैं। तेज सिंह (1721-1722) और सवाई सिंह (1722) मानक 38 की सूची से बाहर विवादित नाम हैं। पुत्रियों के नाम अज्ञात हैं; उनके बच्चों की आगे की शृंखला का प्रमाण नहीं मिला।
+पिता के विषय में टॉड [जगत सिंह](../../guhila-sisodia/persons/shahpura-jagat-singh.md) को पिता बताते हैं और बुध सिंह को भाई; कुछ सूचियां बुध सिंह को पूर्ववर्ती मात्र रखती हैं। [तेज सिंह](../../guhila-sisodia/persons/early-guhila-teja-singh.md) (1721-1722) और सवाई सिंह (1722) मानक 38 की सूची से बाहर विवादित नाम हैं। पुत्रियों के नाम अज्ञात हैं; उनके बच्चों की आगे की शृंखला का प्रमाण नहीं मिला।
  किंवदंती को तथ्य नहीं लिखा गया है।
 
 ## स्रोत

@@ -39,7 +39,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 - राज्याभिषेक: ठीक वर्ष और विधि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- [दंतिवर्मन](dantivarman.md)-शाखा में योगराज और [राम](../../solanki/persons/rama-vaghela.md)देव के बाद आए; [कुमारपाल](../../solanki/persons/kumarapala.md) ने विक्रमसिंह को हटाकर उन्हें आबू का प्रमुख बनाया और वे चालुक्य सामंत रहे। ज्येष्ठ पुत्र [धारावर्ष](dharavarsha.md) राजा बना; छोटा पुत्र [प्रह्लादन](../../chauhan-ajmer/persons/prahladana.md) युवराज/सेनापति और कवि रहा, राजा नहीं गिना जाता — उसने [प्रह्लादन](../../chauhan-ajmer/persons/prahladana.md)पुर (पालनपुर) बसाया बताया जाता है और पार्थपराक्रमव्यायोग लिखा। पुत्रियों के विवाह का प्रमाण नहीं मिला।
+- [दंतिवर्मन](dantivarman.md)-शाखा में [योगराज](../../guhila-sisodia/persons/early-guhila-yogaraja.md) और [राम](../../solanki/persons/rama-vaghela.md)देव के बाद आए; [कुमारपाल](../../solanki/persons/kumarapala.md) ने विक्रम[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) को हटाकर उन्हें आबू का प्रमुख बनाया और वे चालुक्य सामंत रहे। ज्येष्ठ पुत्र [धारावर्ष](dharavarsha.md) राजा बना; छोटा पुत्र [प्रह्लादन](../../chauhan-ajmer/persons/prahladana.md) युवराज/सेनापति और कवि रहा, राजा नहीं गिना जाता — उसने [प्रह्लादन](../../chauhan-ajmer/persons/prahladana.md)पुर (पालनपुर) बसाया बताया जाता है और पार्थपराक्रमव्यायोग लिखा। पुत्रियों के विवाह का प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

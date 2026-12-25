@@ -19,10 +19,10 @@ successor: "राजा जय सिंह बहादुर"
 verified: true
 sources: ["https://rajputs.net/view/khetri", "https://en.wikipedia.org/wiki/Ajit_Singh_of_Khetri", "https://vivekavani.com/h103/", "https://khetri.rkmm.org/history-of-rkm-khetri", "https://www.edgepedia.org/ajit-singh-of-khetri"]
 ---
-# राजा अजीत सिंह बहादुर
+# राजा अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) बहादुर
 
 ## परिचय
-- बचपन का नाम: अज्ञात, प्रमाण नहीं मिला। जन्म नाम कुँवर अजीत सिंह बताया जाता है, अलग बचपन का नाम नहीं मिला।
+- बचपन का नाम: अज्ञात, प्रमाण नहीं मिला। जन्म नाम कुँवर अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) बताया जाता है, अलग बचपन का नाम नहीं मिला।
 - जन्म: 16 अक्टूबर 1861 को अलसीसर में।
 - पिता: जन्म से अलसीसर के ठाकुर चतु सिंह, कुछ स्रोतों में छतर सिंह; गोद से [राजा फतेह सिंह](fateh-singh-khetri.md)।
 - माता: जोधपुर के नीमाज के ठाकुर की पुत्री, नाम अज्ञात।

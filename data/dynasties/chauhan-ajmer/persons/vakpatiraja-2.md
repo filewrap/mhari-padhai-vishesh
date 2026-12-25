@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari", "https://en
 
 ## क्या किया
 - पिता [गोविन्दराज तृतीय](govindaraja-3.md) के बाद शासक बने।
-- पुत्रों में [वीर्यराम](viryarama.md) और [चामुण्डराज](chamundaraja.md) दोनों शासक बने, यह मत [राम](../../solanki/persons/rama-vaghela.md)भरोसे सिंह का है; दशरथ शर्मा तीनों को [गोविन्दराज तृतीय](govindaraja-3.md) के पुत्र मानते हैं, इसलिए सम्बन्ध विवादित है।
+- पुत्रों में [वीर्यराम](viryarama.md) और [चामुण्डराज](chamundaraja.md) दोनों शासक बने, यह मत [राम](../../solanki/persons/rama-vaghela.md)भरोसे [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) का है; दशरथ शर्मा तीनों को [गोविन्दराज तृतीय](govindaraja-3.md) के पुत्र मानते हैं, इसलिए सम्बन्ध विवादित है।
 - पुत्रियों का प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
@@ -57,7 +57,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari", "https://en
 - अज्ञात।
 
 ## युद्ध
-[पृथ्वीराज](../../deora-chauhan/persons/prithviraj.md)विजय के अनुसार अग्हाट (आधुनिक आहाड़, मेवाड़) के शासक अम्बाप्रसाद को हराकर मारा; [राम](../../solanki/persons/rama-vaghela.md)भरोसे सिंह इन्हें गुहिल अमरप्रसाद मानते हैं। वर्ष अज्ञात, युद्ध के बाद राज्य वापसी, कर या संधि का प्रमाण नहीं मिला। बाद के ग्रन्थों में मालवा के परमार [भोज](../../parmar/persons/bhoja.md) को हराने का दावा भी है, पर समकालीन प्रमाण नहीं; [भोज](../../parmar/persons/bhoja.md) से संघर्ष अगली पीढ़ी में घातक हुआ।
+[पृथ्वीराज](../../deora-chauhan/persons/prithviraj.md)विजय के अनुसार अग्हाट (आधुनिक आहाड़, मेवाड़) के शासक [अम्बाप्रसाद](../../guhila-sisodia/persons/early-guhila-ambaprasada.md) को हराकर मारा; [राम](../../solanki/persons/rama-vaghela.md)भरोसे [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) इन्हें गुहिल अमरप्रसाद मानते हैं। वर्ष अज्ञात, युद्ध के बाद राज्य वापसी, कर या संधि का प्रमाण नहीं मिला। बाद के ग्रन्थों में मालवा के परमार [भोज](../../parmar/persons/bhoja.md) को हराने का दावा भी है, पर समकालीन प्रमाण नहीं; [भोज](../../parmar/persons/bhoja.md) से संघर्ष अगली पीढ़ी में घातक हुआ।
 
 ## संरक्षण
 संरक्षण का प्रमाण नहीं मिला।

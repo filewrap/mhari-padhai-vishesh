@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/jaisal", "https://www.edgepedia.org/bhati-clan-of-jaisalmer", "https://www.swadeshionline.in/news/water-and-cattle-raids-in-historic-jaisalmer-part-i", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल जैसल सिंह
+# रावल जैसल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/jaisal", "https://www.edgepedia.org/bha
 - पिता: रावल दुसाज (लोद्रवा के रावल)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [रावल कैलन सिंह](kailan.md); [रावल शालिवाहन सिंह द्वितीय](shalivahan-2.md); कल्याण; हेम
+- पुत्र: [रावल कैलन सिंह](kailan.md); [रावल [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) सिंह द्वितीय](shalivahan-2.md); कल्याण; हेम
 - पुत्री: श्यामकुमारी
 - पूर्ववर्ती शासक: रावल [भोज](../../parmar/persons/bhoja.md)देव (लोद्रवा में; जैसलमेर के प्रथम शासक)
-- उत्तराधिकारी: [रावल शालिवाहन सिंह द्वितीय](shalivahan-2.md)
+- उत्तराधिकारी: [रावल [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) सिंह द्वितीय](shalivahan-2.md)
 
 ## शासनकाल
 - कब से कब तक: 1153/1156 से 1168 ई.

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm"]
 ---
 
-# प्रताप सिंह
+# प्रताप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -43,7 +43,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 
 ## क्या किया
 - 1786 ईस्वी में पिता के वृंदावन जाने पर प्रशासक बने।
-- जयपुर गद्दी के विवाद में मानसिंह का साथ दिया और जोधपुर के वि[जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) से टकराव हुआ।
+- जयपुर गद्दी के विवाद में मान[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) का साथ दिया और जोधपुर के वि[जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) से टकराव हुआ।
 - बाद में जोधपुर से मेल करके मराठा सेना को हराया।
 
 ## निर्माण कार्य
@@ -59,7 +59,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-1787 ईस्वी में काकरेदी के अमर सिंह ने 7 माह घेरा डालकर रूपनगर ले लिया; जोधपुर का ध्यान हटने पर किला वापस मिला। लकवा दादा के नेतृत्व वाली मराठा सेना को जोधपुर की सहायता से हराकर बाहर किया; युद्ध के बाद जोधपुर से मेल हुआ।
+1787 ईस्वी में काकरेदी के [अमर सिंह](../../guhila-sisodia/persons/shahpura-amar-singh.md) ने 7 माह घेरा डालकर रूपनगर ले लिया; जोधपुर का ध्यान हटने पर किला वापस मिला। लकवा दादा के नेतृत्व वाली मराठा सेना को जोधपुर की सहायता से हराकर बाहर किया; युद्ध के बाद जोधपुर से मेल हुआ।
 
 ## संरक्षण
 संरक्षण का नामित प्रमाण नहीं मिला।

@@ -19,7 +19,7 @@ successor: "महाराजा प्रताप सिंह"
 verified: true
 sources: ["https://www.royalark.net/India/bikaner7.htm", "https://en.wikipedia.org/wiki/Gaj_Singh_of_Bikaner", "https://oroyalarchives.com/bikaner/"]
 ---
-# महाराजा राज सिंह द्वितीय
+# महाराजा [राज सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-raj-singh-ii.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

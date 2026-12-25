@@ -24,7 +24,7 @@ sources:
   - "https://infolog.in/provinces/kotah"
 ---
 
-# महाराव अजीत सिंह
+# महाराव अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

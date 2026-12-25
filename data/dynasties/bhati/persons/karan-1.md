@@ -20,7 +20,7 @@ verified: true
 sources: ["https://risecivils.com/content/ras/prelims/rajasthan-history/the-bhatis-jats-yadavs-and-other-states/en/", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल करण सिंह प्रथम
+# रावल [करण सिंह प्रथम](../../guhila-sisodia/persons/dungarpur-karan-singh-i.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

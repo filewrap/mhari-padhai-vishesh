@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang5.htm"]
 ---
 
-# मदन सिंह
+# मदन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -33,7 +33,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - पूर्ववर्ती शासक: [सादुल सिंह](rathore-kishangarh-sadul-singh.md)।
 - उत्तराधिकारी: [यज्ञ नारायण सिंह](rathore-kishangarh-yagya-narayan-singh.md)।
 
-ये [सादुल सिंह](rathore-kishangarh-sadul-singh.md) के दूसरे पुत्र थे। पुत्र नहीं हुआ, इसलिए चचेरे भाई [यज्ञ नारायण सिंह](rathore-kishangarh-yagya-narayan-singh.md) को गोद लिया, जो शासक हुए। पुत्री वल्लभ कुँवर का विवाह 1925 ईस्वी में रीवा के गुलाब सिंह से हुआ; विट्ठल कुँवरी का विवाह 1928 ईस्वी में डूंगरपुर के लक्ष्मण सिंह से हुआ और 4 पुत्र तथा 4 पुत्रियाँ हुईं; रसिक कुँवरी का विवाह 1933 ईस्वी में कच्छ के मेघराजजी से हुआ और 3 पुत्र तथा 1 पुत्री हुई।
+ये [सादुल सिंह](rathore-kishangarh-sadul-singh.md) के दूसरे पुत्र थे। पुत्र नहीं हुआ, इसलिए चचेरे भाई [यज्ञ नारायण सिंह](rathore-kishangarh-yagya-narayan-singh.md) को गोद लिया, जो शासक हुए। पुत्री वल्लभ कुँवर का विवाह 1925 ईस्वी में रीवा के गुलाब [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से हुआ; विट्ठल कुँवरी का विवाह 1928 ईस्वी में डूंगरपुर के [लक्ष्मण सिंह](../../guhila-sisodia/persons/banswara-lakshman-singh.md) से हुआ और 4 पुत्र तथा 4 पुत्रियाँ हुईं; रसिक कुँवरी का विवाह 1933 ईस्वी में कच्छ के मेघराजजी से हुआ और 3 पुत्र तथा 1 पुत्री हुई।
 
 ## शासनकाल
 - कब से कब तक: 1900 से 1926 ईस्वी।

@@ -99,4 +99,4 @@ sources: ["https://en.wikipedia.org/wiki/Ghiyasuddin_Tughlaq", "https://www.brit
 - ग़ियासुद्दीन तुग़लक़: https://en.wikipedia.org/wiki/Ghiyasuddin_Tughlaq
 - तुग़लक़ काल: https://www.britannica.com/place/India/The-Tughluqs
 - राजस्थान के शिलालेख: http://shokoohy.com/books_4.html
-- हम्मीर सिंह: https://en.wikipedia.org/wiki/Hammir_Singh
+- [हम्मीर सिंह](../../guhila-sisodia/persons/mewar-main-hammir-singh.md): https://en.wikipedia.org/wiki/Hammir_Singh

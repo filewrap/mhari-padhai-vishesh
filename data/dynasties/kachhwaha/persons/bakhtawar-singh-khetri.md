@@ -27,7 +27,7 @@ sources: ["https://rajputs.net/view/khetri"]
 - पिता: [राजा अभय सिंह](abhai-singh-khetri.md)।
 - माता: रानी गुलाब कंवर।
 - पत्नी/पति: दो रानियाँ भटियाणीजी कहलाईं और तीसरी सलूंबर के रावत [सरदार सिंह](../../rathore/persons/rathore-kishangarh-sardar-singh.md) की पुत्री, जो सती हुईं बताई जाती हैं।
-- पुत्र: शिवनाथ सिंह, रानी भटियाणीजी से, जो शासक बने।
+- पुत्र: शिवनाथ [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), रानी भटियाणीजी से, जो शासक बने।
 - पुत्री: अज्ञात, प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: पिता [राजा अभय सिंह](abhai-singh-khetri.md)।
 - उत्तराधिकारी: पुत्र [राजा शिवनाथ सिंह](shivnath-singh-khetri.md)।

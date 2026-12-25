@@ -26,13 +26,13 @@ sources: ["https://en.m.wikipedia.org/wiki/Vijay_Singh_of_Marwar", "https://en.w
 - बचपन का नाम: अज्ञात।
 - जन्म: 6 नवंबर 1729, जोधपुर।
 - पिता: [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md)।
-- माता: चंद्र कुंवर (ओसियां के दौलत सिंह की पुत्री)।
+- माता: चंद्र कुंवर (ओसियां के [दौलत सिंह](../../guhila-sisodia/persons/shahpura-daulat-singh.md) की पुत्री)।
 - पत्नी/पति: जनक कुंवर, जतन कुंवर, सूरज कुंवर, रतन कुंवर, अन्य रानियां।
-- पुत्र: फतेह सिंह, भोम सिंह, गु[मान सिंह](rathore-kishangarh-man-singh.md), अन्य पुत्र।
+- पुत्र: [फतेह सिंह](../../guhila-sisodia/persons/dungarpur-fateh-singh.md), भोम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), गु[मान सिंह](rathore-kishangarh-man-singh.md), अन्य पुत्र।
 - पुत्री: कोई नहीं/अज्ञात।
 - पूर्ववर्ती शासक: [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md)।
 - उत्तराधिकारी: [महा[राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) सिंह](rathore-marwar-maharaja-ram-singh.md), फिर दूसरे चरण के बाद [महाराजा भीम सिंह](rathore-marwar-maharaja-bhim-singh.md)।
-- पुत्र स्वयं राजा नहीं बने; पोते [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md) और मानसिंह राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
+- पुत्र स्वयं राजा नहीं बने; पोते [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md) और मान[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
 
 ## शासनकाल
 - कब से कब तक: 1752-1793 ईस्वी।

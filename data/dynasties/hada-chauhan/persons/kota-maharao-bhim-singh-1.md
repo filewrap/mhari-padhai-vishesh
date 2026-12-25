@@ -32,7 +32,7 @@ sources:
 - पिता: [राव [राम](../../solanki/persons/rama-vaghela.md) सिंह प्रथम](kota-rao-ram-singh-1.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [महाराव अर्जुन सिंह](kota-maharao-arjun-singh.md), श्याम सिंह, [महाराव दुर्जन साल](kota-maharao-durjan-sal.md)
+- पुत्र: [महाराव अर्जुन सिंह](kota-maharao-arjun-singh.md), श्याम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [महाराव दुर्जन साल](kota-maharao-durjan-sal.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव [राम](../../solanki/persons/rama-vaghela.md) सिंह प्रथम](kota-rao-ram-singh-1.md)
 - उत्तराधिकारी: [महाराव अर्जुन सिंह](kota-maharao-arjun-singh.md)
@@ -47,7 +47,7 @@ sources:
 - कोटा के पहले महाराव; मुगल मनसब 5000 जात/4000 सवार (1716), [माही](../../kushan/persons/mahi.md)-मरातिब और शाही नक्कारे (1720) मिले।
 - कोटा का सबसे बड़ा विस्तार किया — गागरोन, मनोहरथाना, [नरसिंह](../../kachhwaha/persons/narsingh.md)गढ़ और राजगढ़ लेकर राज्य नर्मदा तक पहुँचाया; बूँदी पर भी अधिकार किया।
 - वल्लभ संप्रदाय अपनाने वाले कोटा के पहले शासक; श्री ब्रजनाथजी की मूर्ति साथ रखते थे; कोटा को नंदग्[राम](../../solanki/persons/rama-vaghela.md) और शेरगढ़ को बरसाना कहने की बात परीक्षा-स्रोतों में है।
-- तीनों पुत्रों में अर्जुन सिंह और [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) गद्दी पर बैठे; श्याम सिंह भाईयों के गृहयुद्ध में मारे गए।
+- तीनों पुत्रों में अर्जुन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) गद्दी पर बैठे; श्याम सिंह भाईयों के गृहयुद्ध में मारे गए।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

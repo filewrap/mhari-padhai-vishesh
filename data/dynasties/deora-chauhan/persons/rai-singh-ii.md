@@ -23,7 +23,7 @@ sources: ["http://www.royalark.net/India/sirohi4.htm", "https://rajputs.net/view
 # रायसिंह द्वितीय
 
 ## परिचय
-- बचपन का नाम: अज्ञात। राजसिंह नाम भी मिलता है।
+- बचपन का नाम: अज्ञात। राज[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) नाम भी मिलता है।
 - जन्म: अज्ञात।
 - पिता: [सुरताण प्रथम](surtan-i.md)।
 - माता: रायदा कुंवर।

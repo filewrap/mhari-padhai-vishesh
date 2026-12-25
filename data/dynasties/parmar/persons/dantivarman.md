@@ -27,7 +27,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 - पिता: [धंधुक](dhandhuka.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: योगराज
+- पुत्र: [योगराज](../../guhila-sisodia/persons/early-guhila-yogaraja.md)
 - पुत्री: अज्ञात (विवाह का प्रमाण नहीं मिला)
 - पूर्ववर्ती शासक: पूर्णपाल (बड़ा भाई)
 - उत्तराधिकारी: [कृष्णदेव](krishnadeva-abu.md) (छोटा भाई)
@@ -39,7 +39,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 - राज्याभिषेक: ठीक वर्ष और विधि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- [धंधुक](dhandhuka.md) के द्वितीय पुत्र। पुत्र योगराज से [राम](../../solanki/persons/rama-vaghela.md)देव और फिर [यशोधवल](yashodhavala.md) हुए — अर्थात बाद में राजा बनने वाला यशो[धवल](../../rashtrakuta/persons/dhavala.md) इसी शाखा से आया, यद्यपि दंतिवर्मन के तुरंत बाद छोटा भाई [कृष्णदेव](krishnadeva-abu.md) राजा बना। पुत्रियों के विवाह का प्रमाण नहीं मिला।
+- [धंधुक](dhandhuka.md) के द्वितीय पुत्र। पुत्र [योगराज](../../guhila-sisodia/persons/early-guhila-yogaraja.md) से [राम](../../solanki/persons/rama-vaghela.md)देव और फिर [यशोधवल](yashodhavala.md) हुए — अर्थात बाद में राजा बनने वाला यशो[धवल](../../rashtrakuta/persons/dhavala.md) इसी शाखा से आया, यद्यपि दंतिवर्मन के तुरंत बाद छोटा भाई [कृष्णदेव](krishnadeva-abu.md) राजा बना। पुत्रियों के विवाह का प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

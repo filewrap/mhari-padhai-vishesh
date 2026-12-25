@@ -20,10 +20,10 @@ verified: true
 sources: ["http://www.royalark.net/India/sirohi5.htm", "https://rajputs.net/view/sirohi", "https://archive.org/stream/in.ernet.dli.2015.34473/2015.34473.History-Of-Sirohi-Raj_djvu.txt"]
 ---
 
-# तख्तसिंह
+# तख्त[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात। तखतसिंह वर्तनी भी मिलती है।
+- बचपन का नाम: अज्ञात। तखत[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) वर्तनी भी मिलती है।
 - जन्म: अज्ञात। जन्म से ही युवराज बनाए गए बताए गए हैं और पिता की मृत्यु पर अल्पायु थे, इसलिए जन्म पिता के शासन के अंतिम वर्षों में हुआ होगा, ठीक वर्ष अज्ञात है।
 - पिता: [पृथ्वीराज](prithviraj.md)।
 - माता: अज्ञात।

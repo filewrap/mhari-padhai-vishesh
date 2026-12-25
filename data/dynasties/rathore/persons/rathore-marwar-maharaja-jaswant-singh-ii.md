@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jaswant_Singh_II", "https://www.rajasthanluxurytours.com/destinations/jodhpur/jaswant-thada/", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# महाराजा जसवंत सिंह द्वितीय
+# महाराजा [जसवंत सिंह द्वितीय](../../guhila-sisodia/persons/dungarpur-jaswant-singh-ii.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

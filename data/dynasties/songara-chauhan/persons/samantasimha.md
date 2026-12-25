@@ -20,10 +20,10 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Samantasimha_(Chahamana)", "https://en.wikipedia.org/wiki/Chahamanas_of_Jalor", "https://en.wikipedia.org/wiki/Kanhadadeva", "http://indike.org/pramana/ins.general.sharma-1959.c33"]
 ---
 
-# सामंतसिंह
+# सामंत[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात। अभिलेखों में संवंतसिंह/संयंतसिंह जैसी वर्तनियाँ मिलती हैं; ये बचपन के नाम नहीं हैं।
+- बचपन का नाम: अज्ञात। अभिलेखों में संवंत[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)/संयंतसिंह जैसी वर्तनियाँ मिलती हैं; ये बचपन के नाम नहीं हैं।
 - जन्म: अज्ञात।
 - पिता: संभवतः [चाचिगदेव](chachigadeva.md), परंतु निश्चित नहीं है; कोई अभिलेख संबंध स्पष्ट नहीं करता। नैणसी ख्यात इन्हें [चाचिगदेव](chachigadeva.md) के तीन पुत्रों में गिनती है।
 - माता: अज्ञात।

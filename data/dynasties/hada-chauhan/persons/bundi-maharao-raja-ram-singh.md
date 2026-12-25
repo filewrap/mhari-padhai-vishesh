@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/", "https://en.wikipedia.org/wiki/Surajmal_Misrana"]
 ---
 
-# महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)सिंह
+# महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [महाराव राजा बिशन सिंह](bundi-maharao-raja-bishan-singh.md)
 - माता: किशनगढ़ की रानी (नाम अज्ञात)
 - पत्नी/पति: महारानी गुलाब कँवर, महारानी चंद्रभान कँवरी (नागोद की), नागोद की एक अन्य महारानी
-- पुत्र: [महाराव राजा रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md) (दत्तक/उत्तराधिकारी बताए जाते हैं), महाराज रंग[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md), महाराज रघु[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md), महाराज अर्जुन सिंह, महाराज गोरधन सिंह, महाराज जगन्नाथ सिंह
+- पुत्र: [महाराव राजा रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md) (दत्तक/उत्तराधिकारी बताए जाते हैं), महाराज रंग[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md), महाराज रघु[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md), महाराज अर्जुन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), महाराज गोरधन सिंह, महाराज जगन्नाथ सिंह
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [महाराव राजा बिशन सिंह](bundi-maharao-raja-bishan-singh.md)
 - उत्तराधिकारी: [महाराव राजा रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md)

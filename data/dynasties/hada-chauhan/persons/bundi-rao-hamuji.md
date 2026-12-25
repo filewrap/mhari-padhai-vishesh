@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - बूँदी के तीसरे राव रहे; विस्तृत कार्यों का प्रमाण नहीं मिला।
-- पुत्र वीरसिंह शासक बने।
+- पुत्र वीर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) शासक बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

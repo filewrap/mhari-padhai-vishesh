@@ -20,10 +20,10 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Sawai_Tej_Singh_Naruka", "https://rajras.in/ras/pre/rajasthan/history/naruka-dynasty-of-alwar/", "https://en.wikipedia.org/wiki/Alwar_State", "https://rajputs.net/view/alwar"]
 ---
 
-# तेज सिंह
+# तेज [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात। पूरा राजकीय नाम तेज सिंह प्रभाकर था।
+- बचपन का नाम: अज्ञात। पूरा राजकीय नाम तेज [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) प्रभाकर था।
 - जन्म: 17 मार्च 1911, कुछ स्रोत 19 मार्च 1911 देते हैं।
 - पिता: श्रीचंदपुरा या थाना के राजा गंगा सिंह, वे उनके द्वितीय पुत्र थे।
 - माता: जैसलमेर के नाचना के महाराज सलाम सिंह की पुत्री हवा कंवर।

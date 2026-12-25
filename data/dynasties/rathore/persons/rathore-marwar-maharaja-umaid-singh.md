@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Umaid_Singh", "https://www.smithsonianmag.com/travel/royal-palaces-maharaja-culture-india-180957796/", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# महाराजा उम्मेद सिंह
+# महाराजा [उम्मेद सिंह](../../guhila-sisodia/persons/banswara-umaid-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Umaid_Singh", "https://www.smithsonianm
 - पिता: [महाराजा सरदार सिंह](rathore-marwar-maharaja-sardar-singh.md)।
 - माता: लक्ष्मण कुंवर (बूंदी)।
 - पत्नी/पति: बदन कुंवर (ओसियां)।
-- पुत्र: [महाराजा हणवंत सिंह](rathore-marwar-maharaja-hanwant-singh.md), [हिम्मत सिंह](../../jhala/persons/himmat-singh.md), [हरि सिंह](rathore-kishangarh-hari-singh.md), [देवी सिंह](../../jat-houses/persons/devi-singh-gohad.md), दिलीप सिंह।
+- पुत्र: [महाराजा हणवंत सिंह](rathore-marwar-maharaja-hanwant-singh.md), [हिम्मत सिंह](../../jhala/persons/himmat-singh.md), [हरि सिंह](rathore-kishangarh-hari-singh.md), [देवी सिंह](../../jat-houses/persons/devi-singh-gohad.md), दिलीप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
 - पुत्री: राजेंद्र कुंवर।
 - पूर्ववर्ती शासक: [महाराजा सुमेर सिंह](rathore-marwar-maharaja-sumer-singh.md)।
 - उत्तराधिकारी: [महाराजा हणवंत सिंह](rathore-marwar-maharaja-hanwant-singh.md)।
-- पुत्र हणवंत सिंह राजा बने; अन्य पुत्र राजा नहीं बने।
+- पुत्र हणवंत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) राजा बने; अन्य पुत्र राजा नहीं बने।
 
 ## शासनकाल
 - कब से कब तक: 1918-1947 ईस्वी।

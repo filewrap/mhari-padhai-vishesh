@@ -27,10 +27,10 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninsc
 - पिता: चन्दन
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: अपराजित
+- पुत्र: [अपराजित](../../guhila-sisodia/persons/early-guhila-aparajita.md)
 - पुत्री: अज्ञात; विवाह, संतान और आगे की कड़ी का प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: चन्दन
-- उत्तराधिकारी: अपराजित
+- उत्तराधिकारी: [अपराजित](../../guhila-sisodia/persons/early-guhila-aparajita.md)
 
 ## शासनकाल
 - कब से कब तक: अज्ञात; चन्दन के बाद और अपराजित से पहले

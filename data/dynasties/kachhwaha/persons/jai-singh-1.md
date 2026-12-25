@@ -25,10 +25,10 @@ sources: ["https://en.wikipedia.org/wiki/Jai_Singh_I", "https://en.wikipedia.org
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: 15 जुलाई 1611
-- पिता: महा सिंह
+- पिता: महा [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - माता: दामयंती देवी (कुछ सूचियों में नाम भिन्न)
 - पत्नी/पति: अनेक रानियाँ — पूर्ण निश्चित विवरण अज्ञात
-- पुत्र: [राम सिंह प्रथम](ram-singh-1.md) (आमेर के शासक बने); [कीरत सिंह](../../jat-houses/persons/kirat-singh.md); [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md); वि[जय सिंह](jai-singh-alwar.md); बल सिंह
+- पुत्र: [राम सिंह प्रथम](ram-singh-1.md) (आमेर के शासक बने); [कीरत सिंह](../../jat-houses/persons/kirat-singh.md); [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md); वि[जय सिंह](jai-singh-alwar.md); बल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: पुत्रियों का पूर्ण विवरण प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [भाऊ सिंह](bhau-singh.md)
 - उत्तराधिकारी: [राम](../../solanki/persons/rama-vaghela.md) सिंह प्रथम
@@ -50,7 +50,7 @@ sources: ["https://en.wikipedia.org/wiki/Jai_Singh_I", "https://en.wikipedia.org
 - मंदिर: आमेर के मंदिरों से संबंध, निश्चित सूची अज्ञात
 - किला/दुर्ग: आमेर किले का विस्तार और रक्षा मजबूत की
 - झील/तालाब/बावड़ी/कुआं: प्रमाण नहीं मिला
-- नगर/स्थान बसाया: जयसिंहपुरा आदि से नाम जुड़ता है, निश्चित प्रमाण सीमित है
+- नगर/स्थान बसाया: [जयसिंह](../../guhila-sisodia/persons/sisoda-rana-chiefs-jayasimha.md)पुरा आदि से नाम जुड़ता है, निश्चित प्रमाण सीमित है
 - अन्य: प्रमाण नहीं मिला
 
 ## जीर्णोद्धार (मरम्मत/पुनर्निर्माण)

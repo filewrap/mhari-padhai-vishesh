@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang2.htm", "https://archive.org/stream/ncert-lefa1/lefa102_djvu.txt"]
 ---
 
-# मान सिंह
+# मान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

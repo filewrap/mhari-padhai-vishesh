@@ -20,12 +20,12 @@ verified: true
 sources: ["https://www.royalark.net/India/jhalawar4.htm", "http://kotarajasthan.net/bhawani-singh-of-jhalawar/", "https://rajputs.net/view/jhalawar", "https://www.tourism.rajasthan.gov.in/jhalawar.html", "https://shop.museumsofindia.org/node/801", "http://kotarajasthan.net/places/bhawani-natyashala/", "https://www.royalark.net/India/jhalawar.htm"]
 ---
 
-# भवानी सिंह
+# भवानी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अलग बचपन का नाम नहीं मिला।
 - जन्म: फतेहपुर में, वर्ष 1874; दिन विवादित — 2, 3 अथवा 4 सितंबर 1874। शिक्षा मेयो महाविद्यालय, अजमेर (1881–1891) में हुई; झालावाड़ राज्य पुलिस में भर्ती हुए; ऑक्सफोर्ड में अध्ययन का उल्लेख है, परंतु तिथियाँ विवादित हैं और वह उत्तरकालीन अध्ययन प्रतीत होता है।
-- पिता: फतेहपुर के ठाकुर [छत्रसाल](../../deora-chauhan/persons/chattarsal.md) सिंह, माधो सिंह/[ज़ालिम सिंह प्रथम](zalim-singh-i.md) वंश के दूरस्थ/सहशाखा वंशज।
+- पिता: फतेहपुर के ठाकुर [छत्रसाल](../../deora-chauhan/persons/chattarsal.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md)/[ज़ालिम सिंह प्रथम](zalim-singh-i.md) वंश के दूरस्थ/सहशाखा वंशज।
 - माता: अज्ञात — स्रोतों में नाम नहीं मिला।
 - पत्नी/पति: बृजराज कँवर, कोटा के खेरली के महाराज [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) की पुत्री; विवाह 1894 में खेरली, कोटा में; मृत्यु 1918 में पृथ्वी विलास, बृजनगर में।
 - पुत्र: एकमात्र पुत्र [राजेंद्र सिंह](rajendra-singh.md) (जन्म 15 जुलाई 1900), जो 1929–1943 तक झालावाड़ के शासक बने।

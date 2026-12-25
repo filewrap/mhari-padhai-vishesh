@@ -29,7 +29,7 @@ sources: ["https://en.wikipedia.org/wiki/Giriraj_Kaur", "https://www.royalark.ne
 - माता: अज्ञात।
 - पत्नी/पति: [राम सिंह](ram-singh-bharatpur.md) की दूसरी पत्नी।
 - पुत्र: [किशन सिंह](kishan-singh-bharatpur.md), जो राजा बने।
-- पुत्री: अपनी पुत्री का प्रमाण नहीं मिला; [राम](../../solanki/persons/rama-vaghela.md) सिंह की पुत्रियां इनकी सौतेली पुत्रियां थीं।
+- पुत्री: अपनी पुत्री का प्रमाण नहीं मिला; [राम](../../solanki/persons/rama-vaghela.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पुत्रियां इनकी सौतेली पुत्रियां थीं।
 - पूर्ववर्ती शासक: [राम सिंह](ram-singh-bharatpur.md) पदच्युत हुए।
 - उत्तराधिकारी: [किशन सिंह](kishan-singh-bharatpur.md) को 1918 में पूर्ण अधिकार मिले; वे 1900 से ही नाममात्र राजा थे।
 
@@ -74,7 +74,7 @@ sources: ["https://en.wikipedia.org/wiki/Giriraj_Kaur", "https://www.royalark.ne
 
 ## विवादित बातें और किंवदंतियां
 - नाम गिर्राज/गिरिराज दोनों रूपों में मिलता है।
-- [राम](../../solanki/persons/rama-vaghela.md) सिंह से विवाह की तिथि के कुछ उल्लेख पुत्र के जन्म से बाद के हैं, इसलिए असंभव/गलत माने गए हैं।
+- [राम](../../solanki/persons/rama-vaghela.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से विवाह की तिथि के कुछ उल्लेख पुत्र के जन्म से बाद के हैं, इसलिए असंभव/गलत माने गए हैं।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Giriraj_Kaur

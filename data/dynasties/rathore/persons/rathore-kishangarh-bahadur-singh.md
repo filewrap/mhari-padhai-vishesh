@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# बहादुर सिंह
+# बहादुर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 - पिता: [राज सिंह](rathore-kishangarh-raj-singh.md)।
 - माता: अज्ञात।
 - पत्नी/पति: अज्ञात।
-- पुत्र: [बिरद सिंह](rathore-kishangarh-birad-singh.md), बाग सिंह, कल्पा सिंह।
+- पुत्र: [बिरद सिंह](rathore-kishangarh-birad-singh.md), बाग [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), कल्पा सिंह।
 - पुत्री: राठौड़जी महारानी (जयपुर)।
 - पूर्ववर्ती शासक: [राज सिंह](rathore-kishangarh-raj-singh.md)।
 - उत्तराधिकारी: [बिरद सिंह](rathore-kishangarh-birad-singh.md)।

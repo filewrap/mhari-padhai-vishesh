@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.org/wiki/Jai_Singh_I"]
 ---
 
-# भाऊ सिंह
+# भाऊ [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

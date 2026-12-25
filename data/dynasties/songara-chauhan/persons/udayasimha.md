@@ -20,12 +20,12 @@ verified: true
 sources: ["http://indike.org/pramana/ins.general.sharma-1959.c31", "https://en.wikipedia.org/wiki/Udayasimha", "https://en.wikipedia.org/wiki/Vaghela_dynasty"]
 ---
 
-# उदयसिंह
+# उदय[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात। "उदय" काव्य में छोटा रूप है, बचपन का नाम सिद्ध नहीं।
 - जन्म: अज्ञात।
-- पिता: [समरसिंह](samarasimha.md)। भाई मानवसिंह और बहन लीलादेवी।
+- पिता: [समरसिंह](samarasimha.md)। भाई मानव[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और बहन लीलादेवी।
 - माता: नाम अज्ञात।
 - पत्नी/पति: [प्रह्लादन](../../chauhan-ajmer/persons/prahladana.md)ादेवी ([चाचिगदेव](chachigadeva.md) और [चामुण्डराज](../../chauhan-ajmer/persons/chamundaraja.md) की माता); एक अन्य रानी जिनका नाम अज्ञात है (वाहड़सिंह की माता)।
 - पुत्र: [चाचिगदेव](chachigadeva.md) (उत्तराधिकारी बना), [चामुण्डराज](../../chauhan-ajmer/persons/chamundaraja.md) और वाहड़सिंह (राजा नहीं बने; आगे का हाल अज्ञात)।

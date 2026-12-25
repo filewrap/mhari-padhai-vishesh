@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.wikiwand.com/en/articles/Bakhat_Singh", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/", "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"]
 ---
 
-# महाराजा बख्त सिंह
+# महाराजा बख्त [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -41,7 +41,7 @@ sources: ["https://www.wikiwand.com/en/articles/Bakhat_Singh", "https://circular
 - राज्याभिषेक: जुलाई 1751।
 
 ## क्या किया
-- नागौर से शक्ति बढ़ाई, भाई अभय सिंह के सेनापति रहे और भतीजे [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) को हटाकर राजा बने।
+- नागौर से शक्ति बढ़ाई, भाई अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के सेनापति रहे और भतीजे [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) को हटाकर राजा बने।
 - अजमेर की रक्षा और किलेबंदी का प्रयास किया।
 
 ## निर्माण कार्य

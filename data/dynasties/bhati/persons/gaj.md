@@ -25,7 +25,7 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheI
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: 1800 बताया जाता है।
-- पिता: महा सिंह ([मूलराज द्वितीय](../../solanki/persons/mularaja-ii.md) के पौत्र-शाखा से; जैत सिंह के पुत्र बताए जाते हैं)
+- पिता: महा [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) ([मूलराज द्वितीय](../../solanki/persons/mularaja-ii.md) के पौत्र-शाखा से; जैत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के पुत्र बताए जाते हैं)
 - माता: अज्ञात
 - पत्नी/पति: रूप कुंवर (उदयपुर के महाराणा [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md) की पुत्री, विवाह 1821); अन्य पत्नियां (नाम अज्ञात)
 - पुत्र: कोई प्रमाणित पुत्र नहीं

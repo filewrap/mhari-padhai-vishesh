@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang4.htm", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# कल्याण सिंह
+# कल्याण [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

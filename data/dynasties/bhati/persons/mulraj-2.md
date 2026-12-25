@@ -20,19 +20,19 @@ verified: true
 sources: ["https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheImperialGazetteerOfIndia-Volume14/TheImperialGazetteerOfIndia-Volume14_djvu.txt", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-38/", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://www.tripuntold.com/india/rajasthan/jaisalmer/mandir-palace/"]
 ---
 
-# महारावल मूलराज सिंह द्वितीय
+# महारावल मूल[राज सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-raj-singh-ii.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
 - पिता: [महारावल अखै सिंह](akhai.md)
 - माता: अज्ञात
-- पत्नी/पति: रूप कुंवर (किशनगढ़); फूल कंवर (खारड़ा के ठाकुर श्याम सिंह की पुत्री); कुल 11 पत्नियां बताई जाती हैं, शेष नाम अज्ञात
-- पुत्र: राय सिंह; लाल सिंह (कुछ सूचियों में जेठ/जैत सिंह आदि नाम-भेद); जैत सिंह
+- पत्नी/पति: रूप कुंवर (किशनगढ़); फूल कंवर (खारड़ा के ठाकुर श्याम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पुत्री); कुल 11 पत्नियां बताई जाती हैं, शेष नाम अज्ञात
+- पुत्र: [राय सिंह](../../guhila-sisodia/persons/pratapgarh-rai-singh.md); लाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (कुछ सूचियों में जेठ/जैत सिंह आदि नाम-भेद); जैत सिंह
 - पुत्री: 3 पुत्रियां बताई जाती हैं, नाम और विवाह अज्ञात
 - पूर्ववर्ती शासक: [महारावल अखै सिंह](akhai.md)
 - उत्तराधिकारी: [महारावल गज सिंह](gaj.md) (वंशज; कुछ विवरणों में पौत्र)
-- पुत्र शासक नहीं बने; वंशज [गज सिंह](../../jat-houses/persons/gaj-singh-gohad.md) शासक बने, जिन्हें कई विवरण पौत्र कहते हैं, परंतु वंशावली में वे जैत सिंह के पुत्र महा सिंह के पुत्र बताए गए हैं। राय सिंह की पुत्री का विवाह जोधपुर के [महाराजा भीम सिंह](../../rathore/persons/rathore-marwar-maharaja-bhim-singh.md) से बताया जाता है, संतान विवरण अज्ञात।
+- पुत्र शासक नहीं बने; वंशज [गज सिंह](../../jat-houses/persons/gaj-singh-gohad.md) शासक बने, जिन्हें कई विवरण पौत्र कहते हैं, परंतु वंशावली में वे जैत सिंह के पुत्र महा सिंह के पुत्र बताए गए हैं। [राय सिंह](../../guhila-sisodia/persons/pratapgarh-rai-singh.md) की पुत्री का विवाह जोधपुर के [महाराजा भीम सिंह](../../rathore/persons/rathore-marwar-maharaja-bhim-singh.md) से बताया जाता है, संतान विवरण अज्ञात।
 
 ## शासनकाल
 - कब से कब तक: 1762-1820

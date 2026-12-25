@@ -23,7 +23,7 @@ sources: ["https://www.royalark.net/India/sirohi6.htm", "https://en.wikipedia.or
 # उम्मेदसिंह द्वितीय
 
 ## परिचय
-- बचपन का नाम: अज्ञात। इन्हें उम्मेदसिंह और उमेदसिंह दोनों लिखा गया है।
+- बचपन का नाम: अज्ञात। इन्हें उम्मेद[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और उमेद[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) दोनों लिखा गया है।
 - जन्म: 1833 में सिरोही के किले में बताया गया है।
 - पिता: [शिवसिंह](sheo-singh.md)।
 - माता: अभय कुंवर, थोब के ठाकुर [उदयसिंह](../../songara-chauhan/persons/udayasimha.md) की पुत्री।

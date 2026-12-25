@@ -19,7 +19,7 @@ successor: "महारावल अमर सिंह"
 verified: true
 sources: ["https://rajputs.net/view/jaisalmer", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-37/", "https://jainqq.org/pagetext/Jain_Lekh_Sangraha_Part_3/009680/52", "https://www.academia.edu/117719325/The_Imperial_Connections_of_the_Thar_Desert_Environment_Power_and_Political_Alliances"]
 ---
-# रावल सबल सिंह
+# रावल सबल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात। खोजे गए स्रोतों में बचपन का अलग नाम नहीं मिला।
@@ -27,8 +27,8 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://en.wikipedia.org/wiki/J
 - पिता: दयाल दास।
 - माता: अज्ञात (आमेर के राजा की बहन होने का संकेत टॉड में है, नाम अज्ञात)।
 - पत्नी/पति: नाम अज्ञात पत्नी।
-- पुत्र: कुंवर [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) (कानोड़);[महारावल अमर सिंह](amar.md);ठाकुर बांकी दास सिंह (पीथला ठिकाना);ठाकुर महा सिंह (मेवाड़ में मोही ठिकाना)। पुत्र अमर सिंह आगे महारावल बने; अन्य पुत्रों को ठिकाने मिले।
-- पुत्री: नाम अज्ञात पुत्री (मेवाड़ के महाराणा जगत सिंह से विवाह);महा कंवर (खण्डेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) से विवाह);नाम अज्ञात पुत्री (विवाह और संतान का उल्लेख, नाम अज्ञात)। महा कंवर के एक पुत्र का उल्लेख है, नाम नहीं मिला। अन्य पुत्रियों की संतान का स्पष्ट प्रमाण नहीं मिला।
+- पुत्र: कुंवर [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) (कानोड़);[महारावल अमर सिंह](amar.md);ठाकुर बांकी दास [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (पीथला ठिकाना);ठाकुर महा सिंह (मेवाड़ में मोही ठिकाना)। पुत्र [अमर सिंह](../../guhila-sisodia/persons/shahpura-amar-singh.md) आगे महारावल बने; अन्य पुत्रों को ठिकाने मिले।
+- पुत्री: नाम अज्ञात पुत्री (मेवाड़ के महाराणा [जगत सिंह](../../guhila-sisodia/persons/shahpura-jagat-singh.md) से विवाह);महा कंवर (खण्डेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) से विवाह);नाम अज्ञात पुत्री (विवाह और संतान का उल्लेख, नाम अज्ञात)। महा कंवर के एक पुत्र का उल्लेख है, नाम नहीं मिला। अन्य पुत्रियों की संतान का स्पष्ट प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [रावल [राम](../../solanki/persons/rama-vaghela.md)चंद्र देव](ramchandra.md)।
 - उत्तराधिकारी: [महारावल अमर सिंह](amar.md)।
 
@@ -41,7 +41,7 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://en.wikipedia.org/wiki/J
 ## क्या किया
 - शाहजहाँ की शाही सेना में सेवा की; पेशावर में अफ़ग़ान पहाड़ी आक्रमणकारियों से शाही ख़ज़ाना बचाया।
 - शाहजहाँ ने उन्हें जैसलमेर की गद्दी दी; वे जैसलमेर के पहले शासक माने जाते हैं जिन्होंने राज्य मुग़ल जागीर/सामंत के रूप में धारण किया।
-- सबल सिंह–अमर सिंह काल क्षेत्रीय शिखर की शुरुआत माना जाता है, यद्यपि पोकरण अलग हुआ।
+- सबल सिंह–[अमर सिंह](../../guhila-sisodia/persons/shahpura-amar-singh.md) काल क्षेत्रीय शिखर की शुरुआत माना जाता है, यद्यपि पोकरण अलग हुआ।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

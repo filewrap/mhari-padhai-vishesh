@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# राव राजा रतनसिंह
+# राव राजा रतन[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [राव राजा [भोज](../../parmar/persons/bhoja.md) सिंह](bundi-rao-raja-bhoj-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: कुंवर गोपीनाथ सिंह, [राव माधो सिंह](kota-rao-madho-singh.md) (कोटा के संस्थापक), कुंवर [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md), कुंवर जगन्नाथ सिंह
+- पुत्र: कुंवर [गोपीनाथ](../../guhila-sisodia/persons/dungarpur-gopinath.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [राव माधो सिंह](kota-rao-madho-singh.md) (कोटा के संस्थापक), कुंवर [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md), कुंवर जगन्नाथ सिंह
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव राजा [भोज](../../parmar/persons/bhoja.md) सिंह](bundi-rao-raja-bhoj-singh.md)
 - उत्तराधिकारी: [राव राजा छत्रसाल](bundi-rao-raja-chhatar-sal.md) (पोता)
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 ## क्या किया
 - [जहाँगीर](../../mughal/persons/jahangir.md) के विश्वस्त सेनापति रहे, 'सरबुलंद राय' उपाधि से जुड़े।
 - विद्रोही शाहजादा खुर्रम (बाद में शाहजहाँ) के विरुद्ध [जहाँगीर](../../mughal/persons/jahangir.md) का साथ दिया।
-- बड़े पुत्र गोपीनाथ के पुत्र [छत्रसाल](../../deora-chauhan/persons/chattarsal.md) बूँदी के शासक बने और छोटे पुत्र माधो सिंह को कोटा अलग राज्य मिला (प्रक्रिया 1624/25-1631, परंपरागत 1631)।
+- बड़े पुत्र [गोपीनाथ](../../guhila-sisodia/persons/dungarpur-gopinath.md) के पुत्र [छत्रसाल](../../deora-chauhan/persons/chattarsal.md) बूँदी के शासक बने और छोटे पुत्र [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) को कोटा अलग राज्य मिला (प्रक्रिया 1624/25-1631, परंपरागत 1631)।
 
 ## निर्माण कार्य
 - महल: बूँदी गढ़ महल के नीचे का महल/रतन दौलत भाग इनसे जोड़ा जाता है।
@@ -57,7 +57,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - जीर्णोद्धार का निश्चित प्रमाण नहीं मिला।
 
 ## युद्ध
-- खुर्रम के विद्रोह में [जहाँगीर](../../mughal/persons/jahangir.md) की ओर से लड़े, परिणाम शाही पक्ष की सफलता और खुर्रम पर नियंत्रण की परंपरा; बाद में माधो सिंह को कोटा मिला, क्षमा/कैद का ठीक विवरण विवादित है। अन्य मुगल अभियानों का वर्ष-वार विवरण नहीं मिला।
+- खुर्रम के विद्रोह में [जहाँगीर](../../mughal/persons/jahangir.md) की ओर से लड़े, परिणाम शाही पक्ष की सफलता और खुर्रम पर नियंत्रण की परंपरा; बाद में [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) को कोटा मिला, क्षमा/कैद का ठीक विवरण विवादित है। अन्य मुगल अभियानों का वर्ष-वार विवरण नहीं मिला।
 
 ## संरक्षण
 - चित्रकला संरक्षण का प्रमाण मिलता है; कवि/संत संरक्षण का निश्चित प्रमाण नहीं मिला।

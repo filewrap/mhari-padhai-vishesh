@@ -20,12 +20,12 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/", "https://en.wikipedia.org/wiki/Rao_Surjan_Singh", "https://en.wikipedia.org/wiki/Siege_of_Ranthambore_(1568)"]
 ---
 
-# राव राजा सुर्जन सिंह
+# राव राजा सुर्जन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: राव निर्बुध (नरबद सिंह)
+- पिता: राव निर्बुध (नरबद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md))
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव राजा [भोज](../../parmar/persons/bhoja.md) सिंह](bundi-rao-raja-bhoj-singh.md), राव [दूदा](../../deora-chauhan/persons/dudaji.md), [राव रायमल](../../kachhwaha/persons/rao-raimal.md)
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 ## क्या किया
 - सरदारों द्वारा चुने गए, बिखरे सरदारों को लौटाया और खोया प्रदेश पुनः लिया।
 - रणथंभौर अकबर को सौंपकर 'राव राजा' उपाधि पाई, मुगल मनसबदार बने, काशी/चुनार के सूबेदार रहे; पुत्र [भोज](../../parmar/persons/bhoja.md) सिंह शासक बने।
-- बहनें लखू देवी व कर्णावती राणा सांगा से ब्याही थीं; कर्णावती के पुत्र [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) व उदयसिंह द्वितीय और पोता प्रताप हुए।
+- बहनें लखू देवी व कर्णावती [राणा सांगा](../../guhila-sisodia/persons/mewar-main-rana-sanga.md) से ब्याही थीं; कर्णावती के पुत्र [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) व उदयसिंह द्वितीय और पोता प्रताप हुए।
 
 ## निर्माण कार्य
 - महल: चुनार में महल का उल्लेख मिलता है, बूँदी में निश्चित निर्माण का प्रमाण नहीं मिला।

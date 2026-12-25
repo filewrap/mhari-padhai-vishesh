@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: महाराज रघु[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md)
 - माता: रानी सूरज कँवर
 - पत्नी/पति: अज्ञात
-- पुत्र: [महाराव राजा बहादुर सिंह](bundi-maharao-raja-bahadur-singh.md) (दत्तक पुत्र), महाराज केसरी सिंह (दत्तक पुत्र)
+- पुत्र: [महाराव राजा बहादुर सिंह](bundi-maharao-raja-bahadur-singh.md) (दत्तक पुत्र), महाराज केसरी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (दत्तक पुत्र)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [महाराव राजा रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md)
 - उत्तराधिकारी: [महाराव राजा बहादुर सिंह](bundi-maharao-raja-bahadur-singh.md) (दत्तक पुत्र)
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - आधुनिक सुविधाएँ बनवाईं।
-- 1933 में कापरेन के धनुर्धर सिंह के पुत्रों [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) व केसरी सिंह को गोद लिया; [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) उत्तराधिकारी बने।
+- 1933 में कापरेन के धनुर्धर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के पुत्रों [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) व केसरी सिंह को गोद लिया; [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) उत्तराधिकारी बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

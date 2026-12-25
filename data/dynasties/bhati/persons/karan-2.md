@@ -25,7 +25,7 @@ sources:
   - "https://www.arfjournals.com/image/catalog/Journals%20Papers/AAJ/2024/2_Manisha%20Choudhary.pdf"
 ---
 
-# रावल करण सिंह द्वितीय
+# रावल [करण सिंह द्वितीय](../../guhila-sisodia/persons/dungarpur-karan-singh-ii.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang4.htm"]
 ---
 
-# मोहकम सिंह
+# मोहकम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - पिता: [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md)।
 - माता: अज्ञात।
 - पत्नी/पति: कीका बाई सिसोदिनी (उदयपुर)।
-- पुत्र: [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) (गोद लिया), अभय सिंह (अन्य संबंध से)।
+- पुत्र: [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) (गोद लिया), अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (अन्य संबंध से)।
 - पुत्री: कोई ज्ञात पुत्री नहीं।
 - पूर्ववर्ती शासक: [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md)।
 - उत्तराधिकारी: [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md)।

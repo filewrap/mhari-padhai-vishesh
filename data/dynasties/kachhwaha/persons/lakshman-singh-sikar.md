@@ -19,7 +19,7 @@ successor: "राव राजा राम प्रताप सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Lachhman_Singh_of_Sikar", "https://rajputs.net/view/sikar", "https://en.wikipedia.org/wiki/Laxmangarh_Fort"]
 ---
-# राव राजा लक्ष्मण सिंह
+# राव राजा [लक्ष्मण सिंह](../../guhila-sisodia/persons/banswara-lakshman-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -27,7 +27,7 @@ sources: ["https://en.wikipedia.org/wiki/Lachhman_Singh_of_Sikar", "https://rajp
 - पिता: [राव देवी सिंह](devi-singh-sikar.md) (पिता या दत्तक पिता, विवादित)
 - माता: रानी कानलोतजी (एक परंपरा अनुसार)
 - पत्नी/पति: 7 पत्नियाँ, जिनमें बीकानेर के महाराज [जय सिंह](jai-singh-alwar.md) की पुत्री; 8 पासवानों की बात भी मिलती है, जिनमें वीरा सती हुईं कही जाती हैं
-- पुत्र: हमीर, [राम](../../solanki/persons/rama-vaghela.md) प्रताप, भैरों, हुकम, मुकुंद, चीमन और [राम](../../solanki/persons/rama-vaghela.md)बक्स सिंह
+- पुत्र: हमीर, [राम](../../solanki/persons/rama-vaghela.md) प्रताप, भैरों, हुकम, मुकुंद, चीमन और [राम](../../solanki/persons/rama-vaghela.md)बक्स [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: राव [देवी सिंह](../../jat-houses/persons/devi-singh-gohad.md)
 - उत्तराधिकारी: [राव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) प्रताप सिंह](ram-pratap-singh-sikar.md)
@@ -36,7 +36,7 @@ sources: ["https://en.wikipedia.org/wiki/Lachhman_Singh_of_Sikar", "https://rajp
 - कब से कब तक: 1795 से 1833 ई.; कुछ वंशावलियों में मृत्यु 24 जनवरी 1834 ई.
 - कुल कितने वर्ष: लगभग 38 वर्ष
 - राजधानी: सीकर
-- राज्याभिषेक: 1795 ई. में [देवी सिंह](../../jat-houses/persons/devi-singh-gohad.md) की मृत्यु पर गद्दी पर बैठे; जयपुर के जगत सिंह से राव राजा उपाधि मिली
+- राज्याभिषेक: 1795 ई. में [देवी सिंह](../../jat-houses/persons/devi-singh-gohad.md) की मृत्यु पर गद्दी पर बैठे; जयपुर के [जगत सिंह](../../guhila-sisodia/persons/shahpura-jagat-singh.md) से राव राजा उपाधि मिली
 
 ## क्या किया
 - सीकर को धन और प्रभाव की ऊंचाई पर पहुंचाया; साहित्य, कला और व्यापार के संरक्षक कहे जाते हैं।
@@ -67,7 +67,7 @@ sources: ["https://en.wikipedia.org/wiki/Lachhman_Singh_of_Sikar", "https://rajp
 - शिलालेख: अज्ञात; प्रमाण नहीं मिला।
 - प्रशासनिक परिवर्तन: जयपुर दरबार में प्रभाव, राव राजा उपाधि और खंडेला का इस्तमरारी पट्टा।
 - दान: जयपुर की ओर से अमीर खां को बड़ी राशि देना दान नहीं, राजनीतिक भुगतान था।
-- पुत्रों में से राजा या ठिकानेदार: राम प्रताप और भैरों सिंह सीकर के राव राजा बने; मुकुंद सिंह सीकर के मुख्यमंत्री बने; हमीर सिंह के नाम हमीरपुरा कहा जाता है।
+- पुत्रों में से राजा या ठिकानेदार: [राम](../../solanki/persons/rama-vaghela.md) प्रताप और भैरों [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) सीकर के राव राजा बने; मुकुंद सिंह सीकर के मुख्यमंत्री बने; हमीर सिंह के नाम हमीरपुरा कहा जाता है।
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला।
 
 ## मृत्यु

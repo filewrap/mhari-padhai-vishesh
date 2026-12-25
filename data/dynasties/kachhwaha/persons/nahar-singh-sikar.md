@@ -19,7 +19,7 @@ successor: "राव चांद सिंह (चाचा)"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Nahar_Singh_of_Sikar", "https://rajputs.net/view/sikar"]
 ---
-# राव नाहर सिंह
+# राव [नाहर सिंह](../../guhila-sisodia/persons/shahpura-nahar-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Nahar_Singh_of_Sikar", "https://rajputs
 - पुत्र: अज्ञात
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव समरथ सिंह](samrath-singh-sikar.md)
-- उत्तराधिकारी: राव चांद सिंह (चाचा)
+- उत्तराधिकारी: राव चांद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (चाचा)
 
 ## शासनकाल
 - कब से कब तक: 1754 से 1756 ई.
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Nahar_Singh_of_Sikar", "https://rajputs
 
 ## क्या किया
 - केवल लगभग 2 वर्ष शासन किया; अयोग्य और अलोकप्रिय कहे जाते हैं, परंतु यह विजयी पक्ष का विवरण हो सकता है।
-- चाचा चांद सिंह और बुध सिंह ने 1756 ई. में सीकर लेकर इन्हें पदच्युत किया।
+- चाचा चांद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और बुध सिंह ने 1756 ई. में सीकर लेकर इन्हें पदच्युत किया।
 
 ## निर्माण कार्य
 - महल: अज्ञात; प्रमाण नहीं मिला।

@@ -20,14 +20,14 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishan_Singh_of_Bharatpur", "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm", "https://www.jatland.com/home/Brijendra_Singh"]
 ---
 
-# किशन सिंह
+# किशन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 4 अक्तूबर 1899, मोती महल, भरतपुर।
 - पिता: [राम सिंह](ram-singh-bharatpur.md)।
 - माता: [गिर्राज कौर](girraj-kaur.md)।
-- पत्नी/पति: राजेंद्र कौर, फरीदकोट के राजा बलबीर सिंह की पुत्री बताई जाती हैं; विवाह 3 मार्च 1913।
+- पत्नी/पति: राजेंद्र कौर, फरीदकोट के राजा बलबीर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पुत्री बताई जाती हैं; विवाह 3 मार्च 1913।
 - पुत्र: [ब्रजेन्द्र सिंह](brijendra-singh.md) राजा बने; गजेंद्र/मीठू, मान और गिर्राज शरण (बच्चू) सिंह अन्य पुत्र थे। [मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) विधायक रहे, बच्चू सिंह वायुसेना अधिकारी और सांसद रहे बताए जाते हैं।
 - पुत्री: तीन पुत्रियां; ब्रजेन्द्र कौर का विवाह उचागांव के राजा सुरेंद्रपाल सिंह से 1933 में हुआ बताया जाता है। अन्य पुत्रियों के नाम और आगे की श्रृंखला का पूरा प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [राम](../../solanki/persons/rama-vaghela.md) सिंह; मां संरक्षिका रहीं।

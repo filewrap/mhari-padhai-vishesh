@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# महाराव राजा रघुबीर सिंह
+# महाराव राजा रघुबीर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)सिंह](bundi-maharao-raja-ram-singh.md) (दत्तक पिता बताए जाते हैं)
 - माता: अज्ञात
 - पत्नी/पति: जोधपुर की राजकुमारी (नाम अज्ञात), अज्ञात नाम की अन्य महारानियाँ
-- पुत्र: महाराजकुमार रघु इंदर सिंह
+- पुत्र: महाराजकुमार रघु इंदर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: महाराव राजा [राम](../../solanki/persons/rama-vaghela.md)सिंह
 - उत्तराधिकारी: [महाराव राजा ईश्वरी सिंह](bundi-maharao-raja-ishwari-singh.md) (भतीजा-वंश से)

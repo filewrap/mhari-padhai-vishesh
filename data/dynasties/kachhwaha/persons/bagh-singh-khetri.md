@@ -19,7 +19,7 @@ successor: "राजा अभय सिंह"
 verified: true
 sources: ["https://rajputs.net/view/khetri", "https://www.scribd.com/document/758650414/Studies-in-Indian-History-R-K-Gupta-S-R-Bakshi-Rajasthan-Through-the-Ages-Rajput-Chivalry-and-Martyrdom-3-2008-Sarup-Sons", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-3-of-3-or-the-central/chapter-9/", "https://www.rajputcommunity.in/t/battle-of-mandan-when-shekhawat-kachwahas-defeated-the-mughal-army-of-mitrasen-ahir/908"]
 ---
-# राजा बाघ सिंह
+# राजा [बाघ सिंह](../../guhila-sisodia/persons/pratapgarh-bagh-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
@@ -27,7 +27,7 @@ sources: ["https://rajputs.net/view/khetri", "https://www.scribd.com/document/75
 - पिता: खेतड़ी के [ठाकुर किशन सिंह](kishan-singh-khetri.md)।
 - माता: अज्ञात, प्रमाण नहीं मिला।
 - पत्नी/पति: रानी मेरतणीजी, भीखा माथर के ठाकुर करणी [राम](../../solanki/persons/rama-vaghela.md) मेरतिया की पुत्री।
-- पुत्र: [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md), जिन्हें पहाड़ सिंह ने गोद लिया था और जो लगभग 1771 में अल्पायु में मारे गए बताए जाते हैं; अभय सिंह खेतड़ी के शासक बने।
+- पुत्र: [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md), जिन्हें पहाड़ [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) ने गोद लिया था और जो लगभग 1771 में अल्पायु में मारे गए बताए जाते हैं; अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) खेतड़ी के शासक बने।
 - पुत्री: अज्ञात, प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: बड़े भाई [ठाकुर भोपाल सिंह](bhopal-singh-khetri.md)।
 - उत्तराधिकारी: पुत्र [राजा अभय सिंह](abhai-singh-khetri.md)।
@@ -77,7 +77,7 @@ sources: ["https://rajputs.net/view/khetri", "https://www.scribd.com/document/75
 
 ## विवादित बातें और किंवदंतियां
 - टॉड का प्रसिद्ध विवरण है कि सुल्ताना पाने के लिए उन्होंने गोद गए पुत्र [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md) की हत्या की और सुल्ताना खेतड़ी में मिलाया, फिर बिरादरी के तिरस्कार से एकांत में रहे; वंशावली केवल इतना कहती है कि [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md) लगभग 1771 में पिता के हाथों मारे गए। यह घटना तथ्य और किंवदंती के बीच विवादित रखी गई है।
-- खंडेला वाले बाघ सिंह से इन्हें मिलाना भूल है; वे अलग व्यक्ति थे।
+- खंडेला वाले [बाघ सिंह](../../guhila-sisodia/persons/pratapgarh-bagh-singh.md) से इन्हें मिलाना भूल है; वे अलग व्यक्ति थे।
 
 ## स्रोत
 - https://rajputs.net/view/khetri

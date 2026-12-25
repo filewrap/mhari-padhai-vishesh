@@ -20,13 +20,13 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Ram_Singh_of_Marwar", "https://en.wikipedia.org/wiki/Kingdom_of_Marwar", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# महा[राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) सिंह
+# महा[राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 28 जुलाई 1730, मेहरानगढ़, जोधपुर।
 - पिता: [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md)।
-- माता: बख्त कुंवर (लादाना के किशोर सिंह की पुत्री)।
+- माता: बख्त कुंवर (लादाना के किशोर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पुत्री)।
 - पत्नी/पति: दीप कुंवर (जयपुर), उदय कुंवर (जामनगर), कुशल कुंवर, शृंगार कुंवर।
 - पुत्र: कोई नहीं/अज्ञात।
 - पुत्री: कोई नहीं/अज्ञात।

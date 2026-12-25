@@ -20,7 +20,7 @@ verified: true
 sources: ["https://royalark.net/India/jhalawar2.htm", "https://rajputs.net/view/jhalawar", "https://kotah.in/our-history/", "https://www.colsudhirfarm.com/historyofkota.html", "https://classic-literature.net/james-tod-1782-1835/annals-and-antiquities-of-rajasthan-v-3-of-3-or-the-central-and-western-rajput-states-of-india/"]
 ---
 
-# हिम्मत सिंह
+# हिम्मत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला।
@@ -28,8 +28,8 @@ sources: ["https://royalark.net/India/jhalawar2.htm", "https://rajputs.net/view/
 - पिता: विवादित — एक वंशावली के अनुसार [मदन सिंह प्रथम](madan-singh-i.md); दूसरे मत के अनुसार वे [मदन सिंह प्रथम](madan-singh-i.md) के भाई, अर्थात [माधो सिंह प्रथम](madho-singh-i.md) के पुत्र थे।
 - माता: अज्ञात।
 - पत्नी/पति: नाम अज्ञात।
-- पुत्र: [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md), जिनकी मृत्यु पिता के जीवनकाल में ही हो गई, संतान अथवा पद दर्ज नहीं मिला। दत्तक पुत्र [ज़ालिम सिंह प्रथम](zalim-singh-i.md), जिन्हें उनके पिता [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md) की मृत्यु (1738) के बाद गोद लिया गया; हिम्मत सिंह उनके चाचा थे।
-- पुत्री: आरोपण विवादित है। एक वंशावली के अनुसार पुत्री गंगा बाई का विवाह कोटा के [महाराव गुमान सिंह](../../hada-chauhan/persons/kota-maharao-guman-singh.md) (मृत्यु 17 जनवरी 1771) से हुआ। दूसरे स्रोत में गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) की पत्नी [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md) की अनाम पुत्री (अर्थात ज़ालिम सिंह की बहन, हिम्मत सिंह की भतीजी) बताई गई है। आगे का परिणाम: गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) के उत्तराधिकारी उमेद सिंह प्रथम (शासन 1771–1819) अल्पवयस्क थे, जिनके प्रतिनिधि ज़ालिम सिंह बने; यह विवाह-संबंध ही ज़ालिम सिंह के प्रतिनिधित्व का आधार बताया जाता है। उमेद सिंह गंगा बाई के ही पुत्र थे या नहीं, यह स्पष्ट रूप से प्रमाणित नहीं मिला — अज्ञात।
+- पुत्र: [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md), जिनकी मृत्यु पिता के जीवनकाल में ही हो गई, संतान अथवा पद दर्ज नहीं मिला। दत्तक पुत्र [ज़ालिम सिंह प्रथम](zalim-singh-i.md), जिन्हें उनके पिता [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md) की मृत्यु (1738) के बाद गोद लिया गया; हिम्मत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) उनके चाचा थे।
+- पुत्री: आरोपण विवादित है। एक वंशावली के अनुसार पुत्री गंगा बाई का विवाह कोटा के [महाराव गुमान सिंह](../../hada-chauhan/persons/kota-maharao-guman-singh.md) (मृत्यु 17 जनवरी 1771) से हुआ। दूसरे स्रोत में गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) की पत्नी [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md) की अनाम पुत्री (अर्थात ज़ालिम सिंह की बहन, हिम्मत सिंह की भतीजी) बताई गई है। आगे का परिणाम: गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) के उत्तराधिकारी [उमेद सिंह प्रथम](../../guhila-sisodia/persons/shahpura-umaid-singh-i.md) (शासन 1771–1819) अल्पवयस्क थे, जिनके प्रतिनिधि ज़ालिम सिंह बने; यह विवाह-संबंध ही ज़ालिम सिंह के प्रतिनिधित्व का आधार बताया जाता है। उमेद सिंह गंगा बाई के ही पुत्र थे या नहीं, यह स्पष्ट रूप से प्रमाणित नहीं मिला — अज्ञात।
 - पूर्ववर्ती शासक: [मदन सिंह प्रथम](madan-singh-i.md) (पद के पूर्ववर्ती)।
 - उत्तराधिकारी: दत्तक पुत्र/भतीजे [ज़ालिम सिंह प्रथम](zalim-singh-i.md), 1758 में।
 
@@ -80,7 +80,7 @@ sources: ["https://royalark.net/India/jhalawar2.htm", "https://rajputs.net/view/
 
 ## विवादित बातें और किंवदंतियां
 - विवादित: [मदन सिंह प्रथम](madan-singh-i.md) के पुत्र अथवा भाई।
-- विवादित: गंगा बाई के पिता हिम्मत सिंह अथवा [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md); उमेद सिंह प्रथम उनकी संतान थे या नहीं, अप्रमाणित।
+- विवादित: गंगा बाई के पिता हिम्मत सिंह अथवा [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md); [उमेद सिंह प्रथम](../../guhila-sisodia/persons/shahpura-umaid-singh-i.md) उनकी संतान थे या नहीं, अप्रमाणित।
 - विवादित: 1745 के घेरे की रक्षा का श्रेय और उनकी फौजदारी के वर्षों का मेल।
 - एन.सी.ई.आर.टी./राजस्थान बोर्ड की खुली उपलब्ध पाठ्य सामग्री नहीं मिली और नहीं देखी गई; यह विवरण उस पर आधारित नहीं है।
 

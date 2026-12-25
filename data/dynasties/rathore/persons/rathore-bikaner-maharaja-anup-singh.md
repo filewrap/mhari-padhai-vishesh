@@ -31,7 +31,7 @@ sources:
 - पिता: [राजा कर्ण सिंह](rathore-bikaner-raja-karan-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: लाड कंवर, कल्याण कंवर
-- पुत्र: [महाराजा स्वरूप सिंह](rathore-bikaner-maharaja-swarup-singh.md), [महाराजा सुजान सिंह](rathore-bikaner-maharaja-sujan-singh.md), आनंद सिंह
+- पुत्र: [महाराजा स्वरूप सिंह](rathore-bikaner-maharaja-swarup-singh.md), [महाराजा सुजान सिंह](rathore-bikaner-maharaja-sujan-singh.md), आनंद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: अज्ञात या कोई नहीं
 - पूर्ववर्ती शासक: [राजा कर्ण सिंह](rathore-bikaner-raja-karan-singh.md)
 - उत्तराधिकारी: [महाराजा स्वरूप सिंह](rathore-bikaner-maharaja-swarup-singh.md)
@@ -47,7 +47,7 @@ sources:
 - 1687 ईस्वी में गोलकुंडा विजय में नेतृत्व किया, महाराजा उपाधि मिली।
 - बीजापुर, सागर, अदोनी और औरंगाबाद के सूबेदार रहे।
 - दक्कन से संस्कृत पांडुलिपियां और धातु मूर्तियां लाकर बीकानेर में सुरक्षित कीं।
-- पुत्र स्व[रूप सिंह](rathore-kishangarh-roop-singh.md) और सुजान सिंह दोनों शासक बने।
+- पुत्र स्व[रूप सिंह](rathore-kishangarh-roop-singh.md) और [सुजान सिंह](../../guhila-sisodia/persons/shahpura-sujan-singh.md) दोनों शासक बने।
 
 ## निर्माण कार्य
 - महल: कर्ण महल में सजावट और जोड़ करवाए, अनूप महल की परंपरा इनसे जुड़ी है।

@@ -20,12 +20,12 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Nihal_Singh", "https://www.royalark.net/India/dholpur3.htm", "https://www.tourism.rajasthan.gov.in/dholpur.html"]
 ---
 
-# निहाल सिंह
+# निहाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
 - जन्म: 4 मई 1863 ईस्वी, पटियाला
-- पिता: कुलेंद्र सिंह
+- पिता: कुलेंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - माता: बसंत कौर (पटियाला की; उपाधि सतेहा देवी; 1873–1884 ईस्वी में संरक्षिका)। बसंत कौर और सतेहा देवी एक ही व्यक्ति हैं।
 - पत्नी/पति: हरबंस कौर; दूसरी पत्नी भी थीं, नाम अज्ञात।
 - पुत्र: [राम सिंह](ram-singh-bharatpur.md), [उदयभान सिंह](udai-bhan-singh.md), बीरेंद्र सिंह

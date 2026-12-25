@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang4.htm", "https://en.wikipedia.org/wiki/Sardul_Singh"]
 ---
 
-# सादुल सिंह
+# सादुल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -75,7 +75,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - समाधि/छतरी: ऊपर मृत्यु विवरण में दिया है; अलग प्रमाण नहीं मिला तो अज्ञात है।
 
 ## विवादित बातें और किंवदंतियां
-नाम के तीन रूप सादुल, सरदूल और शार्दूल मिलते हैं; पंजी का नाम सादुल सिंह रखा गया है।
+नाम के तीन रूप सादुल, सरदूल और शार्दूल मिलते हैं; पंजी का नाम सादुल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) रखा गया है।
 
 ## स्रोत
 - एनसीईआरटी/राजस्थान बोर्ड का आधिकारिक पाठ सीधे नहीं देखा गया; तथ्य नीचे दिए गए स्रोतों से लिए गए हैं।

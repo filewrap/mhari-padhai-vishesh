@@ -19,12 +19,12 @@ successor: "महाराजा गंगा सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungar_Singh", "https://en.wikisource.org/wiki/Page:The_Imperial_Durbar_Album_of_the_Indian_princes,_chiefs_and_zamindars.djvu/62", "https://timesofindia.indiatimes.com/city/jaipur/a-royal-take-on-education/articleshow/86450026.cms"]
 ---
-# महाराजा डूंगर सिंह
+# महाराजा [डूंगर सिंह](../../guhila-sisodia/persons/dungarpur-dungar-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 22 अगस्त 1854 ईस्वी (एक वंशावली में 5 सितंबर 1854)।
-- पिता: महाराज लाल सिंह, बीकानेर राजघराने की कनिष्ठ शाखा के प्रमुख।
+- पिता: महाराज लाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), बीकानेर राजघराने की कनिष्ठ शाखा के प्रमुख।
 - माता: महारानी जवाहर कँवर, झंझेऊ के राव [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md) की पुत्री।
 - पत्नी/पति: महारानी मेहताब कँवर, प्राण कँवरबा, नवल कँवर और चांद कँवर।
 - पुत्र: कोई जैविक पुत्र नहीं हुआ; छोटे भाई [महाराजा गंगा सिंह](rathore-bikaner-maharaja-ganga-singh.md) को दत्तक लिया, जो शासक बने।

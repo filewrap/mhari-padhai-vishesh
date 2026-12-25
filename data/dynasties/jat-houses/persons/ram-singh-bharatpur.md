@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Ram_Singh_of_Bharatpur", "https://www.royalark.net/India/bharat4.htm", "https://en.Wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bharatpur"]
 ---
 
-# [राम](../../solanki/persons/rama-vaghela.md) सिंह
+# [राम](../../solanki/persons/rama-vaghela.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -29,7 +29,7 @@ sources: ["https://en.wikipedia.org/wiki/Ram_Singh_of_Bharatpur", "https://www.r
 - माता: निहाल कौर (रॉयल आर्क वंशावली अनुसार मुख्य मत); कुछ वंशावलियों में दरया कौर भी कहा गया है, वह वैकल्पिक मत के रूप में रखा गया है।
 - पत्नी/पति: किशन कौर से 17 अप्रैल 1884 और [गिर्राज कौर](girraj-kaur.md) से दूसरा विवाह; गिर्राज से विवाह-तिथि के कुछ उल्लेख असंभव/भिन्न हैं, इसलिए तिथि निश्चित नहीं रखी गई।
 - पुत्र: [किशन सिंह](kishan-singh-bharatpur.md) राजा बने; गिर्[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md) सेना अधिकारी रहे।
-- पुत्री: गोकुल कौर का विवाह शाहजादपुर के करतार सिंह से हुआ। गजेंद्र कौर का विवाह रायबरेली के शमशेर सिंह से हुआ, तीन संतानें बताई जाती हैं। आगे की श्रृंखला का पूरा प्रमाण नहीं मिला।
+- पुत्री: गोकुल कौर का विवाह शाहजादपुर के करतार [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से हुआ। गजेंद्र कौर का विवाह रायबरेली के शमशेर सिंह से हुआ, तीन संतानें बताई जाती हैं। आगे की श्रृंखला का पूरा प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [जसवंत सिंह](jaswant-singh-bharatpur.md)।
 - उत्तराधिकारी: [किशन सिंह](kishan-singh-bharatpur.md), मां [गिर्राज कौर](girraj-kaur.md) संरक्षिका रहीं।
 

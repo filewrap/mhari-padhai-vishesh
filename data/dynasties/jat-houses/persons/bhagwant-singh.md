@@ -20,14 +20,14 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bhagwant_Singh", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# भगवंत सिंह
+# भगवंत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
 - जन्म: 1823 अथवा 1824 ईस्वी
 - पिता: [कीरत सिंह](kirat-singh.md)
 - माता: अज्ञात (प्रमाण नहीं मिला)
-- पत्नी/पति: राजौरिया महारानी साहिबा, गजरा, बसंत कौर (कुलेंद्र सिंह की पत्नी; [निहाल सिंह](nihal-singh-dholpur.md) की माता, उपाधि सतेहा देवी, 1873–1884 ईस्वी में संरक्षिका; भगवंत सिंह से विवाह-संबंध विवादित)
+- पत्नी/पति: राजौरिया महारानी साहिबा, गजरा, बसंत कौर (कुलेंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पत्नी; [निहाल सिंह](nihal-singh-dholpur.md) की माता, उपाधि सतेहा देवी, 1873–1884 ईस्वी में संरक्षिका; भगवंत सिंह से विवाह-संबंध विवादित)
 - पुत्र: कुलेंद्र सिंह, ख़्वाजा [मुहम्मद](../../ghaznavid/persons/muhammad.md) खान
 - पुत्री: अज्ञात अथवा प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [पोहप सिंह](pohap-singh.md)

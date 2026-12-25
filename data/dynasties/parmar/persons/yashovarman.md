@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramara_dynasty"]
 
 ## क्या किया
 - [नरवर्मन](naravarman.md) के पुत्र थे।
-- उनके समय चालुक्य [जयसिंह सिद्धराज](../../solanki/persons/jayasimha-siddharaja.md) ने धारा ले ली।
+- उनके समय चालुक्य [जय[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) सिद्धराज](../../solanki/persons/jayasimha-siddharaja.md) ने धारा ले ली।
 - पुत्र [जयवर्मन प्रथम](jayavarman-1.md) ने कुछ समय के लिए धारा वापस ली।
 
 ## निर्माण कार्य
@@ -57,7 +57,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramara_dynasty"]
 - जीर्णोद्धार का प्रमाण नहीं मिला।
 
 ## युद्ध
-- चालुक्य [जयसिंह सिद्धराज](../../solanki/persons/jayasimha-siddharaja.md) से युद्ध, 1138 ई. के उज्जैन अभिलेख तक चालुक्य अधिकार सिद्ध होता है, धारा हाथ से गई; संधि, कर, क्षमा या राज्य वापसी का प्रमाण नहीं मिला।
+- चालुक्य [जय[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) सिद्धराज](../../solanki/persons/jayasimha-siddharaja.md) से युद्ध, 1138 ई. के उज्जैन अभिलेख तक चालुक्य अधिकार सिद्ध होता है, धारा हाथ से गई; संधि, कर, क्षमा या राज्य वापसी का प्रमाण नहीं मिला।
 
 ## संरक्षण
 संरक्षण देने का प्रमाण नहीं मिला।

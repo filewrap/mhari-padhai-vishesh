@@ -20,10 +20,10 @@ verified: true
 sources: ["https://www.royalark.net/India/sirohi6.htm", "https://rajputs.net/view/sirohi", "https://indica.akshara.ink/archives/imperial-gazetteer-1907/imperialgazettee23grea?part=2", "https://www.mintageworld.com/media/detail/14694-quarter-anna-of-sirohi/", "https://www.rajasthanonline.in/guide/about-sheoganj-sheoganj"]
 ---
 
-# शिवसिंह
+# शिव[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात। इन्हें शिवसिंह और शेओ सिंह भी लिखा गया है।
+- बचपन का नाम: अज्ञात। इन्हें शिव[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और शेओ सिंह भी लिखा गया है।
 - जन्म: अज्ञात।
 - पिता: [वैरीसाल द्वितीय](bairisal-ii.md)। शिवसिंह उनके तीसरे और सबसे छोटे पुत्र बताए गए हैं। पिता ने उन्हें नांदिया जागीर में दिया था।
 - माता: अज्ञात।

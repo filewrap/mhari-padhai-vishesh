@@ -27,7 +27,7 @@ sources:
   - "https://www.academia.edu/117719325/The_Imperial_Connections_of_the_Thar_Desert_Environment_Power_and_Political_Alliances"
 ---
 
-# रावल देवीदास सिंह
+# रावल देवीदास [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

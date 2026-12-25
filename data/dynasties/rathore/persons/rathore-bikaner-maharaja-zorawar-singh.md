@@ -19,14 +19,14 @@ successor: "महाराजा गज सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Zorawar_Singh_of_Bikaner", "https://www.royalark.net/India/bikaner5.htm", "https://mail.rajputs.net/view/bikaner"]
 ---
-# महाराजा जोरावर सिंह
+# महाराजा जोरावर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 14 जनवरी 1713 ईस्वी, जूनागढ़, बीकानेर (एक वंशावली में 25 जनवरी 1713 भी मिलता है)।
 - पिता: [महाराजा सुजान सिंह](rathore-bikaner-maharaja-sujan-singh.md)।
 - माता: डूंगरपुर के महारावल [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की पुत्री, नाम अज्ञात।
-- पत्नी/पति: महारानी उदय कँवर, खंडेला के राजा धीरज सिंह की पुत्री।
+- पत्नी/पति: महारानी उदय कँवर, खंडेला के राजा धीरज [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पुत्री।
 - पुत्र: कोई जैविक पुत्र नहीं हुआ; चचेरे भाई [महाराजा गज सिंह](rathore-bikaner-maharaja-gaj-singh.md) को दत्तक लिया, जो शासक बने।
 - पुत्री: प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: पिता [महाराजा सुजान सिंह](rathore-bikaner-maharaja-sujan-singh.md)।

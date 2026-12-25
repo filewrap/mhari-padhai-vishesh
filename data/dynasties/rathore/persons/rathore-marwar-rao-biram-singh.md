@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Marwar", "https://archive.org/stream/in.ernet.dli.2015.63175/2015.63175.Glories-Of-Marwar-Amp-The-Glorious-Rathors_djvu.txt"]
 ---
 
-# राव बीरम सिंह
+# राव बीरम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

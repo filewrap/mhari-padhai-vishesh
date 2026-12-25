@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang2.htm", "https://rajputs.net/view/kishangarh", "https://archive.org/stream/ncert-lefa1/lefa102_djvu.txt"]
 ---
 
-# किशन सिंह
+# किशन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -33,7 +33,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - पूर्ववर्ती शासक: कोई नहीं (संस्थापक)।
 - उत्तराधिकारी: [सहस मल](rathore-kishangarh-sahas-mal.md)।
 
-ये जोधपुर के [राजा उदय सिंह](rathore-marwar-raja-udai-singh.md) के पुत्र और किशनगढ़ राज्य के संस्थापक थे। भाई सूर सिंह से विवाद के बाद वे अजमेर की ओर गए, मुगल सेवा में आए और अपने नाम पर किशनगढ़ बसाया। पुत्रों में [सहस मल](rathore-kishangarh-sahas-mal.md), [जग मल](rathore-kishangarh-jag-mal.md) और [हरि सिंह](rathore-kishangarh-hari-singh.md) गद्दी पर बैठे; भर मल के पुत्र [रूप सिंह](rathore-kishangarh-roop-singh.md) भी बाद में शासक हुए।
+ये जोधपुर के [राजा उदय सिंह](rathore-marwar-raja-udai-singh.md) के पुत्र और किशनगढ़ राज्य के संस्थापक थे। भाई सूर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से विवाद के बाद वे अजमेर की ओर गए, मुगल सेवा में आए और अपने नाम पर किशनगढ़ बसाया। पुत्रों में [सहस मल](rathore-kishangarh-sahas-mal.md), [जग मल](rathore-kishangarh-jag-mal.md) और [हरि सिंह](rathore-kishangarh-hari-singh.md) गद्दी पर बैठे; भर मल के पुत्र [रूप सिंह](rathore-kishangarh-roop-singh.md) भी बाद में शासक हुए।
 
 ## शासनकाल
 - कब से कब तक: 1611 से 1615 ईस्वी।

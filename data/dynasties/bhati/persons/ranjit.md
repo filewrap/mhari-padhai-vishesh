@@ -25,10 +25,10 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheI
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात; गद्दी के समय अल्पवयस्क बताए जाते हैं।
-- पिता: केसरी सिंह (नाचना के ठाकुर; [गज सिंह](../../jat-houses/persons/gaj-singh-gohad.md) द्वारा गोद लिए गए)
+- पिता: केसरी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (नाचना के ठाकुर; [गज सिंह](../../jat-houses/persons/gaj-singh-gohad.md) द्वारा गोद लिए गए)
 - माता: अज्ञात
 - पत्नी/पति: नाम अज्ञात
-- पुत्र: [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md) (एक वंशावली में; अन्य स्रोत निःसंतान बताते हैं); लाल सिंह (एक वंशावली में; विवादित)
+- पुत्र: [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md) (एक वंशावली में; अन्य स्रोत निःसंतान बताते हैं); लाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (एक वंशावली में; विवादित)
 - पुत्री: कोई प्रमाणित पुत्री नहीं
 - पूर्ववर्ती शासक: [महारावल गज सिंह](gaj.md) (गोद पिता)
 - उत्तराधिकारी: [महारावल सर बैरी साल](bairi-sal.md) (छोटा भाई)

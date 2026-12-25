@@ -20,10 +20,10 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Rajendra_Singh_of_Jhalawar", "https://www.royalark.net/India/jhalawar4.htm", "https://www.royalark.net/India/jhalawar.htm", "https://rajputs.net/view/jhalawar", "https://hansard.parliament.uk/Commons/1902-11-07/debates/a3447da7-37a1-4ac1-a7fa-56fc0d726630/IndianCurrency%E2%80%94ClosingOfMintsInNativeStates", "https://www.mintageworld.com/media/detail/8439-coin-of-jhalawar-princely-state/"]
 ---
 
-# राजेंद्र सिंह
+# राजेंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: नहीं मिला/अज्ञात। 1900–1929 तक महाराज कुमार राजेंद्र सिंह कहे गए। कवि के उपनाम सुधाकर (हिंदी) और मखमूर (उर्दू) थे — ये बचपन के नाम नहीं हैं।
+- बचपन का नाम: नहीं मिला/अज्ञात। 1900–1929 तक महाराज कुमार राजेंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) कहे गए। कवि के उपनाम सुधाकर (हिंदी) और मखमूर (उर्दू) थे — ये बचपन के नाम नहीं हैं।
 - जन्म: 15 जुलाई 1900 को पृथ्वी विलास, बृजनगर (झालावाड़) में।
 - पिता: महाराज राणा [भवानी सिंह](bhawani-singh.md) (शासन 1899–1929)।
 - माता: महारानी बृजराज कँवर, खेरली (कोटा) के महाराज [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) की पुत्री, विवाह 1894, मृत्यु 1918 में पृथ्वी विलास में। वे माता-पिता के एकमात्र पुत्र थे; कोई भाई-बहन नामित नहीं मिला।

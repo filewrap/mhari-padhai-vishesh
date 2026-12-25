@@ -25,10 +25,10 @@ sources: ["https://en.wikipedia.org/wiki/Bhim_Singh_of_Marwar", "https://scroll.
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: अज्ञात।
-- पिता: कुंवर भोम सिंह।
+- पिता: कुंवर भोम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
 - माता: इंद्र कुंवर (भावड के [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md) की पुत्री)।
 - पत्नी/पति: शृंगार कुंवर, सिरेह कुंवर, प्रताप कुंवर, अन्य रानियां।
-- पुत्र: धोंकल सिंह (मरणोपरांत जन्म)।
+- पुत्र: धोंकल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (मरणोपरांत जन्म)।
 - पुत्री: कोई नहीं/अज्ञात।
 - पूर्ववर्ती शासक: [महाराजा विजय सिंह](rathore-marwar-maharaja-vijay-singh.md)।
 - उत्तराधिकारी: [महाराजा मानसिंह](rathore-marwar-maharaja-man-singh.md)।

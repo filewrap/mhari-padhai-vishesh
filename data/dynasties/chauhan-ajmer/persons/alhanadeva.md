@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पिता: [आशाराज](asharaja.md)
 - माता: देल्हणदेवी
 - पत्नी/पति: अनल्लदेवी, शंकरदेवी
-- पुत्र: [केल्हणदेव](kelhanadeva.md), गजसिंह, [कीर्तिपाल](../../songara-chauhan/persons/kirtipala.md)
+- पुत्र: [केल्हणदेव](kelhanadeva.md), गज[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [कीर्तिपाल](../../songara-chauhan/persons/kirtipala.md)
 - पुत्री: प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [कटुकराज](katukaraja.md) (बड़ा भाई)
 - उत्तराधिकारी: [केल्हणदेव](kelhanadeva.md)
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - राज्याभिषेक: वर्ष और विधि अज्ञात
 
 ## क्या किया
-- चालुक्य [कुमारपाल](../../solanki/persons/kumarapala.md) के अधीन राजा रहे, कुछ समय नाडोल से हटाकर किराडू, लाटह्रद और शिव क्षेत्र दिए गए, फिर नाडोल वापस मिला। पुत्र [कीर्तिपाल](../../songara-chauhan/persons/kirtipala.md) ने जालोर राज्य बनाया, गजसिंह मण्डोर संभालते थे।
+- चालुक्य [कुमारपाल](../../solanki/persons/kumarapala.md) के अधीन राजा रहे, कुछ समय नाडोल से हटाकर किराडू, लाटह्रद और शिव क्षेत्र दिए गए, फिर नाडोल वापस मिला। पुत्र [कीर्तिपाल](../../songara-chauhan/persons/kirtipala.md) ने जालोर राज्य बनाया, गज[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) मण्डोर संभालते थे।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

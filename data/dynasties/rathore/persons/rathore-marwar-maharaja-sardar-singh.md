@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Sardar_Singh_of_Jodhpur", "https://www.
 - पिता: [महाराजा जसवंत सिंह द्वितीय](rathore-marwar-maharaja-jaswant-singh-ii.md)।
 - माता: बिजय कुंवर।
 - पत्नी/पति: लक्ष्मण कुंवर (बूंदी), किशोर कुंवर (मेवाड़)।
-- पुत्र: [महाराजा सुमेर सिंह](rathore-marwar-maharaja-sumer-singh.md), [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md), अजीत सिंह।
+- पुत्र: [महाराजा सुमेर सिंह](rathore-marwar-maharaja-sumer-singh.md), [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md), अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
 - पुत्री: मरुधर कुंवर, सूरज कुंवर।
 - पूर्ववर्ती शासक: [महाराजा जसवंत सिंह द्वितीय](rathore-marwar-maharaja-jaswant-singh-ii.md)।
 - उत्तराधिकारी: [महाराजा सुमेर सिंह](rathore-marwar-maharaja-sumer-singh.md)।
-- पुत्र [सुमेर सिंह](rathore-kishangarh-sumer-singh.md) और उम्मेद सिंह दोनों राजा बने।
+- पुत्र [सुमेर सिंह](rathore-kishangarh-sumer-singh.md) और [उम्मेद सिंह](../../guhila-sisodia/persons/banswara-umaid-singh.md) दोनों राजा बने।
 
 ## शासनकाल
 - कब से कब तक: 1895-1911 ईस्वी।

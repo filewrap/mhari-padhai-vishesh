@@ -20,12 +20,12 @@ verified: true
 sources: ["https://www.royalark.net/India/dholpur.htm", "https://en.wikipedia.org/wiki/Dholpur_state", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur", "https://en.wikipedia.org/wiki/Kirat_Singh"]
 ---
 
-# कीरत सिंह
+# कीरत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
 - जन्म: 1763 ईस्वी, अधूपुरा अथवा नीरपुर (परंपरा भिन्न है)
-- पिता: सामंत राव ताराचंद। परंपरा अनुसार कीरत सिंह [छत्र सिंह](chhatar-singh.md) के चचेरे भाई/संबंधी थे; पिता ताराचंद इसी वंश-शाखा से जुड़े थे।
+- पिता: सामंत राव ताराचंद। परंपरा अनुसार कीरत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) [छत्र सिंह](chhatar-singh.md) के चचेरे भाई/संबंधी थे; पिता ताराचंद इसी वंश-शाखा से जुड़े थे।
 - माता: अज्ञात (प्रमाण नहीं मिला)
 - पत्नी/पति: अज्ञात (प्रमाण नहीं मिला)
 - पुत्र: [पोहप सिंह](pohap-singh.md), [भगवंत सिंह](bhagwant-singh.md)

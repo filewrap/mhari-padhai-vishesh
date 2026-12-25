@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udai_Bhan_Singh", "https://www.royalark.net/India/dholpur3.htm", "https://en.wikipedia.org/wiki/Dholpur_state"]
 ---
 
-# उदयभान सिंह
+# उदयभान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Udai_Bhan_Singh", "https://www.royalark
 - पुत्र: कोई पुत्र नहीं
 - पुत्री: उर्मिला देवी
 - पूर्ववर्ती शासक: [राम सिंह](ram-singh-bharatpur.md) (बड़े भाई)
-- उत्तराधिकारी: हेमंत सिंह (दत्तक पौत्र, नाममात्र)
+- उत्तराधिकारी: हेमंत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (दत्तक पौत्र, नाममात्र)
 
 ## शासनकाल
 - कब से कब तक: 1911 से 1947/49 (मृत्यु 1954, नाममात्र) तक

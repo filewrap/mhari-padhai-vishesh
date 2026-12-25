@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang2.htm", "https://archive.org/stream/ncert-lefa1/lefa102_djvu.txt", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# राज सिंह
+# राज [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -28,12 +28,12 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - पिता: [मान सिंह](rathore-kishangarh-man-singh.md)।
 - माता: अज्ञात।
 - पत्नी/पति: ब्रिज कुँवरी कछवाही, छतुर कुँवरी, ब्रिज कुँवरी (तीसरी पत्नी)।
-- पुत्र: सुखा सिंह, फतेह सिंह, [सावंत सिंह](rathore-kishangarh-sawant-singh.md), [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md), बीर सिंह।
+- पुत्र: सुखा [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [फतेह सिंह](../../guhila-sisodia/persons/dungarpur-fateh-singh.md), [सावंत सिंह](rathore-kishangarh-sawant-singh.md), [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md), बीर सिंह।
 - पुत्री: अज्ञात नाम की पुत्री।
 - पूर्ववर्ती शासक: [मान सिंह](rathore-kishangarh-man-singh.md)।
 - उत्तराधिकारी: [सावंत सिंह](rathore-kishangarh-sawant-singh.md) और [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) (समानांतर)।
 
-ये [मान सिंह](rathore-kishangarh-man-singh.md) के पुत्र थे। पुत्रों में सुखा सिंह संन्यासी हो गए, फतेह सिंह पिता से पहले मर गए और फतेहगढ़ परिवार के संस्थापक कहे गए, [सावंत सिंह](rathore-kishangarh-sawant-singh.md) और [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) दोनों गद्दी के दावेदार बने, और बीर सिंह काकरेदी के स्वतंत्र शासक बने तथा 1761 ईस्वी में पानीपत में मारे गए। पुत्री का नाम और विवाह अज्ञात है।
+ये [मान सिंह](rathore-kishangarh-man-singh.md) के पुत्र थे। पुत्रों में सुखा सिंह संन्यासी हो गए, [फतेह सिंह](../../guhila-sisodia/persons/dungarpur-fateh-singh.md) पिता से पहले मर गए और फतेहगढ़ परिवार के संस्थापक कहे गए, [सावंत सिंह](rathore-kishangarh-sawant-singh.md) और [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) दोनों गद्दी के दावेदार बने, और बीर सिंह काकरेदी के स्वतंत्र शासक बने तथा 1761 ईस्वी में पानीपत में मारे गए। पुत्री का नाम और विवाह अज्ञात है।
 
 ## शासनकाल
 - कब से कब तक: 1706 से 1748 ईस्वी।
@@ -63,7 +63,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 मुगल उत्तराधिकार के युद्धों में बहादुर शाह प्रथम के पक्ष में लड़े और मालपुरा तथा सरवर पाए। जोधपुर के अजीत सिंह से 1709 ईस्वी में समझौता हुआ, युद्ध नहीं हुआ।
 
 ## संरक्षण
-चित्रकार गिरधरदास समेत दरबारी चित्रकारों को संरक्षण दिया; इनके समय किशनगढ़ शैली में लंबी आकृतियाँ, हरे रंग का अधिक प्रयोग और विस्तृत परिदृश्य विकसित हुए। भक्ति काव्य को भी संरक्षण मिला।
+चित्रकार [गिरधरदास](../../guhila-sisodia/persons/dungarpur-girdhardas.md) समेत दरबारी चित्रकारों को संरक्षण दिया; इनके समय किशनगढ़ शैली में लंबी आकृतियाँ, हरे रंग का अधिक प्रयोग और विस्तृत परिदृश्य विकसित हुए। भक्ति काव्य को भी संरक्षण मिला।
 
 ## अन्य संबंधित बातें
 - सिक्के: प्रमाण नहीं मिला।

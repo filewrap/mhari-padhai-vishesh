@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net/view/jaipur", "https://en.wikipedia.org/wiki/Raja_Bharmal"]
 ---
 
-# भीम सिंह
+# भीम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला

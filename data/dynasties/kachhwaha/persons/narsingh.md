@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net/view/jaipur", "https://en.wikipedia.org/wiki/State_of_Alwar"]
 ---
 
-# नरसिंह
+# नर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net
 - राज्याभिषेक: अज्ञात — प्रमाण नहीं मिला
 
 ## क्या किया
-- बरसिंह के त्याग के बाद आमेर की गद्दी मिली (परंपरा)।
+- बर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के त्याग के बाद आमेर की गद्दी मिली (परंपरा)।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

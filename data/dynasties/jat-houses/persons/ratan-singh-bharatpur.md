@@ -20,7 +20,7 @@ verified: true
 sources: ["https://royalark.net/India/bharat3.htm", "https://www.bharatpuronline.com/rulers_bharatpur.html", "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm"]
 ---
 
-# रतन सिंह
+# रतन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

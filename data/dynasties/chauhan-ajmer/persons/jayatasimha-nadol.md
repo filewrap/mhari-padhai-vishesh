@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wikipedia.org/wiki/Battle_of_Kasahrada", "https://en.wikipedia.org/wiki/Kelhanadeva", "https://en.wikipedia.org/wiki/Alhanadeva_Chahamana"]
 ---
 
-# जयतसिंह
+# जयत[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

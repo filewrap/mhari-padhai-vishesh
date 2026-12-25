@@ -31,7 +31,7 @@ sources:
 - पिता: [राव बीका](rathore-bikaner-rao-bika.md)
 - माता: रंग देवी
 - पत्नी/पति: मेवाड़ की राजकुमारी
-- पुत्र: [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md), [राव जैत सिंह](rathore-bikaner-rao-jait-singh.md), [प्रताप सिंह](rathore-kishangarh-pratap-singh.md), नैत सिंह, भैरी साल
+- पुत्र: [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md), [राव जैत सिंह](rathore-bikaner-rao-jait-singh.md), [प्रताप सिंह](rathore-kishangarh-pratap-singh.md), नैत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), भैरी साल
 - पुत्री: बाला बाई
 - पूर्ववर्ती शासक: [राव नरो](rathore-bikaner-rao-naro.md)
 - उत्तराधिकारी: [राव जैत सिंह](rathore-bikaner-rao-jait-singh.md)
@@ -45,7 +45,7 @@ sources:
 ## क्या किया
 - विद्रोही सरदारों को दबाकर राज्य स्थिर किया।
 - ददरेवा, फतेहपुर और नागौर की ओर राज्य बढ़ाया।
-- पुत्र [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) को महाजन दिया, जिससे महाजन परिवार बना। [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) गद्दी पर नहीं बैठे, छोटे पुत्र जैत सिंह शासक बने।
+- पुत्र [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) को महाजन दिया, जिससे महाजन परिवार बना। [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) गद्दी पर नहीं बैठे, छोटे पुत्र जैत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) शासक बने।
 - पुत्री बाला बाई का विवाह आमेर के राजा [पृथ्वीराज प्रथम](../../chauhan-ajmer/persons/prithviraja-1.md) से हुआ; उनकी संतान से आमेर वंश आगे बढ़ा।
 
 ## निर्माण कार्य

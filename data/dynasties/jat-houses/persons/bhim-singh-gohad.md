@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://encyclopedia.thefreedictionary.com/Maharaja+Bhim+Singh+Rana"]
 ---
 
-# भीम सिंह
+# भीम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -48,7 +48,7 @@ sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net
 - महल: प्रमाण नहीं मिला
 - हवेली: प्रमाण नहीं मिला
 - मंदिर: प्रमाण नहीं मिला
-- किला/दुर्ग: गोहद किले के प्रमुख निर्माण-कार्य भीम सिंह, [छत्र सिंह](chhatar-singh.md) और [कीरत सिंह](kirat-singh.md) से जोड़े जाने की परंपरा है; यह परंपरा/विवादित है, निश्चित प्रमाण नहीं मिला।
+- किला/दुर्ग: गोहद किले के प्रमुख निर्माण-कार्य भीम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [छत्र सिंह](chhatar-singh.md) और [कीरत सिंह](kirat-singh.md) से जोड़े जाने की परंपरा है; यह परंपरा/विवादित है, निश्चित प्रमाण नहीं मिला।
 - झील/तालाब/बावड़ी/कुआं: ग्वालियर किले पर भीमताल, 1754 ईस्वी में बनवाया बताया जाता है।
 - नगर/स्थान बसाया: प्रमाण नहीं मिला
 - अन्य: भीम सिंह की छतरी उन्होंने नहीं बनवाई; वह बाद में [छत्र सिंह](chhatar-singh.md) ने बनवाई।

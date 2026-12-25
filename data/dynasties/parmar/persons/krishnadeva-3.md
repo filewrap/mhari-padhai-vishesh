@@ -27,10 +27,10 @@ sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/in
 - पिता: [सोमसिंह](somasimha-abu.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: प्रतापसिंह
+- पुत्र: प्रताप[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: अज्ञात (विवाह का प्रमाण नहीं मिला)
 - पूर्ववर्ती शासक: [सोमसिंह](somasimha-abu.md)
-- उत्तराधिकारी: प्रतापसिंह
+- उत्तराधिकारी: प्रताप[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## शासनकाल
 - कब से कब तक: लगभग 1236 से अज्ञात (1263 ई. के आसपास अंतिम चरण अनुमानित) ई. तक

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://www.qdl.qa/en/archive/81055/vdc_100023403988.0x000003"]
 ---
 
-# छत्र सिंह
+# छत्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -37,7 +37,7 @@ sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net
 - कब से कब तक: 1757 से 1785 (मृत्यु 1785/88 विवादित) तक
 - कुल कितने वर्ष: लगभग 28 वर्ष; मृत्यु 1785 अथवा 1788 विवादित
 - राजधानी: गोहद; ग्वालियर किला 1761-67 और 1780-83
-- राज्याभिषेक: प्रमाण नहीं मिला; लोकेंद्र सिंह उपाधि से भी जाने गए
+- राज्याभिषेक: प्रमाण नहीं मिला; लोकेंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) उपाधि से भी जाने गए
 
 ## क्या किया
 - गोहद के सर्वाधिक सफल सैन्य शासक माने जाते हैं; मराठा आक्रमण बार-बार रोके।

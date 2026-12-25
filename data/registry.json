@@ -15,9 +15,10 @@
       "id": "guhila-sisodia",
       "name_hi": "गुहिल-सिसोदिया (मेवाड़)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 182
+      "person_count": 182,
+      "person_files": 182
     },
     {
       "id": "chauhan-ajmer",
@@ -311,9 +312,10 @@
       "id": "integration",
       "name_hi": "रियासतें व चीफशिप एकीकरण",
       "group": "frame",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 24
+      "person_count": 24,
+      "person_files": 24
     }
   ]
 }

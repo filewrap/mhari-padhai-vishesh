@@ -33,15 +33,15 @@ sources:
   - "https://www.academia.edu/117719325/The_Imperial_Connections_of_the_Thar_Desert_Environment_Power_and_Political_Alliances"
 ---
 
-# रावल मालदेव सिंह
+# रावल मालदेव [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
 - पिता: [रावल लूणकरण सिंह](lunkaran.md)
 - माता: अज्ञात
-- पत्नी/पति: बीकानेर के [राव जैत सिंह](../../rathore/persons/rathore-bikaner-rao-jait-singh.md) की पुत्री (नाम अज्ञात), जोधपुर के [उदय सिंह](../../jat-houses/persons/uday-singh-gohad.md) की पुत्री (नाम अज्ञात, वंशावली-उल्लेख कालक्रम से संदिग्ध), मेवाड़ के महाराणा उदय सिंह द्वितीय की पुत्री (नाम अज्ञात, एक वंशावली अनुसार)
-- पुत्र: [रावल हरराज सिंह](harraj.md), भोनीदास, खेत सिंह (खेतसी)
+- पत्नी/पति: बीकानेर के [राव जैत सिंह](../../rathore/persons/rathore-bikaner-rao-jait-singh.md) की पुत्री (नाम अज्ञात), जोधपुर के [उदय सिंह](../../jat-houses/persons/uday-singh-gohad.md) की पुत्री (नाम अज्ञात, वंशावली-उल्लेख कालक्रम से संदिग्ध), मेवाड़ के महाराणा [उदय सिंह द्वितीय](../../guhila-sisodia/persons/banswara-udai-singh-ii.md) की पुत्री (नाम अज्ञात, एक वंशावली अनुसार)
+- पुत्र: [रावल हरराज सिंह](harraj.md), भोनीदास, खेत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (खेतसी)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [रावल लूणकरण सिंह](lunkaran.md)
 - उत्तराधिकारी: रावल हर[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md)

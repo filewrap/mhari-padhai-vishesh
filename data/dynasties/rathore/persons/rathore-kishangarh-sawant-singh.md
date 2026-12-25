@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm", "https://archive.org/stream/ncert-lefa1/lefa102_djvu.txt", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# सावंत सिंह
+# सावंत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (नागरीदास बचपन का नाम नहीं, काव्य-उपनाम है)।
@@ -44,7 +44,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 ## क्या किया
 - अहमद शाह अब्दाली के आक्रमण के समय मुगल सेवा में आए और 1748 ईस्वी में दिल्ली में सम्राट से औपचारिक अभिषेक पाया।
 - छोटे भाई [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) ने पिता की मृत्यु पर किशनगढ़ गद्दी हड़प ली, इसलिए राज्य का बँटवारा हुआ।
-- 1756 ईस्वी के समझौते में इन्हें रूपनगर मिला, किशनगढ़ [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) को और काकरेदी बीर सिंह को गया।
+- 1756 ईस्वी के समझौते में इन्हें रूपनगर मिला, किशनगढ़ [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) को और काकरेदी बीर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) को गया।
 - 1757 ईस्वी में गद्दी छोड़कर वृंदावन चले गए और भक्ति में जीवन बिताया।
 - मनोरथ मंजरी, रसिक रत्नावली और बिहारी जस चंद्रिका समेत अनेक रचनाएँ नागरीदास नाम से लिखीं।
 

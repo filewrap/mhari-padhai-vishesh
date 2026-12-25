@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/", "https://bharatnotes.com/ras/history-art-culture-rajasthan/schools-of-painting-and-handicrafts/"]
 ---
 
-# राव राजा [भोज](../../parmar/persons/bhoja.md) सिंह
+# राव राजा [भोज](../../parmar/persons/bhoja.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [राव राजा सुर्जन सिंह](bundi-rao-raja-surjan-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राव राजा रतनसिंह](bundi-rao-raja-ratan-singh.md), राव नारायण सिंह, राव केशोदास
+- पुत्र: [राव राजा रतनसिंह](bundi-rao-raja-ratan-singh.md), राव नारायण [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), राव केशोदास
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव राजा सुर्जन सिंह](bundi-rao-raja-surjan-singh.md)
 - उत्तराधिकारी: [राव राजा रतनसिंह](bundi-rao-raja-ratan-singh.md)

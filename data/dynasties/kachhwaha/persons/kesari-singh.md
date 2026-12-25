@@ -19,15 +19,15 @@ successor: "ठाकुर सूरजमल (बिसाऊ) और ठा�
 verified: true
 sources: ["https://rajputs.net/view/bissau", "https://en.wikipedia.org/wiki/Shardul_Singh", "https://en.wikipedia.org/wiki/Panchpana", "https://www.scribd.com/document/758650414/Studies-in-Indian-History-R-K-Gupta-S-R-Bakshi-Rajasthan-Through-the-Ages-Rajput-Chivalry-and-Martyrdom-3-2008-Sarup-Sons", "https://www.jatland.com/w/index.php?title=Bissau&direction=prev&oldid=674226"]
 ---
-# ठाकुर केसरी सिंह
+# ठाकुर केसरी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
-- जन्म: 1728 या 1729 में, शार्दूल सिंह के सबसे छोटे पुत्र।
+- जन्म: 1728 या 1729 में, शार्दूल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के सबसे छोटे पुत्र।
 - पिता: झुंझुनूं के [महाराव शार्दूल सिंह](shardul-singh.md)।
 - माता: शार्दूल सिंह की तीसरी पत्नी ठकुरानी बखत कंवर मेरतणी।
-- पत्नी/पति: 4 पत्नियाँ — चूरू के संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की पुत्री कानलोतीजी; आववा के कुशल सिंह की पुत्री जैत कंवर, जो 1768 में सती हुईं; बीकानेर की बीकावतजी; और पोखरण के [देवी सिंह](../../jat-houses/persons/devi-singh-gohad.md) की पुत्री बीरद कंवर, जो 1768 में सती हुईं।
-- पुत्र: फतेह सिंह पिता के जीवनकाल में निःसंतान मरे; हनुमंत सिंह डूंडलोद के और सूरजमल बिसाऊ के शासक बने, सूरजमल ने सूरजगढ़ बसाया और 1787 में तूँगा युद्ध में मारे गए।
+- पत्नी/पति: 4 पत्नियाँ — चूरू के संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की पुत्री कानलोतीजी; आववा के [कुशल सिंह](../../guhila-sisodia/persons/banswara-kushal-singh.md) की पुत्री जैत कंवर, जो 1768 में सती हुईं; बीकानेर की बीकावतजी; और पोखरण के [देवी सिंह](../../jat-houses/persons/devi-singh-gohad.md) की पुत्री बीरद कंवर, जो 1768 में सती हुईं।
+- पुत्र: [फतेह सिंह](../../guhila-sisodia/persons/dungarpur-fateh-singh.md) पिता के जीवनकाल में निःसंतान मरे; हनुमंत सिंह डूंडलोद के और [सूरजमल](../../guhila-sisodia/persons/pratapgarh-suraj-mal.md) बिसाऊ के शासक बने, [सूरजमल](../../guhila-sisodia/persons/pratapgarh-suraj-mal.md) ने सूरजगढ़ बसाया और 1787 में तूँगा युद्ध में मारे गए।
 - पुत्री: उम्मेद कुमारी का विवाह कोटा के [महाराव उम्मेद सिंह प्रथम](../../hada-chauhan/persons/kota-maharao-umed-singh-1.md) से हुआ बताया जाता है; उनकी संतान का प्रमाण इस खोज में नहीं मिला।
 - पूर्ववर्ती शासक: पिता [महाराव शार्दूल सिंह](shardul-singh.md); बिसाऊ के संस्थापक स्वयं थे।
 - उत्तराधिकारी: बिसाऊ में पुत्र सूरजमल और डूंडलोद में पुत्र हनुमंत सिंह।

@@ -24,12 +24,12 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninsc
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: अपराजित
+- पिता: [अपराजित](../../guhila-sisodia/persons/early-guhila-aparajita.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: [धारावर्ष (जालोर)](dharavarsha-jalore.md)
 - पुत्री: अज्ञात; विवाह, संतान और आगे की कड़ी का प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: अपराजित
+- पूर्ववर्ती शासक: [अपराजित](../../guhila-sisodia/persons/early-guhila-aparajita.md)
 - उत्तराधिकारी: [धारावर्ष](dharavarsha.md) (जालोर)
 
 ## शासनकाल

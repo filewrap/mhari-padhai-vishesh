@@ -20,7 +20,7 @@ verified: true
 sources: ["http://indike.org/pramana/ins.general.sharma-1959.c35", "https://www.royalark.net/India/sirohi2.htm", "https://rajputs.net/view/sirohi"]
 ---
 
-# राव सामंत सिंह
+# राव [सामंत सिंह](../../guhila-sisodia/persons/dungarpur-samant-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात; शिलालेख में [सामंतसिंह](../../songara-chauhan/persons/samantasimha.md) नाम मिलता है।

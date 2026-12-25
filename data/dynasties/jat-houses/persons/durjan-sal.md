@@ -25,7 +25,7 @@ sources: ["https://royalark.net/India/bharat3.htm", "https://www.chiefacoins.com
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: वर्ष अज्ञात।
-- पिता: लछमन सिंह, [रणजीत सिंह](ranjit-singh-bharatpur.md) के पुत्र।
+- पिता: लछमन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [रणजीत सिंह](ranjit-singh-bharatpur.md) के पुत्र।
 - माता: अज्ञात।
 - पत्नी/पति: नाम अज्ञात; पत्नी के साथ पकड़े जाने का उल्लेख है।
 - पुत्र: जगत, कुशल और [कल्याण सिंह](../../rathore/persons/rathore-kishangarh-kalyan-singh.md); कोई राजा नहीं बना।

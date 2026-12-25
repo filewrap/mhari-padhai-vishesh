@@ -20,10 +20,10 @@ verified: true
 sources: ["https://www.royalark.net/India/sirohi8.htm", "https://en.wikipedia.org/wiki/Tej_Ram_Singh", "https://rajputs.net/view/sirohi"]
 ---
 
-# तेज [राम](../../solanki/persons/rama-vaghela.md)सिंह
+# तेज [राम](../../solanki/persons/rama-vaghela.md)[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: तेजसिंह। गोद लेने पर 30 जून 1944 को उन्हें तेज [राम](../../solanki/persons/rama-vaghela.md)सिंह नाम दिया गया, जिसकी पुष्टि 20 सितंबर 1944 को हुई बताई गई है।
+- बचपन का नाम: तेज[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)। गोद लेने पर 30 जून 1944 को उन्हें तेज [राम](../../solanki/persons/rama-vaghela.md)सिंह नाम दिया गया, जिसकी पुष्टि 20 सितंबर 1944 को हुई बताई गई है।
 - जन्म: 3 अक्टूबर 1943 को मांदर में बताया गया है।
 - पिता: जन्मदाता पिता राज साहिबान भोपालसिंह, मांदर की बड़ी पांती (ज्येष्ठ शाखा) के थे। गोद लेने वाले पिता महाराव [स्वरूप [राम](../../solanki/persons/rama-vaghela.md)सिंह](sarup-ram-singh.md) थे।
 - माता: अज्ञात।
@@ -80,6 +80,6 @@ sources: ["https://www.royalark.net/India/sirohi8.htm", "https://en.wikipedia.or
 
 ## स्रोत
 - रॉयल आर्क, सिरोही देवड़ा वंशावली, भाग 8 — https://www.royalark.net/India/sirohi8.htm
-- तेज रामसिंह, विकिपीडिया — https://en.wikipedia.org/wiki/Tej_Ram_Singh
+- तेज [राम](../../solanki/persons/rama-vaghela.md)सिंह, विकिपीडिया — https://en.wikipedia.org/wiki/Tej_Ram_Singh
 - राजपूत प्रांत, सिरोही रियासत पृष्ठ — https://rajputs.net/view/sirohi
 - एनसीईआरटी या राजस्थान बोर्ड का देवड़ा वंश पर खुला पाठ उपलब्ध नहीं हुआ; बोर्ड सामग्री में केवल सिरोही विलय का उल्लेख मिला, और विलय की तिथियों में स्रोतों का मतभेद ऊपर दर्ज है।

@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net
 - पिता: [नरसिंह](narsingh.md) (वंशावली क्रम)
 - माता: अज्ञात — प्रमाण नहीं मिला
 - पत्नी/पति: अज्ञात — प्रमाण नहीं मिला
-- पुत्र: [उधरण](udharan.md); नरो सिंह (वाटका; बारह कोठड़ियों में गिने गए)
+- पुत्र: [उधरण](udharan.md); नरो [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (वाटका; बारह कोठड़ियों में गिने गए)
 - पुत्री: अज्ञात — प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [नरसिंह](narsingh.md)
 - उत्तराधिकारी: [उधरण](udharan.md)

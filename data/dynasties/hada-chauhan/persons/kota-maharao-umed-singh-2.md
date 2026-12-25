@@ -29,7 +29,7 @@ sources:
 ## परिचय
 - बचपन का नाम: [उदय सिंह](../../jat-houses/persons/uday-singh-gohad.md)
 - जन्म: 1873
-- पिता: छगन सिंह (कोटड़ा)
+- पिता: छगन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (कोटड़ा)
 - माता: चमन कँवर
 - पत्नी/पति: अज्ञात
 - पुत्र: [महाराव भीम सिंह द्वितीय](kota-maharao-bhim-singh-2.md)

@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Kumaragupta_III", "https://www.scribd.c
 - पत्नी/पति: अज्ञात।
 - पुत्र: [विष्णुगुप्त](vishnugupta.md)। [विष्णुगुप्त](vishnugupta.md) की नालंदा मुद्रा के अनुसार वे कुमारगुप्त के पुत्र और [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त के पौत्र थे। मुद्रा कड़ी [पुरुगुप्त](purugupta.md), [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त, कुमारगुप्त, [विष्णुगुप्त](vishnugupta.md) है।
 - पुत्री: अज्ञात।
-- पूर्ववर्ती शासक: नरसिंहगुप्त।
+- पूर्ववर्ती शासक: [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त।
 - उत्तराधिकारी: [विष्णुगुप्त](vishnugupta.md)।
 - पुत्रों में शासक: [विष्णुगुप्त](vishnugupta.md) शासक बना।
 - पुत्रियों का विवाह और आगे की कड़ी: अज्ञात, प्रमाण नहीं मिला।

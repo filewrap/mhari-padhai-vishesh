@@ -19,15 +19,15 @@ successor: "राजा द्वारकादास"
 verified: true
 sources: ["https://rajputs.net/view/khandela", "https://www.scribd.com/document/715581566/Khandela-Raj-FINAL-pdf", "https://archive.org/stream/in.ernet.dli.2015.24220/2015.24220.Annals-And-Antiquities-Of-Rajasthan--Vol3_djvu.txt"]
 ---
-# राजा गिरधर सिंह
+# राजा गिरधर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: गिरधरदास नाम भी मिलता है
+- बचपन का नाम: [गिरधरदास](../../guhila-sisodia/persons/dungarpur-girdhardas.md) नाम भी मिलता है
 - जन्म: अज्ञात
 - पिता: [राजा रायसल दरबारी](raja-raisal.md)
 - माता: रानी मेड़तणीजी (परंपरा अनुसार)
 - पत्नी/पति: श्याम कंवर बीकावतजी, किशनावती मेड़तणीजी और अग्रदेई बीदावतजी
-- पुत्र: द्वारकादास, सालेढ़ी सिंह, [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md), सूर सिंह और संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md)
+- पुत्र: द्वारकादास, सालेढ़ी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md), सूर सिंह और संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राजा रायसल दरबारी](raja-raisal.md)
 - उत्तराधिकारी: राजा द्वारकादास

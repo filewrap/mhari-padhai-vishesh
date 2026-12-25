@@ -61,7 +61,7 @@ sources:
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-- आंवा का युद्ध 1696; छोटे भाई [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) (शाही सेना सहित) से लड़े; परिणाम हार, गंभीर घायल हुए, सबसे छोटे भाई हरनाथ सिंह [राम](../../solanki/persons/rama-vaghela.md) सिंह की ओर से लड़ते मारे गए; युद्ध के बाद [बिशन सिंह](../../kachhwaha/persons/bishan-singh.md) ससुराल पक्ष की जागीर पांडेर (जहाजपुर के पास, मेवाड़) ले जाए गए; राज्य [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) को मिला, क्षमा या राज्य वापसी नहीं हुई।
+- आंवा का युद्ध 1696; छोटे भाई [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) (शाही सेना सहित) से लड़े; परिणाम हार, गंभीर घायल हुए, सबसे छोटे भाई हरनाथ [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) [राम](../../solanki/persons/rama-vaghela.md) [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की ओर से लड़ते मारे गए; युद्ध के बाद [बिशन सिंह](../../kachhwaha/persons/bishan-singh.md) ससुराल पक्ष की जागीर पांडेर (जहाजपुर के पास, मेवाड़) ले जाए गए; राज्य [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) को मिला, क्षमा या राज्य वापसी नहीं हुई।
 
 ## संरक्षण
 संरक्षण का प्रमाण नहीं मिला।

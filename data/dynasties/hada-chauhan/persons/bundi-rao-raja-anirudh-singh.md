@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/", "http://kotarajasthan.net/places/eighty-four-pillared-cenotaph/"]
 ---
 
-# राव राजा अनिरुद्ध सिंह
+# राव राजा अनिरुद्ध [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: कुंवर [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md) (गुगोर के)
 - माता: अज्ञात
 - पत्नी/पति: रानी नाथावती (छोटी रानी)
-- पुत्र: [महाराव राजा बुध सिंह](bundi-maharao-raja-budh-singh.md), कुंवर जोग सिंह
+- पुत्र: [महाराव राजा बुध सिंह](bundi-maharao-raja-budh-singh.md), कुंवर जोग [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव राजा भावसिंह](bundi-rao-raja-bhao-singh.md)
 - उत्तराधिकारी: [महाराव राजा बुध सिंह](bundi-maharao-raja-budh-singh.md)

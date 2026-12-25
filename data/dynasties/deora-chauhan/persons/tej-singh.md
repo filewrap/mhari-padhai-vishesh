@@ -23,7 +23,7 @@ sources: ["http://indike.org/pramana/ins.general.sharma-1959.c35", "https://www.
 # राव [तेज सिंह](../../kachhwaha/persons/tej-singh-alwar.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात; शिलालेखों में तेजसिंह नाम मिलता है।
+- बचपन का नाम: अज्ञात; शिलालेखों में तेज[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) नाम मिलता है।
 - जन्म: अज्ञात।
 - पिता: [राव लुम्बा](lumba.md)।
 - माता: अज्ञात (लुम्बा की 3 रानियों में से किससे जन्म हुआ, ज्ञात नहीं)।

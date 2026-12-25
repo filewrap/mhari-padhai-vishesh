@@ -20,14 +20,14 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Mangal_Singh_Prabhakar", "https://www.royalark.net/India/alwar4.htm", "https://www.indiaofthepast.org/node/414", "https://www.chiefacoins.com/Database/Countries/Alwar.htm"]
 ---
 
-# मंगल सिंह
+# मंगल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 25 नवंबर 1859, थाना में।
-- पिता: थाना के ठाकुर हरदेव सिंह।
+- पिता: थाना के ठाकुर हरदेव [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
 - माता: अज्ञात।
-- पत्नी/पति: 1877 में किशनगढ़ के महाराजा [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md) की द्वितीय पुत्री जवाहर कंवर; 1878 में शाहपुरा के राजा जगत सिंह की पुत्री; 1879 में रतलाम के राजा भैरों सिंह की ज्येष्ठ पुत्री किशन कंवर। कुछ स्रोत केवल 2 विवाह गिनते हैं।
+- पत्नी/पति: 1877 में किशनगढ़ के महाराजा [पृथ्वी सिंह](../../rathore/persons/rathore-kishangarh-prithvi-singh.md) की द्वितीय पुत्री जवाहर कंवर; 1878 में शाहपुरा के राजा [जगत सिंह](../../guhila-sisodia/persons/shahpura-jagat-singh.md) की पुत्री; 1879 में रतलाम के राजा भैरों सिंह की ज्येष्ठ पुत्री किशन कंवर। कुछ स्रोत केवल 2 विवाह गिनते हैं।
 - पुत्र: [जय सिंह](jai-singh-alwar.md), जो किशन कंवर से हुए और अलवर के शासक बने।
 - पुत्री: अज्ञात, प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [शिवदान सिंह](shivdan-singh-alwar.md)।

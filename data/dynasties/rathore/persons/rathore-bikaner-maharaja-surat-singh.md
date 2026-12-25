@@ -19,15 +19,15 @@ successor: "महाराजा रतन सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Surat_Singh_of_Bikaner", "https://www.royalark.net/India/bikaner7.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bikanir"]
 ---
-# महाराजा सूरत सिंह
+# महाराजा सूरत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 18 दिसंबर 1765 ईस्वी, जूनागढ़ दुर्ग, बीकानेर।
 - पिता: [महाराजा गज सिंह](rathore-bikaner-maharaja-gaj-singh.md)।
-- माता: महारानी फूल कँवर, झलाई के राजा कुशाल सिंह की पौत्री।
+- माता: महारानी फूल कँवर, झलाई के राजा कुशाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पौत्री।
 - पत्नी/पति: महारानी सरदार कँवर, श्याम कँवर, अभय कँवर और श्रृंगार कँवर सहित कई पत्नियां।
-- पुत्र: [महाराजा रतन सिंह](rathore-bikaner-maharaja-ratan-singh.md), जो शासक बने; मोती सिंह, लक्ष्मण सिंह, भारत सिंह, कुमन सिंह, टीकम सिंह और तिलक सिंह शासक नहीं बने।
+- पुत्र: [महाराजा रतन सिंह](rathore-bikaner-maharaja-ratan-singh.md), जो शासक बने; मोती सिंह, [लक्ष्मण सिंह](../../guhila-sisodia/persons/banswara-lakshman-singh.md), [भारत सिंह](../../guhila-sisodia/persons/shahpura-bharat-singh.md), कुमन सिंह, टीकम सिंह और तिलक सिंह शासक नहीं बने।
 - पुत्री: एक पुत्री का विवाह 1839 ईस्वी में उदयपुर के महाराणा [सरदार सिंह](rathore-kishangarh-sardar-singh.md) से बताया जाता है, नाम अज्ञात और संतान का प्रमाण नहीं मिला; यह विवाह इनकी मृत्यु के बाद हुआ।
 - पूर्ववर्ती शासक: भतीजे [महाराजा प्रताप सिंह](rathore-bikaner-maharaja-pratap-singh.md), जिनके संरक्षक भी थे।
 - उत्तराधिकारी: पुत्र [महाराजा रतन सिंह](rathore-bikaner-maharaja-ratan-singh.md)।

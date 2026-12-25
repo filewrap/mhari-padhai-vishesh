@@ -20,11 +20,11 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Shalivahan_Singh", "https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheImperialGazetteerOfIndia-Volume14/TheImperialGazetteerOfIndia-Volume14_djvu.txt", "https://en.wikisource.org/wiki/Page:The_Imperial_Durbar_Album_of_the_Indian_princes,_chiefs_and_zamindars.djvu/103"]
 ---
 
-# महारावल सर शालिवाहन सिंह तृतीय
+# महारावल सर [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) सिंह तृतीय
 
 ## परिचय
-- बचपन का नाम: श्याम सिंह
-- जन्म: 12 जून 1887, जन्म नाम श्याम सिंह।
+- बचपन का नाम: श्याम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+- जन्म: 12 जून 1887, जन्म नाम श्याम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
 - पिता: खुशाल सिंह (लाठी के ठाकुर; बैरी साल की विधवाओं द्वारा गोद)
 - माता: अज्ञात
 - पत्नी/पति: हेत कंवर (सिरोही के महाराव केसरी सिंह की पुत्री, विवाह 16 फरवरी 1907); गुलाब कंवर (ध्रांगध्रा के महाराणा [मानसिंह द्वितीय](../../deora-chauhan/persons/man-singh-ii.md) की पुत्री, विवाह 25 नवंबर 1913)
@@ -38,7 +38,7 @@ sources: ["https://en.wikipedia.org/wiki/Shalivahan_Singh", "https://rajputs.net
 - कब से कब तक: 1891-1914
 - कुल कितने वर्ष: 23 वर्ष
 - राजधानी: जैसलमेर
-- राज्याभिषेक: 10 मार्च 1891 को गोद लेकर शालिवाहन नाम धारण किया; 14 दिसंबर 1908 को पूर्ण प्रशासनिक अधिकार मिले। मेयो कॉलेज, अजमेर में शिक्षा, 1906 में डिप्लोमा।
+- राज्याभिषेक: 10 मार्च 1891 को गोद लेकर [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) नाम धारण किया; 14 दिसंबर 1908 को पूर्ण प्रशासनिक अधिकार मिले। मेयो कॉलेज, अजमेर में शिक्षा, 1906 में डिप्लोमा।
 
 ## क्या किया
 - 1908 के बाद प्रशासन स्वयं संभाला और वित्तीय सुधार किए।

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Balwant_Singh_of_Bharatpur", "https://royalark.net/India/bharat3.htm", "https://indica.akshara.ink/archives/imperial-gazetteer-1907/imperialgazettee08grea?part=4"]
 ---
 
-# बलवंत सिंह
+# बलवंत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।

@@ -20,10 +20,10 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jai_Singh_Prabhakar", "https://rajras.in/ras/pre/rajasthan/history/naruka-dynasty-of-alwar/", "https://www.royalark.net/India/alwar4.htm", "https://en.wikipedia.org/wiki/Alwar_State"]
 ---
 
-# जय सिंह
+# जय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: अज्ञात। पूरा राजकीय नाम जय सिंह प्रभाकर था।
+- बचपन का नाम: अज्ञात। पूरा राजकीय नाम जय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) प्रभाकर था।
 - जन्म: 14 जून 1882, नगर महल, अलवर में।
 - पिता: [मंगल सिंह](mangal-singh-alwar.md)।
 - माता: रतलाम के राजा भैरों सिंह की पुत्री किशन कंवर।

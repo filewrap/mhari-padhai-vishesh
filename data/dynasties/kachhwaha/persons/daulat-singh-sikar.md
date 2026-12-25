@@ -19,7 +19,7 @@ successor: "राव शिव सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Dowlat_Singh", "https://rajputs.net/view/sikar", "https://www.sikaronline.in/guide/history-of-sikar"]
 ---
-# राव दौलत सिंह
+# राव [दौलत सिंह](../../guhila-sisodia/persons/shahpura-daulat-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -27,7 +27,7 @@ sources: ["https://en.wikipedia.org/wiki/Dowlat_Singh", "https://rajputs.net/vie
 - पिता: राव [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) (कांसली)
 - माता: अज्ञात
 - पत्नी/पति: 2 पत्नियाँ, नाम अज्ञात
-- पुत्र: शिव सिंह, स्व[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) और विष्णु सिंह
+- पुत्र: [शिव सिंह](../../guhila-sisodia/persons/dungarpur-shiv-singh.md), स्व[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) और विष्णु [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: राव [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) (पिता)
 - उत्तराधिकारी: [राव शिव सिंह](shiv-singh-sikar.md)
@@ -41,12 +41,12 @@ sources: ["https://en.wikipedia.org/wiki/Dowlat_Singh", "https://rajputs.net/vie
 ## क्या किया
 - सीकर ठिकाने के संस्थापक बने; वीरभान का बास का नाम पूर्वज शेखा की स्मृति में सीकर रखा कहा जाता है।
 - खंडेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) ने पिता [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) की हत्या के प्रायश्चित या शत्रुता मिटाने के लिए यह गांव दिया कहा जाता है।
-- दुजोद के फतेह सिंह और कांसली के दीप सिंह का समर्थन मिला कहा जाता है।
+- दुजोद के [फतेह सिंह](../../guhila-sisodia/persons/dungarpur-fateh-singh.md) और कांसली के दीप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) का समर्थन मिला कहा जाता है।
 
 ## निर्माण कार्य
 - महल: सीकर में निवास आरंभ किया।
 - हवेली: अज्ञात; प्रमाण नहीं मिला।
-- मंदिर: ज्येष्ठ पुत्र शिव सिंह के जन्म पर हर्ष पहाड़ी पर शिव मंदिर बनवाना कहा जाता है।
+- मंदिर: ज्येष्ठ पुत्र [शिव सिंह](../../guhila-sisodia/persons/dungarpur-shiv-singh.md) के जन्म पर हर्ष पहाड़ी पर शिव मंदिर बनवाना कहा जाता है।
 - किला/दुर्ग: 1687 ई. में सीकर किले की नींव रखी।
 - झील/तालाब/बावड़ी/कुआं: अज्ञात; प्रमाण नहीं मिला।
 - नगर/स्थान बसाया: सीकर नगर और ठिकाना बसाया।

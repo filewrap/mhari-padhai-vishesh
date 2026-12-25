@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# राव वीरसिंह
+# राव वीर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -56,7 +56,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - जीर्णोद्धार का निश्चित प्रमाण नहीं मिला।
 
 ## युद्ध
-- किसी युद्ध का निश्चित प्रमाण नहीं मिला। तारागढ़ 1354 का श्रेय राव बरसिंह को दिया जाता है, इन्हें नहीं; दोनों को एक मानने का प्रमाण नहीं मिला।
+- किसी युद्ध का निश्चित प्रमाण नहीं मिला। तारागढ़ 1354 का श्रेय राव बर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) को दिया जाता है, इन्हें नहीं; दोनों को एक मानने का प्रमाण नहीं मिला।
 
 ## संरक्षण
 - संरक्षण का प्रमाण नहीं मिला।

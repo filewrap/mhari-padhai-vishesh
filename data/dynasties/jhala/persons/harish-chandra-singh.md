@@ -20,10 +20,10 @@ verified: true
 sources: ["https://www.royalark.net/India/jhalawar4.htm", "https://rajputs.net/view/jhalawar", "https://en.wikipedia.org/wiki/Jhalawar_State", "https://en.wikisource.org/wiki/White_Paper_on_Indian_States_(1950)/Part_5/Formation_of_Unions/The_United_State_of_Rajasthan", "https://en.Wikisource.org/wiki/Page:White_Paper_on_Indian_States_(1950).pdf/342", "https://www.casemine.com/judgement/in/59fdbce9ce686e57592a6f74", "https://bharatnotes.com/ras/history-art-culture-rajasthan/integration-of-rajasthan/"]
 ---
 
-# हरीश चंद्र सिंह
+# हरीश चंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
 
 ## परिचय
-- बचपन का नाम: वीरेंद्र सिंह — जन्म महाराज कुमार वीरेंद्र सिंह बहादुर के रूप में हुआ; उत्तराधिकार पर शासन-नाम हरीश चंद्र लिया।
+- बचपन का नाम: वीरेंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) — जन्म महाराज कुमार वीरेंद्र सिंह बहादुर के रूप में हुआ; उत्तराधिकार पर शासन-नाम हरीश चंद्र लिया।
 - जन्म: 27 सितंबर 1921 को ऑक्सफोर्ड, इंग्लैंड में, जब पिता ऑक्सफोर्ड में थे। जन्म से ही युवराज रहे।
 - पिता: [राजेंद्र सिंह](rajendra-singh.md)।
 - माता: महारानी महेंद्र कुमारी, जन्म-नाम हीरा कँवर, कोटड़ा सांगानी से (मृत्यु 1999)। वे माता-पिता के एकमात्र पुत्र थे।
