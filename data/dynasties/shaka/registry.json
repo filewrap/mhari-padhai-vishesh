@@ -1,0 +1,324 @@
+{
+  "id": "shaka",
+  "name_hi": "शक / पश्चिमी क्षत्रप",
+  "name_en": "Shaka / Western Satraps",
+  "group": "outside",
+  "origin_summary_en": "Central Asian Iranian-speaking Shaka (Indo-Scythian) groups displaced southward in 2nd c. BCE via Sakastan to western India. Two houses: Kshaharata then Kardamaka; blood relation between them unproven, succession vs overlap disputed. Saka era 78 CE founder disputed (Chashtana hypothesis common, not proven).",
+  "origin_disputed": true,
+  "founder": "Kshaharata: unknown, earliest attested Abhiraka; Kardamaka: Chashtana son of Ysamotika",
+  "branches": [
+    {
+      "id": "kshaharata",
+      "name_hi": "क्षहरात वंश",
+      "name_en": "Kshaharata",
+      "area": "गुजरात, मालवा, उत्तरी कोंकण, अजमेर-पुष्कर संपर्क",
+      "period": "लगभग 35 ई. - विवादित अंत (लगभग 124/125 ई. या पहले)",
+      "person_count": 3,
+      "persons": [
+        {
+          "id": "abhiraka",
+          "name_hi": "अभिरक",
+          "name_en": "Abhiraka",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "bhumaka",
+          "name_hi": "भूमक",
+          "name_en": "Bhumaka",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "nahapana",
+          "name_hi": "नहपान",
+          "name_en": "Nahapana",
+          "reign_start": "विवादित",
+          "reign_end": "विवादित",
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "kardamaka-chashtana",
+      "name_hi": "कार्दमक वंश (चष्टन परिवार)",
+      "name_en": "Kardamaka, family of Chashtana",
+      "area": "उज्जैन/मालवा, सौराष्ट्र, गुजरात, कच्छ; मरु व कुकुर का दावा",
+      "period": "लगभग 78-304 ई.",
+      "person_count": 20,
+      "persons": [
+        {
+          "id": "chashtana",
+          "name_hi": "चष्टन",
+          "name_en": "Chashtana",
+          "reign_start": "लगभग 78",
+          "reign_end": "130 के बाद अज्ञात",
+          "notable": true
+        },
+        {
+          "id": "jayadaman",
+          "name_hi": "जयदामन",
+          "name_en": "Jayadaman",
+          "reign_start": "",
+          "reign_end": "लगभग 130",
+          "notable": false
+        },
+        {
+          "id": "rudradaman-1",
+          "name_hi": "रुद्रदामन प्रथम",
+          "name_en": "Rudradaman I",
+          "reign_start": "लगभग 130",
+          "reign_end": "150 के बाद, कुछ मतों में लगभग 165",
+          "notable": true
+        },
+        {
+          "id": "damajadasri-1",
+          "name_hi": "दामजदश्री प्रथम",
+          "name_en": "Damajadasri I",
+          "reign_start": "लगभग 170",
+          "reign_end": "लगभग 175",
+          "notable": false
+        },
+        {
+          "id": "jivadaman",
+          "name_hi": "जीवदामन",
+          "name_en": "Jivadaman",
+          "reign_start": "178",
+          "reign_end": "181, पुनः 197-199",
+          "notable": false
+        },
+        {
+          "id": "rudrasimha-1",
+          "name_hi": "रुद्रसिंह प्रथम",
+          "name_en": "Rudrasimha I",
+          "reign_start": "180",
+          "reign_end": "188, पुनः 191-197",
+          "notable": false
+        },
+        {
+          "id": "satyadaman",
+          "name_hi": "सत्यदामन",
+          "name_en": "Satyadaman",
+          "reign_start": "लगभग 197",
+          "reign_end": "लगभग 198",
+          "notable": false
+        },
+        {
+          "id": "rudrasena-1",
+          "name_hi": "रुद्रसेन प्रथम",
+          "name_en": "Rudrasena I",
+          "reign_start": "लगभग 200",
+          "reign_end": "लगभग 222",
+          "notable": false
+        },
+        {
+          "id": "prthivisena",
+          "name_hi": "पृथिवीसेन",
+          "name_en": "Prthivisena",
+          "reign_start": "लगभग 222",
+          "reign_end": "लगभग 222",
+          "notable": false
+        },
+        {
+          "id": "samghadaman",
+          "name_hi": "संघदामन",
+          "name_en": "Samghadaman",
+          "reign_start": "लगभग 222",
+          "reign_end": "लगभग 223",
+          "notable": false
+        },
+        {
+          "id": "damasena",
+          "name_hi": "दामसेन",
+          "name_en": "Damasena",
+          "reign_start": "लगभग 223",
+          "reign_end": "लगभग 232",
+          "notable": false
+        },
+        {
+          "id": "damajadasri-2",
+          "name_hi": "दामजदश्री द्वितीय",
+          "name_en": "Damajadasri II",
+          "reign_start": "लगभग 232",
+          "reign_end": "लगभग 239",
+          "notable": false
+        },
+        {
+          "id": "viradaman",
+          "name_hi": "वीरदामन",
+          "name_en": "Viradaman",
+          "reign_start": "लगभग 234",
+          "reign_end": "लगभग 238",
+          "notable": false
+        },
+        {
+          "id": "yasodaman-1",
+          "name_hi": "यशोदामन प्रथम",
+          "name_en": "Yasodaman I",
+          "reign_start": "लगभग 239",
+          "reign_end": "लगभग 239",
+          "notable": false
+        },
+        {
+          "id": "vijayasena",
+          "name_hi": "विजयसेन",
+          "name_en": "Vijayasena",
+          "reign_start": "लगभग 239",
+          "reign_end": "लगभग 250",
+          "notable": false
+        },
+        {
+          "id": "damajadasri-3",
+          "name_hi": "दामजदश्री तृतीय",
+          "name_en": "Damajadasri III",
+          "reign_start": "लगभग 251",
+          "reign_end": "लगभग 255",
+          "notable": false
+        },
+        {
+          "id": "rudrasena-2",
+          "name_hi": "रुद्रसेन द्वितीय",
+          "name_en": "Rudrasena II",
+          "reign_start": "लगभग 255",
+          "reign_end": "लगभग 277",
+          "notable": true
+        },
+        {
+          "id": "visvasimha",
+          "name_hi": "विश्वसिंह",
+          "name_en": "Visvasimha",
+          "reign_start": "लगभग 277",
+          "reign_end": "लगभग 282",
+          "notable": false
+        },
+        {
+          "id": "bhartrdaman",
+          "name_hi": "भर्तृदामन",
+          "name_en": "Bhartrdaman",
+          "reign_start": "लगभग 282",
+          "reign_end": "लगभग 295",
+          "notable": false
+        },
+        {
+          "id": "visvasena",
+          "name_hi": "विश्वसेन",
+          "name_en": "Visvasena",
+          "reign_start": "लगभग 293",
+          "reign_end": "लगभग 304",
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "kardamaka-rudrasimha-2",
+      "name_hi": "रुद्रसिंह द्वितीय परिवार",
+      "name_en": "Family of Rudrasimha II",
+      "area": "मालवा, गुजरात, सौराष्ट्र, काठियावाड़",
+      "period": "लगभग 304-395/415 ई. (अंत विवादित)",
+      "person_count": 7,
+      "persons": [
+        {
+          "id": "rudrasimha-2",
+          "name_hi": "रुद्रसिंह द्वितीय",
+          "name_en": "Rudrasimha II",
+          "reign_start": "लगभग 304",
+          "reign_end": "लगभग 348",
+          "notable": true
+        },
+        {
+          "id": "yasodaman-2",
+          "name_hi": "यशोदामन द्वितीय",
+          "name_en": "Yasodaman II",
+          "reign_start": "लगभग 317",
+          "reign_end": "लगभग 332",
+          "notable": false
+        },
+        {
+          "id": "rudradaman-2",
+          "name_hi": "रुद्रदामन द्वितीय",
+          "name_en": "Rudradaman II",
+          "reign_start": "लगभग 332",
+          "reign_end": "लगभग 348",
+          "notable": false
+        },
+        {
+          "id": "rudrasena-3",
+          "name_hi": "रुद्रसेन तृतीय",
+          "name_en": "Rudrasena III",
+          "reign_start": "लगभग 348",
+          "reign_end": "लगभग 380",
+          "notable": true
+        },
+        {
+          "id": "simhasena",
+          "name_hi": "सिंहसेन",
+          "name_en": "Simhasena",
+          "reign_start": "लगभग 380",
+          "reign_end": "लगभग 384/385",
+          "notable": false
+        },
+        {
+          "id": "rudrasena-4",
+          "name_hi": "रुद्रसेन चतुर्थ",
+          "name_en": "Rudrasena IV",
+          "reign_start": "लगभग 382",
+          "reign_end": "लगभग 388",
+          "notable": false
+        },
+        {
+          "id": "rudrasimha-3",
+          "name_hi": "रुद्रसिंह तृतीय",
+          "name_en": "Rudrasimha III",
+          "reign_start": "लगभग 388",
+          "reign_end": "विवादित 395/409-415",
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 30,
+  "uncertain_persons": [
+    {
+      "id": "isvaradatta",
+      "name_hi": "ईश्वरदत्त",
+      "name_en": "Isvaradatta",
+      "note": "Usurper/intruder, not counted in 30; placement disputed c.188-190 or c.236-239 CE"
+    },
+    {
+      "id": "sridharavarman",
+      "name_hi": "श्रीधर वर्मन",
+      "name_en": "Sridharavarman",
+      "note": "Saka chief around Vidisha/Sanchi/Eran c.339-368, probably different family, not counted"
+    },
+    {
+      "id": "ushavadata",
+      "name_hi": "उषवदात",
+      "name_en": "Ushavadata",
+      "note": "Nahapana's son-in-law/viceroy, not king; Pushkar donation"
+    }
+  ],
+  "golden_period": "Rudradaman I (c.130-150+ CE): Junagadh inscription 150 CE, Maru/Kukura claims, Sudarshana lake repair; 'golden period' is conventional label, not formal term.",
+  "connections": [
+    "Rajasthan: no known Western Satrap inscription on Rajasthan soil; evidence is Ushavadata Pushkar bath+3000 cows+village (date disputed), Uttamabhadra-Malava campaign (Ajmer location inferred), Rudradaman claim Maru=Marwar and Kukura=eastern Rajputana (Rapson identifications, panegyric), Matsya not evidenced, Bhumaka/Nahapana coins Ajmer area, Sarvania Banswara hoard 2393 coins c.179-351 CE",
+    "Gautamiputra Satakarni destroyed Nahapana/Kshaharata family (Jogalthembi restruck coins)",
+    "Rudradaman I daughter married Vashishtiputra Satakarni (Kanheri inscription, daughter name not preserved)",
+    "Nandsa 226 CE Malava liberation, enemy unnamed, inferred Western Kshatrapas",
+    "Chandragupta II ended Rudrasimha III, date disputed 395/397-409/415; Gupta silver imitated Satrap design",
+    "Vikramaditya 57 BCE Shaka-defeat tradition is legend/unproven"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Indo-Scythian_dynasties_and_rulers",
+    "https://en.wikipedia.org/wiki/Ksaharata",
+    "https://en.wikipedia.org/wiki/Rudradaman",
+    "https://jainqq.org/explore/032562/58",
+    "https://en.wikipedia.org/wiki/Chandragupta_II",
+    "https://en.wikipedia.org/wiki/Vikramaditya",
+    "https://archive.org/stream/in.gov.ignca.22186/22186_djvu.txt",
+    "https://www.whatisindia.com/inscriptions/earlyguptakings/politicalhistory53.html",
+    "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_27/032581/350",
+    "https://bepclots.bihar.gov.in/ptyrdimu/2021/07/Class-12-History-Part-1-Chapter-2-EM.pdf"
+  ],
+  "verified": true
+}
