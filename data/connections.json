@@ -1,6 +1,1701 @@
 {
   "connections": [
     {
+      "from": "abd-al-malik-ibn-misma",
+      "to_name": "मिस्मा (पूरा नाम अब्द अल-मलिक इब्न मिस्मा इब्न मालिक इब्न मिस्मा बताया जाता है)",
+      "type": "father"
+    },
+    {
+      "from": "abd-al-malik-ibn-misma",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "abd-al-malik-ibn-misma",
+      "to_name": "हबीब इब्न अल-मुहल्लब",
+      "type": "predecessor"
+    },
+    {
+      "from": "abd-al-malik-ibn-misma",
+      "to_name": "अम्र इब्न मुस्लिम (720 तक रहे)",
+      "type": "successor"
+    },
+    {
+      "from": "abd-al-malik-ibn-misma",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik-ibn-misma",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik-ibn-misma",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "मरवान प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "आइशा बिन्त मुआविया इब्न अल-मुग़ीरा",
+      "type": "mother"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "मरवान प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "अल-वलीद प्रथम (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "वल्लादा बिन्त अल-अब्बास",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "आतिका बिन्त यज़ीद प्रथम",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "आइशा बिन्त हिशाम इब्न इस्माईल अल-मख़ज़ूमी",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "उम्म अय्यूब बिन्त अम्र",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "आइशा बिन्त मूसा",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "उम्म अल-मुग़ीरा",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "उम्म अबीहा बिन्त अब्द अल्लाह",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "शक़रा बिन्त सलामा",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "अल-वलीद प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "सुलैमान",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "यज़ीद द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "हिशाम",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "मसलमा",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "मरवान अल-अकबर",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "मरवान अल-असग़र",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "मुआविया",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "अल-हकम",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "अल-मुंधिर",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "अनबसा",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "अल-हज्जाज",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "सईद अल-ख़ैर",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "बक्कार",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "उम्म कुलसूम",
+      "type": "daughter"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "आइशा",
+      "type": "daughter"
+    },
+    {
+      "from": "abd-al-malik",
+      "to_name": "फ़ातिमा",
+      "type": "daughter"
+    },
+    {
+      "from": "al-hakam-ibn-awana",
+      "to_name": "अवाना अल-कल्बी (केवल नाम से ज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "al-hakam-ibn-awana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "al-hakam-ibn-awana",
+      "to_name": "तमीम इब्न ज़ैद अल-उतबी",
+      "type": "predecessor"
+    },
+    {
+      "from": "al-hakam-ibn-awana",
+      "to_name": "अम्र इब्न मुहम्मद इब्न अल-क़ासिम",
+      "type": "successor"
+    },
+    {
+      "from": "al-hakam-ibn-awana",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "al-hakam-ibn-awana",
+      "to_name": "अवाना इब्न अल-हकम",
+      "type": "son"
+    },
+    {
+      "from": "al-hakam-ibn-awana",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "अब्द अल-मलिक",
+      "type": "father"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "वल्लादा बिन्त अल-अब्बास",
+      "type": "mother"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "अब्द अल-मलिक (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "सुलैमान (भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "उम्म अल-बनीन बिन्त अब्द अल-अज़ीज़",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "उम्म अब्द अल्लाह बिन्त अब्द अल्लाह",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "इज़्ज़ा बिन्त अब्द अल-अज़ीज़",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "नफ़ीसा बिन्त ज़ैद",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "ज़ैनब बिन्त अल-हसन",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "आमिना बिन्त सईद",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "शाह-ए-अफ़रीद बिन्त पेरोज़ तृतीय",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "बुदैरा/सुआर",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "अल-अब्बास",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "अब्द अल-अज़ीज़",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "उमर",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "बिश्र",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "मसरूर",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "यज़ीद तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "इब्राहीम",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "अनबसा",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "मरवान",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "ख़ालिद",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "मसलमा",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "मंसूर",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-i",
+      "to_name": "आइशा",
+      "type": "daughter"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "यज़ीद द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "उम्म अल-हज्जाज बिन्त मुहम्मद इब्न यूसुफ़",
+      "type": "mother"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "हिशाम इब्न अब्द अल-मलिक",
+      "type": "predecessor"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "यज़ीद तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "आतिका बिन्त उस्मान इब्न मुहम्मद",
+      "type": "spouse"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "अल-हकम",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "उस्मान",
+      "type": "son"
+    },
+    {
+      "from": "al-walid-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "amr-ibn-muhammad",
+      "to_name": "मुहम्मद इब्न अल-क़ासिम",
+      "type": "father"
+    },
+    {
+      "from": "amr-ibn-muhammad",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "amr-ibn-muhammad",
+      "to_name": "अल-हकम इब्न अवाना अल-कल्बी",
+      "type": "predecessor"
+    },
+    {
+      "from": "amr-ibn-muhammad",
+      "to_name": "यज़ीद इब्न इरार अल-कल्बी (नाम व कार्यकाल अनिश्चित)",
+      "type": "successor"
+    },
+    {
+      "from": "amr-ibn-muhammad",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "amr-ibn-muhammad",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "amr-ibn-muhammad",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "amr-ibn-muslim",
+      "to_name": "मुस्लिम इब्न अम्र अल-बाहिली",
+      "type": "father"
+    },
+    {
+      "from": "amr-ibn-muslim",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "amr-ibn-muslim",
+      "to_name": "अब्द अल-मलिक इब्न मिस्मा",
+      "type": "predecessor"
+    },
+    {
+      "from": "amr-ibn-muslim",
+      "to_name": "उबैदल्लाह इब्न अली अल-सुलामी (721 से; बीच में मुहल्लबी विद्रोह का अंतराल)",
+      "type": "successor"
+    },
+    {
+      "from": "amr-ibn-muslim",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "amr-ibn-muslim",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "amr-ibn-muslim",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "budail-ibn-tahfa",
+      "to_name": "तहफ़ा (केवल नाम में 'इब्न तहफ़ा' से ज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "budail-ibn-tahfa",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "budail-ibn-tahfa",
+      "to_name": "उबैदुल्लाह इब्न नभान (देवल अभियान में पूर्व सेनापति)",
+      "type": "predecessor"
+    },
+    {
+      "from": "budail-ibn-tahfa",
+      "to_name": "मुहम्मद इब्न अल-क़ासिम (अगला, बड़ा सिंध अभियान)",
+      "type": "successor"
+    },
+    {
+      "from": "budail-ibn-tahfa",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "budail-ibn-tahfa",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "budail-ibn-tahfa",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "habib-ibn-al-muhallab",
+      "to_name": "अल-मुहल्लब इब्न अबी सुफ़रा",
+      "type": "father"
+    },
+    {
+      "from": "habib-ibn-al-muhallab",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "habib-ibn-al-muhallab",
+      "to_name": "मुहम्मद इब्न अल-क़ासिम (सैन्य कार्य; वित्तीय कार्य यज़ीद इब्न अबी कबशा आदि के पास रहा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "habib-ibn-al-muhallab",
+      "to_name": "अब्द अल-मलिक इब्न मिस्मा",
+      "type": "successor"
+    },
+    {
+      "from": "habib-ibn-al-muhallab",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "habib-ibn-al-muhallab",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "habib-ibn-al-muhallab",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "hisham",
+      "to_name": "अब्द अल-मलिक इब्न मरवान",
+      "type": "father"
+    },
+    {
+      "from": "hisham",
+      "to_name": "आइशा बिन्त हिशाम",
+      "type": "mother"
+    },
+    {
+      "from": "hisham",
+      "to_name": "यज़ीद द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "hisham",
+      "to_name": "अल-वलीद द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "hisham",
+      "to_name": "उम्म हकीम बिन्त याहया इब्न अल-हकम",
+      "type": "spouse"
+    },
+    {
+      "from": "hisham",
+      "to_name": "रुक़य्या बिन्त अब्द अल्लाह इब्न अम्र इब्न उस्मान",
+      "type": "spouse"
+    },
+    {
+      "from": "hisham",
+      "to_name": "उम्म उस्मान बिन्त सईद इब्न ख़ालिद",
+      "type": "spouse"
+    },
+    {
+      "from": "hisham",
+      "to_name": "अब्दा बिन्त अब्द अल्लाह इब्न यज़ीद प्रथम",
+      "type": "spouse"
+    },
+    {
+      "from": "hisham",
+      "to_name": "मसलमा",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "मुआविया",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "सुलैमान",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "यज़ीद अल-अफ़क़म",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "सईद",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "मरवान",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "अब्द अल-रहमान",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "क़ुरैश",
+      "type": "son"
+    },
+    {
+      "from": "hisham",
+      "to_name": "आइशा",
+      "type": "daughter"
+    },
+    {
+      "from": "hisham",
+      "to_name": "उम्म हिशाम",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim-ibn-al-walid",
+      "to_name": "अल-वलीद प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "ibrahim-ibn-al-walid",
+      "to_name": "सुआर (या बुदैरा)",
+      "type": "mother"
+    },
+    {
+      "from": "ibrahim-ibn-al-walid",
+      "to_name": "यज़ीद तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "ibrahim-ibn-al-walid",
+      "to_name": "मरवान द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "ibrahim-ibn-al-walid",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim-ibn-al-walid",
+      "to_name": "इसहाक़",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim-ibn-al-walid",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "imran-ibn-al-numan",
+      "to_name": "अल-नुमान (केवल नाम में 'इब्न अल-नुमान' से ज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "imran-ibn-al-numan",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "imran-ibn-al-numan",
+      "to_name": "उबैदल्लाह इब्न अबी कबशा (वित्तीय)",
+      "type": "predecessor"
+    },
+    {
+      "from": "imran-ibn-al-numan",
+      "to_name": "हबीब इब्न अल-मुहल्लब (वित्तीय व सैन्य दोनों कार्य संयुक्त)",
+      "type": "successor"
+    },
+    {
+      "from": "imran-ibn-al-numan",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "imran-ibn-al-numan",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "imran-ibn-al-numan",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "junayd",
+      "to_name": "अब्द अल-रहमान अल-मुर्री",
+      "type": "father"
+    },
+    {
+      "from": "junayd",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "junayd",
+      "to_name": "उबैदल्लाह इब्न अली अल-सुलामी",
+      "type": "predecessor"
+    },
+    {
+      "from": "junayd",
+      "to_name": "तमीम इब्न ज़ैद अल-उतबी",
+      "type": "successor"
+    },
+    {
+      "from": "junayd",
+      "to_name": "अल-फ़ादिला बिंत यज़ीद इब्न अल-मुहल्लब (ख़ुरासान-काल का विवाह)",
+      "type": "spouse"
+    },
+    {
+      "from": "junayd",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "junayd",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "mansur-ibn-jumhur",
+      "to_name": "जुमहूर अल-कल्बी (केवल नाम से ज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "mansur-ibn-jumhur",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mansur-ibn-jumhur",
+      "to_name": "यज़ीद इब्न इरार अल-कल्बी (नाम व कार्यकाल अनिश्चित)",
+      "type": "predecessor"
+    },
+    {
+      "from": "mansur-ibn-jumhur",
+      "to_name": "मूसा इब्न काब अल-तमीमी (अब्बासी राज्यपाल, 752 से; बीच में मुग़ल्लिस अल-अब्दी का संक्षिप्त प्रकरण)",
+      "type": "successor"
+    },
+    {
+      "from": "mansur-ibn-jumhur",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "mansur-ibn-jumhur",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "mansur-ibn-jumhur",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अल-हकम इब्न अबी अल-आस",
+      "type": "father"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "आमिना बिन्त अलक़मा अल-किनानिया",
+      "type": "mother"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "मुआविया द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अब्द अल-मलिक (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "आइशा बिन्त मुआविया इब्न अल-मुग़ीरा",
+      "type": "spouse"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "लैला बिन्त ज़ब्बान",
+      "type": "spouse"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "क़ुतैया बिन्त बिश्र",
+      "type": "spouse"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "उम्म अबान बिन्त उस्मान इब्न अफ़्फ़ान",
+      "type": "spouse"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "ज़ैनब बिन्त उमर अल-मख़ज़ूमिया",
+      "type": "spouse"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "उम्म हाशिम फ़ाख़िता (यज़ीद प्रथम की विधवा)",
+      "type": "spouse"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अब्द अल-मलिक",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अब्द अल-अज़ीज़",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "बिश्र",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अबान",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "उबैद अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "उमर",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "मुआविया",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "उस्मान",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अय्यूब",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "दाऊद",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अब्द अल-रहमान",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "उम्म अम्र",
+      "type": "daughter"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "उम्म उस्मान",
+      "type": "daughter"
+    },
+    {
+      "from": "marwan-i",
+      "to_name": "रमला",
+      "type": "daughter"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "मुहम्मद इब्न मरवान",
+      "type": "father"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "अज्ञात (रय्या या तरूबा नाम की दासी-पत्नी बताई जाती है)",
+      "type": "mother"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "इब्राहीम इब्न अल-वलीद",
+      "type": "predecessor"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "अबू अल-अब्बास अल-सफ़्फ़ाह (अब्बासी ख़लीफ़ा)",
+      "type": "successor"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "मुज़ना",
+      "type": "spouse"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "उबैदल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "अब्द अल-मलिक",
+      "type": "son"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "marwan-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "अबू सुफ़यान इब्न हर्ब",
+      "type": "father"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "हिंद बिन्त उतबा",
+      "type": "mother"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "हसन इब्न अली (ख़लीफ़ा के रूप में); उमय्यद ख़िलाफ़त के संस्थापक स्वयं",
+      "type": "predecessor"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "यज़ीद प्रथम (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "कतवा बिन्त क़ुरैज़ा",
+      "type": "spouse"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "फ़ाख़िता बिन्त क़ुरैज़ा",
+      "type": "spouse"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "मैसून बिन्त बहदल अल-कलबिया",
+      "type": "spouse"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "नाइला बिन्त उमारा अल-कलबिया",
+      "type": "spouse"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "यज़ीद प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "muawiya-i",
+      "to_name": "रमला",
+      "type": "daughter"
+    },
+    {
+      "from": "muawiya-ii",
+      "to_name": "यज़ीद प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "muawiya-ii",
+      "to_name": "अज्ञात (बनू कलब से बताई जाती हैं; फ़ाख़िता से भ्रम होता है)",
+      "type": "mother"
+    },
+    {
+      "from": "muawiya-ii",
+      "to_name": "यज़ीद प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "muawiya-ii",
+      "to_name": "मरवान प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "muawiya-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "muawiya-ii",
+      "to_name": "अज्ञात (संतान नहीं बताई जाती)",
+      "type": "son"
+    },
+    {
+      "from": "muawiya-ii",
+      "to_name": "अज्ञात (संतान नहीं बताई जाती)",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-ibn-al-qasim",
+      "to_name": "अल-क़ासिम (पूरा नाम अल-क़ासिम इब्न मुहम्मद इब्न अल-हकम / कुछ सूचियों में अल-क़ासिम इब्न यूसुफ़ अल-सक़फ़ी — विवादित)",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-ibn-al-qasim",
+      "to_name": "हबीबत अल-उज़्मा (चचनामा-आधारित उल्लेख)",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-ibn-al-qasim",
+      "to_name": "बुदैल इब्न तहफ़ा (असफल देवल सेनापति; राज्यपाल के रूप में ये पहले थे)",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-ibn-al-qasim",
+      "to_name": "यज़ीद इब्न अबी कबशा (वित्तीय) व हबीब इब्न अल-मुहल्लब (सैन्य) — 715 में कार्य विभाजित हुआ",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-ibn-al-qasim",
+      "to_name": "विवादित — ज़ैनब अथवा ज़ुबैदा (अल-हज्जाज से संबंधित बताई जाती हैं; निश्चित नहीं)",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-ibn-al-qasim",
+      "to_name": "अम्र इब्न मुहम्मद (बाद में सिंध के राज्यपाल, लगभग 740–744)",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ibn-al-qasim",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अब्द अल-मलिक",
+      "type": "father"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "वल्लादा बिन्त अल-अब्बास",
+      "type": "mother"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अल-वलीद प्रथम (भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "उमर द्वितीय (चचेरा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "उम्म अबान बिन्त अबान",
+      "type": "spouse"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "उम्म यज़ीद बिन्त अब्द अल्लाह",
+      "type": "spouse"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "उम्म अम्र बिन्त अब्द अल्लाह",
+      "type": "spouse"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "आइशा बिन्त अब्द अल्लाह",
+      "type": "spouse"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "सुदा बिन्त यहया",
+      "type": "spouse"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अय्यूब",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "दाऊद",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "यज़ीद",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अब्द अल-वाहिद",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अल-क़ासिम",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "सईद",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "यहया",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अल-हारिस",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अम्र",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "उमर",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अब्द अल-रहमान",
+      "type": "son"
+    },
+    {
+      "from": "sulayman",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "tamim-ibn-zayd",
+      "to_name": "ज़ैद अल-उतबी (केवल नाम से ज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "tamim-ibn-zayd",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "tamim-ibn-zayd",
+      "to_name": "जुनैद इब्न अब्द अल-रहमान अल-मुर्री",
+      "type": "predecessor"
+    },
+    {
+      "from": "tamim-ibn-zayd",
+      "to_name": "अल-हकम इब्न अवाना अल-कल्बी",
+      "type": "successor"
+    },
+    {
+      "from": "tamim-ibn-zayd",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "tamim-ibn-zayd",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "tamim-ibn-zayd",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ubaydallah-ibn-abi-kabsha",
+      "to_name": "अबू कबशा (कुन्या मात्र; वास्तविक नाम अज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "ubaydallah-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ubaydallah-ibn-abi-kabsha",
+      "to_name": "यज़ीद इब्न अबी कबशा (वित्तीय; भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ubaydallah-ibn-abi-kabsha",
+      "to_name": "इमरान इब्न अल-नुमान (वित्तीय)",
+      "type": "successor"
+    },
+    {
+      "from": "ubaydallah-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ubaydallah-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "ubaydallah-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ubaydallah-ibn-ali",
+      "to_name": "अली (केवल नाम से ज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "ubaydallah-ibn-ali",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ubaydallah-ibn-ali",
+      "to_name": "अम्र इब्न मुस्लिम अल-बाहिली (बीच में मुहल्लबी विद्रोह का अंतराल)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ubaydallah-ibn-ali",
+      "to_name": "जुनैद इब्न अब्द अल-रहमान अल-मुर्री (723 से)",
+      "type": "successor"
+    },
+    {
+      "from": "ubaydallah-ibn-ali",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ubaydallah-ibn-ali",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "ubaydallah-ibn-ali",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ubaydullah-ibn-nabhan",
+      "to_name": "नभान (केवल नाम में 'इब्न नभान' से ज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "ubaydullah-ibn-nabhan",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ubaydullah-ibn-nabhan",
+      "to_name": "अज्ञात (सिंध में कोई पूर्ववर्ती अरब राज्यपाल नहीं)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ubaydullah-ibn-nabhan",
+      "to_name": "बुदैल इब्न तहफ़ा (देवल अभियान में अगला सेनापति)",
+      "type": "successor"
+    },
+    {
+      "from": "ubaydullah-ibn-nabhan",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ubaydullah-ibn-nabhan",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "ubaydullah-ibn-nabhan",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "अब्द अल-अज़ीज़ इब्न मरवान",
+      "type": "father"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "लैला बिन्त आसिम",
+      "type": "mother"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "सुलैमान इब्न अब्द अल-मलिक",
+      "type": "predecessor"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "यज़ीद द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "फ़ातिमा बिन्त अब्द अल-मलिक",
+      "type": "spouse"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "उम्म शुऐब बिन्त शुऐब इब्न ज़ब्बान",
+      "type": "spouse"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "लमीस बिन्त अली",
+      "type": "spouse"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "अब्द अल-अज़ीज़",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "अब्द अल-मलिक",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "अल-वलीद",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "आसिम",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "अब्द अल-रहमान",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "सुलैमान",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "मसलमा",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "ज़ैद",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "उबैदल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "उस्मान",
+      "type": "son"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "उम्म अम्मार (विवादित सूची)",
+      "type": "daughter"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "अमीना (विवादित सूची)",
+      "type": "daughter"
+    },
+    {
+      "from": "umar-ii",
+      "to_name": "उम्म अब्द अल्लाह (विवादित सूची)",
+      "type": "daughter"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "मुआविया प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "मैसून बिन्त बहदल",
+      "type": "mother"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "मुआविया प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "मुआविया द्वितीय (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "फ़ाख़िता बिन्त अबी हिशाम (उम्म ख़ालिद)",
+      "type": "spouse"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "उम्म कुलसूम बिन्त अब्द अल्लाह",
+      "type": "spouse"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "मुआविया द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "ख़ालिद",
+      "type": "son"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "yazid-i",
+      "to_name": "आतिका",
+      "type": "daughter"
+    },
+    {
+      "from": "yazid-ibn-abi-kabsha",
+      "to_name": "अबू कबशा (कुन्या मात्र; वास्तविक नाम अज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "yazid-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yazid-ibn-abi-kabsha",
+      "to_name": "मुहम्मद इब्न अल-क़ासिम (वित्तीय कार्य इनको मिला)",
+      "type": "predecessor"
+    },
+    {
+      "from": "yazid-ibn-abi-kabsha",
+      "to_name": "उबैदल्लाह इब्न अबी कबशा (वित्तीय; भाई) — सैन्य कार्य हबीब इब्न अल-मुहल्लब को",
+      "type": "successor"
+    },
+    {
+      "from": "yazid-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "yazid-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ibn-abi-kabsha",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "yazid-ibn-irar",
+      "to_name": "इरार अल-कल्बी (केवल नाम से ज्ञात, पाठ अनिश्चित)",
+      "type": "father"
+    },
+    {
+      "from": "yazid-ibn-irar",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yazid-ibn-irar",
+      "to_name": "अम्र इब्न मुहम्मद इब्न अल-क़ासिम",
+      "type": "predecessor"
+    },
+    {
+      "from": "yazid-ibn-irar",
+      "to_name": "मंसूर इब्न जुमहूर अल-कल्बी (विद्रोही धारक)",
+      "type": "successor"
+    },
+    {
+      "from": "yazid-ibn-irar",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "yazid-ibn-irar",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ibn-irar",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अब्द अल-मलिक इब्न मरवान",
+      "type": "father"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "आतिका बिन्त यज़ीद",
+      "type": "mother"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "उमर द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "हिशाम इब्न अब्द अल-मलिक",
+      "type": "successor"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "उम्म अल-हज्जाज बिन्त मुहम्मद इब्न यूसुफ़",
+      "type": "spouse"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "सुदा बिन्त अब्द अल्लाह इब्न अम्र इब्न उस्मान",
+      "type": "spouse"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अल-हज्जाज",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अल-वलीद द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अल-ग़म्र",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अल-नुमान",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अब्द अल-जब्बार",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "याहया",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अबू सुलैमान",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "हाशिम",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अल-अव्वाम",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "अब्द अल्लाह",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "सुलैमान",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "दाऊद",
+      "type": "son"
+    },
+    {
+      "from": "yazid-ii",
+      "to_name": "आइशा",
+      "type": "daughter"
+    },
+    {
+      "from": "yazid-iii",
+      "to_name": "अल-वलीद प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "yazid-iii",
+      "to_name": "शाह-ए-आफ़रीद बिन्त पेरोज़ तृतीय",
+      "type": "mother"
+    },
+    {
+      "from": "yazid-iii",
+      "to_name": "अल-वलीद द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "yazid-iii",
+      "to_name": "इब्राहीम इब्न अल-वलीद",
+      "type": "successor"
+    },
+    {
+      "from": "yazid-iii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "yazid-iii",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "yazid-iii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
       "from": "abbas-ibn-muhammad-bamiyan",
       "to_name": "शम्सुद्दीन मुहम्मद",
       "type": "father"

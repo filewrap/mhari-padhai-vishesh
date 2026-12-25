@@ -1,6 +1,915 @@
 {
   "persons": [
     {
+      "id": "abd-al-malik-ibn-misma",
+      "name_hi": "अब्द अल-मलिक इब्न मिस्मा",
+      "name_en": "Abd al-Malik ibn Misma",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "717",
+      "reign_end": "अज्ञात (717 के बाद, 720 से पहले समाप्त; हटाए गए)",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित मुख्यालय सिद्ध नहीं)",
+      "father": "मिस्मा (पूरा नाम अब्द अल-मलिक इब्न मिस्मा इब्न मालिक इब्न मिस्मा बताया जाता है)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "हबीब इब्न अल-मुहल्लब",
+      "successor": "अम्र इब्न मुस्लिम (720 तक रहे)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/abd-al-malik-ibn-misma.md"
+    },
+    {
+      "id": "abd-al-malik",
+      "name_hi": "अब्द अल-मलिक",
+      "name_en": "Abd al-Malik",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "685",
+      "reign_end": "705",
+      "capital_hi": "दमिश्क़",
+      "father": "मरवान प्रथम",
+      "mother": "आइशा बिन्त मुआविया इब्न अल-मुग़ीरा",
+      "spouse": [
+        "वल्लादा बिन्त अल-अब्बास",
+        "आतिका बिन्त यज़ीद प्रथम",
+        "आइशा बिन्त हिशाम इब्न इस्माईल अल-मख़ज़ूमी",
+        "उम्म अय्यूब बिन्त अम्र",
+        "आइशा बिन्त मूसा",
+        "उम्म अल-मुग़ीरा",
+        "उम्म अबीहा बिन्त अब्द अल्लाह",
+        "शक़रा बिन्त सलामा"
+      ],
+      "sons": [
+        "अल-वलीद प्रथम",
+        "सुलैमान",
+        "यज़ीद द्वितीय",
+        "हिशाम",
+        "अब्द अल्लाह",
+        "मसलमा",
+        "मरवान अल-अकबर",
+        "मरवान अल-असग़र",
+        "मुहम्मद",
+        "मुआविया",
+        "अल-हकम",
+        "अल-मुंधिर",
+        "अनबसा",
+        "अल-हज्जाज",
+        "सईद अल-ख़ैर",
+        "बक्कार"
+      ],
+      "daughters": [
+        "उम्म कुलसूम",
+        "आइशा",
+        "फ़ातिमा"
+      ],
+      "predecessor": "मरवान प्रथम (पिता)",
+      "successor": "अल-वलीद प्रथम (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/abd-al-malik.md"
+    },
+    {
+      "id": "al-hakam-ibn-awana",
+      "name_hi": "अल-हकम इब्न अवाना",
+      "name_en": "al-Hakam ibn Awana al-Kalbi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "731",
+      "reign_end": "740",
+      "capital_hi": "अल-महफ़ूज़ा (स्वयं बसाया गया सैन्य नगर, सिंध)",
+      "father": "अवाना अल-कल्बी (केवल नाम से ज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अवाना इब्न अल-हकम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "तमीम इब्न ज़ैद अल-उतबी",
+      "successor": "अम्र इब्न मुहम्मद इब्न अल-क़ासिम",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/al-hakam-ibn-awana.md"
+    },
+    {
+      "id": "al-walid-i",
+      "name_hi": "अल-वलीद प्रथम",
+      "name_en": "al-Walid I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "705",
+      "reign_end": "715",
+      "capital_hi": "दमिश्क़",
+      "father": "अब्द अल-मलिक",
+      "mother": "वल्लादा बिन्त अल-अब्बास",
+      "spouse": [
+        "उम्म अल-बनीन बिन्त अब्द अल-अज़ीज़",
+        "उम्म अब्द अल्लाह बिन्त अब्द अल्लाह",
+        "इज़्ज़ा बिन्त अब्द अल-अज़ीज़",
+        "नफ़ीसा बिन्त ज़ैद",
+        "ज़ैनब बिन्त अल-हसन",
+        "आमिना बिन्त सईद",
+        "शाह-ए-अफ़रीद बिन्त पेरोज़ तृतीय",
+        "बुदैरा/सुआर"
+      ],
+      "sons": [
+        "अल-अब्बास",
+        "अब्द अल-अज़ीज़",
+        "उमर",
+        "बिश्र",
+        "मसरूर",
+        "यज़ीद तृतीय",
+        "इब्राहीम",
+        "अनबसा",
+        "मरवान",
+        "मुहम्मद",
+        "ख़ालिद",
+        "मसलमा",
+        "मंसूर"
+      ],
+      "daughters": [
+        "आइशा"
+      ],
+      "predecessor": "अब्द अल-मलिक (पिता)",
+      "successor": "सुलैमान (भाई)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/al-walid-i.md"
+    },
+    {
+      "id": "al-walid-ii",
+      "name_hi": "अल-वलीद द्वितीय",
+      "name_en": "al-Walid II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "743",
+      "reign_end": "744",
+      "capital_hi": "दमिश्क़",
+      "father": "यज़ीद द्वितीय",
+      "mother": "उम्म अल-हज्जाज बिन्त मुहम्मद इब्न यूसुफ़",
+      "spouse": [
+        "आतिका बिन्त उस्मान इब्न मुहम्मद"
+      ],
+      "sons": [
+        "अल-हकम",
+        "उस्मान"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "हिशाम इब्न अब्द अल-मलिक",
+      "successor": "यज़ीद तृतीय",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/al-walid-ii.md"
+    },
+    {
+      "id": "amr-ibn-muhammad",
+      "name_hi": "अम्र इब्न मुहम्मद",
+      "name_en": "Amr ibn Muhammad ibn al-Qasim",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "740",
+      "reign_end": "744",
+      "capital_hi": "अज्ञात/विवादित — अल-बलाधुरी परंपरा में अल-मंसूरा; यदि स्थापना मंसूर इब्न जुमहूर के समय हुई तो अम्र की राजधानी सिद्ध नहीं होती",
+      "father": "मुहम्मद इब्न अल-क़ासिम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अल-हकम इब्न अवाना अल-कल्बी",
+      "successor": "यज़ीद इब्न इरार अल-कल्बी (नाम व कार्यकाल अनिश्चित)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/amr-ibn-muhammad.md"
+    },
+    {
+      "id": "amr-ibn-muslim",
+      "name_hi": "अम्र इब्न मुस्लिम",
+      "name_en": "Amr ibn Muslim al-Bahili",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "अनिश्चित (लगभग 717–720 के बीच, ख़लीफ़ा उमर द्वितीय के समय)",
+      "reign_end": "720",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित राजधानी का प्रमाण नहीं मिला)",
+      "father": "मुस्लिम इब्न अम्र अल-बाहिली",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अब्द अल-मलिक इब्न मिस्मा",
+      "successor": "उबैदल्लाह इब्न अली अल-सुलामी (721 से; बीच में मुहल्लबी विद्रोह का अंतराल)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/amr-ibn-muslim.md"
+    },
+    {
+      "id": "budail-ibn-tahfa",
+      "name_hi": "बुदैल इब्न तहफ़ा",
+      "name_en": "Budail ibn Tahfa al-Bajali",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "अज्ञात (देवल अभियान से पहले)",
+      "reign_end": "लगभग 711 (मृत्यु; वर्ष विवादित)",
+      "capital_hi": "अज्ञात (ओमान से भेजे गए; सिंध में कोई मुख्यालय सिद्ध नहीं)",
+      "father": "तहफ़ा (केवल नाम में 'इब्न तहफ़ा' से ज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उबैदुल्लाह इब्न नभान (देवल अभियान में पूर्व सेनापति)",
+      "successor": "मुहम्मद इब्न अल-क़ासिम (अगला, बड़ा सिंध अभियान)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/budail-ibn-tahfa.md"
+    },
+    {
+      "id": "habib-ibn-al-muhallab",
+      "name_hi": "हबीब इब्न अल-मुहल्लब",
+      "name_en": "Habib ibn al-Muhallab al-Azdi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "715",
+      "reign_end": "717",
+      "capital_hi": "अज्ञात (सिंधु तट पर पड़ाव व अरोड़ क्षेत्र का उल्लेख; निश्चित राजधानी सिद्ध नहीं)",
+      "father": "अल-मुहल्लब इब्न अबी सुफ़रा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मुहम्मद इब्न अल-क़ासिम (सैन्य कार्य; वित्तीय कार्य यज़ीद इब्न अबी कबशा आदि के पास रहा)",
+      "successor": "अब्द अल-मलिक इब्न मिस्मा",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/habib-ibn-al-muhallab.md"
+    },
+    {
+      "id": "hisham",
+      "name_hi": "हिशाम",
+      "name_en": "Hisham ibn Abd al-Malik",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "724",
+      "reign_end": "743",
+      "capital_hi": "दमिश्क़ (दरबार मुख्यतः रुसाफ़ा/रेसाफ़ा में)",
+      "father": "अब्द अल-मलिक इब्न मरवान",
+      "mother": "आइशा बिन्त हिशाम",
+      "spouse": [
+        "उम्म हकीम बिन्त याहया इब्न अल-हकम",
+        "रुक़य्या बिन्त अब्द अल्लाह इब्न अम्र इब्न उस्मान",
+        "उम्म उस्मान बिन्त सईद इब्न ख़ालिद",
+        "अब्दा बिन्त अब्द अल्लाह इब्न यज़ीद प्रथम"
+      ],
+      "sons": [
+        "मसलमा",
+        "मुआविया",
+        "सुलैमान",
+        "यज़ीद अल-अफ़क़म",
+        "सईद",
+        "मरवान",
+        "अब्द अल्लाह",
+        "अब्द अल-रहमान",
+        "मुहम्मद",
+        "क़ुरैश"
+      ],
+      "daughters": [
+        "आइशा",
+        "उम्म हिशाम"
+      ],
+      "predecessor": "यज़ीद द्वितीय",
+      "successor": "अल-वलीद द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/hisham.md"
+    },
+    {
+      "id": "ibrahim-ibn-al-walid",
+      "name_hi": "इब्राहीम इब्न अल-वलीद",
+      "name_en": "Ibrahim ibn al-Walid",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "744",
+      "reign_end": "744",
+      "capital_hi": "दमिश्क़",
+      "father": "अल-वलीद प्रथम",
+      "mother": "सुआर (या बुदैरा)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "इसहाक़"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "यज़ीद तृतीय",
+      "successor": "मरवान द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/ibrahim-ibn-al-walid.md"
+    },
+    {
+      "id": "imran-ibn-al-numan",
+      "name_hi": "इमरान इब्न अल-नुमान (वित्तीय)",
+      "name_en": "Imran ibn al-Nu'man al-Kala'i (fiscal)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "715 (अनिश्चित)",
+      "reign_end": "715 (अनिश्चित)",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित मुख्यालय सिद्ध नहीं)",
+      "father": "अल-नुमान (केवल नाम में 'इब्न अल-नुमान' से ज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उबैदल्लाह इब्न अबी कबशा (वित्तीय)",
+      "successor": "हबीब इब्न अल-मुहल्लब (वित्तीय व सैन्य दोनों कार्य संयुक्त)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/imran-ibn-al-numan.md"
+    },
+    {
+      "id": "junayd",
+      "name_hi": "जुनैद इब्न अब्द अल-रहमान",
+      "name_en": "Junayd ibn Abd al-Rahman al-Murri",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "723",
+      "reign_end": "726",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित राजधानी का प्रमाण नहीं मिला)",
+      "father": "अब्द अल-रहमान अल-मुर्री",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अल-फ़ादिला बिंत यज़ीद इब्न अल-मुहल्लब (ख़ुरासान-काल का विवाह)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उबैदल्लाह इब्न अली अल-सुलामी",
+      "successor": "तमीम इब्न ज़ैद अल-उतबी",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/junayd.md"
+    },
+    {
+      "id": "mansur-ibn-jumhur",
+      "name_hi": "मंसूर इब्न जुमहूर (विद्रोही धारक)",
+      "name_en": "Mansur ibn Jumhur al-Kalbi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "747",
+      "reign_end": "750 (कुछ सूचियों में 751 तक)",
+      "capital_hi": "अल-मंसूरा (सिंध; स्थापना का श्रेय विवादित)",
+      "father": "जुमहूर अल-कल्बी (केवल नाम से ज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "यज़ीद इब्न इरार अल-कल्बी (नाम व कार्यकाल अनिश्चित)",
+      "successor": "मूसा इब्न काब अल-तमीमी (अब्बासी राज्यपाल, 752 से; बीच में मुग़ल्लिस अल-अब्दी का संक्षिप्त प्रकरण)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/mansur-ibn-jumhur.md"
+    },
+    {
+      "id": "marwan-i",
+      "name_hi": "मरवान प्रथम",
+      "name_en": "Marwan I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "684",
+      "reign_end": "685",
+      "capital_hi": "दमिश्क़",
+      "father": "अल-हकम इब्न अबी अल-आस",
+      "mother": "आमिना बिन्त अलक़मा अल-किनानिया",
+      "spouse": [
+        "आइशा बिन्त मुआविया इब्न अल-मुग़ीरा",
+        "लैला बिन्त ज़ब्बान",
+        "क़ुतैया बिन्त बिश्र",
+        "उम्म अबान बिन्त उस्मान इब्न अफ़्फ़ान",
+        "ज़ैनब बिन्त उमर अल-मख़ज़ूमिया",
+        "उम्म हाशिम फ़ाख़िता (यज़ीद प्रथम की विधवा)"
+      ],
+      "sons": [
+        "अब्द अल-मलिक",
+        "अब्द अल-अज़ीज़",
+        "बिश्र",
+        "अबान",
+        "उबैद अल्लाह",
+        "उमर",
+        "मुहम्मद",
+        "मुआविया",
+        "उस्मान",
+        "अय्यूब",
+        "दाऊद",
+        "अब्द अल-रहमान",
+        "अब्द अल्लाह"
+      ],
+      "daughters": [
+        "उम्म अम्र",
+        "उम्म उस्मान",
+        "रमला"
+      ],
+      "predecessor": "मुआविया द्वितीय",
+      "successor": "अब्द अल-मलिक (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/marwan-i.md"
+    },
+    {
+      "id": "marwan-ii",
+      "name_hi": "मरवान द्वितीय",
+      "name_en": "Marwan II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "744",
+      "reign_end": "750",
+      "capital_hi": "हर्रान (दमिश्क़ से स्थानांतरित)",
+      "father": "मुहम्मद इब्न मरवान",
+      "mother": "अज्ञात (रय्या या तरूबा नाम की दासी-पत्नी बताई जाती है)",
+      "spouse": [
+        "मुज़ना"
+      ],
+      "sons": [
+        "मुहम्मद",
+        "उबैदल्लाह",
+        "अब्द अल-मलिक",
+        "अब्द अल्लाह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "इब्राहीम इब्न अल-वलीद",
+      "successor": "अबू अल-अब्बास अल-सफ़्फ़ाह (अब्बासी ख़लीफ़ा)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/marwan-ii.md"
+    },
+    {
+      "id": "muawiya-i",
+      "name_hi": "मुआविया प्रथम",
+      "name_en": "Mu'awiya I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "661",
+      "reign_end": "680",
+      "capital_hi": "दमिश्क़",
+      "father": "अबू सुफ़यान इब्न हर्ब",
+      "mother": "हिंद बिन्त उतबा",
+      "spouse": [
+        "कतवा बिन्त क़ुरैज़ा",
+        "फ़ाख़िता बिन्त क़ुरैज़ा",
+        "मैसून बिन्त बहदल अल-कलबिया",
+        "नाइला बिन्त उमारा अल-कलबिया"
+      ],
+      "sons": [
+        "यज़ीद प्रथम",
+        "अब्द अल्लाह"
+      ],
+      "daughters": [
+        "रमला"
+      ],
+      "predecessor": "हसन इब्न अली (ख़लीफ़ा के रूप में); उमय्यद ख़िलाफ़त के संस्थापक स्वयं",
+      "successor": "यज़ीद प्रथम (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/muawiya-i.md"
+    },
+    {
+      "id": "muawiya-ii",
+      "name_hi": "मुआविया द्वितीय",
+      "name_en": "Mu'awiya II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "683",
+      "reign_end": "684",
+      "capital_hi": "दमिश्क़",
+      "father": "यज़ीद प्रथम",
+      "mother": "अज्ञात (बनू कलब से बताई जाती हैं; फ़ाख़िता से भ्रम होता है)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात (संतान नहीं बताई जाती)"
+      ],
+      "daughters": [
+        "अज्ञात (संतान नहीं बताई जाती)"
+      ],
+      "predecessor": "यज़ीद प्रथम (पिता)",
+      "successor": "मरवान प्रथम",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/muawiya-ii.md"
+    },
+    {
+      "id": "muhammad-ibn-al-qasim",
+      "name_hi": "मुहम्मद इब्न अल-क़ासिम",
+      "name_en": "Muhammad ibn al-Qasim",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "711 (अभियान आरंभ; सिंध के राज्यपाल लगभग 712 से)",
+      "reign_end": "715 (वापस बुलाए गए; मृत्यु 715)",
+      "capital_hi": "अरोड़ (अल-रूर) क्षेत्र — निश्चित एक राजधानी सिद्ध नहीं; देवल, ब्राह्मणाबाद, अरोड़ व मुल्तान प्रमुख केंद्र रहे",
+      "father": "अल-क़ासिम (पूरा नाम अल-क़ासिम इब्न मुहम्मद इब्न अल-हकम / कुछ सूचियों में अल-क़ासिम इब्न यूसुफ़ अल-सक़फ़ी — विवादित)",
+      "mother": "हबीबत अल-उज़्मा (चचनामा-आधारित उल्लेख)",
+      "spouse": [
+        "विवादित — ज़ैनब अथवा ज़ुबैदा (अल-हज्जाज से संबंधित बताई जाती हैं; निश्चित नहीं)"
+      ],
+      "sons": [
+        "अम्र इब्न मुहम्मद (बाद में सिंध के राज्यपाल, लगभग 740–744)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "बुदैल इब्न तहफ़ा (असफल देवल सेनापति; राज्यपाल के रूप में ये पहले थे)",
+      "successor": "यज़ीद इब्न अबी कबशा (वित्तीय) व हबीब इब्न अल-मुहल्लब (सैन्य) — 715 में कार्य विभाजित हुआ",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/muhammad-ibn-al-qasim.md"
+    },
+    {
+      "id": "sulayman",
+      "name_hi": "सुलैमान",
+      "name_en": "Sulayman ibn Abd al-Malik",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "715",
+      "reign_end": "सितंबर 717 (ठीक दिन विवादित)",
+      "capital_hi": "दमिश्क़ (शासन अधिकतर फ़िलिस्तीन/रामला से)",
+      "father": "अब्द अल-मलिक",
+      "mother": "वल्लादा बिन्त अल-अब्बास",
+      "spouse": [
+        "उम्म अबान बिन्त अबान",
+        "उम्म यज़ीद बिन्त अब्द अल्लाह",
+        "उम्म अम्र बिन्त अब्द अल्लाह",
+        "आइशा बिन्त अब्द अल्लाह",
+        "सुदा बिन्त यहया"
+      ],
+      "sons": [
+        "अय्यूब",
+        "दाऊद",
+        "मुहम्मद",
+        "यज़ीद",
+        "अब्द अल-वाहिद",
+        "अल-क़ासिम",
+        "सईद",
+        "अब्द अल्लाह",
+        "यहया",
+        "अल-हारिस",
+        "अम्र",
+        "उमर",
+        "अब्द अल-रहमान"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अल-वलीद प्रथम (भाई)",
+      "successor": "उमर द्वितीय (चचेरा भाई)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/sulayman.md"
+    },
+    {
+      "id": "tamim-ibn-zayd",
+      "name_hi": "तमीम इब्न ज़ैद",
+      "name_en": "Tamim ibn Zayd al-Utbi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "726",
+      "reign_end": "731",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित राजधानी का प्रमाण नहीं मिला)",
+      "father": "ज़ैद अल-उतबी (केवल नाम से ज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जुनैद इब्न अब्द अल-रहमान अल-मुर्री",
+      "successor": "अल-हकम इब्न अवाना अल-कल्बी",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/tamim-ibn-zayd.md"
+    },
+    {
+      "id": "ubaydallah-ibn-abi-kabsha",
+      "name_hi": "उबैदल्लाह इब्न अबी कबशा (वित्तीय)",
+      "name_en": "Ubaydallah ibn Abi Kabsha al-Saksaki (fiscal)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "715 (अनिश्चित)",
+      "reign_end": "715 (अनिश्चित; पद से हटाए गए)",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित मुख्यालय सिद्ध नहीं)",
+      "father": "अबू कबशा (कुन्या मात्र; वास्तविक नाम अज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "यज़ीद इब्न अबी कबशा (वित्तीय; भाई)",
+      "successor": "इमरान इब्न अल-नुमान (वित्तीय)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/ubaydallah-ibn-abi-kabsha.md"
+    },
+    {
+      "id": "ubaydallah-ibn-ali",
+      "name_hi": "उबैदल्लाह इब्न अली",
+      "name_en": "Ubaydallah ibn Ali al-Sulami",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "721",
+      "reign_end": "अनिश्चित (लगभग 723 से पहले)",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित राजधानी का प्रमाण नहीं मिला)",
+      "father": "अली (केवल नाम से ज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अम्र इब्न मुस्लिम अल-बाहिली (बीच में मुहल्लबी विद्रोह का अंतराल)",
+      "successor": "जुनैद इब्न अब्द अल-रहमान अल-मुर्री (723 से)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/ubaydallah-ibn-ali.md"
+    },
+    {
+      "id": "ubaydullah-ibn-nabhan",
+      "name_hi": "उबैदुल्लाह इब्न नभान",
+      "name_en": "Ubaydullah ibn Nabhan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "अज्ञात (देवल अभियान से पहले)",
+      "reign_end": "लगभग 711 (मृत्यु; वर्ष विवादित)",
+      "capital_hi": "अज्ञात (कोई राजधानी/मुख्यालय सिद्ध नहीं)",
+      "father": "नभान (केवल नाम में 'इब्न नभान' से ज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अज्ञात (सिंध में कोई पूर्ववर्ती अरब राज्यपाल नहीं)",
+      "successor": "बुदैल इब्न तहफ़ा (देवल अभियान में अगला सेनापति)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/ubaydullah-ibn-nabhan.md"
+    },
+    {
+      "id": "umar-ii",
+      "name_hi": "उमर द्वितीय",
+      "name_en": "Umar II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "717",
+      "reign_end": "720",
+      "capital_hi": "दमिश्क़",
+      "father": "अब्द अल-अज़ीज़ इब्न मरवान",
+      "mother": "लैला बिन्त आसिम",
+      "spouse": [
+        "फ़ातिमा बिन्त अब्द अल-मलिक",
+        "उम्म शुऐब बिन्त शुऐब इब्न ज़ब्बान",
+        "लमीस बिन्त अली"
+      ],
+      "sons": [
+        "अब्द अल्लाह",
+        "अब्द अल-अज़ीज़",
+        "अब्द अल-मलिक",
+        "अल-वलीद",
+        "आसिम",
+        "अब्द अल-रहमान",
+        "सुलैमान",
+        "मसलमा",
+        "ज़ैद",
+        "उबैदल्लाह",
+        "उस्मान"
+      ],
+      "daughters": [
+        "उम्म अम्मार (विवादित सूची)",
+        "अमीना (विवादित सूची)",
+        "उम्म अब्द अल्लाह (विवादित सूची)"
+      ],
+      "predecessor": "सुलैमान इब्न अब्द अल-मलिक",
+      "successor": "यज़ीद द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/umar-ii.md"
+    },
+    {
+      "id": "yazid-i",
+      "name_hi": "यज़ीद प्रथम",
+      "name_en": "Yazid I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "680",
+      "reign_end": "683",
+      "capital_hi": "दमिश्क़",
+      "father": "मुआविया प्रथम",
+      "mother": "मैसून बिन्त बहदल",
+      "spouse": [
+        "फ़ाख़िता बिन्त अबी हिशाम (उम्म ख़ालिद)",
+        "उम्म कुलसूम बिन्त अब्द अल्लाह"
+      ],
+      "sons": [
+        "मुआविया द्वितीय",
+        "ख़ालिद",
+        "अब्द अल्लाह"
+      ],
+      "daughters": [
+        "आतिका"
+      ],
+      "predecessor": "मुआविया प्रथम (पिता)",
+      "successor": "मुआविया द्वितीय (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/yazid-i.md"
+    },
+    {
+      "id": "yazid-ibn-abi-kabsha",
+      "name_hi": "यज़ीद इब्न अबी कबशा (वित्तीय)",
+      "name_en": "Yazid ibn Abi Kabsha al-Saksaki (fiscal)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "715",
+      "reign_end": "715 (मृत्यु)",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित मुख्यालय सिद्ध नहीं)",
+      "father": "अबू कबशा (कुन्या मात्र; वास्तविक नाम अज्ञात)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मुहम्मद इब्न अल-क़ासिम (वित्तीय कार्य इनको मिला)",
+      "successor": "उबैदल्लाह इब्न अबी कबशा (वित्तीय; भाई) — सैन्य कार्य हबीब इब्न अल-मुहल्लब को",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/yazid-ibn-abi-kabsha.md"
+    },
+    {
+      "id": "yazid-ibn-irar",
+      "name_hi": "यज़ीद इब्न इरार (अनिश्चित)",
+      "name_en": "Yazid ibn Irar al-Kalbi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "sindh-governors",
+      "reign_start": "744 (अनिश्चित)",
+      "reign_end": "747 (अनिश्चित)",
+      "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित राजधानी का प्रमाण नहीं मिला)",
+      "father": "इरार अल-कल्बी (केवल नाम से ज्ञात, पाठ अनिश्चित)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अम्र इब्न मुहम्मद इब्न अल-क़ासिम",
+      "successor": "मंसूर इब्न जुमहूर अल-कल्बी (विद्रोही धारक)",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/yazid-ibn-irar.md"
+    },
+    {
+      "id": "yazid-ii",
+      "name_hi": "यज़ीद द्वितीय",
+      "name_en": "Yazid II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "720",
+      "reign_end": "724",
+      "capital_hi": "दमिश्क़",
+      "father": "अब्द अल-मलिक इब्न मरवान",
+      "mother": "आतिका बिन्त यज़ीद",
+      "spouse": [
+        "उम्म अल-हज्जाज बिन्त मुहम्मद इब्न यूसुफ़",
+        "सुदा बिन्त अब्द अल्लाह इब्न अम्र इब्न उस्मान"
+      ],
+      "sons": [
+        "अल-हज्जाज",
+        "अल-वलीद द्वितीय",
+        "अल-ग़म्र",
+        "अल-नुमान",
+        "अब्द अल-जब्बार",
+        "मुहम्मद",
+        "याहया",
+        "अबू सुलैमान",
+        "हाशिम",
+        "अल-अव्वाम",
+        "अब्द अल्लाह",
+        "सुलैमान",
+        "दाऊद"
+      ],
+      "daughters": [
+        "आइशा"
+      ],
+      "predecessor": "उमर द्वितीय",
+      "successor": "हिशाम इब्न अब्द अल-मलिक",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/yazid-ii.md"
+    },
+    {
+      "id": "yazid-iii",
+      "name_hi": "यज़ीद तृतीय",
+      "name_en": "Yazid III",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "arab",
+      "branch": "caliphs",
+      "reign_start": "744",
+      "reign_end": "744",
+      "capital_hi": "दमिश्क़",
+      "father": "अल-वलीद प्रथम",
+      "mother": "शाह-ए-आफ़रीद बिन्त पेरोज़ तृतीय",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अल-वलीद द्वितीय",
+      "successor": "इब्राहीम इब्न अल-वलीद",
+      "verified": true,
+      "file": "data/dynasties/arab/persons/yazid-iii.md"
+    },
+    {
       "id": "abbas-ibn-muhammad-bamiyan",
       "name_hi": "अब्बास इब्न मुहम्मद",
       "name_en": "Abbas ibn Muhammad",
