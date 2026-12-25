@@ -110,9 +110,10 @@
       "id": "pushyabhuti",
       "name_hi": "पुष्यभूति (हर्ष)",
       "group": "india",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 7
+      "person_count": 7,
+      "person_files": 7
     },
     {
       "id": "parmar",
