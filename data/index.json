@@ -1117,6 +1117,309 @@
       "file": "data/dynasties/lodi/persons/sikandar-lodi.md"
     },
     {
+      "id": "ala-ud-din-masud",
+      "name_hi": "अलाउद्दीन मसूद शाह",
+      "name_en": "Ala-ud-din Masud Shah",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1242",
+      "reign_end": "1246",
+      "capital_hi": "दिल्ली",
+      "father": "रुकनुद्दीन फिरोज़",
+      "mother": "अज्ञात",
+      "spouse": [
+        "बलबन की पुत्री (व्यक्तिगत नाम अज्ञात)"
+      ],
+      "sons": [
+        "कोई ज्ञात पुत्र नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात पुत्री नहीं"
+      ],
+      "predecessor": "मुइज़ुद्दीन बहराम (चाचा)",
+      "successor": "नासिरुद्दीन महमूद",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/ala-ud-din-masud.md"
+    },
+    {
+      "id": "aram-shah",
+      "name_hi": "आराम शाह",
+      "name_en": "Aram Shah",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1210",
+      "reign_end": "1211",
+      "capital_hi": "लाहौर",
+      "father": "विवादित — ऐबक का पुत्र बताया जाता है, सिद्ध नहीं",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "कुतुबुद्दीन ऐबक",
+      "successor": "शम्सुद्दीन इल्तुतमिश",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/aram-shah.md"
+    },
+    {
+      "id": "ghiyas-ud-din-balban",
+      "name_hi": "गयासुद्दीन बलबन",
+      "name_en": "Ghiyas-ud-din Balban",
+      "childhood_name_hi": "बहाउद्दीन (मूल नाम; बचपन का अलग नाम अज्ञात)",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1266",
+      "reign_end": "1287",
+      "capital_hi": "दिल्ली",
+      "father": "नाम अज्ञात — मध्य एशिया का इल्बरी तुर्क सरदार, दस हज़ार परिवारों का खान बताया जाता है",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "मुहम्मद खान (ज्येष्ठ, खान-ए-शहीद)",
+        "नासिरुद्दीन बुग़रा खान (कनिष्ठ)"
+      ],
+      "daughters": [
+        "मलिका-ए-जहान खानी — नासिरुद्दीन महमूद से विवाह",
+        "एक अन्य पुत्री — अलाउद्दीन मसूद शाह से विवाह बताया जाता है (हबीबुल्ला)"
+      ],
+      "predecessor": "नासिरुद्दीन महमूद",
+      "successor": "मुइज़ुद्दीन कैकुबाद (पौत्र; बलबन ने कैखुसरौ को नामित किया था)",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/ghiyas-ud-din-balban.md"
+    },
+    {
+      "id": "muiz-ud-din-bahram",
+      "name_hi": "मुइज़ुद्दीन बहराम",
+      "name_en": "Muiz-ud-din Bahram",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1240",
+      "reign_end": "1242",
+      "capital_hi": "दिल्ली",
+      "father": "शम्सुद्दीन इल्तुतमिश",
+      "mother": "अज्ञात (नाम अभिलेख में नहीं मिला)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात पुत्र नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात पुत्री नहीं"
+      ],
+      "predecessor": "रज़िया सुल्तान (सौतेली बहन)",
+      "successor": "अलाउद्दीन मसूद शाह (भतीजा)",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/muiz-ud-din-bahram.md"
+    },
+    {
+      "id": "muiz-ud-din-qaiqabad",
+      "name_hi": "मुइज़ुद्दीन कैकुबाद",
+      "name_en": "Muiz-ud-din Qaiqabad",
+      "childhood_name_hi": "कैकुबाद (मूल नाम; बचपन का अलग नाम अज्ञात)",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1287",
+      "reign_end": "1290",
+      "capital_hi": "दिल्ली, फिर किलोकड़ी (किलूघड़ी) महल",
+      "father": "नासिरुद्दीन बुग़रा खान (बलबन का कनिष्ठ पुत्र, बंगाल का शासक)",
+      "mother": "नाम अज्ञात — नासिरुद्दीन महमूद की पुत्री बताई जाती है",
+      "spouse": [
+        "नाम अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "शम्सुद्दीन कयूमर्स (शिशु)"
+      ],
+      "daughters": [
+        "कोई अभिलेख नहीं मिला"
+      ],
+      "predecessor": "गयासुद्दीन बलबन (दादा)",
+      "successor": "शम्सुद्दीन कयूमर्स (पुत्र, नाममात्र)",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/muiz-ud-din-qaiqabad.md"
+    },
+    {
+      "id": "nasir-ud-din-mahmud",
+      "name_hi": "नासिरुद्दीन महमूद",
+      "name_en": "Nasir-ud-din Mahmud",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1246",
+      "reign_end": "1266",
+      "capital_hi": "दिल्ली",
+      "father": "विवादित — मिन्हाज के अनुसार शम्सुद्दीन इल्तुतमिश का पुत्र; इसामी/फिरिश्ता और कुछ आधुनिक इतिहासकारों के अनुसार इल्तुतमिश के ज्येष्ठ पुत्र नासिरुद्दीन महमूद (मृत्यु 1229) का पुत्र",
+      "mother": "मलिकाह-ए-जहान जलालुद्दुनिया वद्दीन (उपाधि; व्यक्तिगत नाम अज्ञात)",
+      "spouse": [
+        "मलिकाह-ए-जहान ख़ानी, गयासुद्दीन बलबन की पुत्री (विवाह 1249/1250)"
+      ],
+      "sons": [
+        "मलिक रुकनुद्दीन फिरोज़ शाह (1260 के दशक से पहले मृत्यु)",
+        "मलिक ताजुद्दीन इब्राहीम शाह (1260 के दशक से पहले मृत्यु)",
+        "मलिक मुइज़ुद्दीन बहराम शाह (1260 के दशक से पहले मृत्यु)",
+        "मलिक शिहाबुद्दीन मुहम्मद शाह (1260 के दशक से पहले मृत्यु)"
+      ],
+      "daughters": [
+        "नाम अज्ञात — बलबन के पुत्र नासिरुद्दीन बुग़रा खां से विवाह"
+      ],
+      "predecessor": "अलाउद्दीन मसूद शाह",
+      "successor": "गयासुद्दीन बलबन (ससुर और नायब)",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/nasir-ud-din-mahmud.md"
+    },
+    {
+      "id": "qutb-ud-din-aibak",
+      "name_hi": "कुतुबुद्दीन ऐबक",
+      "name_en": "Qutb-ud-din Aibak",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1206",
+      "reign_end": "1210",
+      "capital_hi": "लाहौर (मुख्य); पहले दिल्ली/कुहराम केंद्र",
+      "father": "अज्ञात (तुर्किस्तान के तुर्क परिवार से; नाम प्रमाण नहीं मिला)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ताजुद्दीन यल्दिज़ की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "कोई पुत्र सिद्ध नहीं; आराम शाह पुत्र था या नहीं विवादित है"
+      ],
+      "daughters": [
+        "तीन पुत्रियां (मिन्हाज के अनुसार) — दो का क्रमशः नासिरुद्दीन कुबाचा से, तीसरी तुरकान खातून का इल्तुतमिश से विवाह"
+      ],
+      "predecessor": "मुहम्मद गोरी (ग़ोरी सुल्तान, स्वामी); दिल्ली सल्तनत का पद उसी से आरंभ",
+      "successor": "आराम शाह",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/qutb-ud-din-aibak.md"
+    },
+    {
+      "id": "razia-sultan",
+      "name_hi": "रज़िया सुल्तान",
+      "name_en": "Razia Sultan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1236",
+      "reign_end": "1240",
+      "capital_hi": "दिल्ली",
+      "father": "शम्सुद्दीन इल्तुतमिश",
+      "mother": "तुरकान खातून (कुतुबुद्दीन ऐबक की पुत्री)",
+      "spouse": [
+        "इख्तियारुद्दीन अल्तुनिया (विवाह सितंबर 1240)"
+      ],
+      "sons": [
+        "कोई ज्ञात पुत्र नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात पुत्री नहीं"
+      ],
+      "predecessor": "रुकनुद्दीन फिरोज़ (सौतेला भाई)",
+      "successor": "मुइज़ुद्दीन बहराम (सौतेला भाई)",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/razia-sultan.md"
+    },
+    {
+      "id": "rukn-ud-din-firuz",
+      "name_hi": "रुकनुद्दीन फिरोज़",
+      "name_en": "Rukn-ud-din Firuz",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1236",
+      "reign_end": "1236",
+      "capital_hi": "दिल्ली",
+      "father": "शम्सुद्दीन इल्तुतमिश",
+      "mother": "शाह तुरकान",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अलाउद्दीन मसूद शाह (1242-1246 राजा)"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "शम्सुद्दीन इल्तुतमिश",
+      "successor": "रज़िया सुल्तान",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/rukn-ud-din-firuz.md"
+    },
+    {
+      "id": "shams-ud-din-iltutmish",
+      "name_hi": "शम्सुद्दीन इल्तुतमिश",
+      "name_en": "Shams-ud-din Iltutmish",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1211",
+      "reign_end": "1236",
+      "capital_hi": "दिल्ली",
+      "father": "इलम खां (इल्बरी तुर्क कबीले का नेता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "तुरकान खातून (ऐबक की पुत्री, मुख्य पत्नी)",
+        "शाह तुरकान",
+        "बहराम की माता (नाम अज्ञात)",
+        "मलिका-ए-जहान (अस्तित्व/रिश्ता विवादित)"
+      ],
+      "sons": [
+        "नासिरुद्दीन महमूद (ज्येष्ठ, मृत्यु 1229, राजा नहीं बना)",
+        "रुकनुद्दीन फिरोज़ (1236 में राजा)",
+        "मुइज़ुद्दीन बहराम (1240-1242 राजा)",
+        "ग़ियासुद्दीन मुहम्मद शाह",
+        "जलालुद्दीन मसूद शाह",
+        "शिहाबुद्दीन मुहम्मद",
+        "क़ुतुबुद्दीन मुहम्मद (1236 में अंधा कर मारा गया)",
+        "नासिरुद्दीन महमूद शाह (1246-1266 राजा; पुत्र या पौत्र विवादित)"
+      ],
+      "daughters": [
+        "रज़िया (1236-1240 राजा/सुल्तान)",
+        "शाज़िया खातून",
+        "नाम अज्ञात एक पुत्री"
+      ],
+      "predecessor": "आराम शाह",
+      "successor": "रुकनुद्दीन फिरोज़",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/shams-ud-din-iltutmish.md"
+    },
+    {
+      "id": "shams-ud-din-kayumars",
+      "name_hi": "शम्सुद्दीन कयूमर्स",
+      "name_en": "Shams-ud-din Kayumars",
+      "childhood_name_hi": "कयूमर्स (मूल नाम; शिशु था, अलग बाल-नाम अज्ञात)",
+      "dynasty": "mamluk",
+      "branch": "delhi-sultanate",
+      "reign_start": "1290",
+      "reign_end": "1290",
+      "capital_hi": "दिल्ली (व्यवहार में बह्रपुर/किलोकड़ी)",
+      "father": "मुइज़ुद्दीन कैकुबाद",
+      "mother": "अज्ञात",
+      "spouse": [
+        "कोई नहीं — शिशु था"
+      ],
+      "sons": [
+        "कोई नहीं — शिशु था"
+      ],
+      "daughters": [
+        "कोई नहीं — शिशु था"
+      ],
+      "predecessor": "मुइज़ुद्दीन कैकुबाद (पिता)",
+      "successor": "जलालुद्दीन फ़िरोज़ खलजी (खलजी वंश)",
+      "verified": true,
+      "file": "data/dynasties/mamluk/persons/shams-ud-din-kayumars.md"
+    },
+    {
       "id": "ashoka",
       "name_hi": "अशोक",
       "name_en": "Ashoka",
@@ -1608,6 +1911,459 @@
       "successor": "अलाउद्दीन आलम शाह",
       "verified": true,
       "file": "data/dynasties/sayyid/persons/muhammad-shah-sayyid.md"
+    },
+    {
+      "id": "ajayapala",
+      "name_hi": "अजयपाल",
+      "name_en": "Ajayapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1171",
+      "reign_end": "c.1175",
+      "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
+      "father": "विवादित — कुमारपाल का पुत्र (सोमेश्वर अनुसार) या कुमारपाल का भतीजा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नायिकादेवी"
+      ],
+      "sons": [
+        "मूलराज द्वितीय",
+        "भीमदेव द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "कुमारपाल",
+      "successor": "मूलराज द्वितीय (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/ajayapala.md"
+    },
+    {
+      "id": "arjunadeva",
+      "name_hi": "अर्जुनदेव",
+      "name_en": "Arjunadeva",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "vaghela-successor",
+      "reign_start": "c.1262",
+      "reign_end": "c.1275",
+      "capital_hi": "अणहिलवाड़ा (पाटन); वंशीय केंद्र धवलक्क (धोलका)",
+      "father": "प्रतापमल्ल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "राम",
+        "सारंगदेव"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "वीसलदेव",
+      "successor": "राम",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/arjunadeva.md"
+    },
+    {
+      "id": "bhima-i",
+      "name_hi": "भीमदेव प्रथम",
+      "name_en": "Bhima I",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला; भीमदेव नाम भी मिलता है",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1022",
+      "reign_end": "c.1064",
+      "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
+      "father": "नागराज (चामुंडराज के पुत्र)",
+      "mother": "लक्ष्मी (नाडोल के महेंद्रराज की छोटी बहन, स्वयंवर-कथा अनुसार; निश्चित नहीं)",
+      "spouse": [
+        "उदयमती",
+        "बकुलादेवी (मेरुतुंग अनुसार)"
+      ],
+      "sons": [
+        "मूलराज (पिता के जीवनकाल में मृत्यु)",
+        "क्षेमराज (हेमचंद्र अनुसार सिंहासन त्यागा)",
+        "कर्ण प्रथम (शासक हुआ)",
+        "हरिपाल (मेरुतुंग अनुसार बकुलादेवी से)"
+      ],
+      "daughters": [
+        "अज्ञात — पुत्री का प्रमाण नहीं मिला"
+      ],
+      "predecessor": "दुर्लभराज (चाचा)",
+      "successor": "कर्ण प्रथम (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/bhima-i.md"
+    },
+    {
+      "id": "bhima-ii",
+      "name_hi": "भीमदेव द्वितीय",
+      "name_en": "Bhima II",
+      "childhood_name_hi": "भोला भीम (उपनाम)",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1178",
+      "reign_end": "c.1240",
+      "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
+      "father": "अजयपाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "लीलादेवी",
+        "सुमलादेवी"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र राजा नहीं बना"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "मूलराज द्वितीय (बड़ा भाई)",
+      "successor": "त्रिभुवनपाल",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/bhima-ii.md"
+    },
+    {
+      "id": "chamundaraja",
+      "name_hi": "चामुंडराज",
+      "name_en": "Chamundaraja",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.996",
+      "reign_end": "c.1008",
+      "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
+      "father": "मूलराज प्रथम",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [
+        "अज्ञात — नाम का प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "वल्लभराज",
+        "दुर्लभराज",
+        "नागराज"
+      ],
+      "daughters": [
+        "अज्ञात — पुत्री का प्रमाण नहीं मिला"
+      ],
+      "predecessor": "मूलराज प्रथम",
+      "successor": "वल्लभराज",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/chamundaraja.md"
+    },
+    {
+      "id": "durlabharaja",
+      "name_hi": "दुर्लभराज",
+      "name_en": "Durlabharaja",
+      "childhood_name_hi": "दुर्लभ (यही नाम; अलग बचपन का नाम प्रमाण नहीं मिला)",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1008",
+      "reign_end": "c.1022",
+      "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
+      "father": "चामुंडराज",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [
+        "दुर्लभदेवी (नाडोल के महेंद्रराज की बहन, हेमचंद्र की कथा अनुसार)"
+      ],
+      "sons": [
+        "अज्ञात — निःसंतान मृत्यु की परंपरा"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "वल्लभराज",
+      "successor": "भीमदेव प्रथम (भतीजा)",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/durlabharaja.md"
+    },
+    {
+      "id": "jayasimha-siddharaja",
+      "name_hi": "जयसिंह सिद्धराज",
+      "name_en": "Jayasimha Siddharaja",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1092",
+      "reign_end": "c.1142",
+      "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
+      "father": "कर्ण प्रथम",
+      "mother": "मयणल्लदेवी",
+      "spouse": [
+        "लीलावतीदेवी"
+      ],
+      "sons": [
+        "कोई ज्ञात पुत्र नहीं"
+      ],
+      "daughters": [
+        "कांचनदेवी"
+      ],
+      "predecessor": "कर्ण प्रथम (पिता)",
+      "successor": "कुमारपाल",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/jayasimha-siddharaja.md"
+    },
+    {
+      "id": "karna-i",
+      "name_hi": "कर्ण प्रथम",
+      "name_en": "Karna I",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला; कर्णदेव नाम भी मिलता है",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1064",
+      "reign_end": "c.1092",
+      "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
+      "father": "भीमदेव प्रथम",
+      "mother": "उदयमती",
+      "spouse": [
+        "मयणल्लदेवी (कदंब राजकुमारी)"
+      ],
+      "sons": [
+        "जयसिंह सिद्धराज (शासक हुआ)"
+      ],
+      "daughters": [
+        "अज्ञात — पुत्री का प्रमाण नहीं मिला"
+      ],
+      "predecessor": "भीमदेव प्रथम",
+      "successor": "जयसिंह सिद्धराज (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/karna-i.md"
+    },
+    {
+      "id": "karna-ii",
+      "name_hi": "कर्णदेव द्वितीय",
+      "name_en": "Karna II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "vaghela-successor",
+      "reign_start": "c.1296",
+      "reign_end": "c.1304",
+      "capital_hi": "अणहिलवाड़ा (पाटन); वंशीय केंद्र धवलक्क (धोलका)",
+      "father": "राम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "कमला देवी"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र राजा नहीं बना"
+      ],
+      "daughters": [
+        "देवल देवी"
+      ],
+      "predecessor": "सारंगदेव",
+      "successor": "कोई नहीं; गुजरात दिल्ली सल्तनत में मिला",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/karna-ii.md"
+    },
+    {
+      "id": "kumarapala",
+      "name_hi": "कुमारपाल",
+      "name_en": "Kumarapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1142",
+      "reign_end": "c.1171",
+      "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
+      "father": "त्रिभुवनपाल (भीमदेव प्रथम का वंशज, शाखा-परिवार)",
+      "mother": "काश्मीरादेवी",
+      "spouse": [
+        "भोपालदेवी",
+        "जाह्लणा",
+        "पद्मावती"
+      ],
+      "sons": [
+        "अजयपाल (पुत्र या भतीजा — विवादित)"
+      ],
+      "daughters": [
+        "लीलू (परंपरा अनुसार)"
+      ],
+      "predecessor": "जयसिंह सिद्धराज",
+      "successor": "अजयपाल",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/kumarapala.md"
+    },
+    {
+      "id": "mularaja-i",
+      "name_hi": "मूलराज प्रथम",
+      "name_en": "Mularaja I",
+      "childhood_name_hi": "अज्ञात — अलग बचपन का नाम प्रमाण नहीं मिला; 'मूल' नक्षत्र में जन्म की कथा से मूलराज नाम जुड़ा",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.940",
+      "reign_end": "c.995",
+      "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
+      "father": "राजि (राय/राजा भी लिखा गया)",
+      "mother": "लीलादेवी (चावड़ा राजा सामंतसिंह की बहन, परंपरा अनुसार)",
+      "spouse": [
+        "अज्ञात — नाम का प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "चामुंडराज"
+      ],
+      "daughters": [
+        "वाचिनिदेवी (चामुंडराज की बहन के रूप में उल्लिखित)"
+      ],
+      "predecessor": "सामंतसिंह (चावड़ा वंश)",
+      "successor": "चामुंडराज",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/mularaja-i.md"
+    },
+    {
+      "id": "mularaja-ii",
+      "name_hi": "मूलराज द्वितीय",
+      "name_en": "Mularaja II",
+      "childhood_name_hi": "बाल मूलराज (उपाधि/संबोधन)",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1175",
+      "reign_end": "c.1178",
+      "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
+      "father": "अजयपाल",
+      "mother": "नायिकादेवी",
+      "spouse": [
+        "अज्ञात — बालक अवस्था में मृत्यु"
+      ],
+      "sons": [
+        "कोई नहीं ज्ञात"
+      ],
+      "daughters": [
+        "कोई नहीं ज्ञात"
+      ],
+      "predecessor": "अजयपाल (पिता)",
+      "successor": "भीमदेव द्वितीय (छोटा भाई)",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/mularaja-ii.md"
+    },
+    {
+      "id": "rama-vaghela",
+      "name_hi": "राम",
+      "name_en": "Rama",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "vaghela-successor",
+      "reign_start": "c.1275",
+      "reign_end": "c.1275",
+      "capital_hi": "अणहिलवाड़ा (पाटन) संभावित; निश्चित नहीं",
+      "father": "अर्जुनदेव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "कर्णदेव द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "अर्जुनदेव",
+      "successor": "सारंगदेव",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/rama-vaghela.md"
+    },
+    {
+      "id": "sarangadeva",
+      "name_hi": "सारंगदेव",
+      "name_en": "Sarangadeva",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "vaghela-successor",
+      "reign_start": "c.1275",
+      "reign_end": "c.1296",
+      "capital_hi": "अणहिलवाड़ा (पाटन); वंशीय केंद्र धवलक्क (धोलका)",
+      "father": "अर्जुनदेव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र राजा नहीं बना"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "राम",
+      "successor": "कर्णदेव द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/sarangadeva.md"
+    },
+    {
+      "id": "tribhuvanapala",
+      "name_hi": "त्रिभुवनपाल",
+      "name_en": "Tribhuvanapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1240",
+      "reign_end": "c.1244",
+      "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र राजा नहीं बना"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "भीमदेव द्वितीय",
+      "successor": "वीसलदेव (वाघेला वंश)",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/tribhuvanapala.md"
+    },
+    {
+      "id": "vallabharaja",
+      "name_hi": "वल्लभराज",
+      "name_en": "Vallabharaja",
+      "childhood_name_hi": "वल्लभ (यही नाम; अलग बचपन का नाम प्रमाण नहीं मिला)",
+      "dynasty": "solanki",
+      "branch": "chaulukya-main",
+      "reign_start": "c.1008",
+      "reign_end": "c.1008",
+      "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
+      "father": "चामुंडराज",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "sons": [
+        "अज्ञात — संतान का प्रमाण नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "चामुंडराज",
+      "successor": "दुर्लभराज",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/vallabharaja.md"
+    },
+    {
+      "id": "visaladeva",
+      "name_hi": "वीसलदेव",
+      "name_en": "Visaladeva",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "solanki",
+      "branch": "vaghela-successor",
+      "reign_start": "c.1244",
+      "reign_end": "c.1262",
+      "capital_hi": "धवलक्क (धोलका); राजनिवास अणहिलवाड़ा (पाटन) भी",
+      "father": "वीरधवल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "होयसल राजकुमारी (नाम अज्ञात)"
+      ],
+      "sons": [
+        "अज्ञात — सीधा पुरुष उत्तराधिकारी नहीं रहा"
+      ],
+      "daughters": [
+        "अज्ञात — प्रमाण नहीं मिला"
+      ],
+      "predecessor": "त्रिभुवनपाल",
+      "successor": "अर्जुनदेव",
+      "verified": true,
+      "file": "data/dynasties/solanki/persons/visaladeva.md"
     },
     {
       "id": "chachigadeva",

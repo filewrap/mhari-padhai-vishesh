@@ -1686,6 +1686,476 @@
       "type": "daughter"
     },
     {
+      "from": "ala-ud-din-masud",
+      "to_name": "रुकनुद्दीन फिरोज़",
+      "type": "father"
+    },
+    {
+      "from": "ala-ud-din-masud",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ala-ud-din-masud",
+      "to_name": "मुइज़ुद्दीन बहराम (चाचा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ala-ud-din-masud",
+      "to_name": "नासिरुद्दीन महमूद",
+      "type": "successor"
+    },
+    {
+      "from": "ala-ud-din-masud",
+      "to_name": "बलबन की पुत्री (व्यक्तिगत नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "ala-ud-din-masud",
+      "to_name": "कोई ज्ञात पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "ala-ud-din-masud",
+      "to_name": "कोई ज्ञात पुत्री नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "aram-shah",
+      "to_name": "विवादित — ऐबक का पुत्र बताया जाता है, सिद्ध नहीं",
+      "type": "father"
+    },
+    {
+      "from": "aram-shah",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "aram-shah",
+      "to_name": "कुतुबुद्दीन ऐबक",
+      "type": "predecessor"
+    },
+    {
+      "from": "aram-shah",
+      "to_name": "शम्सुद्दीन इल्तुतमिश",
+      "type": "successor"
+    },
+    {
+      "from": "aram-shah",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "aram-shah",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "aram-shah",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "नाम अज्ञात — मध्य एशिया का इल्बरी तुर्क सरदार, दस हज़ार परिवारों का खान बताया जाता है",
+      "type": "father"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "नासिरुद्दीन महमूद",
+      "type": "predecessor"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "मुइज़ुद्दीन कैकुबाद (पौत्र; बलबन ने कैखुसरौ को नामित किया था)",
+      "type": "successor"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "नाम अज्ञात — प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "मुहम्मद खान (ज्येष्ठ, खान-ए-शहीद)",
+      "type": "son"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "नासिरुद्दीन बुग़रा खान (कनिष्ठ)",
+      "type": "son"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "मलिका-ए-जहान खानी — नासिरुद्दीन महमूद से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyas-ud-din-balban",
+      "to_name": "एक अन्य पुत्री — अलाउद्दीन मसूद शाह से विवाह बताया जाता है (हबीबुल्ला)",
+      "type": "daughter"
+    },
+    {
+      "from": "muiz-ud-din-bahram",
+      "to_name": "शम्सुद्दीन इल्तुतमिश",
+      "type": "father"
+    },
+    {
+      "from": "muiz-ud-din-bahram",
+      "to_name": "अज्ञात (नाम अभिलेख में नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "muiz-ud-din-bahram",
+      "to_name": "रज़िया सुल्तान (सौतेली बहन)",
+      "type": "predecessor"
+    },
+    {
+      "from": "muiz-ud-din-bahram",
+      "to_name": "अलाउद्दीन मसूद शाह (भतीजा)",
+      "type": "successor"
+    },
+    {
+      "from": "muiz-ud-din-bahram",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "muiz-ud-din-bahram",
+      "to_name": "कोई ज्ञात पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "muiz-ud-din-bahram",
+      "to_name": "कोई ज्ञात पुत्री नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "muiz-ud-din-qaiqabad",
+      "to_name": "नासिरुद्दीन बुग़रा खान (बलबन का कनिष्ठ पुत्र, बंगाल का शासक)",
+      "type": "father"
+    },
+    {
+      "from": "muiz-ud-din-qaiqabad",
+      "to_name": "नाम अज्ञात — नासिरुद्दीन महमूद की पुत्री बताई जाती है",
+      "type": "mother"
+    },
+    {
+      "from": "muiz-ud-din-qaiqabad",
+      "to_name": "गयासुद्दीन बलबन (दादा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "muiz-ud-din-qaiqabad",
+      "to_name": "शम्सुद्दीन कयूमर्स (पुत्र, नाममात्र)",
+      "type": "successor"
+    },
+    {
+      "from": "muiz-ud-din-qaiqabad",
+      "to_name": "नाम अज्ञात — प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "muiz-ud-din-qaiqabad",
+      "to_name": "शम्सुद्दीन कयूमर्स (शिशु)",
+      "type": "son"
+    },
+    {
+      "from": "muiz-ud-din-qaiqabad",
+      "to_name": "कोई अभिलेख नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "विवादित — मिन्हाज के अनुसार शम्सुद्दीन इल्तुतमिश का पुत्र; इसामी/फिरिश्ता और कुछ आधुनिक इतिहासकारों के अनुसार इल्तुतमिश के ज्येष्ठ पुत्र नासिरुद्दीन महमूद (मृत्यु 1229) का पुत्र",
+      "type": "father"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "मलिकाह-ए-जहान जलालुद्दुनिया वद्दीन (उपाधि; व्यक्तिगत नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "अलाउद्दीन मसूद शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "गयासुद्दीन बलबन (ससुर और नायब)",
+      "type": "successor"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "मलिकाह-ए-जहान ख़ानी, गयासुद्दीन बलबन की पुत्री (विवाह 1249/1250)",
+      "type": "spouse"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "मलिक रुकनुद्दीन फिरोज़ शाह (1260 के दशक से पहले मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "मलिक ताजुद्दीन इब्राहीम शाह (1260 के दशक से पहले मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "मलिक मुइज़ुद्दीन बहराम शाह (1260 के दशक से पहले मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "मलिक शिहाबुद्दीन मुहम्मद शाह (1260 के दशक से पहले मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "nasir-ud-din-mahmud",
+      "to_name": "नाम अज्ञात — बलबन के पुत्र नासिरुद्दीन बुग़रा खां से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "qutb-ud-din-aibak",
+      "to_name": "अज्ञात (तुर्किस्तान के तुर्क परिवार से; नाम प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "qutb-ud-din-aibak",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "qutb-ud-din-aibak",
+      "to_name": "मुहम्मद गोरी (ग़ोरी सुल्तान, स्वामी); दिल्ली सल्तनत का पद उसी से आरंभ",
+      "type": "predecessor"
+    },
+    {
+      "from": "qutb-ud-din-aibak",
+      "to_name": "आराम शाह",
+      "type": "successor"
+    },
+    {
+      "from": "qutb-ud-din-aibak",
+      "to_name": "ताजुद्दीन यल्दिज़ की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "qutb-ud-din-aibak",
+      "to_name": "कोई पुत्र सिद्ध नहीं; आराम शाह पुत्र था या नहीं विवादित है",
+      "type": "son"
+    },
+    {
+      "from": "qutb-ud-din-aibak",
+      "to_name": "तीन पुत्रियां (मिन्हाज के अनुसार) — दो का क्रमशः नासिरुद्दीन कुबाचा से, तीसरी तुरकान खातून का इल्तुतमिश से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "razia-sultan",
+      "to_name": "शम्सुद्दीन इल्तुतमिश",
+      "type": "father"
+    },
+    {
+      "from": "razia-sultan",
+      "to_name": "तुरकान खातून (कुतुबुद्दीन ऐबक की पुत्री)",
+      "type": "mother"
+    },
+    {
+      "from": "razia-sultan",
+      "to_name": "रुकनुद्दीन फिरोज़ (सौतेला भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "razia-sultan",
+      "to_name": "मुइज़ुद्दीन बहराम (सौतेला भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "razia-sultan",
+      "to_name": "इख्तियारुद्दीन अल्तुनिया (विवाह सितंबर 1240)",
+      "type": "spouse"
+    },
+    {
+      "from": "razia-sultan",
+      "to_name": "कोई ज्ञात पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "razia-sultan",
+      "to_name": "कोई ज्ञात पुत्री नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "rukn-ud-din-firuz",
+      "to_name": "शम्सुद्दीन इल्तुतमिश",
+      "type": "father"
+    },
+    {
+      "from": "rukn-ud-din-firuz",
+      "to_name": "शाह तुरकान",
+      "type": "mother"
+    },
+    {
+      "from": "rukn-ud-din-firuz",
+      "to_name": "शम्सुद्दीन इल्तुतमिश",
+      "type": "predecessor"
+    },
+    {
+      "from": "rukn-ud-din-firuz",
+      "to_name": "रज़िया सुल्तान",
+      "type": "successor"
+    },
+    {
+      "from": "rukn-ud-din-firuz",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "rukn-ud-din-firuz",
+      "to_name": "अलाउद्दीन मसूद शाह (1242-1246 राजा)",
+      "type": "son"
+    },
+    {
+      "from": "rukn-ud-din-firuz",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "इलम खां (इल्बरी तुर्क कबीले का नेता)",
+      "type": "father"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "आराम शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "रुकनुद्दीन फिरोज़",
+      "type": "successor"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "तुरकान खातून (ऐबक की पुत्री, मुख्य पत्नी)",
+      "type": "spouse"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "शाह तुरकान",
+      "type": "spouse"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "बहराम की माता (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "मलिका-ए-जहान (अस्तित्व/रिश्ता विवादित)",
+      "type": "spouse"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "नासिरुद्दीन महमूद (ज्येष्ठ, मृत्यु 1229, राजा नहीं बना)",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "रुकनुद्दीन फिरोज़ (1236 में राजा)",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "मुइज़ुद्दीन बहराम (1240-1242 राजा)",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "ग़ियासुद्दीन मुहम्मद शाह",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "जलालुद्दीन मसूद शाह",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "शिहाबुद्दीन मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "क़ुतुबुद्दीन मुहम्मद (1236 में अंधा कर मारा गया)",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "नासिरुद्दीन महमूद शाह (1246-1266 राजा; पुत्र या पौत्र विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "रज़िया (1236-1240 राजा/सुल्तान)",
+      "type": "daughter"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "शाज़िया खातून",
+      "type": "daughter"
+    },
+    {
+      "from": "shams-ud-din-iltutmish",
+      "to_name": "नाम अज्ञात एक पुत्री",
+      "type": "daughter"
+    },
+    {
+      "from": "shams-ud-din-kayumars",
+      "to_name": "मुइज़ुद्दीन कैकुबाद",
+      "type": "father"
+    },
+    {
+      "from": "shams-ud-din-kayumars",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shams-ud-din-kayumars",
+      "to_name": "मुइज़ुद्दीन कैकुबाद (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "shams-ud-din-kayumars",
+      "to_name": "जलालुद्दीन फ़िरोज़ खलजी (खलजी वंश)",
+      "type": "successor"
+    },
+    {
+      "from": "shams-ud-din-kayumars",
+      "to_name": "कोई नहीं — शिशु था",
+      "type": "spouse"
+    },
+    {
+      "from": "shams-ud-din-kayumars",
+      "to_name": "कोई नहीं — शिशु था",
+      "type": "son"
+    },
+    {
+      "from": "shams-ud-din-kayumars",
+      "to_name": "कोई नहीं — शिशु था",
+      "type": "daughter"
+    },
+    {
       "from": "ashoka",
       "to_name": "बिंदुसार",
       "type": "father"
@@ -2348,6 +2818,656 @@
     {
       "from": "muhammad-shah-sayyid",
       "to_name": "बीबी राजी (संबंध विवादित)",
+      "type": "daughter"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "विवादित — कुमारपाल का पुत्र (सोमेश्वर अनुसार) या कुमारपाल का भतीजा",
+      "type": "father"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "कुमारपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "मूलराज द्वितीय (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "नायिकादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "मूलराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "भीमदेव द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "ajayapala",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "प्रतापमल्ल",
+      "type": "father"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "वीसलदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "राम",
+      "type": "successor"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "राम",
+      "type": "son"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "सारंगदेव",
+      "type": "son"
+    },
+    {
+      "from": "arjunadeva",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "नागराज (चामुंडराज के पुत्र)",
+      "type": "father"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "लक्ष्मी (नाडोल के महेंद्रराज की छोटी बहन, स्वयंवर-कथा अनुसार; निश्चित नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "दुर्लभराज (चाचा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "कर्ण प्रथम (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "उदयमती",
+      "type": "spouse"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "बकुलादेवी (मेरुतुंग अनुसार)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "मूलराज (पिता के जीवनकाल में मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "क्षेमराज (हेमचंद्र अनुसार सिंहासन त्यागा)",
+      "type": "son"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "कर्ण प्रथम (शासक हुआ)",
+      "type": "son"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "हरिपाल (मेरुतुंग अनुसार बकुलादेवी से)",
+      "type": "son"
+    },
+    {
+      "from": "bhima-i",
+      "to_name": "अज्ञात — पुत्री का प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "अजयपाल",
+      "type": "father"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "मूलराज द्वितीय (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "त्रिभुवनपाल",
+      "type": "successor"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "लीलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "सुमलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "अज्ञात — कोई पुत्र राजा नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "bhima-ii",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "मूलराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "mother"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "मूलराज प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "वल्लभराज",
+      "type": "successor"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "अज्ञात — नाम का प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "वल्लभराज",
+      "type": "son"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "दुर्लभराज",
+      "type": "son"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "नागराज",
+      "type": "son"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "अज्ञात — पुत्री का प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "durlabharaja",
+      "to_name": "चामुंडराज",
+      "type": "father"
+    },
+    {
+      "from": "durlabharaja",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "mother"
+    },
+    {
+      "from": "durlabharaja",
+      "to_name": "वल्लभराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "durlabharaja",
+      "to_name": "भीमदेव प्रथम (भतीजा)",
+      "type": "successor"
+    },
+    {
+      "from": "durlabharaja",
+      "to_name": "दुर्लभदेवी (नाडोल के महेंद्रराज की बहन, हेमचंद्र की कथा अनुसार)",
+      "type": "spouse"
+    },
+    {
+      "from": "durlabharaja",
+      "to_name": "अज्ञात — निःसंतान मृत्यु की परंपरा",
+      "type": "son"
+    },
+    {
+      "from": "durlabharaja",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "jayasimha-siddharaja",
+      "to_name": "कर्ण प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "jayasimha-siddharaja",
+      "to_name": "मयणल्लदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "jayasimha-siddharaja",
+      "to_name": "कर्ण प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayasimha-siddharaja",
+      "to_name": "कुमारपाल",
+      "type": "successor"
+    },
+    {
+      "from": "jayasimha-siddharaja",
+      "to_name": "लीलावतीदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "jayasimha-siddharaja",
+      "to_name": "कोई ज्ञात पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "jayasimha-siddharaja",
+      "to_name": "कांचनदेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "karna-i",
+      "to_name": "भीमदेव प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "karna-i",
+      "to_name": "उदयमती",
+      "type": "mother"
+    },
+    {
+      "from": "karna-i",
+      "to_name": "भीमदेव प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "karna-i",
+      "to_name": "जयसिंह सिद्धराज (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "karna-i",
+      "to_name": "मयणल्लदेवी (कदंब राजकुमारी)",
+      "type": "spouse"
+    },
+    {
+      "from": "karna-i",
+      "to_name": "जयसिंह सिद्धराज (शासक हुआ)",
+      "type": "son"
+    },
+    {
+      "from": "karna-i",
+      "to_name": "अज्ञात — पुत्री का प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "karna-ii",
+      "to_name": "राम",
+      "type": "father"
+    },
+    {
+      "from": "karna-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "karna-ii",
+      "to_name": "सारंगदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "karna-ii",
+      "to_name": "कोई नहीं; गुजरात दिल्ली सल्तनत में मिला",
+      "type": "successor"
+    },
+    {
+      "from": "karna-ii",
+      "to_name": "कमला देवी",
+      "type": "spouse"
+    },
+    {
+      "from": "karna-ii",
+      "to_name": "अज्ञात — कोई पुत्र राजा नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "karna-ii",
+      "to_name": "देवल देवी",
+      "type": "daughter"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "त्रिभुवनपाल (भीमदेव प्रथम का वंशज, शाखा-परिवार)",
+      "type": "father"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "काश्मीरादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "जयसिंह सिद्धराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "अजयपाल",
+      "type": "successor"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "भोपालदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "जाह्लणा",
+      "type": "spouse"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "पद्मावती",
+      "type": "spouse"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "अजयपाल (पुत्र या भतीजा — विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "kumarapala",
+      "to_name": "लीलू (परंपरा अनुसार)",
+      "type": "daughter"
+    },
+    {
+      "from": "mularaja-i",
+      "to_name": "राजि (राय/राजा भी लिखा गया)",
+      "type": "father"
+    },
+    {
+      "from": "mularaja-i",
+      "to_name": "लीलादेवी (चावड़ा राजा सामंतसिंह की बहन, परंपरा अनुसार)",
+      "type": "mother"
+    },
+    {
+      "from": "mularaja-i",
+      "to_name": "सामंतसिंह (चावड़ा वंश)",
+      "type": "predecessor"
+    },
+    {
+      "from": "mularaja-i",
+      "to_name": "चामुंडराज",
+      "type": "successor"
+    },
+    {
+      "from": "mularaja-i",
+      "to_name": "अज्ञात — नाम का प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "mularaja-i",
+      "to_name": "चामुंडराज",
+      "type": "son"
+    },
+    {
+      "from": "mularaja-i",
+      "to_name": "वाचिनिदेवी (चामुंडराज की बहन के रूप में उल्लिखित)",
+      "type": "daughter"
+    },
+    {
+      "from": "mularaja-ii",
+      "to_name": "अजयपाल",
+      "type": "father"
+    },
+    {
+      "from": "mularaja-ii",
+      "to_name": "नायिकादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "mularaja-ii",
+      "to_name": "अजयपाल (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "mularaja-ii",
+      "to_name": "भीमदेव द्वितीय (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "mularaja-ii",
+      "to_name": "अज्ञात — बालक अवस्था में मृत्यु",
+      "type": "spouse"
+    },
+    {
+      "from": "mularaja-ii",
+      "to_name": "कोई नहीं ज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "mularaja-ii",
+      "to_name": "कोई नहीं ज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "rama-vaghela",
+      "to_name": "अर्जुनदेव",
+      "type": "father"
+    },
+    {
+      "from": "rama-vaghela",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rama-vaghela",
+      "to_name": "अर्जुनदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "rama-vaghela",
+      "to_name": "सारंगदेव",
+      "type": "successor"
+    },
+    {
+      "from": "rama-vaghela",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "rama-vaghela",
+      "to_name": "कर्णदेव द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "rama-vaghela",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "sarangadeva",
+      "to_name": "अर्जुनदेव",
+      "type": "father"
+    },
+    {
+      "from": "sarangadeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sarangadeva",
+      "to_name": "राम",
+      "type": "predecessor"
+    },
+    {
+      "from": "sarangadeva",
+      "to_name": "कर्णदेव द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "sarangadeva",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "sarangadeva",
+      "to_name": "अज्ञात — कोई पुत्र राजा नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "sarangadeva",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "tribhuvanapala",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "tribhuvanapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "tribhuvanapala",
+      "to_name": "भीमदेव द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "tribhuvanapala",
+      "to_name": "वीसलदेव (वाघेला वंश)",
+      "type": "successor"
+    },
+    {
+      "from": "tribhuvanapala",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "tribhuvanapala",
+      "to_name": "अज्ञात — कोई पुत्र राजा नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "tribhuvanapala",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "vallabharaja",
+      "to_name": "चामुंडराज",
+      "type": "father"
+    },
+    {
+      "from": "vallabharaja",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "mother"
+    },
+    {
+      "from": "vallabharaja",
+      "to_name": "चामुंडराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "vallabharaja",
+      "to_name": "दुर्लभराज",
+      "type": "successor"
+    },
+    {
+      "from": "vallabharaja",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "spouse"
+    },
+    {
+      "from": "vallabharaja",
+      "to_name": "अज्ञात — संतान का प्रमाण नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "vallabharaja",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "daughter"
+    },
+    {
+      "from": "visaladeva",
+      "to_name": "वीरधवल",
+      "type": "father"
+    },
+    {
+      "from": "visaladeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "visaladeva",
+      "to_name": "त्रिभुवनपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "visaladeva",
+      "to_name": "अर्जुनदेव",
+      "type": "successor"
+    },
+    {
+      "from": "visaladeva",
+      "to_name": "होयसल राजकुमारी (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "visaladeva",
+      "to_name": "अज्ञात — सीधा पुरुष उत्तराधिकारी नहीं रहा",
+      "type": "son"
+    },
+    {
+      "from": "visaladeva",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
       "type": "daughter"
     },
     {

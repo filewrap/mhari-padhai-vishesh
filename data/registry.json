@@ -130,9 +130,10 @@
       "id": "solanki",
       "name_hi": "सोलंकी/चालुक्य (गुजरात)",
       "group": "india",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 17
+      "person_count": 17,
+      "person_files": 17
     },
     {
       "id": "rashtrakuta",
@@ -219,9 +220,10 @@
       "id": "mamluk",
       "name_hi": "ममलूक (दिल्ली सल्तनत)",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 11
+      "person_count": 11,
+      "person_files": 11
     },
     {
       "id": "khalji",
