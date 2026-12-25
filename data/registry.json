@@ -150,9 +150,10 @@
       "id": "jat-houses",
       "name_hi": "जाट वंश (भरतपुर/धौलपुर)",
       "group": "india",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 42
+      "person_count": 42,
+      "person_files": 42
     },
     {
       "id": "maratha",

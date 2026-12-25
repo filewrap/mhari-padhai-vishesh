@@ -6726,6 +6726,1776 @@
       "type": "daughter"
     },
     {
+      "from": "abhay-chander",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "abhay-chander",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "abhay-chander",
+      "to_name": "शंभू सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "abhay-chander",
+      "to_name": "राम चंद्र",
+      "type": "successor"
+    },
+    {
+      "from": "abhay-chander",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "abhay-chander",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "abhay-chander",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "anup-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "anup-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "anup-singh-gohad",
+      "to_name": "उद्योत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "anup-singh-gohad",
+      "to_name": "शंभू सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "anup-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "anup-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "anup-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "भाव सिंह (एक वंशावली अनुसार); रूप सिंह को पिता कहने वाला मत और रूप सिंह को बदन सिंह का बड़ा भाई कहने वाला मत परस्पर विरोधी वंशावलियां हैं",
+      "type": "father"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "मुहकम सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "सूरज मल",
+      "type": "successor"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "देवकी रानी सहित अनेक रानियां; 25 रानियों का उल्लेख मिलता है",
+      "type": "spouse"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "प्रताप सिंह",
+      "type": "son"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "सूरज मल (दत्तक/सौतेले पुत्र के रूप में भी वर्णित)",
+      "type": "son"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "अनेक अन्य पुत्र; कुल 25–26 पुत्रों का उल्लेख",
+      "type": "son"
+    },
+    {
+      "from": "badan-singh",
+      "to_name": "एक पुत्री; नाम अज्ञात, विवाह बल्लभगढ़ के राव बलराम सिंह से (रॉयल आर्क वंशावली अनुसार)",
+      "type": "daughter"
+    },
+    {
+      "from": "bagh-raj",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "bagh-raj",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "bagh-raj",
+      "to_name": "उदय सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bagh-raj",
+      "to_name": "गज सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bagh-raj",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "bagh-raj",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "bagh-raj",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "रणजीत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "रणधीर सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "बलवंत सिंह (दुर्जन साल ने बीच में गद्दी हड़पी)",
+      "type": "successor"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "अमृत कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "मीराज कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "इमरुद कौर (अमृत कौर ही होने का संदेह)",
+      "type": "spouse"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "बलवंत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "baldeo-singh",
+      "to_name": "एक पुत्री, नाम अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "बलदेव सिंह",
+      "type": "father"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "मीराज कौर",
+      "type": "mother"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "बलदेव सिंह (दुर्जन साल अपहरणकर्ता बीच में)",
+      "type": "predecessor"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "जसवंत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "पिछोर की रानी (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "माजी साहिबा (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "जसवंत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "balwant-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "कीरत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "पोहप सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "निहाल सिंह (पौत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "राजौरिया महारानी साहिबा",
+      "type": "spouse"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "गजरा",
+      "type": "spouse"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "बसंत कौर (कुलेंद्र सिंह की पत्नी; निहाल सिंह की माता, उपाधि सतेहा देवी, 1873–1884 ईस्वी में संरक्षिका; भगवंत सिंह से विवाह-संबंध विवादित)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "कुलेंद्र सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "ख़्वाजा मुहम्मद खान",
+      "type": "son"
+    },
+    {
+      "from": "bhagwant-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "bhim-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "bhim-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "bhim-singh-gohad",
+      "to_name": "जसवंत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhim-singh-gohad",
+      "to_name": "गिरधर प्रताप सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bhim-singh-gohad",
+      "to_name": "रानी रोशनी",
+      "type": "spouse"
+    },
+    {
+      "from": "bhim-singh-gohad",
+      "to_name": "कोई पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "bhim-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "किशन सिंह",
+      "type": "father"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "राजेंद्र कौर",
+      "type": "mother"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "किशन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "कोई शासक नहीं; राज्य भारत में विलीन, परिवार-प्रमुख विश्वेन्द्र सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "जया चामुंडा अम्मानी अवरु",
+      "type": "spouse"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "विदेह कौर (तलाक 1972)",
+      "type": "spouse"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "विश्वेन्द्र सिंह",
+      "type": "son"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "पर्वत कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "पुष्पेंद्र कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "रेणुका कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "दीर्घ कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "brijendra-singh",
+      "to_name": "गंगा कौर/रोहिणी कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "chhatar-singh",
+      "to_name": "सामंत राव बलजू (कुछ परंपराओं अनुसार)",
+      "type": "father"
+    },
+    {
+      "from": "chhatar-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "chhatar-singh",
+      "to_name": "गिरधर प्रताप सिंह (भाई; दोनों सामंत राव बलजू के पुत्र)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chhatar-singh",
+      "to_name": "कीरत सिंह (1803 ईस्वी में, मध्यवर्ती अराजकता के बाद)",
+      "type": "successor"
+    },
+    {
+      "from": "chhatar-singh",
+      "to_name": "छोटी रानी (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "chhatar-singh",
+      "to_name": "कोई पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "chhatar-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "churaman",
+      "to_name": "ब्रजराज सिंह (कुछ स्रोतों में भज्जा सिंह)",
+      "type": "father"
+    },
+    {
+      "from": "churaman",
+      "to_name": "अमृत कौर (एक वंशावली में)",
+      "type": "mother"
+    },
+    {
+      "from": "churaman",
+      "to_name": "राजा राम",
+      "type": "predecessor"
+    },
+    {
+      "from": "churaman",
+      "to_name": "मुहकम सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "churaman",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "churaman",
+      "to_name": "मुहकम सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "जुलकरन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "थान सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "बख्तावर सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "चंद सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "कीरत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "सुजान सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "देवी सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "जय करन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "churaman",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "devi-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "devi-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "devi-singh-gohad",
+      "to_name": "सिंहनदेव द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "devi-singh-gohad",
+      "to_name": "उद्योत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "devi-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "devi-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "devi-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "लछमन सिंह",
+      "type": "father"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "बलवंत सिंह (वैध राजा, कैद किए गए)",
+      "type": "predecessor"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "बलवंत सिंह (पुनः स्थापित)",
+      "type": "successor"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "नाम अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "जगत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "कुशल सिंह",
+      "type": "son"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "कल्याण सिंह",
+      "type": "son"
+    },
+    {
+      "from": "durjan-sal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "gaj-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "gaj-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "gaj-singh-gohad",
+      "to_name": "बाघ राज",
+      "type": "predecessor"
+    },
+    {
+      "from": "gaj-singh-gohad",
+      "to_name": "जसवंत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "gaj-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "gaj-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "gaj-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "girdhar-pratap-singh",
+      "to_name": "सामंत राव बलजू",
+      "type": "father"
+    },
+    {
+      "from": "girdhar-pratap-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "girdhar-pratap-singh",
+      "to_name": "भीम सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "girdhar-pratap-singh",
+      "to_name": "छत्र सिंह (भाई; दोनों सामंत राव बलजू के पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "girdhar-pratap-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "girdhar-pratap-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "girdhar-pratap-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "girraj-kaur",
+      "to_name": "देवली के जमींदार (नाम अज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "girraj-kaur",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "girraj-kaur",
+      "to_name": "राम सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "girraj-kaur",
+      "to_name": "किशन सिंह (पूर्ण अधिकार)",
+      "type": "successor"
+    },
+    {
+      "from": "girraj-kaur",
+      "to_name": "राम सिंह",
+      "type": "spouse"
+    },
+    {
+      "from": "girraj-kaur",
+      "to_name": "किशन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "girraj-kaur",
+      "to_name": "अपनी पुत्री का प्रमाण नहीं मिला (राम सिंह की पुत्रियां सौतेली पुत्रियां थीं)",
+      "type": "daughter"
+    },
+    {
+      "from": "gokula",
+      "to_name": "मदु सिंह (मदु हगा)",
+      "type": "father"
+    },
+    {
+      "from": "gokula",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "gokula",
+      "to_name": "कोई औपचारिक पूर्ववर्ती नहीं (राज्य-पूर्व नेता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "gokula",
+      "to_name": "राजा राम (विद्रोह-नेतृत्व में)",
+      "type": "successor"
+    },
+    {
+      "from": "gokula",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "gokula",
+      "to_name": "नाम अज्ञात; एक पुत्र का उल्लेख मिलता है",
+      "type": "son"
+    },
+    {
+      "from": "gokula",
+      "to_name": "नाम अज्ञात; एक पुत्री का उल्लेख मिलता है",
+      "type": "daughter"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "बलवंत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "माजी साहिबा (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "बलवंत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "राम सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "बिशन कौर (बख्तावर कौर)",
+      "type": "spouse"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "निहाल कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "दरयाब/दरया कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "अजमत कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "गोकुल कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "भगवंत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "राम सिंह",
+      "type": "son"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "नारायण सिंह",
+      "type": "son"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "रघुनाथ सिंह",
+      "type": "son"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "एक अज्ञात नाम की पुत्री",
+      "type": "daughter"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "उमराव कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "jaswant-singh-bharatpur",
+      "to_name": "सज्जन कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "jaswant-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "jaswant-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "jaswant-singh-gohad",
+      "to_name": "गज सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "jaswant-singh-gohad",
+      "to_name": "भीम सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "jaswant-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "jaswant-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "jaswant-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "jawahar-singh",
+      "to_name": "सूरज मल",
+      "type": "father"
+    },
+    {
+      "from": "jawahar-singh",
+      "to_name": "गंगा रानी (कुछ स्रोतों में गौरी रानी)",
+      "type": "mother"
+    },
+    {
+      "from": "jawahar-singh",
+      "to_name": "सूरज मल",
+      "type": "predecessor"
+    },
+    {
+      "from": "jawahar-singh",
+      "to_name": "रतन सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "jawahar-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "jawahar-singh",
+      "to_name": "कोई पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "jawahar-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kehri-singh",
+      "to_name": "रतन सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kehri-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kehri-singh",
+      "to_name": "रतन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kehri-singh",
+      "to_name": "रणजीत सिंह (नवल सिंह संरक्षक रहे)",
+      "type": "successor"
+    },
+    {
+      "from": "kehri-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kehri-singh",
+      "to_name": "कोई पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "kehri-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "सामंत राव ताराचंद (छत्र सिंह के चचेरे भाई/संबंधी होने की परंपरा से वंश से जुड़े)",
+      "type": "father"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "छत्र सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "पोहप सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "पोहप सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "भगवंत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kirat-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "राम सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "गिर्राज कौर",
+      "type": "mother"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "राम सिंह (गिर्राज कौर संरक्षिका)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "ब्रजेन्द्र सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "राजेंद्र कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "ब्रजेन्द्र सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "गजेंद्र सिंह/मीठू सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "मान सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "गिर्राज शरण सिंह (बच्चू सिंह)",
+      "type": "son"
+    },
+    {
+      "from": "kishan-singh-bharatpur",
+      "to_name": "ब्रजेन्द्र कौर सहित तीन पुत्रियां; अन्य नाम अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "muhkam-singh",
+      "to_name": "चूरामन",
+      "type": "father"
+    },
+    {
+      "from": "muhkam-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "muhkam-singh",
+      "to_name": "चूरामन",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhkam-singh",
+      "to_name": "बदन सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "muhkam-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "muhkam-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "muhkam-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "सूरज मल",
+      "type": "father"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "कवैरिया रानी",
+      "type": "mother"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "केहरी सिंह (बालक राजा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "रणजीत सिंह (संरक्षक/राजा)",
+      "type": "successor"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "दानशाह की बहन (एक वंशावली में)",
+      "type": "spouse"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "अचन कौर, दिन्दा वंश की (जाट चीफ़्स/रॉयल आर्क वंशावली अनुसार, वैकल्पिक मत)",
+      "type": "spouse"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "अन्य पत्नियों का उल्लेख",
+      "type": "spouse"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "कोई पुत्र नहीं (एक वंशावली में निःसंतान)",
+      "type": "son"
+    },
+    {
+      "from": "nawal-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "कुलेंद्र सिंह",
+      "type": "father"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "बसंत कौर (पटियाला की; उपाधि सतेहा देवी; 1873–1884 ईस्वी में संरक्षिका)",
+      "type": "mother"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "भगवंत सिंह (दादा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "राम सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "हरबंस कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "दूसरी पत्नी (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "राम सिंह",
+      "type": "son"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "उदयभान सिंह",
+      "type": "son"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "बीरेंद्र सिंह",
+      "type": "son"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "प्रथम पुत्री (नाम अज्ञात); विवाह 8 मार्च 1908 ईस्वी को त्रिपुरा के ब्रजेन्द्र किशोर देव बर्मन से",
+      "type": "daughter"
+    },
+    {
+      "from": "nihal-singh-dholpur",
+      "to_name": "द्वितीय पुत्री (नाम अज्ञात); ब्रजेन्द्र किशोर देव बर्मन की दूसरी पत्नी के रूप में विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "pohap-singh",
+      "to_name": "कीरत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "pohap-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "pohap-singh",
+      "to_name": "कीरत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "pohap-singh",
+      "to_name": "भगवंत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "pohap-singh",
+      "to_name": "नाम अज्ञात (भाभी के रूप में भगवंत सिंह के आरंभिक प्रशासन में सक्रिय)",
+      "type": "spouse"
+    },
+    {
+      "from": "pohap-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "pohap-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "raja-ram-sinsini",
+      "to_name": "भज्जा सिंह",
+      "type": "father"
+    },
+    {
+      "from": "raja-ram-sinsini",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "raja-ram-sinsini",
+      "to_name": "गोकुला (विद्रोह-नेतृत्व में)",
+      "type": "predecessor"
+    },
+    {
+      "from": "raja-ram-sinsini",
+      "to_name": "चूरामन",
+      "type": "successor"
+    },
+    {
+      "from": "raja-ram-sinsini",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "raja-ram-sinsini",
+      "to_name": "फतेह सिंह (एक विवरण में)",
+      "type": "son"
+    },
+    {
+      "from": "raja-ram-sinsini",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ram-chander-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "ram-chander-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "ram-chander-gohad",
+      "to_name": "अभय चंद्र",
+      "type": "predecessor"
+    },
+    {
+      "from": "ram-chander-gohad",
+      "to_name": "रतन सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "ram-chander-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "ram-chander-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "ram-chander-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "जसवंत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "निहाल कौर (रॉयल आर्क वंशावली अनुसार मुख्य मत); दरया कौर वैकल्पिक मत",
+      "type": "mother"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "जसवंत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "किशन सिंह (गिर्राज कौर संरक्षिका)",
+      "type": "successor"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "किशन कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "गिर्राज कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "किशन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "गिर्राज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "गोकुल कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "ram-singh-bharatpur",
+      "to_name": "गजेंद्र कौर",
+      "type": "daughter"
+    },
+    {
+      "from": "ram-singh-dholpur",
+      "to_name": "निहाल सिंह",
+      "type": "father"
+    },
+    {
+      "from": "ram-singh-dholpur",
+      "to_name": "हरबंस कौर",
+      "type": "mother"
+    },
+    {
+      "from": "ram-singh-dholpur",
+      "to_name": "निहाल सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "ram-singh-dholpur",
+      "to_name": "उदयभान सिंह (छोटे भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "ram-singh-dholpur",
+      "to_name": "रिपुदमन देवी",
+      "type": "spouse"
+    },
+    {
+      "from": "ram-singh-dholpur",
+      "to_name": "कोई पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "ram-singh-dholpur",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "randhir-singh",
+      "to_name": "रणजीत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "randhir-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "randhir-singh",
+      "to_name": "रणजीत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "randhir-singh",
+      "to_name": "बलदेव सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "randhir-singh",
+      "to_name": "लक्ष्मी कौर सहित कई रानियां",
+      "type": "spouse"
+    },
+    {
+      "from": "randhir-singh",
+      "to_name": "कोई पुत्र नहीं; दुर्जन साल को दत्तक कहने का दावा मिलता है",
+      "type": "son"
+    },
+    {
+      "from": "randhir-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "सूरज मल",
+      "type": "father"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "खेत कुमारी (किशोरी को माता कहने का मत भी है)",
+      "type": "mother"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "केहरी सिंह (नवल सिंह संरक्षक रहे)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "रणधीर सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "रणधीर सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "बलदेव सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "लछमन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "पृथ्वी सिंह/हरदेव सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ranjit-singh-bharatpur",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ratan-singh-bharatpur",
+      "to_name": "सूरज मल",
+      "type": "father"
+    },
+    {
+      "from": "ratan-singh-bharatpur",
+      "to_name": "गंगा रानी (कुछ स्रोतों में गौरी रानी)",
+      "type": "mother"
+    },
+    {
+      "from": "ratan-singh-bharatpur",
+      "to_name": "जवाहर सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "ratan-singh-bharatpur",
+      "to_name": "केहरी सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "ratan-singh-bharatpur",
+      "to_name": "कई रानियां; नाम अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ratan-singh-bharatpur",
+      "to_name": "केहरी सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ratan-singh-bharatpur",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ratan-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "ratan-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "ratan-singh-gohad",
+      "to_name": "राम चंद्र",
+      "type": "predecessor"
+    },
+    {
+      "from": "ratan-singh-gohad",
+      "to_name": "उदय सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "ratan-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "ratan-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "ratan-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "sambhu-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "sambhu-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "sambhu-singh-gohad",
+      "to_name": "अनूप सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "sambhu-singh-gohad",
+      "to_name": "अभय चंद्र",
+      "type": "successor"
+    },
+    {
+      "from": "sambhu-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "sambhu-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "sambhu-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "singhandev-i",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "singhandev-i",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "singhandev-i",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "singhandev-i",
+      "to_name": "सिंहनदेव द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "singhandev-i",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "singhandev-i",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "singhandev-i",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "singhandev-ii",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "singhandev-ii",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "singhandev-ii",
+      "to_name": "सिंहनदेव प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "singhandev-ii",
+      "to_name": "देवी सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "singhandev-ii",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "singhandev-ii",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "singhandev-ii",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "बदन सिंह (दत्तक/सौतेले पिता के रूप में भी वर्णित; जैविक पिता रूप सिंह का मत भी है)",
+      "type": "father"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "देवकी रानी",
+      "type": "mother"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "बदन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "जवाहर सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "किशोरी",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "हंसिया/हंसा",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "गंगा",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "गौरी",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "कल्याणी",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "कवैरिया",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "खेत कुमारी",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "लक्ष्मी",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "मोहिनी सहित 14 रानियों का उल्लेख",
+      "type": "spouse"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "जवाहर सिंह",
+      "type": "son"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "नाहर सिंह",
+      "type": "son"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "रतन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "नवल सिंह",
+      "type": "son"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "रणजीत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "suraj-mal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "udai-bhan-singh",
+      "to_name": "निहाल सिंह",
+      "type": "father"
+    },
+    {
+      "from": "udai-bhan-singh",
+      "to_name": "हरबंस कौर",
+      "type": "mother"
+    },
+    {
+      "from": "udai-bhan-singh",
+      "to_name": "राम सिंह (बड़े भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "udai-bhan-singh",
+      "to_name": "हेमंत सिंह (दत्तक पौत्र, नाममात्र)",
+      "type": "successor"
+    },
+    {
+      "from": "udai-bhan-singh",
+      "to_name": "मलवेंदर कौर",
+      "type": "spouse"
+    },
+    {
+      "from": "udai-bhan-singh",
+      "to_name": "कोई पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "udai-bhan-singh",
+      "to_name": "उर्मिला देवी",
+      "type": "daughter"
+    },
+    {
+      "from": "uday-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "uday-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "uday-singh-gohad",
+      "to_name": "रतन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "uday-singh-gohad",
+      "to_name": "बाघ राज",
+      "type": "successor"
+    },
+    {
+      "from": "uday-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "uday-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "uday-singh-gohad",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
+      "from": "udyaut-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "udyaut-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "udyaut-singh",
+      "to_name": "देवी सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "udyaut-singh",
+      "to_name": "अनूप सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "udyaut-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "spouse"
+    },
+    {
+      "from": "udyaut-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "son"
+    },
+    {
+      "from": "udyaut-singh",
+      "to_name": "अज्ञात (प्रमाण नहीं मिला)",
+      "type": "daughter"
+    },
+    {
       "from": "bhawani-singh",
       "to_name": "छत्रसाल सिंह",
       "type": "father"
