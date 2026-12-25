@@ -1,0 +1,173 @@
+{
+  "id": "huna",
+  "name_hi": "हूण (अल्खान हूण)",
+  "name_en": "Huna (Alchon Huns)",
+  "group": "outside",
+  "origin_summary_en": "Central Asian Huna/Xionite world. Alchons entered via Bactria to Kapisa-Kabul (late 4th c.), took Gandhara/Punjab c.460s displacing Kidarites, and penetrated northern/central India under Toramana c.496-515. Distinct from Kidarites (first wave, Skandagupta's probable opponents) and Hephthalites proper (White Huns, mainly north of Hindu Kush, did not cross into India). Whether Alchons were a Hephthalite clan or separate entity remains debated; current dominant view separate.",
+  "origin_disputed": true,
+  "founder": "Khingila (first named Alchon king); Toramana founder of deep-India phase",
+  "branches": [
+    {
+      "id": "alchon-main",
+      "name_hi": "अल्खान मुख्य वंश",
+      "name_en": "Alchon main line",
+      "area": "Kapisa-Kabul, Gandhara, Punjab, Malwa, Gujarat corridor",
+      "period": "c.430/440-c.550",
+      "person_count": 8,
+      "persons": [
+        {
+          "id": "khingila",
+          "name_hi": "खिंगिल",
+          "name_en": "Khingila",
+          "reign_start": "c.430/440",
+          "reign_end": "c.470/490",
+          "notable": true,
+          "evidence": "coin+inscription"
+        },
+        {
+          "id": "javukha",
+          "name_hi": "जवुख",
+          "name_en": "Javukha/Zabocho",
+          "reign_start": "mid-5th c.",
+          "reign_end": "early 6th c.",
+          "notable": false,
+          "evidence": "coin+inscription"
+        },
+        {
+          "id": "mehama",
+          "name_hi": "मेहाम",
+          "name_en": "Mehama",
+          "reign_start": "c.461",
+          "reign_end": "c.493",
+          "notable": false,
+          "evidence": "coin+inscription+letter"
+        },
+        {
+          "id": "lakhana-udayaditya",
+          "name_hi": "लखान उदयादित्य",
+          "name_en": "Lakhana Udayaditya",
+          "reign_start": "c.490s",
+          "reign_end": "",
+          "notable": false,
+          "evidence": "coin only, uncertain"
+        },
+        {
+          "id": "aduman",
+          "name_hi": "अदुमन",
+          "name_en": "Aduman",
+          "reign_start": "unknown (c.490s placement)",
+          "reign_end": "",
+          "notable": false,
+          "evidence": "coin only, uncertain"
+        },
+        {
+          "id": "toramana",
+          "name_hi": "तोरमाण",
+          "name_en": "Toramana",
+          "reign_start": "c.490/493",
+          "reign_end": "c.515",
+          "notable": true,
+          "evidence": "coin+inscription+seal"
+        },
+        {
+          "id": "mihirakula",
+          "name_hi": "मिहिरकुल",
+          "name_en": "Mihirakula",
+          "reign_start": "c.515",
+          "reign_end": "c.540/542",
+          "notable": true,
+          "evidence": "coin+inscription+text"
+        },
+        {
+          "id": "narana",
+          "name_hi": "नराण/नरेंद्र",
+          "name_en": "Narana/Narendra",
+          "reign_start": "after c.542/550",
+          "reign_end": "",
+          "notable": false,
+          "evidence": "coin, dates disputed"
+        }
+      ]
+    },
+    {
+      "id": "kashmir-descendant",
+      "name_hi": "कश्मीर वंशज शाखा",
+      "name_en": "Kashmir descendant line",
+      "area": "Kashmir/Gandhara",
+      "period": "c.530-c.670",
+      "person_count": 5,
+      "persons": [
+        {
+          "id": "toramana-ii",
+          "name_hi": "तोरमाण द्वितीय",
+          "name_en": "Toramana II",
+          "reign_start": "c.530",
+          "reign_end": "c.570",
+          "notable": false,
+          "evidence": "coin, relationship unclear"
+        },
+        {
+          "id": "pravarasena",
+          "name_hi": "प्रवरसेन",
+          "name_en": "Pravarasena",
+          "reign_start": "c.530",
+          "reign_end": "c.590",
+          "notable": true,
+          "evidence": "coin+text"
+        },
+        {
+          "id": "gokarna",
+          "name_hi": "गोकर्ण",
+          "name_en": "Gokarna",
+          "reign_start": "c.570",
+          "reign_end": "c.590",
+          "notable": false,
+          "evidence": "text+coin attribution, thin"
+        },
+        {
+          "id": "narendraditya-khinkhila",
+          "name_hi": "नरेंद्रादित्य खिंखिल",
+          "name_en": "Narendraditya Khinkhila",
+          "reign_start": "c.590",
+          "reign_end": "c.630",
+          "notable": false,
+          "evidence": "coin+text"
+        },
+        {
+          "id": "yudhishthira",
+          "name_hi": "युधिष्ठिर",
+          "name_en": "Yudhishthira",
+          "reign_start": "c.630",
+          "reign_end": "c.670",
+          "notable": false,
+          "evidence": "text+coin attribution"
+        }
+      ]
+    }
+  ],
+  "total_person_count": 13,
+  "count_note_en": "Tiered count: 2 India-relevant imperial kings (Toramana, Mihirakula); 6 core coin-named kings (Khingila, Javukha, Mehama, Toramana, Mihirakula, Narana); 13 extended named including coin-only uncertain Lakhana Udayaditya/Aduman and Kashmir descendant line. Anonymous kings c.400-440 not counted. Co-rule/overlap likely (Talagan scroll 492/93 names four kings together).",
+  "golden_period": "No cultural golden age claimed; peak power c.496-528 (Toramana maximum extent, Mihirakula second war).",
+  "connections": [
+    "Skandagupta Bhitari inscription Huna victory: enemy probably Kidarites, not Alchons (disputed identity).",
+    "Bhanugupta Eran battle 510 CE: enemy unnamed in inscription; Huna identification and result disputed.",
+    "Prakashadharman defeated Toramana by 515 CE (Risthal inscription, dated 515-16).",
+    "Yashodharman forced Mihirakula homage before 532 CE (Sondani pillars undated; 528 conventional, not inscriptional). Baladitya capture story from Xuanzang, separate reconstruction.",
+    "Rajasthan: passage/influence through eastern-southern corridor probable; direct administration in present Rajasthan unproven epigraphically. Bhimchauri (Kota) is Gupta-period temple, no Huna inscription. Bayana pillar is Varika Vishnuvardhana 371-72 CE, not Yashodharman, not Huna. Baroli built by Mihirakula is exam tradition; surviving temples 9th-11th c.",
+    "Marwar/Rajputana coin circulation supports presence/influence, not direct administration.",
+    "Rajput-Huna assimilation/descent theory (Tod/Smith) unproven and generally doubted/rejected as general origin; some Huna/Meda groups may later have been Rajputized, untraceable to Toramana/Mihirakula.",
+    "NCERT text not directly accessed in this phase; no NCERT claim cited."
+  ],
+  "sources": [
+    "https://www.iranicaonline.org/articles/hunnic-coinage/",
+    "https://sage.cnpereading.com/storage/sage/journal/article/SIP/2021/SIP_2021_8_2/unzip/10.1177_23484489211041133.pdf",
+    "https://en.wikipedia.org/wiki/Alchon_Hun",
+    "https://en.wikipedia.org/wiki/Toramana",
+    "https://en.wikipedia.org/wiki/Mihirakula",
+    "https://en.wikipedia.org/wiki/Mandasor_Pillar_Inscriptions_of_Yasodharman",
+    "https://en.wikipedia.org/wiki/Eran_boar_inscription_of_Toramana",
+    "https://whc.unesco.org/en/tentativelists/6805",
+    "https://en.wikipedia.org/wiki/Baroli_Temples"
+  ],
+  "verified": true
+}

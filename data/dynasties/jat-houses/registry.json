@@ -1,0 +1,401 @@
+{
+  "id": "jat-houses",
+  "name_hi": "जाट वंश (भरतपुर व धौलपुर)",
+  "name_en": "Jat Houses (Bharatpur + Dholpur)",
+  "group": "india",
+  "origin_summary_en": "Bharatpur: Sinsinwar Jats named from Sinsini village; Yadav/Balchand descent is unproven court legend. State formed 1722 under Badan Singh after Jat revolts against Mughals. Dholpur: Bamraulia Jats, Bamrauli origin tradition, Gohad grant c.1505 tradition not documented; Dholpur state created 1805/06 by exchange of Gohad (ceded to Scindia) as British buffer state.",
+  "origin_disputed": true,
+  "founder": "Bharatpur: Badan Singh (1722); Dholpur: Kirat Singh (1805/06), Gohad line traditionally Singhandev II (1505)",
+  "branches": [
+    {
+      "id": "bharatpur",
+      "name_hi": "भरतपुर (सिनसिनवार)",
+      "name_en": "Bharatpur (Sinsinwar)",
+      "area": "Bharatpur-Deeg, eastern Rajasthan",
+      "period": "pre-state c.1669-1722; state 1722-1947",
+      "person_count": 20,
+      "counting_note": "13 formal Maharajas Badan Singh to Brijendra Singh excluding regent Nawal Singh and usurper Durjan Sal; persons list = 4 pre-state leaders + 13 formal + Nawal + Durjan + regent Girraj Kaur = 20, nobody omitted",
+      "persons": [
+        {
+          "id": "gokula",
+          "name_hi": "गोकुला",
+          "name_en": "Gokula",
+          "reign_start": "",
+          "reign_end": "1670",
+          "notable": true
+        },
+        {
+          "id": "raja-ram-sinsini",
+          "name_hi": "राजा राम",
+          "name_en": "Raja Ram of Sinsini",
+          "reign_start": "c.1670",
+          "reign_end": "1688",
+          "notable": true
+        },
+        {
+          "id": "churaman",
+          "name_hi": "चूरामन",
+          "name_en": "Churaman",
+          "reign_start": "c.1695",
+          "reign_end": "1721",
+          "notable": true
+        },
+        {
+          "id": "muhkam-singh",
+          "name_hi": "मुहकम सिंह",
+          "name_en": "Muhkam Singh",
+          "reign_start": "1721",
+          "reign_end": "1722",
+          "notable": false
+        },
+        {
+          "id": "badan-singh",
+          "name_hi": "बदन सिंह",
+          "name_en": "Badan Singh",
+          "reign_start": "1722",
+          "reign_end": "1755/56",
+          "notable": true
+        },
+        {
+          "id": "suraj-mal",
+          "name_hi": "सूरज मल",
+          "name_en": "Suraj Mal",
+          "reign_start": "1755/56",
+          "reign_end": "1763",
+          "notable": true
+        },
+        {
+          "id": "jawahar-singh",
+          "name_hi": "जवाहर सिंह",
+          "name_en": "Jawahar Singh",
+          "reign_start": "1763",
+          "reign_end": "1768",
+          "notable": true
+        },
+        {
+          "id": "ratan-singh-bharatpur",
+          "name_hi": "रतन सिंह",
+          "name_en": "Ratan Singh",
+          "reign_start": "1768",
+          "reign_end": "1769",
+          "notable": false
+        },
+        {
+          "id": "kehri-singh",
+          "name_hi": "केहरी सिंह",
+          "name_en": "Kehri Singh",
+          "reign_start": "1769",
+          "reign_end": "1771/76/77/78 (disputed)",
+          "notable": false
+        },
+        {
+          "id": "nawal-singh",
+          "name_hi": "नवल सिंह",
+          "name_en": "Nawal Singh (regent; counted as ruler in 14-count lists)",
+          "reign_start": "c.1769 (regent)",
+          "reign_end": "1775/76",
+          "notable": true
+        },
+        {
+          "id": "ranjit-singh-bharatpur",
+          "name_hi": "रणजीत सिंह",
+          "name_en": "Ranjit Singh",
+          "reign_start": "1776/77/78 (disputed)",
+          "reign_end": "1805",
+          "notable": true
+        },
+        {
+          "id": "randhir-singh",
+          "name_hi": "रणधीर सिंह",
+          "name_en": "Randhir Singh",
+          "reign_start": "1805",
+          "reign_end": "1823",
+          "notable": false
+        },
+        {
+          "id": "baldeo-singh",
+          "name_hi": "बलदेव सिंह",
+          "name_en": "Baldeo Singh",
+          "reign_start": "1823",
+          "reign_end": "1825",
+          "notable": false
+        },
+        {
+          "id": "balwant-singh",
+          "name_hi": "बलवंत सिंह",
+          "name_en": "Balwant Singh",
+          "reign_start": "1825",
+          "reign_end": "1853",
+          "notable": false
+        },
+        {
+          "id": "durjan-sal",
+          "name_hi": "दुर्जन साल",
+          "name_en": "Durjan Sal (usurper)",
+          "reign_start": "1825",
+          "reign_end": "1826",
+          "notable": true
+        },
+        {
+          "id": "jaswant-singh-bharatpur",
+          "name_hi": "जसवंत सिंह",
+          "name_en": "Jaswant Singh",
+          "reign_start": "1853",
+          "reign_end": "1893",
+          "notable": true
+        },
+        {
+          "id": "ram-singh-bharatpur",
+          "name_hi": "राम सिंह",
+          "name_en": "Ram Singh",
+          "reign_start": "1893",
+          "reign_end": "1900",
+          "notable": false
+        },
+        {
+          "id": "girraj-kaur",
+          "name_hi": "गिर्राज कौर",
+          "name_en": "Girraj Kaur (regent)",
+          "reign_start": "1900 (regent)",
+          "reign_end": "1918",
+          "notable": true
+        },
+        {
+          "id": "kishan-singh-bharatpur",
+          "name_hi": "किशन सिंह",
+          "name_en": "Kishan Singh",
+          "reign_start": "1900",
+          "reign_end": "1929",
+          "notable": false
+        },
+        {
+          "id": "brijendra-singh",
+          "name_hi": "ब्रजेन्द्र सिंह",
+          "name_en": "Brijendra Singh",
+          "reign_start": "1929",
+          "reign_end": "1947",
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "dholpur",
+      "name_hi": "धौलपुर (बमरौलिया)",
+      "name_en": "Dholpur (Bamraulia)",
+      "area": "Dholpur-Bari-Rajakhera, Chambal region; earlier Gohad",
+      "period": "Gohad tradition 1505-1805; Dholpur 1805/06-1949",
+      "person_count": 22,
+      "counting_note": "6 Maharaj Ranas Kirat Singh to Udai Bhan Singh including Pohap Singh (~9 months; older sources omit him); persons list adds 16 Gohad-phase names from Agnihotri 17-name chronology (Kirat counted once) = 22; Gohad total not safely countable, early dates traditional",
+      "persons": [
+        {
+          "id": "singhandev-i",
+          "name_hi": "सिंहनदेव प्रथम",
+          "name_en": "Singhandev I",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "singhandev-ii",
+          "name_hi": "सिंहनदेव द्वितीय",
+          "name_en": "Singhandev II / Sujan Deo",
+          "reign_start": "1505",
+          "reign_end": "1524",
+          "notable": true
+        },
+        {
+          "id": "devi-singh-gohad",
+          "name_hi": "देवी सिंह",
+          "name_en": "Devi Singh",
+          "reign_start": "1524",
+          "reign_end": "1535",
+          "notable": false
+        },
+        {
+          "id": "udyaut-singh",
+          "name_hi": "उद्योत सिंह",
+          "name_en": "Udyaut Singh",
+          "reign_start": "1535",
+          "reign_end": "1546",
+          "notable": false
+        },
+        {
+          "id": "anup-singh-gohad",
+          "name_hi": "अनूप सिंह",
+          "name_en": "Anup Singh",
+          "reign_start": "1546",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "sambhu-singh-gohad",
+          "name_hi": "शंभू सिंह",
+          "name_en": "Sambhu Singh",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "abhay-chander",
+          "name_hi": "अभय चंद्र",
+          "name_en": "Abhay Chander",
+          "reign_start": "1604",
+          "reign_end": "1628",
+          "notable": false
+        },
+        {
+          "id": "ram-chander-gohad",
+          "name_hi": "राम चंद्र",
+          "name_en": "Ram Chander",
+          "reign_start": "1628",
+          "reign_end": "1647",
+          "notable": false
+        },
+        {
+          "id": "ratan-singh-gohad",
+          "name_hi": "रतन सिंह",
+          "name_en": "Ratan Singh",
+          "reign_start": "1647",
+          "reign_end": "1664",
+          "notable": false
+        },
+        {
+          "id": "uday-singh-gohad",
+          "name_hi": "उदय सिंह",
+          "name_en": "Uday Singh",
+          "reign_start": "1664",
+          "reign_end": "1685",
+          "notable": false
+        },
+        {
+          "id": "bagh-raj",
+          "name_hi": "बाघ राज",
+          "name_en": "Bagh Raj",
+          "reign_start": "1685",
+          "reign_end": "1699",
+          "notable": false
+        },
+        {
+          "id": "gaj-singh-gohad",
+          "name_hi": "गज सिंह",
+          "name_en": "Gaj Singh",
+          "reign_start": "1699",
+          "reign_end": "1704",
+          "notable": false
+        },
+        {
+          "id": "jaswant-singh-gohad",
+          "name_hi": "जसवंत सिंह",
+          "name_en": "Jaswant Singh",
+          "reign_start": "1704",
+          "reign_end": "1707",
+          "notable": false
+        },
+        {
+          "id": "bhim-singh-gohad",
+          "name_hi": "भीम सिंह",
+          "name_en": "Bhim Singh",
+          "reign_start": "1707/09",
+          "reign_end": "1756",
+          "notable": true
+        },
+        {
+          "id": "girdhar-pratap-singh",
+          "name_hi": "गिरधर प्रताप सिंह",
+          "name_en": "Girdhar Pratap Singh",
+          "reign_start": "1756",
+          "reign_end": "1757",
+          "notable": false
+        },
+        {
+          "id": "chhatar-singh",
+          "name_hi": "छत्र सिंह",
+          "name_en": "Chhatar Singh / Lokendra Singh",
+          "reign_start": "1757",
+          "reign_end": "1785 (death 1785/88 disputed)",
+          "notable": true
+        },
+        {
+          "id": "kirat-singh",
+          "name_hi": "कीरत सिंह",
+          "name_en": "Kirat Singh",
+          "reign_start": "1803 (Gohad) / 1805-06 (Dholpur)",
+          "reign_end": "1835/36 (disputed)",
+          "notable": true
+        },
+        {
+          "id": "pohap-singh",
+          "name_hi": "पोहप सिंह",
+          "name_en": "Pohap Singh",
+          "reign_start": "1835/36",
+          "reign_end": "1836",
+          "notable": false
+        },
+        {
+          "id": "bhagwant-singh",
+          "name_hi": "भगवंत सिंह",
+          "name_en": "Bhagwant Singh",
+          "reign_start": "1836",
+          "reign_end": "1873",
+          "notable": true
+        },
+        {
+          "id": "nihal-singh-dholpur",
+          "name_hi": "निहाल सिंह",
+          "name_en": "Nihal Singh",
+          "reign_start": "1873",
+          "reign_end": "1901",
+          "notable": true
+        },
+        {
+          "id": "ram-singh-dholpur",
+          "name_hi": "राम सिंह",
+          "name_en": "Ram Singh",
+          "reign_start": "1901",
+          "reign_end": "1911",
+          "notable": false
+        },
+        {
+          "id": "udai-bhan-singh",
+          "name_hi": "उदयभान सिंह",
+          "name_en": "Udai Bhan Singh",
+          "reign_start": "1911",
+          "reign_end": "1947/49 (died 1954, titular)",
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 42,
+  "golden_period": "Interpretation: Bharatpur under Suraj Mal 1755/56-1763 (NCERT: Jat power zenith, Agra Fort 1761). Dholpur State under Nihal Singh 1873-1901 (modern administration/infrastructure); house military peak earlier at Gohad under Bhim Singh (Gwalior Fort 1740-56) and Chhatar Singh (1761-67, 1780-83).",
+  "connections": [
+    "Bharatpur-Jaipur: Jai Singh II besieged Thun 1716-18 (failed) and 1722 with Badan Singh; Suraj Mal aided Jaipur at Bagru 1748; Jawahar Singh defeated by Jaipur at Kama 29 Feb 1768",
+    "Bharatpur-Mughal: revolts of Gokula/Raja Ram, Agra Fort taken 12 June 1761, Jawahar took Delhi 9 Jan 1765",
+    "Bharatpur-Maratha: Kumher siege repelled 1754, Panipat survivors sheltered 1761, later Scindia chauth pressure",
+    "Bharatpur-British: treaty 29 Sept 1803, Laswari 1 Nov 1803, Siege of Bharatpur 1805 four assaults repulsed, treaty 17 Apr 1805 indemnity 20 lakh (7 remitted), Combermere stormed Lohagarh 18 Jan 1826",
+    "Bharatpur-Patiala marriage: Jaswant Singh married Bishan Kaur of Patiala Dec 1859",
+    "Dholpur-Scindia/British: Gohad ceded to Scindia by revised treaty 22 Nov 1805; Dholpur/Bari/Rajakhera/Sir Mathura handed to Kirat Singh 1806 as buffer between Bharatpur and Marathas",
+    "Dholpur 1857: Bhagwant Singh loyal, sent 1500 men to Agra; rebels held state about two months",
+    "Dholpur-Punjab marriages: Nihal Singh married Harbans Kaur, descendant of Maharaja Ranjit Singh, 30 Apr 1879; Ram Singh-Nabha, Udai Bhan-Jind marriages",
+    "Integration: both in Matsya Union inaugurated 18 Mar 1948 (17 Mar in some lists), Udai Bhan Singh Rajpramukh; merged into Greater Rajasthan 15 May 1949"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bharatpur_State",
+    "https://en.wikipedia.org/wiki/Sinsinwar",
+    "https://en.wikipedia.org/wiki/Suraj_Mal",
+    "https://en.wikipedia.org/wiki/Siege_of_Bharatpur_(1805)",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bharatpur",
+    "https://bharatpuronline.com/history.html",
+    "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm",
+    "https://archive.org/stream/ncert-gess1/gess110_djvu.txt",
+    "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur",
+    "https://www.royalark.net/India/dholpur.htm",
+    "https://en.wikipedia.org/wiki/Dholpur_state",
+    "https://en.wikipedia.org/wiki/Gohad_State",
+    "https://en.wikipedia.org/wiki/Nihal_Singh",
+    "https://en.wikipedia.org/wiki/Udai_Bhan_Singh",
+    "https://en.wikipedia.org/wiki/Matsya_States_Union"
+  ],
+  "verified": true,
+  "notes_en": "Verifier confirmed lists/order/counting conventions with corrections folded in: Gwalior dates Bhim 1740-56, Chhatar 1761-67 and 1780-83 (not Bhim 1761); disputed years kept disputed (Badan/Suraj 1755/56, Jawahar death month, Kehri/Ranjit transition, Kirat/Pohap/Bhagwant transition, Matsya 17/18 Mar). NCERT Class 7 accessed for Bharatpur; RBSE textbook not directly accessed; Dholpur NCERT/RBSE not accessed in this pass."
+}

@@ -142,9 +142,9 @@
       "id": "jat-houses",
       "name_hi": "जाट वंश (भरतपुर/धौलपुर)",
       "group": "india",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 42
     },
     {
       "id": "maratha",
@@ -182,9 +182,9 @@
       "id": "huna",
       "name_hi": "हूण",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 13
     },
     {
       "id": "arab",
