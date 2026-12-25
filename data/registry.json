@@ -198,9 +198,9 @@
       "id": "ghaznavid",
       "name_hi": "गज़नवी",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 18
     },
     {
       "id": "ghurid",

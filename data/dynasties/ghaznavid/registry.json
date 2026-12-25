@@ -1,0 +1,192 @@
+{
+  "id": "ghaznavid",
+  "name_hi": "ग़ज़नवी वंश",
+  "name_en": "Ghaznavid",
+  "group": "outside",
+  "origin_summary_en": "Turkic slave-soldier (ghulam) house from the Samanid military system. Alp Tigin seized Ghazna in 962 as a nominal Samanid governor; Sabuktigin, his slave and son-in-law, took Ghazna in 977 and founded the hereditary dynasty; Mahmud made it fully independent in 998-999. Sabuktigin probable Karluk origin (disputed); Sasanian genealogy later fabrication.",
+  "origin_disputed": true,
+  "founder": "Sabuktigin (dynasty, 977); Alp Tigin founded the Ghazna regime in 962 but is not counted in the 18",
+  "branches": [
+    {
+      "id": "ghazni-lahore",
+      "name_hi": "ग़ज़नी-लाहौर मुख्य शाखा",
+      "name_en": "Ghazni-Lahore main line",
+      "area": "Ghazni and eastern Afghanistan; Punjab/Lahore in India; raids through present Rajasthan, no durable rule inside Rajasthan",
+      "period": "977-1186",
+      "person_count": 18,
+      "persons": [
+        {
+          "id": "sabuktigin",
+          "name_hi": "सबुक्तगीन",
+          "name_en": "Sabuktigin",
+          "reign_start": 977,
+          "reign_end": 997,
+          "notable": true
+        },
+        {
+          "id": "ismail",
+          "name_hi": "इस्माइल",
+          "name_en": "Ismail",
+          "reign_start": 997,
+          "reign_end": 998,
+          "notable": false
+        },
+        {
+          "id": "mahmud",
+          "name_hi": "मह्मूद ग़ज़नवी",
+          "name_en": "Mahmud of Ghazni",
+          "reign_start": 998,
+          "reign_end": 1030,
+          "notable": true
+        },
+        {
+          "id": "muhammad",
+          "name_hi": "मुहम्मद",
+          "name_en": "Muhammad",
+          "reign_start": 1030,
+          "reign_end": 1030,
+          "notable": false
+        },
+        {
+          "id": "masud-1",
+          "name_hi": "मसऊद प्रथम",
+          "name_en": "Masud I",
+          "reign_start": 1030,
+          "reign_end": 1041,
+          "notable": true
+        },
+        {
+          "id": "mawdud",
+          "name_hi": "मौदूद",
+          "name_en": "Mawdud",
+          "reign_start": 1041,
+          "reign_end": 1048,
+          "notable": false
+        },
+        {
+          "id": "masud-2",
+          "name_hi": "मसऊद द्वितीय",
+          "name_en": "Masud II",
+          "reign_start": 1048,
+          "reign_end": 1048,
+          "notable": false
+        },
+        {
+          "id": "ali",
+          "name_hi": "अली",
+          "name_en": "Ali",
+          "reign_start": 1048,
+          "reign_end": 1049,
+          "notable": false
+        },
+        {
+          "id": "abd-al-rashid",
+          "name_hi": "अब्दुर्रशीद",
+          "name_en": "Abd al-Rashid",
+          "reign_start": 1049,
+          "reign_end": 1052,
+          "notable": false
+        },
+        {
+          "id": "toghrul",
+          "name_hi": "तुग़रिल",
+          "name_en": "Toghrul (usurper)",
+          "reign_start": 1052,
+          "reign_end": 1053,
+          "notable": false
+        },
+        {
+          "id": "farrukh-zad",
+          "name_hi": "फ़र्रुख़ज़ाद",
+          "name_en": "Farrukh-Zad",
+          "reign_start": 1053,
+          "reign_end": 1059,
+          "notable": false
+        },
+        {
+          "id": "ibrahim",
+          "name_hi": "इब्राहीम",
+          "name_en": "Ibrahim",
+          "reign_start": 1059,
+          "reign_end": 1099,
+          "notable": true
+        },
+        {
+          "id": "masud-3",
+          "name_hi": "मसऊद तृतीय",
+          "name_en": "Masud III",
+          "reign_start": 1099,
+          "reign_end": 1115,
+          "notable": false
+        },
+        {
+          "id": "shir-zad",
+          "name_hi": "शीरज़ाद",
+          "name_en": "Shir-Zad",
+          "reign_start": 1115,
+          "reign_end": 1116,
+          "notable": false
+        },
+        {
+          "id": "arslan-shah",
+          "name_hi": "अर्सलान शाह",
+          "name_en": "Arslan-Shah",
+          "reign_start": 1116,
+          "reign_end": 1117,
+          "notable": false
+        },
+        {
+          "id": "bahram-shah",
+          "name_hi": "बहराम शाह",
+          "name_en": "Bahram Shah",
+          "reign_start": 1117,
+          "reign_end": 1157,
+          "notable": true
+        },
+        {
+          "id": "khusrau-shah",
+          "name_hi": "ख़ुसरो शाह",
+          "name_en": "Khusrau Shah",
+          "reign_start": 1157,
+          "reign_end": 1160,
+          "notable": false
+        },
+        {
+          "id": "khusrau-malik",
+          "name_hi": "ख़ुसरो मलिक",
+          "name_en": "Khusrau Malik",
+          "reign_start": 1160,
+          "reign_end": 1186,
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 18,
+  "count_scope": "18 distinct persons Sabuktigin to Khusrau Malik including usurper Toghrul and short reigns; Muhammad counted once though he reigned twice (1030, 1041), so 19 reigns. Excluding Toghrul = 17 dynastic rulers. Pre-dynastic Ghazna governors 962-977 (Alp Tigin, Abu Ishaq Ibrahim, Bilgetigin, Boritigin) not counted.",
+  "golden_period": "Mahmud 998-1030 imperial/cultural zenith; Ibrahim 1059-1099 secondary recovery of reduced state",
+  "connections": [
+    "Sabuktigin married Alp Tigin's daughter",
+    "Mahmud married Farighunid and Karakhanid princesses; sister Hurra Kalji married Khwarazmshah Ma'mun II",
+    "Masud III married Seljuk Gawhar Khatun; Bahram Shah's daughter married Ghurid Qutb al-Din Muhammad, whose killing provoked Ghurid sack of Ghazni 1150-51",
+    "No verified Rajput marriage alliance found in consulted sources",
+    "Somnath campaign Oct 1025-Jan 1026 crossed Thar via Lodhruva near Jaisalmer and Mallani (Barmer region); raid corridor through Rajasthan, not rule",
+    "Ajmer sack 1024 disputed: Firishta says Mahmud reached abandoned Ajmer and gave up besieging fort; contemporary sources do not support sack",
+    "Bahlim at Nagaur: episode attested under Bahram Shah, after 1121, temporary frontier hold/fief; 1112 conquest date impossible, duration and status disputed",
+    "Chauhan frontier wars: Ajayaraja II and Arnoraja vs Bahram Shah's generals; Vigraharaja IV took Hansi/Delhi, Khusrau Shah battle identification disputed; no proven Khusrau Malik-Chauhan war",
+    "Durable Indian rule only Punjab/Lahore (annexed c.1021); Lahore final capital until Ghurid conquest 1186, Khusrau Malik executed c.1191-92"
+  ],
+  "sources": [
+    "https://www.iranicaonline.org/articles/ghaznavids/",
+    "https://erenow.org/postclassical/new-islamic-dynasties-chronological-genealogical-manual/159.php",
+    "https://en.wikipedia.org/wiki/Ghaznavids",
+    "https://en.wikipedia.org/wiki/Sack_of_Somnath",
+    "https://en.wikipedia.org/wiki/Bahram-Shah_of_Ghazna",
+    "https://en.wikipedia.org/wiki/Arnoraja",
+    "https://en.wikipedia.org/wiki/Vigraharaja_IV",
+    "https://en.wikipedia.org/wiki/Khusrau_Malik",
+    "https://www.chiefacoins.com/Database/Countries/Chahamana.htm"
+  ],
+  "verified": true,
+  "notes": "NCERT Class 7 material accessed only via secondary reports, NCERT PDF not directly accessed; Rajasthan Board text not accessed. Bahram Shah/Khusrau Shah boundary 1152 vs 1157 variant. 17 expeditions is traditional count, not exact verified total."
+}
