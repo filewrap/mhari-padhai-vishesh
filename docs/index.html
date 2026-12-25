@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>म्हारी पढ़ाई विशेष — राजपूताना के शासक</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#faf6ef;color:#222}
+header{background:#7a1f1f;color:#fff;padding:20px}
+header h1{margin:0;font-size:28px}
+.totals{display:flex;flex-wrap:wrap;gap:12px;padding:16px}
+.totals div{background:#fff;border:1px solid #e3d5c0;border-radius:10px;padding:12px 16px;min-width:130px}
+.totals b{font-size:22px;display:block}
+.controls{display:flex;flex-wrap:wrap;gap:10px;padding:0 16px 16px}
+select,input{padding:10px;border:1px solid #cbb;border-radius:8px;font-size:16px}
+main{padding:0 16px 40px;max-width:1000px;margin:auto}
+#graph{background:#fff;border:1px solid #e3d5c0;border-radius:10px;padding:12px;overflow:auto;max-height:70vh}
+#bio{background:#fff;border:1px solid #e3d5c0;border-radius:10px;padding:20px;margin-top:16px;line-height:1.7}
+button{padding:8px 14px;border-radius:8px;border:1px solid #7a1f1f;background:#fff;color:#7a1f1f;cursor:pointer}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+<header><h1>म्हारी पढ़ाई विशेष</h1><p>राजपूताना के शासकों का लगभग संपूर्ण विवरण</p></header>
+<section class="totals" id="totals"></section>
+<div class="controls">
+  <input id="search" type="search" placeholder="नाम खोजें…" size="24">
+  <select id="dynastySel"><option value="">सभी वंश</option></select>
+  <select id="placeSel"><option value="">सभी स्थान (राजधानी)</option></select>
+  <select id="personSel"><option value="">व्यक्ति चुनें</option></select>
+  <select id="graphSel">
+    <option value="master-dynasties">ग्राफ: पूरा (सभी वंश)</option>
+    <option value="connections">ग्राफ: विवाह-संबंध</option>
+  </select>
+</div>
+<main>
+  <div id="graph"></div>
+  <article id="bio"><p>ऊपर से वंश, स्थान या व्यक्ति चुनें — पूरा विवरण यहाँ नीचे आएगा।</p></article>
+</main>
+<script>
+mermaid.initialize({startOnLoad:false, maxTextSize:900000, flowchart:{useMaxWidth:false}});
+let D=null;
+const $=id=>document.getElementById(id);
+async function renderGraph(key){
+  const src=D.graphs[key]; if(!src){$('graph').innerHTML='<p>ग्राफ उपलब्ध नहीं</p>';return;}
+  try{const {svg}=await mermaid.render('g'+Date.now(),src);$('graph').innerHTML=svg;}
+  catch(e){$('graph').innerHTML='<p>ग्राफ नहीं बन पाया।</p><pre>'+src.slice(0,2000)+'</pre>';}
+}
+function personGraph(p){
+  const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
+  let lines=['graph TD','  me["'+esc(p.name_hi)+'"]'];
+  const add=(label,names)=>{(names||[]).forEach((n,i)=>{if(n&&n!=='अज्ञात')lines.push('  n'+label+i+'["'+esc(n)+'"] -->|'+label+'| me');});};
+  add('पिता',[p.father]);add('माता',[p.mother]);add('पूर्ववर्ती',[p.predecessor]);
+  const addOut=(label,names)=>{(names||[]).forEach((n,i)=>{if(n&&n!=='अज्ञात')lines.push('  me -->|'+label+'| o'+label+i+'["'+esc(n)+'"]');});};
+  addOut('पत्नी/पति',Array.isArray(p.spouse)?p.spouse:[p.spouse]);
+  addOut('पुत्र',p.sons);addOut('पुत्री',p.daughters);addOut('उत्तराधिकारी',[p.successor]);
+  return lines.join('\n');
+}
+async function showPerson(p){
+  $('bio').innerHTML=marked.parse(p.body||'विवरण उपलब्ध नहीं');
+  const src=personGraph(p);
+  try{const {svg}=await mermaid.render('g'+Date.now(),src);$('graph').innerHTML=svg;}catch(e){}
+  window.scrollTo({top:$('bio').offsetTop-10,behavior:'smooth'});
+}
+function fillPersons(){
+  const q=$('search').value.trim(), dyn=$('dynastySel').value, place=$('placeSel').value;
+  const list=D.persons.filter(p=>(!dyn||p.dynasty===dyn)&&(!place||p.capital_hi===place)&&(!q||p.name_hi.includes(q)||(p.name_en||'').toLowerCase().includes(q.toLowerCase())));
+  $('personSel').innerHTML='<option value="">व्यक्ति चुनें ('+list.length+')</option>'+list.map(p=>'<option value="'+p.dynasty+'/'+p.id+'">'+p.name_hi+' — '+(p.reign_start||'?')+'–'+(p.reign_end||'?')+'</option>').join('');
+}
+fetch('data.json').then(r=>r.json()).then(d=>{
+  D=d;const t=d.totals;
+  $('totals').innerHTML=
+   '<div><b>'+t.span+'</b>इतिहास का विस्तार</div>'+
+   '<div><b>'+t.years+'</b>कुल वर्ष</div>'+
+   '<div><b>'+t.person_files+'</b>व्यक्ति-फ़ाइलें</div>'+
+   '<div><b>'+t.dynasties+'</b>वंश / शक्तियाँ</div>'+
+   '<div><b>'+t.data_files+'</b>डेटा फ़ाइलें</div>'+
+   '<div><b>'+(t.data_bytes/1048576).toFixed(1)+' MB</b>डेटा आकार</div>';
+  $('dynastySel').innerHTML+='<option value="">सभी वंश</option>'.slice(0,0)+d.dynasties.map(x=>'<option value="'+x.id+'">'+x.name_hi+' ('+x.person_count+')</option>').join('');
+  const places=[...new Set(d.persons.map(p=>p.capital_hi).filter(Boolean))].sort();
+  $('placeSel').innerHTML+='<option value="">सभी स्थान</option>'.slice(0,0)+places.map(x=>'<option>'+x+'</option>').join('');
+  $('graphSel').innerHTML+=d.dynasties.map(x=>'<option value="'+x.id+'">ग्राफ: '+x.name_hi+'</option>').join('');
+  fillPersons();renderGraph('master-dynasties');
+  $('search').oninput=fillPersons;$('dynastySel').onchange=()=>{fillPersons();if($('dynastySel').value)renderGraph($('dynastySel').value);};
+  $('placeSel').onchange=fillPersons;
+  $('personSel').onchange=()=>{const v=$('personSel').value;if(!v)return;const[ dyn,id]=v.split('/');const p=d.persons.find(x=>x.dynasty===dyn&&x.id===id);if(p)showPerson(p);};
+  $('graphSel').onchange=()=>renderGraph($('graphSel').value);
+});
+</script>
+</body>
+</html>
