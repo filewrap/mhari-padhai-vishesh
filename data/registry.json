@@ -62,9 +62,9 @@
       "id": "kachhwaha",
       "name_hi": "कछवाहा (आमेर/जयपुर)",
       "group": "inside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 79
     },
     {
       "id": "bhati",

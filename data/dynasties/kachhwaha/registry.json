@@ -1,0 +1,710 @@
+{
+  "id": "kachhwaha",
+  "name_hi": "कछवाहा",
+  "name_en": "Kachhwaha",
+  "group": "inside-rajasthan",
+  "origin_summary_en": "Kachhwahas descend from the Kachchhapaghata houses of Gwalior, Narwar and Dubkund (c.950-12th century, inscriptionally supported). A lineage migrated from the Narwar/Gwalior region to Dhundhar in the 11th-12th century, settling Dausa, Khoh and then Amber, displacing Meena and Badgujar chiefs, initially as Chauhan feudatories. Clan tradition claims descent from Kusha, son of Rama (Suryavansh); name etymology disputed (Kusha vs kachchhapa/tortoise). Dulha Rai dates are four traditions: 967, 1006-1036 genealogy, 1028, 1128/1137 - none settled. Amber was a Meena settlement; Kakil Dev taking it is tradition, alternatives Maidul Rao c.1150, Kokildev 1207, or capital shift under Raj Dev.",
+  "origin_disputed": true,
+  "founder": "Dulha Rai (traditional founder in Dhundhar; dates disputed)",
+  "branches": [
+    {
+      "id": "jaipur-amber",
+      "name_hi": "आमेर-जयपुर मुख्य शाखा",
+      "name_en": "Amber-Jaipur main line",
+      "area": "Dhundhar: Dausa, Khoh, Amber, Jaipur",
+      "period": "1006-1949 (traditional start; firm history clearer from 14th-16th century)",
+      "person_count": 38,
+      "persons": [
+        {
+          "id": "dulha-rai",
+          "name_hi": "दूल्हा राय",
+          "name_en": "Dulha Rai",
+          "reign_start": 1006,
+          "reign_end": 1036,
+          "notable": true
+        },
+        {
+          "id": "kakil-dev",
+          "name_hi": "काकिल देव",
+          "name_en": "Kakil Dev",
+          "reign_start": 1036,
+          "reign_end": 1039,
+          "notable": true
+        },
+        {
+          "id": "hanu-dev",
+          "name_hi": "हनु देव",
+          "name_en": "Hanu Dev",
+          "reign_start": 1039,
+          "reign_end": 1053,
+          "notable": false
+        },
+        {
+          "id": "janhad-dev",
+          "name_hi": "जन्हद देव",
+          "name_en": "Janhad Dev",
+          "reign_start": 1053,
+          "reign_end": 1070,
+          "notable": false
+        },
+        {
+          "id": "pajawan-dev",
+          "name_hi": "पजावन देव",
+          "name_en": "Pajawan Dev",
+          "reign_start": 1070,
+          "reign_end": 1094,
+          "notable": true
+        },
+        {
+          "id": "malesi-dev",
+          "name_hi": "मालसी देव",
+          "name_en": "Malesi Dev",
+          "reign_start": 1094,
+          "reign_end": 1146,
+          "notable": false
+        },
+        {
+          "id": "vijal-dev",
+          "name_hi": "विजल देव",
+          "name_en": "Vijal Dev",
+          "reign_start": 1146,
+          "reign_end": 1179,
+          "notable": false
+        },
+        {
+          "id": "raj-dev",
+          "name_hi": "राज देव",
+          "name_en": "Raj Dev",
+          "reign_start": 1179,
+          "reign_end": 1216,
+          "notable": false
+        },
+        {
+          "id": "kilhan-dev",
+          "name_hi": "कील्हण देव",
+          "name_en": "Kilhan Dev",
+          "reign_start": 1216,
+          "reign_end": 1276,
+          "notable": false
+        },
+        {
+          "id": "kuntal-dev",
+          "name_hi": "कुंतल देव",
+          "name_en": "Kuntal Dev",
+          "reign_start": 1276,
+          "reign_end": 1317,
+          "notable": false
+        },
+        {
+          "id": "johnsi-dev",
+          "name_hi": "जौन्सी देव",
+          "name_en": "Johnsi Dev",
+          "reign_start": 1317,
+          "reign_end": 1366,
+          "notable": false
+        },
+        {
+          "id": "udaikaran",
+          "name_hi": "उदयकरण",
+          "name_en": "Udaikaran",
+          "reign_start": 1366,
+          "reign_end": 1388,
+          "notable": false
+        },
+        {
+          "id": "narsingh",
+          "name_hi": "नरसिंह",
+          "name_en": "Narsingh",
+          "reign_start": 1388,
+          "reign_end": 1428,
+          "notable": false
+        },
+        {
+          "id": "banbir",
+          "name_hi": "बनबीर",
+          "name_en": "Banbir",
+          "reign_start": 1428,
+          "reign_end": 1439,
+          "notable": false
+        },
+        {
+          "id": "udharan",
+          "name_hi": "उधरण",
+          "name_en": "Udharan",
+          "reign_start": 1439,
+          "reign_end": 1467,
+          "notable": false
+        },
+        {
+          "id": "chandra-sen",
+          "name_hi": "चंद्रसेन",
+          "name_en": "Chandra Sen",
+          "reign_start": 1467,
+          "reign_end": 1503,
+          "notable": false
+        },
+        {
+          "id": "prithviraj-singh-1",
+          "name_hi": "पृथ्वीराज सिंह प्रथम",
+          "name_en": "Prithviraj Singh I",
+          "reign_start": 1503,
+          "reign_end": 1527,
+          "notable": true
+        },
+        {
+          "id": "puranmal",
+          "name_hi": "पूरणमल",
+          "name_en": "Puranmal",
+          "reign_start": 1527,
+          "reign_end": 1534,
+          "notable": false
+        },
+        {
+          "id": "bhim-singh",
+          "name_hi": "भीम सिंह",
+          "name_en": "Bhim Singh",
+          "reign_start": 1534,
+          "reign_end": 1537,
+          "notable": false
+        },
+        {
+          "id": "ratan-singh",
+          "name_hi": "रतन सिंह",
+          "name_en": "Ratan Singh",
+          "reign_start": 1537,
+          "reign_end": 1548,
+          "notable": false
+        },
+        {
+          "id": "askaran",
+          "name_hi": "आसकरण",
+          "name_en": "Askaran",
+          "reign_start": 1548,
+          "reign_end": 1548,
+          "notable": false
+        },
+        {
+          "id": "bharmal",
+          "name_hi": "भारमल",
+          "name_en": "Bharmal",
+          "reign_start": 1548,
+          "reign_end": 1574,
+          "notable": true
+        },
+        {
+          "id": "bhagwant-das",
+          "name_hi": "भगवंत दास",
+          "name_en": "Bhagwant Das",
+          "reign_start": 1574,
+          "reign_end": 1589,
+          "notable": true
+        },
+        {
+          "id": "man-singh-1",
+          "name_hi": "मान सिंह प्रथम",
+          "name_en": "Man Singh I",
+          "reign_start": 1589,
+          "reign_end": 1614,
+          "notable": true
+        },
+        {
+          "id": "bhau-singh",
+          "name_hi": "भाऊ सिंह",
+          "name_en": "Bhau Singh",
+          "reign_start": 1614,
+          "reign_end": 1621,
+          "notable": false
+        },
+        {
+          "id": "jai-singh-1",
+          "name_hi": "मिर्ज़ा राजा जय सिंह प्रथम",
+          "name_en": "Mirza Raja Jai Singh I",
+          "reign_start": 1621,
+          "reign_end": 1667,
+          "notable": true
+        },
+        {
+          "id": "ram-singh-1",
+          "name_hi": "राम सिंह प्रथम",
+          "name_en": "Ram Singh I",
+          "reign_start": 1667,
+          "reign_end": 1688,
+          "notable": false
+        },
+        {
+          "id": "bishan-singh",
+          "name_hi": "बिशन सिंह",
+          "name_en": "Bishan Singh",
+          "reign_start": 1688,
+          "reign_end": 1699,
+          "notable": false
+        },
+        {
+          "id": "sawai-jai-singh-2",
+          "name_hi": "सवाई जय सिंह द्वितीय",
+          "name_en": "Sawai Jai Singh II",
+          "reign_start": 1699,
+          "reign_end": 1743,
+          "notable": true
+        },
+        {
+          "id": "ishwari-singh",
+          "name_hi": "ईश्वरी सिंह",
+          "name_en": "Ishwari Singh",
+          "reign_start": 1743,
+          "reign_end": 1750,
+          "notable": true
+        },
+        {
+          "id": "madho-singh-1",
+          "name_hi": "माधो सिंह प्रथम",
+          "name_en": "Madho Singh I",
+          "reign_start": 1750,
+          "reign_end": 1768,
+          "notable": true
+        },
+        {
+          "id": "prithvi-singh-2",
+          "name_hi": "पृथ्वी सिंह द्वितीय",
+          "name_en": "Prithvi Singh II",
+          "reign_start": 1768,
+          "reign_end": 1778,
+          "notable": false
+        },
+        {
+          "id": "pratap-singh-jaipur",
+          "name_hi": "प्रताप सिंह",
+          "name_en": "Pratap Singh",
+          "reign_start": 1778,
+          "reign_end": 1803,
+          "notable": true
+        },
+        {
+          "id": "jagat-singh-2",
+          "name_hi": "जगत सिंह द्वितीय",
+          "name_en": "Jagat Singh II",
+          "reign_start": 1803,
+          "reign_end": 1818,
+          "notable": true
+        },
+        {
+          "id": "jai-singh-3",
+          "name_hi": "जय सिंह तृतीय",
+          "name_en": "Jai Singh III",
+          "reign_start": 1819,
+          "reign_end": 1835,
+          "notable": false
+        },
+        {
+          "id": "ram-singh-2",
+          "name_hi": "राम सिंह द्वितीय",
+          "name_en": "Ram Singh II",
+          "reign_start": 1835,
+          "reign_end": 1880,
+          "notable": true
+        },
+        {
+          "id": "madho-singh-2",
+          "name_hi": "माधो सिंह द्वितीय",
+          "name_en": "Madho Singh II",
+          "reign_start": 1880,
+          "reign_end": 1922,
+          "notable": false
+        },
+        {
+          "id": "man-singh-2",
+          "name_hi": "मान सिंह द्वितीय",
+          "name_en": "Man Singh II",
+          "reign_start": 1922,
+          "reign_end": 1949,
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "shekhawat",
+      "name_hi": "शेखावत शाखा",
+      "name_en": "Shekhawat branch",
+      "area": "Shekhawati: Sikar, Jhunjhunu, Churu",
+      "period": "1445-1949",
+      "person_count": 34,
+      "persons": [
+        {
+          "id": "rao-shekha",
+          "name_hi": "महाराव शेखा",
+          "name_en": "Maharao Shekha",
+          "reign_start": 1445,
+          "reign_end": 1488,
+          "notable": true
+        },
+        {
+          "id": "rao-raimal",
+          "name_hi": "राव रायमल",
+          "name_en": "Rao Raimal",
+          "reign_start": 1488,
+          "reign_end": 1537,
+          "notable": false
+        },
+        {
+          "id": "rao-suja",
+          "name_hi": "राव सूजा",
+          "name_en": "Rao Suja",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "raja-raisal",
+          "name_hi": "राजा रायसल दरबारी",
+          "name_en": "Raja Raisal Darbari",
+          "reign_start": 1584,
+          "reign_end": 1614,
+          "notable": true
+        },
+        {
+          "id": "girdhar-singh-khandela",
+          "name_hi": "राजा गिरधर सिंह",
+          "name_en": "Raja Girdhar Singh",
+          "reign_start": 1614,
+          "reign_end": 1623,
+          "notable": false
+        },
+        {
+          "id": "rao-tirmal",
+          "name_hi": "राव तिरमल",
+          "name_en": "Rao Tirmal",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "rao-bhojraj",
+          "name_hi": "राव भोजराज",
+          "name_en": "Rao Bhojraj",
+          "reign_start": 1621,
+          "reign_end": 1640,
+          "notable": false
+        },
+        {
+          "id": "shardul-singh",
+          "name_hi": "महाराव शार्दूल सिंह",
+          "name_en": "Maharao Shardul Singh",
+          "reign_start": 1730,
+          "reign_end": 1742,
+          "notable": true
+        },
+        {
+          "id": "daulat-singh-sikar",
+          "name_hi": "राव दौलत सिंह",
+          "name_en": "Rao Daulat Singh (Sikar)",
+          "reign_start": 1687,
+          "reign_end": 1721,
+          "notable": true
+        },
+        {
+          "id": "shiv-singh-sikar",
+          "name_hi": "राव शिव सिंह",
+          "name_en": "Rao Shiv Singh (Sikar)",
+          "reign_start": 1721,
+          "reign_end": 1748,
+          "notable": true
+        },
+        {
+          "id": "samrath-singh-sikar",
+          "name_hi": "राव समरथ सिंह",
+          "name_en": "Rao Samrath Singh (Sikar)",
+          "reign_start": 1748,
+          "reign_end": 1754,
+          "notable": false
+        },
+        {
+          "id": "nahar-singh-sikar",
+          "name_hi": "राव नाहर सिंह",
+          "name_en": "Rao Nahar Singh (Sikar)",
+          "reign_start": 1754,
+          "reign_end": 1756,
+          "notable": false
+        },
+        {
+          "id": "chand-singh-sikar",
+          "name_hi": "राव चाँद सिंह",
+          "name_en": "Rao Chand Singh (Sikar)",
+          "reign_start": 1756,
+          "reign_end": 1763,
+          "notable": false
+        },
+        {
+          "id": "devi-singh-sikar",
+          "name_hi": "राव देवी सिंह",
+          "name_en": "Rao Devi Singh (Sikar)",
+          "reign_start": 1763,
+          "reign_end": 1795,
+          "notable": true
+        },
+        {
+          "id": "lakshman-singh-sikar",
+          "name_hi": "राव राजा लक्ष्मण सिंह",
+          "name_en": "Rao Raja Lakshman Singh (Sikar)",
+          "reign_start": 1795,
+          "reign_end": 1833,
+          "notable": true
+        },
+        {
+          "id": "ram-pratap-singh-sikar",
+          "name_hi": "राव राजा राम प्रताप सिंह",
+          "name_en": "Rao Raja Ram Pratap Singh (Sikar)",
+          "reign_start": 1834,
+          "reign_end": 1850,
+          "notable": false
+        },
+        {
+          "id": "bhairon-singh-sikar",
+          "name_hi": "राव राजा भैरों सिंह",
+          "name_en": "Rao Raja Bhairon Singh (Sikar)",
+          "reign_start": 1851,
+          "reign_end": 1865,
+          "notable": false
+        },
+        {
+          "id": "madho-singh-sikar",
+          "name_hi": "राव राजा सर माधो सिंह बहादुर",
+          "name_en": "Rao Raja Sir Madho Singh Bahadur (Sikar)",
+          "reign_start": 1866,
+          "reign_end": 1922,
+          "notable": true
+        },
+        {
+          "id": "kalyan-singh-sikar",
+          "name_hi": "राव राजा कल्याण सिंह",
+          "name_en": "Rao Raja Kalyan Singh (Sikar)",
+          "reign_start": 1922,
+          "reign_end": 1949,
+          "notable": true
+        },
+        {
+          "id": "kishan-singh-khetri",
+          "name_hi": "ठाकुर किशन सिंह",
+          "name_en": "Thakur Kishan Singh (Khetri)",
+          "reign_start": 1742,
+          "reign_end": 1745,
+          "notable": true
+        },
+        {
+          "id": "bhopal-singh-khetri",
+          "name_hi": "ठाकुर भोपाल सिंह",
+          "name_en": "Thakur Bhopal Singh (Khetri)",
+          "reign_start": 1745,
+          "reign_end": 1771,
+          "notable": false
+        },
+        {
+          "id": "bagh-singh-khetri",
+          "name_hi": "राजा बाघ सिंह",
+          "name_en": "Raja Bagh Singh (Khetri)",
+          "reign_start": 1771,
+          "reign_end": 1800,
+          "notable": false
+        },
+        {
+          "id": "abhai-singh-khetri",
+          "name_hi": "राजा अभय सिंह",
+          "name_en": "Raja Abhai Singh (Khetri)",
+          "reign_start": 1800,
+          "reign_end": 1826,
+          "notable": false
+        },
+        {
+          "id": "bakhtawar-singh-khetri",
+          "name_hi": "राजा बख्तावर सिंह",
+          "name_en": "Raja Bakhtawar Singh (Khetri)",
+          "reign_start": 1826,
+          "reign_end": 1829,
+          "notable": false
+        },
+        {
+          "id": "shivnath-singh-khetri",
+          "name_hi": "राजा शिवनाथ सिंह",
+          "name_en": "Raja Shivnath Singh (Khetri)",
+          "reign_start": 1829,
+          "reign_end": 1843,
+          "notable": false
+        },
+        {
+          "id": "fateh-singh-khetri",
+          "name_hi": "राजा फतेह सिंह",
+          "name_en": "Raja Fateh Singh (Khetri)",
+          "reign_start": 1843,
+          "reign_end": 1870,
+          "notable": false
+        },
+        {
+          "id": "ajit-singh-khetri",
+          "name_hi": "राजा अजीत सिंह बहादुर",
+          "name_en": "Raja Ajit Singh Bahadur (Khetri)",
+          "reign_start": 1870,
+          "reign_end": 1901,
+          "notable": true
+        },
+        {
+          "id": "jai-singh-khetri",
+          "name_hi": "राजा जय सिंह बहादुर",
+          "name_en": "Raja Jai Singh Bahadur (Khetri)",
+          "reign_start": 1901,
+          "reign_end": 1910,
+          "notable": false
+        },
+        {
+          "id": "amar-singh-khetri",
+          "name_hi": "राजा अमर सिंह बहादुर",
+          "name_en": "Raja Amar Singh Bahadur (Khetri)",
+          "reign_start": 1911,
+          "reign_end": 1927,
+          "notable": false
+        },
+        {
+          "id": "sardar-singh-khetri",
+          "name_hi": "राजा सरदार सिंह बहादुर",
+          "name_en": "Raja Sardar Singh Bahadur (Khetri)",
+          "reign_start": 1927,
+          "reign_end": 1949,
+          "notable": true
+        },
+        {
+          "id": "zorawar-singh-panchpana",
+          "name_hi": "ठाकुर जोरावर सिंह",
+          "name_en": "Thakur Zorawar Singh",
+          "reign_start": null,
+          "reign_end": 1745,
+          "notable": false
+        },
+        {
+          "id": "akhay-singh-panchpana",
+          "name_hi": "ठाकुर अखय सिंह",
+          "name_en": "Thakur Akhay Singh",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "nawal-singh",
+          "name_hi": "ठाकुर नवल सिंह बहादुर",
+          "name_en": "Thakur Nawal Singh Bahadur",
+          "reign_start": 1737,
+          "reign_end": 1780,
+          "notable": true
+        },
+        {
+          "id": "kesari-singh",
+          "name_hi": "ठाकुर केसरी सिंह",
+          "name_en": "Thakur Kesari Singh",
+          "reign_start": 1746,
+          "reign_end": 1768,
+          "notable": true
+        }
+      ],
+      "scope_note": "Major list only: founding line, Raisalot sept-founders, Shardul Singh and Panchpana sons, complete Sikar (11) and Khetri (11) sequences. NOT every Shekhawati thikana ruler; full list would run to several hundred and needs archival work."
+    },
+    {
+      "id": "naruka-alwar",
+      "name_hi": "नरुका शाखा (अलवर)",
+      "name_en": "Naruka branch (Alwar)",
+      "area": "Alwar, north-eastern Rajputana/Mewat",
+      "period": "1775-1948 (state); branch origin 14th-15th century",
+      "person_count": 7,
+      "persons": [
+        {
+          "id": "pratap-singh-alwar",
+          "name_hi": "प्रताप सिंह",
+          "name_en": "Pratap Singh (Alwar)",
+          "reign_start": 1775,
+          "reign_end": 1791,
+          "notable": true
+        },
+        {
+          "id": "bakhtawar-singh-alwar",
+          "name_hi": "बख्तावर सिंह",
+          "name_en": "Bakhtawar Singh (Alwar)",
+          "reign_start": 1791,
+          "reign_end": 1815,
+          "notable": true
+        },
+        {
+          "id": "vinay-singh-alwar",
+          "name_hi": "विनय सिंह",
+          "name_en": "Vinay Singh (Alwar)",
+          "reign_start": 1815,
+          "reign_end": 1857,
+          "notable": true
+        },
+        {
+          "id": "shivdan-singh-alwar",
+          "name_hi": "शिवदान सिंह",
+          "name_en": "Shivdan Singh (Alwar)",
+          "reign_start": 1857,
+          "reign_end": 1874,
+          "notable": false
+        },
+        {
+          "id": "mangal-singh-alwar",
+          "name_hi": "मंगल सिंह",
+          "name_en": "Mangal Singh (Alwar)",
+          "reign_start": 1874,
+          "reign_end": 1892,
+          "notable": true
+        },
+        {
+          "id": "jai-singh-alwar",
+          "name_hi": "जय सिंह",
+          "name_en": "Jai Singh Prabhakar (Alwar)",
+          "reign_start": 1892,
+          "reign_end": 1937,
+          "notable": true
+        },
+        {
+          "id": "tej-singh-alwar",
+          "name_hi": "तेज सिंह",
+          "name_en": "Tej Singh Prabhakar (Alwar)",
+          "reign_start": 1937,
+          "reign_end": 1947,
+          "notable": true
+        }
+      ],
+      "scope_note": "7 numbered sovereigns; Balwant Singh joint/deposed claimant 1815-1824/1826 excluded from count, some genealogies number him 3rd of 8."
+    }
+  ],
+  "total_person_count": 79,
+  "golden_period": "Jaipur long high period 1562-1743, peaks 1589-1667 (Man Singh I, Jai Singh I) and 1699-1743 (Sawai Jai Singh II, Jaipur founded 1727). Shekhawati political height c.1730-1795, merchant-haveli age c.1830-1930. Alwar cultural peak Vinay Singh 1815-1857.",
+  "connections": [
+    "Bharmal's daughter married Akbar at Sambhar 6 Feb 1562, later Mariam-uz-Zamani, mother of Jahangir; 'Jodha Bai' is a later misnomer",
+    "Bhagwant Das's daughter Manbhavati Bai married Prince Salim (Jahangir)",
+    "Man Singh I commanded Mughal army at Haldighati 1576; Jai Singh I Treaty of Purandar 1665",
+    "Maratha chauth/raids after 1743; Tunga 1787, Patan 1790, Malpura 1800",
+    "Jaipur subsidiary alliance 2 Apr 1818, tribute graduated nil to 8 lakh khiraj",
+    "Alwar offensive/defensive treaty with British 14 Nov 1803, no tribute, first Rajputana state in permanent treaty",
+    "Shekhawat thikanas under Jaipur overlordship, British paramountcy indirectly via Jaipur 1818",
+    "Alwar into Matsya Union 18 Mar 1948; Jaipur into Greater Rajasthan 30 Mar 1949, Man Singh II Rajpramukh; jagirs resumed 1952, privy purses abolished 1971"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kachhwaha",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Amber",
+    "https://en.wikipedia.org/wiki/Dulha_Rai",
+    "https://en.wikipedia.org/wiki/Kachchhapaghata_dynasty",
+    "https://en.wikipedia.org/wiki/Mariam_Zamani",
+    "https://en.wikipedia.org/wiki/Rao_Shekha",
+    "https://en.wikipedia.org/wiki/Shekhawati",
+    "https://en.wikipedia.org/wiki/Panchpana",
+    "https://rajputs.net/view/sikar",
+    "https://rajputs.net/view/khetri",
+    "https://en.wikipedia.org/wiki/Alwar_State",
+    "https://rulers.org/indstat1.html",
+    "https://rajras.in/ras/pre/rajasthan/history/naruka-dynasty-of-alwar/"
+  ],
+  "verified": true,
+  "uncertain": [
+    "Dulha Rai dates and Amber capture (Kakil vs Maidul Rao vs Raj Dev)",
+    "Early Jaipur genealogy before Man Singh I questioned by Refaqat Ali Khan; Askaran 16/17 days 1548; Mohan Singh proclaimed ruler/regent 1818-19 unnumbered",
+    "Rao Suja and Rao Tirmal exact reigns not securely given; Shekhawat early genealogy variants (Lunkaran place)",
+    "Balwant Singh of Alwar joint rule end 1824 vs 1826; Alwar foundation 1770 Rajgarh vs 1775 state vs 1778 independence",
+    "Kalyan Singh Sikar and Sardar Singh Khetri ruling ends 1949, titular to death 1967/1987"
+  ]
+}
