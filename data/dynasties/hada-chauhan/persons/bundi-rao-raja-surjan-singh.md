@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: राव निर्बुध (नरबद सिंह)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राव राजा [भोज](../../parmar/persons/bhoja.md) सिंह](bundi-rao-raja-bhoj-singh.md), राव [दूदा](../../deora-chauhan/persons/dudaji.md), राव रायमल
+- पुत्र: [राव राजा [भोज](../../parmar/persons/bhoja.md) सिंह](bundi-rao-raja-bhoj-singh.md), राव [दूदा](../../deora-chauhan/persons/dudaji.md), [राव रायमल](../../kachhwaha/persons/rao-raimal.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव सुरतान सिंह](bundi-rao-surtan-singh.md)
-- उत्तराधिकारी: राव राजा भोज सिंह
+- उत्तराधिकारी: [राव राजा [भोज](../../parmar/persons/bhoja.md) सिंह](bundi-rao-raja-bhoj-singh.md)
 
 ## शासनकाल
 - कब से कब तक: 1554 से 1585 तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - सरदारों द्वारा चुने गए, बिखरे सरदारों को लौटाया और खोया प्रदेश पुनः लिया।
-- रणथंभौर अकबर को सौंपकर 'राव राजा' उपाधि पाई, मुगल मनसबदार बने, काशी/चुनार के सूबेदार रहे; पुत्र भोज सिंह शासक बने।
+- रणथंभौर अकबर को सौंपकर 'राव राजा' उपाधि पाई, मुगल मनसबदार बने, काशी/चुनार के सूबेदार रहे; पुत्र [भोज](../../parmar/persons/bhoja.md) सिंह शासक बने।
 - बहनें लखू देवी व कर्णावती राणा सांगा से ब्याही थीं; कर्णावती के पुत्र विक्रमादित्य व उदयसिंह द्वितीय और पोता प्रताप हुए।
 
 ## निर्माण कार्य

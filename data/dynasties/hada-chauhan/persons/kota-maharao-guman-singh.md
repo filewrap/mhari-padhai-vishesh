@@ -24,7 +24,7 @@ sources:
   - "https://infolog.in/provinces/kotah"
 ---
 
-# महाराव गुमान सिंह
+# महाराव गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -35,7 +35,7 @@ sources:
 - पुत्र: [महाराव उम्मेद सिंह प्रथम](kota-maharao-umed-singh-1.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [महाराव [छत्रसाल](../../deora-chauhan/persons/chattarsal.md) सिंह प्रथम](kota-maharao-chhatar-sal-1.md)
-- उत्तराधिकारी: महाराव उम्मेद सिंह प्रथम
+- उत्तराधिकारी: [महाराव उम्मेद सिंह प्रथम](kota-maharao-umed-singh-1.md)
 
 ## शासनकाल
 - कब से कब तक: 1764 से 1771 तक

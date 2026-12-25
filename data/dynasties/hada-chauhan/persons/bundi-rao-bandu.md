@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव नारायणदास](bundi-rao-narayan-das.md), राव निर्बुध (नरबद सिंह)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव बीरू
-- उत्तराधिकारी: राव नारायणदास
+- पूर्ववर्ती शासक: [राव बीरू](bundi-rao-biru.md)
+- उत्तराधिकारी: [राव नारायणदास](bundi-rao-narayan-das.md)
 
 ## शासनकाल
 - कब से कब तक: 1470 से 1491 तक

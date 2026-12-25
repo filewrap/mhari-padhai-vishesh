@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://encyclopedia.thefreedictionary.com/Maharaja+Bhim+Singh+Rana"]
 ---
 
-# गिरधर प्रताप सिंह
+# गिरधर [प्रताप सिंह](../../rathore/persons/rathore-kishangarh-pratap-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)

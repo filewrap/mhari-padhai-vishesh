@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: रानी सिसोदणी (कुंवर शक्त सिंह की पुत्री बताई जाती हैं)
 - पुत्र: अज्ञात
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव सूरजमल
+- पूर्ववर्ती शासक: [राव सूरजमल](bundi-rao-suraj-mal.md)
 - उत्तराधिकारी: [राव राजा सुर्जन सिंह](bundi-rao-raja-surjan-singh.md)
 
 ## शासनकाल

@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पुत्र: [महाराव राजा बुध सिंह](bundi-maharao-raja-budh-singh.md), कुंवर जोग सिंह
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [राव राजा भावसिंह](bundi-rao-raja-bhao-singh.md)
-- उत्तराधिकारी: महाराव राजा बुध सिंह
+- उत्तराधिकारी: [महाराव राजा बुध सिंह](bundi-maharao-raja-budh-singh.md)
 
 ## शासनकाल
 - कब से कब तक: 1682 से 1696 तक

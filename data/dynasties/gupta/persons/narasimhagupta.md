@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Narasimhagupta", "https://en.wikipedia.org/wiki/Gupta%E2%80%93Hunnic_Wars", "https://www.globalsecurity.org/military/world/india/history-gupta-narasimhagupta.htm", "https://kaunkab.com/en/pustak/xuanzang/nalanda/"]
 ---
 
-# नरसिंहगुप्त बालादित्य
+# [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त बालादित्य
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला। बालादित्य उपाधि अथवा दूसरा नाम है।
@@ -78,7 +78,7 @@ sources: ["https://en.wikipedia.org/wiki/Narasimhagupta", "https://en.wikipedia.
 - समाधि/छतरी: कोई ज्ञात नहीं।
 
 ## विवादित बातें और किंवदंतियां
-- तिथियां, बालादित्य पहचान, मिहिरकुल युद्ध, वज्र और तथागतगुप्त की स्थिति तथा मृत्यु कथा विवादित अथवा परंपरागत हैं। परंपरागत क्रम और विलिस क्रम दोनों रखने चाहिए।
+- तिथियां, बालादित्य पहचान, [मिहिरकुल](../../huna/persons/mihirakula.md) युद्ध, वज्र और तथागतगुप्त की स्थिति तथा मृत्यु कथा विवादित अथवा परंपरागत हैं। परंपरागत क्रम और विलिस क्रम दोनों रखने चाहिए।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Narasimhagupta

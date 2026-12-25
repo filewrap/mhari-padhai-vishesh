@@ -910,6 +910,1045 @@
       "file": "data/dynasties/arab/persons/yazid-iii.md"
     },
     {
+      "id": "akhai",
+      "name_hi": "महारावल अखै सिंह",
+      "name_en": "Maharawal Akhai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1722",
+      "reign_end": "1762",
+      "capital_hi": "जैसलमेर",
+      "father": "जगत सिंह (टॉड के अनुसार; पूर्ववर्ती बुध सिंह से संबंध विवादित)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जोधपुर के महाराजा अजीत सिंह की पुत्री (नाम अज्ञात)",
+        "अन्य पत्नियां (नाम अज्ञात)"
+      ],
+      "sons": [
+        "महारावल मूलराज सिंह द्वितीय",
+        "पदम सिंह (टोटा)",
+        "खुशाल सिंह",
+        "रतन सिंह (लाठी के गुमान सिंह द्वारा गोद)"
+      ],
+      "daughters": [
+        "अज्ञात नाम — जोधपुर-नागौर के महाराज बख्त सिंह से विवाह",
+        "अज्ञात नाम — बीकानेर के महाराजा गज सिंह से विवाह",
+        "अज्ञात नाम — बीकानेर के कुंवर राज सिंह से विवाह"
+      ],
+      "predecessor": "महारावल बुध सिंह",
+      "successor": "महारावल मूलराज सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/akhai.md"
+    },
+    {
+      "id": "amar",
+      "name_hi": "महारावल अमर सिंह",
+      "name_en": "Maharawal Amar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1661",
+      "reign_end": "1702",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल सबल सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात पत्नी"
+      ],
+      "sons": [
+        "महारावल जसवंत सिंह",
+        "महाराज हरि सिंह",
+        "महाराज दीप सिंह",
+        "अन्य पुत्र (टॉड के अनुसार कुल 8 पुत्र, शेष के नाम प्रमाणित नहीं)"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री (मेवाड़ के महाराणा राज सिंह से विवाह)",
+        "नाम अज्ञात पुत्री (जोधपुर के महाराजा अजीत सिंह से विवाह)",
+        "नाम अज्ञात पुत्री (बनेड़ा के राजा सूर्य मल से विवाह)"
+      ],
+      "predecessor": "रावल सबल सिंह",
+      "successor": "महारावल जसवंत सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/amar.md"
+    },
+    {
+      "id": "bairi-sal",
+      "name_hi": "महारावल सर बैरी साल",
+      "name_en": "Maharawal Sir Bairi Sal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1864",
+      "reign_end": "1891",
+      "capital_hi": "जैसलमेर",
+      "father": "केसरी सिंह (नाचना के ठाकुर)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "महाजन के ठाकुर अमर सिंह की पुत्री (विवाह 1857, नाम अज्ञात)",
+        "राज कंवर (दासपान के ठाकुर शिवदान सिंह की पुत्री)",
+        "डूंगरपुर के महारावल उदय सिंह द्वितीय की पुत्री (विवाह दिसंबर 1873, नाम अज्ञात)"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महारावल रणजीत सिंह (बड़ा भाई)",
+      "successor": "महारावल सर शालिवाहन सिंह तृतीय (गोद)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/bairi-sal.md"
+    },
+    {
+      "id": "bersi",
+      "name_hi": "रावल बेरसी सिंह",
+      "name_en": "Rawal Bersi Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1436",
+      "reign_end": "1448",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल लक्ष्मण सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल चाचक देव सिंह द्वितीय (संबंध विवादित)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल लक्ष्मण सिंह",
+      "successor": "रावल चाचक देव सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/bersi.md"
+    },
+    {
+      "id": "bhim",
+      "name_hi": "रावल भीम सिंह",
+      "name_en": "Rawal Bhim Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1578",
+      "reign_end": "1624",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल हरराज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "बीकानेर के राजा राय सिंह की बहन (नाम अज्ञात)"
+      ],
+      "sons": [
+        "कुंवर नाथू सिंह"
+      ],
+      "daughters": [
+        "मलिका जहाँ (जन्म-नाम अज्ञात)"
+      ],
+      "predecessor": "रावल हरराज सिंह",
+      "successor": "रावल कल्याण दास",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/bhim.md"
+    },
+    {
+      "id": "bijal",
+      "name_hi": "रावल बीजल सिंह",
+      "name_en": "Rawal Bijal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1200",
+      "reign_end": "1200",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल शालिवाहन सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल शालिवाहन सिंह द्वितीय",
+      "successor": "रावल कैलन सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/bijal.md"
+    },
+    {
+      "id": "budh",
+      "name_hi": "महारावल बुध सिंह",
+      "name_en": "Maharawal Budh Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1708",
+      "reign_end": "1722",
+      "capital_hi": "जैसलमेर",
+      "father": "महाराज जगत सिंह",
+      "mother": "अज्ञात (पिता का विवाह मेवाड़ के महाराणा जय सिंह की पुत्री से हुआ था, परंतु माता वही थीं या नहीं, प्रमाणित नहीं)",
+      "spouse": [
+        "नाम अज्ञात पत्नी"
+      ],
+      "sons": [
+        "कुंवर सवाई सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "महारावल जसवंत सिंह",
+      "successor": "महारावल अखै सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/budh.md"
+    },
+    {
+      "id": "chachak-dev-1",
+      "name_hi": "रावल चाचक देव सिंह प्रथम",
+      "name_en": "Rawal Chachak Dev Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1219",
+      "reign_end": "1241",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल कैलन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सोडा राजकुमारी (नाम अज्ञात)",
+        "राठौड़ कन्या (नाम अज्ञात)"
+      ],
+      "sons": [
+        "तेज राव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल कैलन सिंह",
+      "successor": "रावल करण सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/chachak-dev-1.md"
+    },
+    {
+      "id": "chachak-dev-2",
+      "name_hi": "रावल चाचक देव सिंह द्वितीय",
+      "name_en": "Rawal Chachak Dev Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1448",
+      "reign_end": "1457",
+      "capital_hi": "जैसलमेर",
+      "father": "विवादित: रावल बेरसी सिंह अथवा पूगल के राव केलाना",
+      "mother": "सोढी रानी (केलाना-पुत्र परंपरा अनुसार; अन्यथा अज्ञात)",
+      "spouse": [
+        "लाल कंवर सोढी",
+        "सूरज कंवर चौहान",
+        "सोनल देवी",
+        "कोहरी"
+      ],
+      "sons": [
+        "बरसल (बैरसल)",
+        "महेरावण",
+        "भीमदे",
+        "रणधीर",
+        "कुंभा",
+        "राता",
+        "गज सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल बेरसी सिंह",
+      "successor": "रावल देवीदास सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/chachak-dev-2.md"
+    },
+    {
+      "id": "devidas",
+      "name_hi": "रावल देवीदास सिंह",
+      "name_en": "Rawal Devidas Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1457",
+      "reign_end": "1497",
+      "capital_hi": "जैसलमेर",
+      "father": "अज्ञात (चाचक देव द्वितीय के बाद के शासक; संबंध प्रमाणित नहीं)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल जैत सिंह द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल चाचक देव सिंह द्वितीय",
+      "successor": "रावल जैत सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/devidas.md"
+    },
+    {
+      "id": "durjan-sal",
+      "name_hi": "रावल दुर्जन साल (दूदा)",
+      "name_en": "Rawal Durjan Sal (Duda)",
+      "childhood_name_hi": "दूदा (उपनाम; बचपन का नाम निश्चित नहीं)",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1295",
+      "reign_end": "1306",
+      "capital_hi": "जैसलमेर",
+      "father": "जैसर",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "5 पुत्र (नाम अज्ञात)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल मूलराज सिंह प्रथम",
+      "successor": "रावल घड़सी सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/durjan-sal.md"
+    },
+    {
+      "id": "gaj",
+      "name_hi": "महारावल गज सिंह",
+      "name_en": "Maharawal Gaj Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1820",
+      "reign_end": "1846",
+      "capital_hi": "जैसलमेर",
+      "father": "महा सिंह (मूलराज द्वितीय के पौत्र-शाखा से; जैत सिंह के पुत्र बताए जाते हैं)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रूप कुंवर (उदयपुर के महाराणा भीम सिंह की पुत्री, विवाह 1821)",
+        "अन्य पत्नियां (नाम अज्ञात)"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महारावल मूलराज सिंह द्वितीय (पूर्वज; कुछ विवरणों में दादा)",
+      "successor": "महारावल रणजीत सिंह (गोद लिया भतीजा)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/gaj.md"
+    },
+    {
+      "id": "gharsi",
+      "name_hi": "रावल घड़सी सिंह",
+      "name_en": "Rawal Gharsi Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1306",
+      "reign_end": "1335",
+      "capital_hi": "जैसलमेर",
+      "father": "रतनसी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "बिमलादेवी (राठौड़)"
+      ],
+      "sons": [
+        "कोई संतान नहीं; गोद लिए पुत्र रावल केहर सिंह द्वितीय"
+      ],
+      "daughters": [
+        "कोई संतान नहीं कही जाती है"
+      ],
+      "predecessor": "रावल दुर्जन साल (दूदा)",
+      "successor": "रावल केहर सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/gharsi.md"
+    },
+    {
+      "id": "girdhar",
+      "name_hi": "महारावल गिरधर सिंह",
+      "name_en": "Maharawal Girdhar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1949",
+      "reign_end": "1950",
+      "capital_hi": "जैसलमेर",
+      "father": "महारावल सर जवाहर सिंह",
+      "mother": "लक्ष्मी कंवर (प्रथम पत्नी; कुछ विवरण सोढीजी कहते हैं)",
+      "spouse": [
+        "दमयंती देवी (नरसिंहगढ़ के राजा अर्जुन सिंह की पुत्री, विवाह 1926)",
+        "हवा कंवर (अमरकोट के ठाकुर भेर सिंह की पुत्री, विवाह 1927)"
+      ],
+      "sons": [
+        "रघुनाथ सिंह",
+        "चंद्रवीर सिंह"
+      ],
+      "daughters": [
+        "हर्षा कुमारी — जोधपुर के महाराज हरि सिंह से विवाह 1947, संतान हुई, मृत्यु 1960",
+        "सुगनकंवर देवी — विजयनगर (गुजरात) के महाराव प्रताप सिंह से विवाह 1954, संतान हुई",
+        "रुक्मणी देवी — राजपीपला विवाह बताया जाता है, विवरण सीमित",
+        "हेमंत देवी — विवरण अज्ञात"
+      ],
+      "predecessor": "महारावल सर जवाहर सिंह (पिता)",
+      "successor": "रघुनाथ सिंह (पुत्र, नाममात्र/उत्तराधिकारी)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/girdhar.md"
+    },
+    {
+      "id": "harraj",
+      "name_hi": "रावल हरराज सिंह",
+      "name_en": "Rawal Harraj Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1562",
+      "reign_end": "1578",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल मालदेव सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मेवाड़ के महाराणा माधो सिंह की पुत्री (नाम अज्ञात)",
+        "बीकानेर के राव कल्याण मल की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "रावल भीम सिंह",
+        "रावल कल्याण दास",
+        "भाकर सिंह",
+        "कुंवर सुल्तान सिंह (एक विवरण में मुग़ल दरबार में स्वीकृत पुत्र)"
+      ],
+      "daughters": [
+        "नाथी बाई",
+        "नाम अज्ञात पुत्री (बीकानेर के राजा राय सिंह से विवाह)",
+        "नाम अज्ञात पुत्री (बीकानेर के कुंवर पृथ्वीराज सिंह से विवाह)"
+      ],
+      "predecessor": "रावल मालदेव सिंह",
+      "successor": "रावल भीम सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/harraj.md"
+    },
+    {
+      "id": "jaisal",
+      "name_hi": "रावल जैसल सिंह",
+      "name_en": "Rawal Jaisal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1153/1156",
+      "reign_end": "1168",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल दुसाज (लोद्रवा के रावल)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल कैलन सिंह",
+        "रावल शालिवाहन सिंह द्वितीय",
+        "कल्याण",
+        "हेम"
+      ],
+      "daughters": [
+        "श्यामकुमारी"
+      ],
+      "predecessor": "रावल भोजदेव (लोद्रवा में; जैसलमेर के प्रथम शासक)",
+      "successor": "रावल शालिवाहन सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/jaisal.md"
+    },
+    {
+      "id": "jait-1",
+      "name_hi": "रावल जैत सिंह प्रथम (जेठसी)",
+      "name_en": "Rawal Jait Singh I",
+      "childhood_name_hi": "जेठसी (उपनाम; बचपन का नाम निश्चित नहीं)",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1276",
+      "reign_end": "1294",
+      "capital_hi": "जैसलमेर",
+      "father": "तेज राव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल मूलराज सिंह प्रथम",
+        "रतनसी"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल पुणपाल सिंह",
+      "successor": "रावल मूलराज सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/jait-1.md"
+    },
+    {
+      "id": "jait-2",
+      "name_hi": "रावल जैत सिंह द्वितीय",
+      "name_en": "Rawal Jait Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1497",
+      "reign_end": "1530",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल देवीदास सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल लूणकरण सिंह",
+        "रावल करण सिंह द्वितीय"
+      ],
+      "daughters": [
+        "नाम अज्ञात (बीकानेर के राव लूणकरण के पुत्र से विवाह का वचन, ख्यात/परंपरा अनुसार)"
+      ],
+      "predecessor": "रावल देवीदास सिंह",
+      "successor": "रावल करण सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/jait-2.md"
+    },
+    {
+      "id": "jaswant",
+      "name_hi": "महारावल जसवंत सिंह",
+      "name_en": "Maharawal Jaswant Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1702",
+      "reign_end": "1708",
+      "capital_hi": "जैसलमेर",
+      "father": "महारावल अमर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात पत्नी"
+      ],
+      "sons": [
+        "महाराज जगत सिंह",
+        "महाराज सूरत सिंह (भादरिया जागीर)",
+        "महाराज ईश्वर सिंह (लाठी जागीर)",
+        "महाराज तेज सिंह (लवारकी जागीर)",
+        "महाराज सरदार सिंह (खारिया जागीर)"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री (मेवाड़ के महाराणा संग्राम सिंह द्वितीय से विवाह)"
+      ],
+      "predecessor": "महारावल अमर सिंह",
+      "successor": "महारावल बुध सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/jaswant.md"
+    },
+    {
+      "id": "jawahir",
+      "name_hi": "महारावल सर जवाहर सिंह",
+      "name_en": "Maharawal Sir Jawahir Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1914",
+      "reign_end": "1949",
+      "capital_hi": "जैसलमेर",
+      "father": "सरदार सिंह (ठाकुर; एटा के मान सिंह द्वारा 1889 में गोद, बाद में पूर्ववर्ती द्वारा गोद)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "लक्ष्मी कंवर",
+        "जादौ कंवर (अमरकोट)",
+        "कल्याण कंवर (बूंदी के महाराव राम सिंह की पौत्री, विवाह नवंबर 1919)"
+      ],
+      "sons": [
+        "महारावल गिरधर सिंह",
+        "हुकम सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "महारावल सर शालिवाहन सिंह तृतीय",
+      "successor": "महारावल गिरधर सिंह (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/jawahir.md"
+    },
+    {
+      "id": "kailan",
+      "name_hi": "रावल कैलन सिंह",
+      "name_en": "Rawal Kailan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1200",
+      "reign_end": "1219",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल जैसल सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल चाचक देव सिंह प्रथम",
+        "पाल्हण",
+        "जयचंद",
+        "पीतमसी",
+        "पीतमचंद",
+        "आसराव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल बीजल सिंह",
+      "successor": "रावल चाचक देव सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/kailan.md"
+    },
+    {
+      "id": "kalyan-das",
+      "name_hi": "रावल कल्याण दास",
+      "name_en": "Rawal Kalyan Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1624",
+      "reign_end": "1634",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल हरराज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात पत्नी"
+      ],
+      "sons": [
+        "रावल मनोहर दास"
+      ],
+      "daughters": [],
+      "predecessor": "रावल भीम सिंह",
+      "successor": "रावल मनोहर दास",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/kalyan-das.md"
+    },
+    {
+      "id": "karan-1",
+      "name_hi": "रावल करण सिंह प्रथम",
+      "name_en": "Rawal Karan Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1241",
+      "reign_end": "1271",
+      "capital_hi": "जैसलमेर",
+      "father": "तेज राव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल लाखन सेन"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल चाचक देव सिंह प्रथम",
+      "successor": "रावल लाखन सेन",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/karan-1.md"
+    },
+    {
+      "id": "karan-2",
+      "name_hi": "रावल करण सिंह द्वितीय",
+      "name_en": "Rawal Karan Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1530",
+      "reign_end": "1530",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल जैत सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "रावल जैत सिंह द्वितीय",
+      "successor": "रावल लूणकरण सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/karan-2.md"
+    },
+    {
+      "id": "kehar-2",
+      "name_hi": "रावल केहर सिंह द्वितीय",
+      "name_en": "Rawal Kehar Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1335",
+      "reign_end": "1402",
+      "capital_hi": "जैसलमेर",
+      "father": "देवराज (जैविक, ख्यात अनुसार); रावल घड़सी सिंह (दत्तक पिता)",
+      "mother": "मंडोर के राणा रूपड़ा की पुत्री (नाम अज्ञात, ख्यात अनुसार)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "सोमजी",
+        "रावल लक्ष्मण सिंह",
+        "कैलण (केलाना)",
+        "किलकरण",
+        "सातल",
+        "बीजा",
+        "ताना",
+        "तेजसी"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल घड़सी सिंह",
+      "successor": "रावल लक्ष्मण सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/kehar-2.md"
+    },
+    {
+      "id": "lachman",
+      "name_hi": "रावल लक्ष्मण सिंह",
+      "name_en": "Rawal Lachman Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1402",
+      "reign_end": "1436",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल केहर सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल बेरसी सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल केहर सिंह द्वितीय",
+      "successor": "रावल बेरसी सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/lachman.md"
+    },
+    {
+      "id": "lakhan-sen",
+      "name_hi": "रावल लाखन सेन",
+      "name_en": "Rawal Lakhan Sen",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1271",
+      "reign_end": "1275",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल करण सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सोडा रानी (नाम अज्ञात)"
+      ],
+      "sons": [
+        "रावल पुणपाल सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल करण सिंह प्रथम",
+      "successor": "रावल पुणपाल सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/lakhan-sen.md"
+    },
+    {
+      "id": "lunkaran",
+      "name_hi": "रावल लूणकरण सिंह",
+      "name_en": "Rawal Lunkaran Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1530",
+      "reign_end": "1551",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल जैत सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "महाराणा संग्राम सिंह की पुत्री (मेवाड़, नाम अज्ञात)",
+        "बीकानेर के राव लूणकरण की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "रावल मालदेव सिंह"
+      ],
+      "daughters": [
+        "उमादे भटियाणी",
+        "धीर बाई भटियाणी"
+      ],
+      "predecessor": "रावल करण सिंह द्वितीय",
+      "successor": "रावल मालदेव सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/lunkaran.md"
+    },
+    {
+      "id": "maldev-bhati",
+      "name_hi": "रावल मालदेव सिंह",
+      "name_en": "Rawal Maldev Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1551",
+      "reign_end": "1562",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल लूणकरण सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "बीकानेर के राव जैत सिंह की पुत्री (नाम अज्ञात)",
+        "जोधपुर के उदय सिंह की पुत्री (नाम अज्ञात, वंशावली-उल्लेख कालक्रम से संदिग्ध)",
+        "मेवाड़ के महाराणा उदय सिंह द्वितीय की पुत्री (नाम अज्ञात, एक वंशावली अनुसार)"
+      ],
+      "sons": [
+        "रावल हरराज सिंह",
+        "भोनीदास",
+        "खेत सिंह (खेतसी)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल लूणकरण सिंह",
+      "successor": "रावल हरराज सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/maldev-bhati.md"
+    },
+    {
+      "id": "manohar-das",
+      "name_hi": "रावल मनोहर दास",
+      "name_en": "Rawal Manohar Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1634",
+      "reign_end": "1648",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल कल्याण दास",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात पत्नी"
+      ],
+      "sons": [
+        "रावल रामचंद्र देव (एक परंपरा के अनुसार)"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री (मेवाड़ के महाराणा जय सिंह से विवाह, एक वंशावली के अनुसार)",
+        "नाम अज्ञात पुत्री (जोधपुर के महाराजा गज सिंह से विवाह, एक वंशावली के अनुसार)"
+      ],
+      "predecessor": "रावल कल्याण दास",
+      "successor": "रावल रामचंद्र देव",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/manohar-das.md"
+    },
+    {
+      "id": "mulraj-1",
+      "name_hi": "रावल मूलराज सिंह प्रथम",
+      "name_en": "Rawal Mulraj Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1294",
+      "reign_end": "1295",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल जैत सिंह प्रथम (जेठसी)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सोडा रानी (नाम अज्ञात)"
+      ],
+      "sons": [
+        "देवराज"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल जैत सिंह प्रथम (जेठसी)",
+      "successor": "रावल दुर्जन साल (दूदा)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/mulraj-1.md"
+    },
+    {
+      "id": "mulraj-2",
+      "name_hi": "महारावल मूलराज सिंह द्वितीय",
+      "name_en": "Maharawal Mulraj Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1762",
+      "reign_end": "1820",
+      "capital_hi": "जैसलमेर",
+      "father": "महारावल अखै सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रूप कुंवर (किशनगढ़)",
+        "फूल कंवर (खारड़ा के ठाकुर श्याम सिंह की पुत्री)",
+        "कुल 11 पत्नियां बताई जाती हैं, शेष नाम अज्ञात"
+      ],
+      "sons": [
+        "राय सिंह",
+        "लाल सिंह (कुछ सूचियों में जेठ/जैत सिंह आदि नाम-भेद)",
+        "जैत सिंह"
+      ],
+      "daughters": [
+        "3 पुत्रियां बताई जाती हैं, नाम और विवाह अज्ञात"
+      ],
+      "predecessor": "महारावल अखै सिंह",
+      "successor": "महारावल गज सिंह (वंशज; कुछ विवरणों में पौत्र)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/mulraj-2.md"
+    },
+    {
+      "id": "punpal",
+      "name_hi": "रावल पुणपाल सिंह",
+      "name_en": "Rawal Punpal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1275",
+      "reign_end": "1276",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल लाखन सेन",
+      "mother": "सोडा रानी (नाम अज्ञात)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "लकामसी"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल लाखन सेन",
+      "successor": "रावल जैत सिंह प्रथम (जेठसी)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/punpal.md"
+    },
+    {
+      "id": "ramchandra",
+      "name_hi": "रावल रामचंद्र देव",
+      "name_en": "Rawal Ramchandra Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1648",
+      "reign_end": "1651",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल मनोहर दास (विवादित)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "रावल मनोहर दास",
+      "successor": "रावल सबल सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/ramchandra.md"
+    },
+    {
+      "id": "ranjit",
+      "name_hi": "महारावल रणजीत सिंह",
+      "name_en": "Maharawal Ranjit Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1846",
+      "reign_end": "1864",
+      "capital_hi": "जैसलमेर",
+      "father": "केसरी सिंह (नाचना के ठाकुर; गज सिंह द्वारा गोद लिए गए)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात"
+      ],
+      "sons": [
+        "हरि सिंह (एक वंशावली में; अन्य स्रोत निःसंतान बताते हैं)",
+        "लाल सिंह (एक वंशावली में; विवादित)"
+      ],
+      "daughters": [],
+      "predecessor": "महारावल गज सिंह (गोद पिता)",
+      "successor": "महारावल सर बैरी साल (छोटा भाई)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/ranjit.md"
+    },
+    {
+      "id": "sabal",
+      "name_hi": "रावल सबल सिंह",
+      "name_en": "Rawal Sabal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1651",
+      "reign_end": "1661",
+      "capital_hi": "जैसलमेर",
+      "father": "दयाल दास",
+      "mother": "अज्ञात (आमेर के राजा की बहन होने का संकेत टॉड में है, नाम अज्ञात)",
+      "spouse": [
+        "नाम अज्ञात पत्नी"
+      ],
+      "sons": [
+        "कुंवर रतन सिंह (कानोड़)",
+        "महारावल अमर सिंह",
+        "ठाकुर बांकी दास सिंह (पीथला ठिकाना)",
+        "ठाकुर महा सिंह (मेवाड़ में मोही ठिकाना)"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री (मेवाड़ के महाराणा जगत सिंह से विवाह)",
+        "महा कंवर (खण्डेला के राजा बहादुर सिंह से विवाह)",
+        "नाम अज्ञात पुत्री (विवाह और संतान का उल्लेख, नाम अज्ञात)"
+      ],
+      "predecessor": "रावल रामचंद्र देव",
+      "successor": "महारावल अमर सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/sabal.md"
+    },
+    {
+      "id": "shalivahan-2",
+      "name_hi": "रावल शालिवाहन सिंह द्वितीय",
+      "name_en": "Rawal Shalivahan Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1168",
+      "reign_end": "1200",
+      "capital_hi": "जैसलमेर",
+      "father": "रावल जैसल सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रावल बीजल सिंह",
+        "बनार",
+        "हासो"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रावल जैसल सिंह",
+      "successor": "रावल बीजल सिंह",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/shalivahan-2.md"
+    },
+    {
+      "id": "shalivahan-3",
+      "name_hi": "महारावल सर शालिवाहन सिंह तृतीय",
+      "name_en": "Maharawal Sir Shalivahan Singh III",
+      "childhood_name_hi": "श्याम सिंह",
+      "dynasty": "bhati",
+      "branch": "jaisalmer-main",
+      "reign_start": "1891",
+      "reign_end": "1914",
+      "capital_hi": "जैसलमेर",
+      "father": "खुशाल सिंह (लाठी के ठाकुर; बैरी साल की विधवाओं द्वारा गोद)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "हेत कंवर (सिरोही के महाराव केसरी सिंह की पुत्री, विवाह 16 फरवरी 1907)",
+        "गुलाब कंवर (ध्रांगध्रा के महाराणा मानसिंह द्वितीय की पुत्री, विवाह 25 नवंबर 1913)"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महारावल सर बैरी साल (गोद पिता)",
+      "successor": "महारावल सर जवाहर सिंह (गोद)",
+      "verified": true,
+      "file": "data/dynasties/bhati/persons/shalivahan-3.md"
+    },
+    {
       "id": "ahila",
       "name_hi": "अहिल",
       "name_en": "Ahila",
@@ -9684,6 +10723,2131 @@
       "file": "data/dynasties/jhala/persons/zalim-singh-ii.md"
     },
     {
+      "id": "abhai-singh-khetri",
+      "name_hi": "राजा अभय सिंह",
+      "name_en": "Raja Abhai Singh (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1800",
+      "reign_end": "1826",
+      "capital_hi": "खेतड़ी",
+      "father": "राजा बाघ सिंह",
+      "mother": "रानी मेरतणीजी",
+      "spouse": [
+        "रानी गुलाब कंवर",
+        "रानी स्वरूप कंवर"
+      ],
+      "sons": [
+        "बख्तावर सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राजा बाघ सिंह",
+      "successor": "राजा बख्तावर सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/abhai-singh-khetri.md"
+    },
+    {
+      "id": "ajit-singh-khetri",
+      "name_hi": "राजा अजीत सिंह बहादुर",
+      "name_en": "Raja Ajit Singh Bahadur (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1870",
+      "reign_end": "1901",
+      "capital_hi": "खेतड़ी",
+      "father": "ठाकुर चतु सिंह (जन्म से), राजा फतेह सिंह (गोद से)",
+      "mother": "नीमाज के ठाकुर की पुत्री, नाम अज्ञात",
+      "spouse": [
+        "रानी चंपावतीजी साहिबा"
+      ],
+      "sons": [
+        "जय सिंह"
+      ],
+      "daughters": [
+        "सूरज कंवर",
+        "चंद्र कुमारी"
+      ],
+      "predecessor": "राजा फतेह सिंह",
+      "successor": "राजा जय सिंह बहादुर",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/ajit-singh-khetri.md"
+    },
+    {
+      "id": "akhay-singh-panchpana",
+      "name_hi": "ठाकुर अखय सिंह",
+      "name_en": "Thakur Akhay Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (पंचपाना)",
+      "reign_start": "1742",
+      "reign_end": "1750",
+      "capital_hi": "झुंझुनूं (पंचपाना भाग)",
+      "father": "महाराव शार्दूल सिंह",
+      "mother": "ठकुरानी बखत कंवर मेरतणी",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महाराव शार्दूल सिंह (झुंझुनूं)",
+      "successor": "कोई नहीं, भाग भाइयों को गया",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/akhay-singh-panchpana.md"
+    },
+    {
+      "id": "amar-singh-khetri",
+      "name_hi": "राजा अमर सिंह बहादुर",
+      "name_en": "Raja Amar Singh Bahadur (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1911",
+      "reign_end": "1927",
+      "capital_hi": "खेतड़ी",
+      "father": "ठाकुर जसवंत सिंह (अलसीसर)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी झालीजी",
+        "रानी झालीजी",
+        "रानी चौहानिजी",
+        "रानी चंपावतीजी"
+      ],
+      "sons": [
+        "सरदार सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राजा जय सिंह बहादुर",
+      "successor": "राजा सरदार सिंह बहादुर",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/amar-singh-khetri.md"
+    },
+    {
+      "id": "askaran",
+      "name_hi": "आसकरण",
+      "name_en": "Askaran",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1548",
+      "reign_end": "1548",
+      "capital_hi": "आमेर",
+      "father": "भीम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राज सिंह (नरवर के राजा बने)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रतन सिंह",
+      "successor": "भारमल",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/askaran.md"
+    },
+    {
+      "id": "bagh-singh-khetri",
+      "name_hi": "राजा बाघ सिंह",
+      "name_en": "Raja Bagh Singh (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1771",
+      "reign_end": "1800",
+      "capital_hi": "खेतड़ी",
+      "father": "ठाकुर किशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी मेरतणीजी"
+      ],
+      "sons": [
+        "हरि सिंह",
+        "अभय सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "ठाकुर भोपाल सिंह",
+      "successor": "राजा अभय सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bagh-singh-khetri.md"
+    },
+    {
+      "id": "bakhtawar-singh-alwar",
+      "name_hi": "बख्तावर सिंह",
+      "name_en": "Bakhtawar Singh (Alwar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "नरुका शाखा (अलवर)",
+      "reign_start": "1791",
+      "reign_end": "1815",
+      "capital_hi": "अलवर",
+      "father": "धीर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "राठौड़जी रानी साहिबा",
+        "चंद्रावतजी रानी साहिबा",
+        "मूसी रानी"
+      ],
+      "sons": [
+        "बलवंत सिंह"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री"
+      ],
+      "predecessor": "प्रताप सिंह",
+      "successor": "विनय सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bakhtawar-singh-alwar.md"
+    },
+    {
+      "id": "bakhtawar-singh-khetri",
+      "name_hi": "राजा बख्तावर सिंह",
+      "name_en": "Raja Bakhtawar Singh (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1826",
+      "reign_end": "1829",
+      "capital_hi": "खेतड़ी",
+      "father": "राजा अभय सिंह",
+      "mother": "रानी गुलाब कंवर",
+      "spouse": [
+        "रानी भटियाणीजी",
+        "रानी भटियाणीजी",
+        "रावत सरदार सिंह की पुत्री"
+      ],
+      "sons": [
+        "शिवनाथ सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राजा अभय सिंह",
+      "successor": "राजा शिवनाथ सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bakhtawar-singh-khetri.md"
+    },
+    {
+      "id": "banbir",
+      "name_hi": "बनबीर",
+      "name_en": "Banbir",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1428",
+      "reign_end": "1439",
+      "capital_hi": "आमेर",
+      "father": "नरसिंह (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "उधरण",
+        "नरो सिंह (वाटका; बारह कोठड़ियों में गिने गए)"
+      ],
+      "daughters": [],
+      "predecessor": "नरसिंह",
+      "successor": "उधरण",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/banbir.md"
+    },
+    {
+      "id": "bhagwant-das",
+      "name_hi": "भगवंत दास",
+      "name_en": "Bhagwant Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1574",
+      "reign_end": "1589",
+      "capital_hi": "आमेर",
+      "father": "भारमल",
+      "mother": "बदन देई राठौड़ (कुछ सूचियों में फूलवती, मंडोर — मतभेद है)",
+      "spouse": [
+        "भगवती देवी पंवार",
+        "दुर्गावती आदि"
+      ],
+      "sons": [
+        "मान सिंह प्रथम (आमेर के शासक बने)",
+        "माधो सिंह",
+        "प्रताप सिंह",
+        "अन्य पुत्र — कम से कम 13 पुत्र"
+      ],
+      "daughters": [
+        "मान बाई / मनभावती बाई (शाह बेगम; सलीम/जहाँगीर से विवाह)"
+      ],
+      "predecessor": "भारमल",
+      "successor": "मान सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bhagwant-das.md"
+    },
+    {
+      "id": "bhairon-singh-sikar",
+      "name_hi": "राव राजा भैरों सिंह",
+      "name_en": "Rao Raja Bhairon Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1851",
+      "reign_end": "1865",
+      "capital_hi": "सीकर",
+      "father": "राव राजा लक्ष्मण सिंह",
+      "mother": "रानी मेड़तणीजी (घनेराव)",
+      "spouse": [
+        "नाम अज्ञात"
+      ],
+      "sons": [
+        "माधो सिंह (दत्तक पुत्र)"
+      ],
+      "daughters": [],
+      "predecessor": "राव राजा राम प्रताप सिंह (सौतेले भाई)",
+      "successor": "राव राजा सर माधो सिंह बहादुर (दत्तक पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bhairon-singh-sikar.md"
+    },
+    {
+      "id": "bharmal",
+      "name_hi": "भारमल",
+      "name_en": "Bharmal",
+      "childhood_name_hi": "बिहारी मल / बिहार मल (अन्य नाम)",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1548",
+      "reign_end": "1574",
+      "capital_hi": "आमेर",
+      "father": "पृथ्वीराज सिंह प्रथम",
+      "mother": "अपूर्वा देवी (बाला बाई, बीकानेर के राव लूणकरण की पुत्री)",
+      "spouse": [
+        "बदन देई राठौड़ (मारवाड़)",
+        "चंपावती सोलंकी",
+        "लखम देई सोलंकी (टोडा)"
+      ],
+      "sons": [
+        "भगवंत दास (आमेर के शासक बने)",
+        "जगन्नाथ सिंह",
+        "भोपत",
+        "अन्य पुत्र — कुल कम से कम 13 पुत्र"
+      ],
+      "daughters": [
+        "मरियम-उज़-ज़मानी (हरखा बाई / हीरा कुंवरी नाम परंपरा में; अकबर से विवाह)",
+        "किशनवती बाई (हाजी खान पठान से विवाह)",
+        "अन्य पुत्रियाँ — कुल कम से कम 4"
+      ],
+      "predecessor": "आसकरण",
+      "successor": "भगवंत दास",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bharmal.md"
+    },
+    {
+      "id": "bhau-singh",
+      "name_hi": "भाऊ सिंह",
+      "name_en": "Bhau Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1614",
+      "reign_end": "1621",
+      "capital_hi": "आमेर",
+      "father": "मान सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई उत्तराधिकारी पुत्र नहीं रहा"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मान सिंह प्रथम",
+      "successor": "मिर्ज़ा राजा जय सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bhau-singh.md"
+    },
+    {
+      "id": "bhim-singh",
+      "name_hi": "भीम सिंह",
+      "name_en": "Bhim Singh",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1534",
+      "reign_end": "1537",
+      "capital_hi": "आमेर",
+      "father": "पृथ्वीराज सिंह प्रथम",
+      "mother": "बाला बाई / अपूर्वा देवी",
+      "spouse": [],
+      "sons": [
+        "रतन सिंह (आमेर राजा)",
+        "आसकरण (आमेर राजा, अल्पकाल)"
+      ],
+      "daughters": [],
+      "predecessor": "पूरणमल",
+      "successor": "रतन सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bhim-singh.md"
+    },
+    {
+      "id": "bhopal-singh-khetri",
+      "name_hi": "ठाकुर भोपाल सिंह",
+      "name_en": "Thakur Bhopal Singh (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1745",
+      "reign_end": "1771",
+      "capital_hi": "खेतड़ी",
+      "father": "ठाकुर किशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ठाकुर अमर सिंह निर्वाण की पुत्री",
+        "ठकुरानी सूरज कंवर",
+        "ठकुरानी तंवरीजी",
+        "ठकुरानी चंद्रावतीजी",
+        "ठकुरानी जोधिजी"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "ठाकुर किशन सिंह",
+      "successor": "राजा बाघ सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bhopal-singh-khetri.md"
+    },
+    {
+      "id": "bishan-singh",
+      "name_hi": "बिशन सिंह",
+      "name_en": "Bishan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1688",
+      "reign_end": "1699",
+      "capital_hi": "आमेर",
+      "father": "किशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "सवाई जय सिंह द्वितीय (शासक बने)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राम सिंह प्रथम (दादा)",
+      "successor": "सवाई जय सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/bishan-singh.md"
+    },
+    {
+      "id": "chand-singh-sikar",
+      "name_hi": "राव चाँद सिंह",
+      "name_en": "Rao Chand Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1756",
+      "reign_end": "1763",
+      "capital_hi": "सीकर; पहले बलारां",
+      "father": "राव शिव सिंह",
+      "mother": "रानी मेड़तणीजी (लूणवा)",
+      "spouse": [
+        "नाम अज्ञात"
+      ],
+      "sons": [
+        "राव देवी सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राव नाहर सिंह (भतीजा)",
+      "successor": "राव देवी सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/chand-singh-sikar.md"
+    },
+    {
+      "id": "chandra-sen",
+      "name_hi": "चंद्रसेन",
+      "name_en": "Chandra Sen",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1467",
+      "reign_end": "1503",
+      "capital_hi": "आमेर",
+      "father": "उधरण (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "पृथ्वीराज सिंह प्रथम"
+      ],
+      "daughters": [],
+      "predecessor": "उधरण",
+      "successor": "पृथ्वीराज सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/chandra-sen.md"
+    },
+    {
+      "id": "daulat-singh-sikar",
+      "name_hi": "राव दौलत सिंह",
+      "name_en": "Rao Daulat Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1687",
+      "reign_end": "1721",
+      "capital_hi": "सीकर",
+      "father": "राव जसवंत सिंह (कांसली)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "2 पत्नियाँ, नाम अज्ञात"
+      ],
+      "sons": [
+        "राव शिव सिंह",
+        "स्वरूप सिंह",
+        "विष्णु सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राव जसवंत सिंह (पिता)",
+      "successor": "राव शिव सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/daulat-singh-sikar.md"
+    },
+    {
+      "id": "devi-singh-sikar",
+      "name_hi": "राव देवी सिंह",
+      "name_en": "Rao Devi Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1763",
+      "reign_end": "1795",
+      "capital_hi": "सीकर",
+      "father": "राव चांद सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मेड़तणीजी",
+        "कानलोतजी",
+        "चंद्रावतजी"
+      ],
+      "sons": [
+        "राव राजा लक्ष्मण सिंह (पुत्र या दत्तक पुत्र, विवादित)"
+      ],
+      "daughters": [],
+      "predecessor": "राव चांद सिंह",
+      "successor": "राव राजा लक्ष्मण सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/devi-singh-sikar.md"
+    },
+    {
+      "id": "dulha-rai",
+      "name_hi": "दूल्हा राय",
+      "name_en": "Dulha Rai",
+      "childhood_name_hi": "तेज करण (कुछ परंपराओं में; बचपन का नाम निश्चित नहीं)",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1006",
+      "reign_end": "1036",
+      "capital_hi": "दौसा, फिर खो",
+      "father": "सोध देव (कुछ स्रोतों में सोर्हा देव)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [
+        "मेरोनी/मरौनी — चौहान राजकुमारी (परंपरा)",
+        "बड़गुजर कन्या मरौनी का उल्लेख भी मिलता है (विवादित)"
+      ],
+      "sons": [
+        "काकिल देव",
+        "बैकुल देव (वंशावली के अनुसार)"
+      ],
+      "daughters": [],
+      "predecessor": "सोध देव (वंशावली क्रम; ढूँढ़ाड़ में पूर्ववर्ती मीणा/बड़गुजर सरदार)",
+      "successor": "काकिल देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/dulha-rai.md"
+    },
+    {
+      "id": "fateh-singh-khetri",
+      "name_hi": "राजा फतेह सिंह",
+      "name_en": "Raja Fateh Singh (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1843",
+      "reign_end": "1870",
+      "capital_hi": "खेतड़ी",
+      "father": "राजा शिवनाथ सिंह",
+      "mother": "ठाकुर गुलाब सिंह की पुत्री",
+      "spouse": [
+        "रानी चाँद कंवर",
+        "रानी जोधिजी",
+        "रानी जोधिजी"
+      ],
+      "sons": [
+        "अजीत सिंह (गोद लिया)"
+      ],
+      "daughters": [
+        "नाम अज्ञात"
+      ],
+      "predecessor": "राजा शिवनाथ सिंह",
+      "successor": "राजा अजीत सिंह बहादुर",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/fateh-singh-khetri.md"
+    },
+    {
+      "id": "girdhar-singh-khandela",
+      "name_hi": "राजा गिरधर सिंह",
+      "name_en": "Raja Girdhar Singh",
+      "childhood_name_hi": "गिरधरदास नाम भी मिलता है",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "1614",
+      "reign_end": "1623",
+      "capital_hi": "खंडेला",
+      "father": "राजा रायसल दरबारी",
+      "mother": "रानी मेड़तणीजी (परंपरा अनुसार)",
+      "spouse": [
+        "श्याम कंवर बीकावतजी",
+        "किशनावती मेड़तणीजी (बूडसू)",
+        "अग्रदेई बीदावतजी (सांडवे)"
+      ],
+      "sons": [
+        "राजा द्वारकादास",
+        "सालेढ़ी सिंह",
+        "किशन सिंह",
+        "सूर सिंह",
+        "संग्राम सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राजा रायसल दरबारी",
+      "successor": "राजा द्वारकादास",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/girdhar-singh-khandela.md"
+    },
+    {
+      "id": "hanu-dev",
+      "name_hi": "हनु देव",
+      "name_en": "Hanu Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1039",
+      "reign_end": "1053",
+      "capital_hi": "खो/दौसा (विवादित)",
+      "father": "काकिल देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "जन्हद देव (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "काकिल देव",
+      "successor": "जन्हद देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/hanu-dev.md"
+    },
+    {
+      "id": "ishwari-singh",
+      "name_hi": "ईश्वरी सिंह",
+      "name_en": "Ishwari Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1743",
+      "reign_end": "1750",
+      "capital_hi": "जयपुर",
+      "father": "सवाई जय सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मान कुंवरी राठौड़ (बीकानेर)",
+        "अन्य रानियाँ"
+      ],
+      "sons": [
+        "कोई शासक पुत्र नहीं रहा"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सवाई जय सिंह द्वितीय",
+      "successor": "माधो सिंह प्रथम (सौतेले भाई)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/ishwari-singh.md"
+    },
+    {
+      "id": "jagat-singh-2",
+      "name_hi": "जगत सिंह द्वितीय",
+      "name_en": "Jagat Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1803",
+      "reign_end": "1818",
+      "capital_hi": "जयपुर",
+      "father": "प्रताप सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "22 रानियाँ बताई जाती हैं; भटियाणी रानी आनंद कुंवरी जय सिंह तृतीय की माता थीं"
+      ],
+      "sons": [
+        "जय सिंह तृतीय (मृत्यु के बाद जन्मे, शासक बने)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "प्रताप सिंह",
+      "successor": "जय सिंह तृतीय",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/jagat-singh-2.md"
+    },
+    {
+      "id": "jai-singh-1",
+      "name_hi": "मिर्ज़ा राजा जय सिंह प्रथम",
+      "name_en": "Mirza Raja Jai Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1621",
+      "reign_end": "1667",
+      "capital_hi": "आमेर",
+      "father": "महा सिंह",
+      "mother": "दामयंती देवी (कुछ सूचियों में नाम भिन्न)",
+      "spouse": [
+        "अनेक रानियाँ — पूर्ण निश्चित विवरण अज्ञात"
+      ],
+      "sons": [
+        "राम सिंह प्रथम (आमेर के शासक बने)",
+        "कीरत सिंह",
+        "हरि सिंह",
+        "विजय सिंह",
+        "बल सिंह"
+      ],
+      "daughters": [
+        "पुत्रियों का पूर्ण विवरण प्रमाण नहीं मिला"
+      ],
+      "predecessor": "भाऊ सिंह",
+      "successor": "राम सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/jai-singh-1.md"
+    },
+    {
+      "id": "jai-singh-3",
+      "name_hi": "जय सिंह तृतीय",
+      "name_en": "Jai Singh III",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1819",
+      "reign_end": "1835",
+      "capital_hi": "जयपुर",
+      "father": "जगत सिंह द्वितीय",
+      "mother": "आनंद कुंवरी भटियाणी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राम सिंह द्वितीय (शासक बने)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जगत सिंह द्वितीय",
+      "successor": "राम सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/jai-singh-3.md"
+    },
+    {
+      "id": "jai-singh-alwar",
+      "name_hi": "जय सिंह",
+      "name_en": "Jai Singh Prabhakar (Alwar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "नरुका शाखा (अलवर)",
+      "reign_start": "1892",
+      "reign_end": "1937",
+      "capital_hi": "अलवर",
+      "father": "मंगल सिंह",
+      "mother": "किशन कंवर",
+      "spouse": [
+        "सुगन कंवर",
+        "जनक कंवर",
+        "प्रभात कंवर",
+        "जयेंद्र कंवर"
+      ],
+      "sons": [],
+      "daughters": [
+        "ताज कंवर"
+      ],
+      "predecessor": "मंगल सिंह",
+      "successor": "तेज सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/jai-singh-alwar.md"
+    },
+    {
+      "id": "jai-singh-khetri",
+      "name_hi": "राजा जय सिंह बहादुर",
+      "name_en": "Raja Jai Singh Bahadur (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1901",
+      "reign_end": "1910",
+      "capital_hi": "खेतड़ी",
+      "father": "राजा अजीत सिंह बहादुर",
+      "mother": "रानी चंपावतीजी साहिबा",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राजा अजीत सिंह बहादुर",
+      "successor": "राजा अमर सिंह बहादुर",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/jai-singh-khetri.md"
+    },
+    {
+      "id": "janhad-dev",
+      "name_hi": "जन्हद देव",
+      "name_en": "Janhad Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1053",
+      "reign_end": "1070",
+      "capital_hi": "खो/दौसा (विवादित)",
+      "father": "हनु देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "पजावन देव (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "हनु देव",
+      "successor": "पजावन देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/janhad-dev.md"
+    },
+    {
+      "id": "johnsi-dev",
+      "name_hi": "जौन्सी देव",
+      "name_en": "Johnsi Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1317",
+      "reign_end": "1366",
+      "capital_hi": "आमेर",
+      "father": "कुंतल देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "उदयकरण",
+        "कुंभ (बाँसखो; कुंभानी शाखा के पूर्वज)"
+      ],
+      "daughters": [],
+      "predecessor": "कुंतल देव",
+      "successor": "उदयकरण",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/johnsi-dev.md"
+    },
+    {
+      "id": "kakil-dev",
+      "name_hi": "काकिल देव",
+      "name_en": "Kakil Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1036",
+      "reign_end": "1039",
+      "capital_hi": "खो; आमेर लेने की परंपरा",
+      "father": "दूल्हा राय",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "हनु देव (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "दूल्हा राय",
+      "successor": "हनु देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/kakil-dev.md"
+    },
+    {
+      "id": "kalyan-singh-sikar",
+      "name_hi": "राव राजा कल्याण सिंह",
+      "name_en": "Rao Raja Kalyan Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1922",
+      "reign_end": "1949",
+      "capital_hi": "सीकर",
+      "father": "ठाकुर दलीप सिंह (दीपपुरा)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ठाकुर माधो सिंह (सिराणा, अजमेर) की पुत्री"
+      ],
+      "sons": [
+        "नारायण सिंह",
+        "हरदयाल सिंह",
+        "बिक्रम सिंह (दत्तक पुत्र)"
+      ],
+      "daughters": [
+        "फूल कंवर",
+        "नाम अज्ञात कंवर"
+      ],
+      "predecessor": "राव राजा सर माधो सिंह बहादुर (चाचा)",
+      "successor": "राव राजा बिक्रम सिंह (दत्तक पुत्र, उपाधि में)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/kalyan-singh-sikar.md"
+    },
+    {
+      "id": "kesari-singh",
+      "name_hi": "ठाकुर केसरी सिंह",
+      "name_en": "Thakur Kesari Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (पंचपाना, बिसाऊ-डूंडलोद)",
+      "reign_start": "1746",
+      "reign_end": "1768",
+      "capital_hi": "बिसाऊ",
+      "father": "महाराव शार्दूल सिंह",
+      "mother": "ठकुरानी बखत कंवर मेरतणी",
+      "spouse": [
+        "ठकुरानी कानलोतीजी",
+        "ठकुरानी जैत कंवर",
+        "ठकुरानी बीकावतजी",
+        "ठकुरानी बीरद कंवर"
+      ],
+      "sons": [
+        "फतेह सिंह",
+        "हनुमंत सिंह",
+        "सूरजमल"
+      ],
+      "daughters": [
+        "उम्मेद कुमारी"
+      ],
+      "predecessor": "महाराव शार्दूल सिंह (झुंझुनूं)",
+      "successor": "ठाकुर सूरजमल (बिसाऊ) और ठाकुर हनुमंत सिंह (डूंडलोद)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/kesari-singh.md"
+    },
+    {
+      "id": "kilhan-dev",
+      "name_hi": "कील्हण देव",
+      "name_en": "Kilhan Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1216",
+      "reign_end": "1276",
+      "capital_hi": "आमेर",
+      "father": "राज देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "कुंतल देव (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "राज देव",
+      "successor": "कुंतल देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/kilhan-dev.md"
+    },
+    {
+      "id": "kishan-singh-khetri",
+      "name_hi": "ठाकुर किशन सिंह",
+      "name_en": "Thakur Kishan Singh (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1742",
+      "reign_end": "1745",
+      "capital_hi": "खेतड़ी",
+      "father": "महाराव शार्दूल सिंह",
+      "mother": "ठकुरानी बखत कंवर मेरतणी",
+      "spouse": [
+        "नाम अज्ञात, 3 पत्नियाँ"
+      ],
+      "sons": [
+        "भोपाल सिंह",
+        "बाघ सिंह",
+        "पहाड़ सिंह",
+        "दलेल सिंह",
+        "भवानी सिंह",
+        "भाऊ सिंह",
+        "प्रताप सिंह",
+        "जसवंत सिंह"
+      ],
+      "daughters": [
+        "नाम अज्ञात, जोधपुर की महारानी शेखावतजी"
+      ],
+      "predecessor": "महाराव शार्दूल सिंह (झुंझुनूं)",
+      "successor": "ठाकुर भोपाल सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/kishan-singh-khetri.md"
+    },
+    {
+      "id": "kuntal-dev",
+      "name_hi": "कुंतल देव",
+      "name_en": "Kuntal Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1276",
+      "reign_end": "1317",
+      "capital_hi": "आमेर",
+      "father": "कील्हण देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "जौन्सी देव (वंशावली क्रम)",
+        "गोगावत वंश के पूर्वज (वंशावली के अनुसार, नाम स्पष्ट नहीं)"
+      ],
+      "daughters": [
+        "नाम अज्ञात — मैनपुरी के चौहान राजा अवध राम देव सिंह से विवाह (वंशावली); संतान और आगे का परिणाम प्रमाण सहित नहीं मिला"
+      ],
+      "predecessor": "कील्हण देव",
+      "successor": "जौन्सी देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/kuntal-dev.md"
+    },
+    {
+      "id": "lakshman-singh-sikar",
+      "name_hi": "राव राजा लक्ष्मण सिंह",
+      "name_en": "Rao Raja Lakshman Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1795",
+      "reign_end": "1833",
+      "capital_hi": "सीकर",
+      "father": "राव देवी सिंह (पिता या दत्तक पिता, विवादित)",
+      "mother": "रानी कानलोतजी (एक परंपरा अनुसार)",
+      "spouse": [
+        "7 पत्नियाँ, जिनमें बीकानेर के महाराज जय सिंह की पुत्री"
+      ],
+      "sons": [
+        "हमीर सिंह",
+        "राव राजा राम प्रताप सिंह",
+        "राव राजा भैरों सिंह",
+        "हुकम सिंह",
+        "मुकुंद सिंह",
+        "चीमन सिंह",
+        "रामबक्स सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राव देवी सिंह",
+      "successor": "राव राजा राम प्रताप सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/lakshman-singh-sikar.md"
+    },
+    {
+      "id": "madho-singh-1",
+      "name_hi": "माधो सिंह प्रथम",
+      "name_en": "Madho Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1750",
+      "reign_end": "1768",
+      "capital_hi": "जयपुर",
+      "father": "सवाई जय सिंह द्वितीय",
+      "mother": "चंद्र कुंवरी (मेवाड़)",
+      "spouse": [
+        "अनेक रानियाँ, जिनमें चंद्रावत जी प्रमुख"
+      ],
+      "sons": [
+        "पृथ्वी सिंह द्वितीय (शासक बने)",
+        "प्रताप सिंह (शासक बने)"
+      ],
+      "daughters": [
+        "पुत्रियों का पूर्ण विवरण प्रमाण नहीं मिला"
+      ],
+      "predecessor": "ईश्वरी सिंह (सौतेले भाई)",
+      "successor": "पृथ्वी सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/madho-singh-1.md"
+    },
+    {
+      "id": "madho-singh-2",
+      "name_hi": "माधो सिंह द्वितीय",
+      "name_en": "Madho Singh II",
+      "childhood_name_hi": "कायम सिंह (गोद लेने से पहले का नाम बताया जाता है)",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1880",
+      "reign_end": "1922",
+      "capital_hi": "जयपुर",
+      "father": "राम सिंह द्वितीय (गोद लेने वाले पिता); जन्म से ईसरदा ठाकुर परिवार",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अनेक रानियाँ और पासवान"
+      ],
+      "sons": [
+        "कोई उत्तराधिकारी पुत्र नहीं रहा; गोद लिए मान सिंह द्वितीय शासक बने"
+      ],
+      "daughters": [
+        "पुत्रियों का पूर्ण विवरण प्रमाण नहीं मिला"
+      ],
+      "predecessor": "राम सिंह द्वितीय",
+      "successor": "मान सिंह द्वितीय (गोद लिए पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/madho-singh-2.md"
+    },
+    {
+      "id": "madho-singh-sikar",
+      "name_hi": "राव राजा सर माधो सिंह बहादुर",
+      "name_en": "Rao Raja Sir Madho Singh Bahadur (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1866",
+      "reign_end": "1922",
+      "capital_hi": "सीकर",
+      "father": "ठाकुर बिरद सिंह (दीपपुरा); दत्तक पिता राव राजा भैरों सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "4 पत्नियाँ, जिनमें सूरज कंवर और भटियाणीजी"
+      ],
+      "sons": [],
+      "daughters": [
+        "राज कंवर",
+        "भूपेश्वरी कुमारी",
+        "नाम अज्ञात कंवर"
+      ],
+      "predecessor": "राव राजा भैरों सिंह (दत्तक पिता)",
+      "successor": "राव राजा कल्याण सिंह (भतीजा)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/madho-singh-sikar.md"
+    },
+    {
+      "id": "malesi-dev",
+      "name_hi": "मालसी देव",
+      "name_en": "Malesi Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1094",
+      "reign_end": "1146",
+      "capital_hi": "खो से आमेर की ओर परिवर्तन का काल (विवादित)",
+      "father": "पजावन देव",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "विजल देव (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "पजावन देव",
+      "successor": "विजल देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/malesi-dev.md"
+    },
+    {
+      "id": "man-singh-1",
+      "name_hi": "मान सिंह प्रथम",
+      "name_en": "Man Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1589",
+      "reign_end": "1614",
+      "capital_hi": "आमेर",
+      "father": "भगवंत दास",
+      "mother": "भगवती देवी पंवार",
+      "spouse": [
+        "कनकावती गौड़ सहित अनेक रानियाँ"
+      ],
+      "sons": [
+        "जगत सिंह (पिता से पहले मृत्यु)",
+        "भाऊ सिंह (आमेर के शासक बने)",
+        "महा सिंह (मिर्ज़ा राजा जय सिंह प्रथम के पिता)",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "पुत्रियों के विवाहों का पूर्ण निश्चित विवरण प्रमाण नहीं मिला"
+      ],
+      "predecessor": "भगवंत दास",
+      "successor": "भाऊ सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/man-singh-1.md"
+    },
+    {
+      "id": "man-singh-2",
+      "name_hi": "मान सिंह द्वितीय",
+      "name_en": "Man Singh II",
+      "childhood_name_hi": "मोर मुकुट सिंह (जन्म नाम बताया जाता है)",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1922",
+      "reign_end": "1949",
+      "capital_hi": "जयपुर",
+      "father": "माधो सिंह द्वितीय (गोद लेने वाले पिता); जन्म पिता सवाई सिंह, ईसरदा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मरुधर कुंवरी (मारवाड़)",
+        "किशोर कुंवरी",
+        "गायत्री देवी (कूच बिहार, विवाह 9 मई 1940)"
+      ],
+      "sons": [
+        "भवानी सिंह (नाममात्र महाराजा बने)",
+        "जय सिंह",
+        "पृथ्वीराज सिंह",
+        "जगत सिंह (गायत्री देवी के पुत्र, ईसरदा के राजा)"
+      ],
+      "daughters": [
+        "प्रेम कुमारी (1929-1970; 1948 में बारिया के महारावल जयदीपसिंहजी से विवाह; एक पुत्री हुई)"
+      ],
+      "predecessor": "माधो सिंह द्वितीय",
+      "successor": "कोई शासक उत्तराधिकारी नहीं; भवानी सिंह नाममात्र प्रमुख बने",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/man-singh-2.md"
+    },
+    {
+      "id": "mangal-singh-alwar",
+      "name_hi": "मंगल सिंह",
+      "name_en": "Mangal Singh (Alwar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "नरुका शाखा (अलवर)",
+      "reign_start": "1874",
+      "reign_end": "1892",
+      "capital_hi": "अलवर",
+      "father": "हरदेव सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जवाहर कंवर",
+        "शाहपुरा की राजकुमारी",
+        "किशन कंवर"
+      ],
+      "sons": [
+        "जय सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "शिवदान सिंह",
+      "successor": "जय सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/mangal-singh-alwar.md"
+    },
+    {
+      "id": "nahar-singh-sikar",
+      "name_hi": "राव नाहर सिंह",
+      "name_en": "Rao Nahar Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1754",
+      "reign_end": "1756",
+      "capital_hi": "सीकर",
+      "father": "राव समरथ सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव समरथ सिंह",
+      "successor": "राव चांद सिंह (चाचा)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/nahar-singh-sikar.md"
+    },
+    {
+      "id": "narsingh",
+      "name_hi": "नरसिंह",
+      "name_en": "Narsingh",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1388",
+      "reign_end": "1428",
+      "capital_hi": "आमेर",
+      "father": "उदयकरण",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "बनबीर (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "उदयकरण",
+      "successor": "बनबीर",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/narsingh.md"
+    },
+    {
+      "id": "nawal-singh",
+      "name_hi": "ठाकुर नवल सिंह बहादुर",
+      "name_en": "Thakur Nawal Singh Bahadur",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (पंचपाना, नवलगढ़)",
+      "reign_start": "1737",
+      "reign_end": "1780",
+      "capital_hi": "नवलगढ़",
+      "father": "महाराव शार्दूल सिंह",
+      "mother": "ठकुरानी बखत कंवर मेरतणी",
+      "spouse": [
+        "ठकुरानी उदावतजी",
+        "ठकुरानी बीकावतजी",
+        "ठकुरानी चंपावतीजी",
+        "ठकुरानी बीकावतजी"
+      ],
+      "sons": [
+        "नरसिंहदास",
+        "नाहर सिंह",
+        "दलेल सिंह",
+        "जालिम सिंह",
+        "लाल सिंह",
+        "अनहे सिंह",
+        "सेवा सिंह",
+        "फतेह सिंह",
+        "जीवन सिंह",
+        "खड़ग सिंह"
+      ],
+      "daughters": [
+        "चंदन कंवर"
+      ],
+      "predecessor": "महाराव शार्दूल सिंह (झुंझुनूं)",
+      "successor": "ठाकुर नरसिंहदास",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/nawal-singh.md"
+    },
+    {
+      "id": "pajawan-dev",
+      "name_hi": "पजावन देव",
+      "name_en": "Pajawan Dev",
+      "childhood_name_hi": "पज्जुन (उपनाम के रूप में मिलता है; बचपन का नाम निश्चित नहीं)",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1070",
+      "reign_end": "1094",
+      "capital_hi": "खो/दौसा (विवादित)",
+      "father": "जन्हद देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [
+        "चौहान कन्या — कन्हड़देव चौहान की पुत्री / पृथ्वीराज चौहान की चचेरी बहन (परंपरा, रूप भिन्न)"
+      ],
+      "sons": [
+        "मालसी देव"
+      ],
+      "daughters": [],
+      "predecessor": "जन्हद देव",
+      "successor": "मालसी देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/pajawan-dev.md"
+    },
+    {
+      "id": "pratap-singh-alwar",
+      "name_hi": "प्रताप सिंह",
+      "name_en": "Pratap Singh (Alwar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "नरुका शाखा (अलवर)",
+      "reign_start": "1775",
+      "reign_end": "1791",
+      "capital_hi": "अलवर",
+      "father": "मोहब्बत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गौड़जी रानी साहिबा"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "कोई नहीं, अलवर राज्य के संस्थापक",
+      "successor": "बख्तावर सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/pratap-singh-alwar.md"
+    },
+    {
+      "id": "pratap-singh-jaipur",
+      "name_hi": "प्रताप सिंह",
+      "name_en": "Pratap Singh",
+      "childhood_name_hi": "ब्रजनिधि (काव्य नाम)",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1778",
+      "reign_end": "1803",
+      "capital_hi": "जयपुर",
+      "father": "माधो सिंह प्रथम",
+      "mother": "चंद्रावत जी",
+      "spouse": [
+        "अनेक रानियाँ"
+      ],
+      "sons": [
+        "जगत सिंह द्वितीय (शासक बने)"
+      ],
+      "daughters": [
+        "चाँद कुंवरी (छोटी आयु में मृत्यु)",
+        "आनंद कुंवरी (मारवाड़ के भीम सिंह से विवाह)",
+        "सूरज कुंवरी (मारवाड़ के मान सिंह से विवाह)"
+      ],
+      "predecessor": "पृथ्वी सिंह द्वितीय (बड़े भाई)",
+      "successor": "जगत सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/pratap-singh-jaipur.md"
+    },
+    {
+      "id": "prithvi-singh-2",
+      "name_hi": "पृथ्वी सिंह द्वितीय",
+      "name_en": "Prithvi Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1768",
+      "reign_end": "1778",
+      "capital_hi": "जयपुर",
+      "father": "माधो सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "मान सिंह (दावा किया, शासक नहीं बने)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "माधो सिंह प्रथम",
+      "successor": "प्रताप सिंह (छोटे भाई)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/prithvi-singh-2.md"
+    },
+    {
+      "id": "prithviraj-singh-1",
+      "name_hi": "पृथ्वीराज सिंह प्रथम",
+      "name_en": "Prithviraj Singh I",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1503",
+      "reign_end": "1527",
+      "capital_hi": "आमेर",
+      "father": "चंद्रसेन",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [
+        "बाला बाई / अपूर्वा देवी — बीकानेर के राव लूणकरण की पुत्री",
+        "मेवाड़ की राजकुमारी दामोदर कँवर (वंशावली)",
+        "सोहाग देवी — राव ज्ञान गौड़ की पुत्री",
+        "तँवर रानी",
+        "कुल 9 पत्नियों का उल्लेख"
+      ],
+      "sons": [
+        "पूरणमल (आमेर राजा)",
+        "भीम सिंह (आमेर राजा)",
+        "भारमल (आमेर राजा)",
+        "सांगा सिंह (सांगानेर संस्थापक)",
+        "जगमाल",
+        "गोपाल सिंह",
+        "रूपसी",
+        "पचायन सिंह",
+        "बलबद्र सिंह",
+        "सुरतान सिंह",
+        "चतुर्भुज सिंह",
+        "कल्याण दास",
+        "कुल 18 पुत्रों का उल्लेख, 12 वयस्क हुए"
+      ],
+      "daughters": [
+        "3 पुत्रियों का उल्लेख; नाम और विवाह प्रमाण सहित नहीं मिले"
+      ],
+      "predecessor": "चंद्रसेन",
+      "successor": "पूरणमल",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/prithviraj-singh-1.md"
+    },
+    {
+      "id": "puranmal",
+      "name_hi": "पूरणमल",
+      "name_en": "Puranmal",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1527",
+      "reign_end": "1534",
+      "capital_hi": "आमेर",
+      "father": "पृथ्वीराज सिंह प्रथम",
+      "mother": "तँवर रानी (एक मत) / बाला बाई (दूसरा मत) — विवादित",
+      "spouse": [
+        "राठौड़ राजकुमारी (नाम अज्ञात)"
+      ],
+      "sons": [
+        "सुजामल/सूजा — अल्पवयस्क होने से गद्दी नहीं मिली; आगे मेवात के सूबेदार के सहयोग से आमेर पर दावा किया"
+      ],
+      "daughters": [],
+      "predecessor": "पृथ्वीराज सिंह प्रथम",
+      "successor": "भीम सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/puranmal.md"
+    },
+    {
+      "id": "raj-dev",
+      "name_hi": "राज देव",
+      "name_en": "Raj Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1179",
+      "reign_end": "1216",
+      "capital_hi": "आमेर",
+      "father": "विजल देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "कील्हण देव (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "विजल देव",
+      "successor": "कील्हण देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/raj-dev.md"
+    },
+    {
+      "id": "raja-raisal",
+      "name_hi": "राजा रायसल दरबारी",
+      "name_en": "Raja Raisal Darbari",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "1584",
+      "reign_end": "1614",
+      "capital_hi": "खंडेला; पहले लाम्या जागीर",
+      "father": "राव सूजा",
+      "mother": "रानी रतन कंवर राठौड़जी (परंपरा अनुसार)",
+      "spouse": [
+        "केसर कुमारी बड़गूजरजी",
+        "किशनावती निर्वाणजी",
+        "मेड़तणीजी",
+        "हंस कंवर मेड़तणीजी",
+        "लाड कंवर गौड़जी",
+        "इंद्रावती सोनगरीजी"
+      ],
+      "sons": [
+        "लाल सिंह (लाड़ खां)",
+        "तेज सिंह (ताज खां)",
+        "परसराम",
+        "हरिराम",
+        "बिहारीदास",
+        "राव तिरमल",
+        "गिरधर सिंह",
+        "राव भोजराज",
+        "वीरभान",
+        "कुशल सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राव सूजा (पिता; खंडेला इनसे पहले निर्वाणों के पास था)",
+      "successor": "राजा गिरधर सिंह (खंडेला)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/raja-raisal.md"
+    },
+    {
+      "id": "ram-pratap-singh-sikar",
+      "name_hi": "राव राजा राम प्रताप सिंह",
+      "name_en": "Rao Raja Ram Pratap Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1834",
+      "reign_end": "1850",
+      "capital_hi": "सीकर",
+      "father": "राव राजा लक्ष्मण सिंह",
+      "mother": "रानी राठौड़जी (संरक्षिका)",
+      "spouse": [
+        "रणावतजी (शाहपुरा)",
+        "भटियाणीजी"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव राजा लक्ष्मण सिंह",
+      "successor": "राव राजा भैरों सिंह (सौतेले भाई)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/ram-pratap-singh-sikar.md"
+    },
+    {
+      "id": "ram-singh-1",
+      "name_hi": "राम सिंह प्रथम",
+      "name_en": "Ram Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1667",
+      "reign_end": "1688",
+      "capital_hi": "आमेर",
+      "father": "मिर्ज़ा राजा जय सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "किशन सिंह (पिता से पहले मृत्यु; बिशन सिंह के पिता)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मिर्ज़ा राजा जय सिंह प्रथम",
+      "successor": "बिशन सिंह (पौत्र)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/ram-singh-1.md"
+    },
+    {
+      "id": "ram-singh-2",
+      "name_hi": "राम सिंह द्वितीय",
+      "name_en": "Ram Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1835",
+      "reign_end": "1880",
+      "capital_hi": "जयपुर",
+      "father": "जय सिंह तृतीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अनेक रानियाँ"
+      ],
+      "sons": [
+        "कोई जीवित उत्तराधिकारी पुत्र नहीं रहा; गोद लिए माधो सिंह द्वितीय शासक बने"
+      ],
+      "daughters": [
+        "पुत्रियों का पूर्ण विवरण प्रमाण नहीं मिला"
+      ],
+      "predecessor": "जय सिंह तृतीय",
+      "successor": "माधो सिंह द्वितीय (गोद लिए पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/ram-singh-2.md"
+    },
+    {
+      "id": "rao-bhojraj",
+      "name_hi": "राव भोजराज",
+      "name_en": "Rao Bhojraj",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "1621",
+      "reign_end": "1640",
+      "capital_hi": "उदयपुरवाटी (पहले कोसंबी)",
+      "father": "राजा रायसल दरबारी",
+      "mother": "रानी हंस कंवर मेड़तणीजी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राजा तोडरमल",
+        "अन्य 2 पुत्र, नाम अज्ञात"
+      ],
+      "daughters": [],
+      "predecessor": "राजा रायसल दरबारी (पिता)",
+      "successor": "राजा तोडरमल",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/rao-bhojraj.md"
+    },
+    {
+      "id": "rao-raimal",
+      "name_hi": "राव रायमल",
+      "name_en": "Rao Raimal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "1488",
+      "reign_end": "1537",
+      "capital_hi": "अमरसर",
+      "father": "महाराव शेखा",
+      "mother": "रानी चौहानजी (परंपरा अनुसार)",
+      "spouse": [
+        "7 पत्नियाँ, नाम अज्ञात"
+      ],
+      "sons": [
+        "राव सूजा",
+        "तेजसी",
+        "सहसमल",
+        "जगमल",
+        "शिव सिंह",
+        "सुल्तान"
+      ],
+      "daughters": [],
+      "predecessor": "महाराव शेखा",
+      "successor": "राव सूजा",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/rao-raimal.md"
+    },
+    {
+      "id": "rao-shekha",
+      "name_hi": "महाराव शेखा",
+      "name_en": "Maharao Shekha",
+      "childhood_name_hi": "अज्ञात; शेख नाम पीर शेख बुरहान के आशीर्वाद से जोड़ा जाता है, यह परंपरा है",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "1445",
+      "reign_end": "1488",
+      "capital_hi": "बरवाड़ा, फिर अमरसर",
+      "father": "राव मोकल कछवाहा",
+      "mother": "रानी निर्वाण, राव लूणकरण निर्वाण की पुत्री",
+      "spouse": [
+        "गंगा कुमारी टांकणजी",
+        "तंवरजी (डोकणा)",
+        "तंवरजी (बायल)",
+        "गौड़जी (झुंथर)",
+        "चौहानजी (चोबारा)"
+      ],
+      "sons": [
+        "दुर्गा",
+        "रत्ना",
+        "त्रिलोक",
+        "आभा",
+        "अचला",
+        "रिड़मल",
+        "कुंभा",
+        "भारमल",
+        "भरत",
+        "प्रताप",
+        "पूरणमल",
+        "राव रायमल"
+      ],
+      "daughters": [
+        "रूप कंवर",
+        "लाछलदे",
+        "राघव कंवर"
+      ],
+      "predecessor": "राव मोकल (पिता)",
+      "successor": "राव रायमल (कनिष्ठ पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/rao-shekha.md"
+    },
+    {
+      "id": "rao-suja",
+      "name_hi": "राव सूजा",
+      "name_en": "Rao Suja",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अमरसर",
+      "father": "राव रायमल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव लूणकरण",
+        "राजा रायसल दरबारी",
+        "गोपालदास",
+        "चांदा",
+        "भैरों",
+        "राम सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राव रायमल",
+      "successor": "राव लूणकरण (अमरसर)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/rao-suja.md"
+    },
+    {
+      "id": "rao-tirmal",
+      "name_hi": "राव तिरमल",
+      "name_en": "Rao Tirmal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "कांसली",
+      "father": "राजा रायसल दरबारी",
+      "mother": "रानी मेड़तणीजी (परंपरा अनुसार)",
+      "spouse": [
+        "दुर्गा कंवर गौड़जी",
+        "अमृत कंवर राठौड़जी",
+        "सोम कंवर राठौड़जी",
+        "बाल कंवर गौड़जी"
+      ],
+      "sons": [
+        "राव गंगाराम",
+        "बणीचोड़",
+        "उदयकरण",
+        "जसकरण",
+        "आसकरण"
+      ],
+      "daughters": [
+        "नौरंग दे"
+      ],
+      "predecessor": "राजा रायसल दरबारी (पिता)",
+      "successor": "राव गंगाराम (कांसली)",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/rao-tirmal.md"
+    },
+    {
+      "id": "ratan-singh",
+      "name_hi": "रतन सिंह",
+      "name_en": "Ratan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1537",
+      "reign_end": "1548",
+      "capital_hi": "आमेर",
+      "father": "भीम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — शासक पुत्र प्रमाण नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "भीम सिंह",
+      "successor": "आसकरण",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/ratan-singh.md"
+    },
+    {
+      "id": "samrath-singh-sikar",
+      "name_hi": "राव समरथ सिंह",
+      "name_en": "Rao Samrath Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1748",
+      "reign_end": "1754",
+      "capital_hi": "सीकर",
+      "father": "राव शिव सिंह",
+      "mother": "रानी मेड़तणीजी (मारोठ)",
+      "spouse": [
+        "नाम अज्ञात"
+      ],
+      "sons": [
+        "राव नाहर सिंह",
+        "गुमान सिंह",
+        "बाघ सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राव शिव सिंह",
+      "successor": "राव नाहर सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/samrath-singh-sikar.md"
+    },
+    {
+      "id": "sardar-singh-khetri",
+      "name_hi": "राजा सरदार सिंह बहादुर",
+      "name_en": "Raja Sardar Singh Bahadur (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1927",
+      "reign_end": "1949",
+      "capital_hi": "खेतड़ी",
+      "father": "राजा अमर सिंह बहादुर",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी भुवन लक्ष्मी देवी"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राजा अमर सिंह बहादुर",
+      "successor": "कोई नहीं, खेतड़ी राजस्थान में विलीन",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/sardar-singh-khetri.md"
+    },
+    {
+      "id": "sawai-jai-singh-2",
+      "name_hi": "सवाई जय सिंह द्वितीय",
+      "name_en": "Sawai Jai Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1699",
+      "reign_end": "1743",
+      "capital_hi": "आमेर, फिर जयपुर (1727 से)",
+      "father": "बिशन सिंह",
+      "mother": "इंद्र कुंवरी (कुछ सूचियों में नाम भिन्न)",
+      "spouse": [
+        "अनेक रानियाँ, जिनमें चंद्र कुंवरी (मेवाड़) प्रमुख"
+      ],
+      "sons": [
+        "शिव सिंह (पहले मृत्यु)",
+        "ईश्वरी सिंह (जयपुर के शासक बने)",
+        "माधो सिंह प्रथम (जयपुर के शासक बने)"
+      ],
+      "daughters": [
+        "विचित्र कुंवरी (मारवाड़ के अभय सिंह से विवाह)",
+        "किशन कुंवरी (बूंदी के दलेल सिंह से विवाह)"
+      ],
+      "predecessor": "बिशन सिंह",
+      "successor": "ईश्वरी सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/sawai-jai-singh-2.md"
+    },
+    {
+      "id": "shardul-singh",
+      "name_hi": "महाराव शार्दूल सिंह",
+      "name_en": "Maharao Shardul Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा",
+      "reign_start": "1730",
+      "reign_end": "1742",
+      "capital_hi": "झुंझुनूं",
+      "father": "ठाकुर जगराम सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सहज कंवर बीकीजी",
+        "सिरे कंवर बीकीजी",
+        "बखत कंवर मेड़तणीजी"
+      ],
+      "sons": [
+        "जोरावर सिंह",
+        "किशन सिंह",
+        "बहादुर सिंह",
+        "अखय सिंह",
+        "नवल सिंह बहादुर",
+        "केसरी सिंह"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री"
+      ],
+      "predecessor": "कायमखानी नवाब रूहिल्ला खां (झुंझुनूं)",
+      "successor": "5 जीवित पुत्रों में बंटवारा, पंचपाना",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/shardul-singh.md"
+    },
+    {
+      "id": "shiv-singh-sikar",
+      "name_hi": "राव शिव सिंह",
+      "name_en": "Rao Shiv Singh (Sikar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (सीकर)",
+      "reign_start": "1721",
+      "reign_end": "1748",
+      "capital_hi": "सीकर",
+      "father": "राव दौलत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मेड़तणीजी (मारोठ)",
+        "चंपावतजी (पाली)",
+        "मेड़तणीजी (लूणवा)",
+        "बीदावतजी (दांतड़ू)"
+      ],
+      "sons": [
+        "राव समरथ सिंह",
+        "कीरत सिंह",
+        "मेध सिंह",
+        "राव चांद सिंह",
+        "बुध सिंह"
+      ],
+      "daughters": [
+        "नाम अज्ञात बाईसा"
+      ],
+      "predecessor": "राव दौलत सिंह",
+      "successor": "राव समरथ सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/shiv-singh-sikar.md"
+    },
+    {
+      "id": "shivdan-singh-alwar",
+      "name_hi": "शिवदान सिंह",
+      "name_en": "Shivdan Singh (Alwar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "नरुका शाखा (अलवर)",
+      "reign_start": "1857",
+      "reign_end": "1874",
+      "capital_hi": "अलवर",
+      "father": "विनय सिंह",
+      "mother": "राठौड़जी रानी साहिबा",
+      "spouse": [
+        "झालीजी रानी साहिबा",
+        "दिलसुख"
+      ],
+      "sons": [
+        "नाम अज्ञात युवराज",
+        "जसवंत सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "विनय सिंह",
+      "successor": "मंगल सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/shivdan-singh-alwar.md"
+    },
+    {
+      "id": "shivnath-singh-khetri",
+      "name_hi": "राजा शिवनाथ सिंह",
+      "name_en": "Raja Shivnath Singh (Khetri)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (खेतड़ी)",
+      "reign_start": "1829",
+      "reign_end": "1843",
+      "capital_hi": "खेतड़ी",
+      "father": "राजा बख्तावर सिंह",
+      "mother": "रानी भटियाणीजी",
+      "spouse": [
+        "ठाकुर गुलाब सिंह की पुत्री"
+      ],
+      "sons": [
+        "फतेह सिंह"
+      ],
+      "daughters": [
+        "रुक्मणी कुमारी"
+      ],
+      "predecessor": "राजा बख्तावर सिंह",
+      "successor": "राजा फतेह सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/shivnath-singh-khetri.md"
+    },
+    {
+      "id": "tej-singh-alwar",
+      "name_hi": "तेज सिंह",
+      "name_en": "Tej Singh Prabhakar (Alwar)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "नरुका शाखा (अलवर)",
+      "reign_start": "1937",
+      "reign_end": "1947",
+      "capital_hi": "अलवर",
+      "father": "गंगा सिंह",
+      "mother": "हवा कंवर",
+      "spouse": [
+        "चांद कंवर"
+      ],
+      "sons": [
+        "प्रताप सिंह",
+        "यशवंत सिंह"
+      ],
+      "daughters": [
+        "प्रताप कंवर",
+        "भान कंवर",
+        "मान कंवर"
+      ],
+      "predecessor": "जय सिंह",
+      "successor": "कोई शासक नहीं, अलवर मत्स्य संघ में मिला",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/tej-singh-alwar.md"
+    },
+    {
+      "id": "udaikaran",
+      "name_hi": "उदयकरण",
+      "name_en": "Udaikaran",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1366",
+      "reign_end": "1388",
+      "capital_hi": "आमेर",
+      "father": "जौन्सी देव",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [
+        "नाम अज्ञात — वह कन्या जिससे पहले ज्येष्ठ पुत्र बरसिंह का विवाह तय था (परंपरा)"
+      ],
+      "sons": [
+        "नरसिंह (उत्तराधिकारी)",
+        "बरसिंह (नरुका शाखा के पूर्वज)",
+        "बालाजी (शेखावत शाखा के पूर्वज)",
+        "शिवब्रह्म (शिवब्रह्मपोता)",
+        "पातल (पातलपोता)",
+        "पीपाजी (संत-परंपरा)",
+        "पीठल (पीठलपोता)",
+        "नापा"
+      ],
+      "daughters": [],
+      "predecessor": "जौन्सी देव",
+      "successor": "नरसिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/udaikaran.md"
+    },
+    {
+      "id": "udharan",
+      "name_hi": "उधरण",
+      "name_en": "Udharan",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1439",
+      "reign_end": "1467",
+      "capital_hi": "आमेर",
+      "father": "बनबीर",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "चंद्रसेन (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "बनबीर",
+      "successor": "चंद्रसेन",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/udharan.md"
+    },
+    {
+      "id": "vijal-dev",
+      "name_hi": "विजल देव",
+      "name_en": "Vijal Dev",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "kachhwaha",
+      "branch": "आमेर-जयपुर मुख्य शाखा",
+      "reign_start": "1146",
+      "reign_end": "1179",
+      "capital_hi": "आमेर (परंपरागत क्रम)",
+      "father": "मालसी देव (वंशावली क्रम)",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "राज देव (वंशावली क्रम)"
+      ],
+      "daughters": [],
+      "predecessor": "मालसी देव",
+      "successor": "राज देव",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/vijal-dev.md"
+    },
+    {
+      "id": "vinay-singh-alwar",
+      "name_hi": "विनय सिंह",
+      "name_en": "Vinay Singh (Alwar)",
+      "childhood_name_hi": "बन्ने सिंह",
+      "dynasty": "kachhwaha",
+      "branch": "नरुका शाखा (अलवर)",
+      "reign_start": "1815",
+      "reign_end": "1857",
+      "capital_hi": "अलवर",
+      "father": "सलाह सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सिसोदिनी रानी साहिबा",
+        "राठौड़जी रानी साहिबा"
+      ],
+      "sons": [
+        "नाम अज्ञात युवराज",
+        "शिवदान सिंह"
+      ],
+      "daughters": [
+        "भूर कंवर"
+      ],
+      "predecessor": "बख्तावर सिंह",
+      "successor": "शिवदान सिंह",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/vinay-singh-alwar.md"
+    },
+    {
+      "id": "zorawar-singh-panchpana",
+      "name_hi": "ठाकुर जोरावर सिंह",
+      "name_en": "Thakur Zorawar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kachhwaha",
+      "branch": "शेखावत शाखा (पंचपाना)",
+      "reign_start": "1742",
+      "reign_end": "1745",
+      "capital_hi": "झुंझुनूं (पंचपाना भाग)",
+      "father": "महाराव शार्दूल सिंह",
+      "mother": "ठकुरानी सहज कंवर बीकी",
+      "spouse": [
+        "ठकुरानी हंसा कंवर",
+        "नाम अज्ञात"
+      ],
+      "sons": [
+        "बखत सिंह",
+        "महा सिंह",
+        "दौलत सिंह",
+        "सलीम सिंह",
+        "मेध सिंह",
+        "कीरत सिंह",
+        "हाथी सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "महाराव शार्दूल सिंह (झुंझुनूं)",
+      "successor": "पुत्रों में बँटवारा, चौकड़ी के बखत सिंह प्रमुख",
+      "verified": true,
+      "file": "data/dynasties/kachhwaha/persons/zorawar-singh-panchpana.md"
+    },
+    {
       "id": "alauddin-khalji",
       "name_hi": "अलाउद्दीन खलजी",
       "name_en": "Alauddin Khalji",
@@ -14361,6 +17525,2360 @@
       "successor": "मम्मट",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/vidagdha.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-anup-singh",
+      "name_hi": "महाराजा अनूप सिंह",
+      "name_en": "Maharaja Anup Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1669",
+      "reign_end": "1698",
+      "capital_hi": "बीकानेर",
+      "father": "राजा कर्ण सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "लाड कंवर",
+        "कल्याण कंवर"
+      ],
+      "sons": [
+        "महाराजा स्वरूप सिंह",
+        "महाराजा सुजान सिंह",
+        "आनंद सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राजा कर्ण सिंह",
+      "successor": "महाराजा स्वरूप सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-anup-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-dungar-singh",
+      "name_hi": "महाराजा डूंगर सिंह",
+      "name_en": "Maharaja Dungar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1872",
+      "reign_end": "1887",
+      "capital_hi": "बीकानेर",
+      "father": "महाराज लाल सिंह",
+      "mother": "महारानी जवाहर कँवर (झंझेऊ के राव कल्याण सिंह की पुत्री)",
+      "spouse": [
+        "महारानी मेहताब कँवर",
+        "महारानी प्राण कँवरबा",
+        "महारानी नवल कँवर",
+        "महारानी चांद कँवर"
+      ],
+      "sons": [
+        "गंगा सिंह (दत्तक पुत्र)"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा सरदार सिंह",
+      "successor": "महाराजा गंगा सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-dungar-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-gaj-singh",
+      "name_hi": "महाराजा गज सिंह",
+      "name_en": "Maharaja Gaj Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1746",
+      "reign_end": "1787",
+      "capital_hi": "बीकानेर",
+      "father": "महाराज आनंद सिंह",
+      "mother": "महारानी विजय कँवर (खंडेला के कुंवर सावंत सिंह की पुत्री)",
+      "spouse": [
+        "महारानी अजब कँवर",
+        "महारानी चंद्र कँवर",
+        "महारानी अक्षय कँवर",
+        "महारानी चांद कँवर",
+        "महारानी फतेह कँवर",
+        "महारानी फूल कँवर",
+        "महारानी इंद्रा कँवर",
+        "महारानी स्वरूप कँवर"
+      ],
+      "sons": [
+        "राज सिंह",
+        "सुल्तान सिंह",
+        "मोखम सिंह",
+        "अजब सिंह",
+        "छत्र सिंह",
+        "सूरत सिंह",
+        "श्याम सिंह",
+        "भोपाल सिंह",
+        "सबल सिंह",
+        "राम सिंह",
+        "देवी सिंह",
+        "कुशाल सिंह",
+        "गुमान सिंह",
+        "जगत सिंह",
+        "खुमान सिंह",
+        "मोहन सिंह",
+        "उदय सिंह",
+        "जालिम सिंह"
+      ],
+      "daughters": [
+        "जैत कँवर",
+        "पदम कँवर",
+        "सूरज कँवर",
+        "सिरेह कँवर"
+      ],
+      "predecessor": "महाराजा जोरावर सिंह",
+      "successor": "महाराजा राज सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-gaj-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-ganga-singh",
+      "name_hi": "महाराजा गंगा सिंह",
+      "name_en": "Maharaja Ganga Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1887",
+      "reign_end": "1943",
+      "capital_hi": "बीकानेर",
+      "father": "महाराज लाल सिंह",
+      "mother": "महारानी चंद्रावती",
+      "spouse": [
+        "महारानी वल्लभ कँवर",
+        "तंवरजी महारानी (नाम अज्ञात)",
+        "महारानी अजब कँवर"
+      ],
+      "sons": [
+        "राम सिंह",
+        "सादुल सिंह",
+        "बिजय सिंह",
+        "वीर सिंह"
+      ],
+      "daughters": [
+        "चांद कँवर",
+        "शिव कँवर"
+      ],
+      "predecessor": "महाराजा डूंगर सिंह",
+      "successor": "महाराजा सादुल सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-ganga-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-pratap-singh",
+      "name_hi": "महाराजा प्रताप सिंह",
+      "name_en": "Maharaja Pratap Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1787",
+      "reign_end": "1787",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा राज सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महाराजा राज सिंह द्वितीय",
+      "successor": "महाराजा सूरत सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-pratap-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-raj-singh-ii",
+      "name_hi": "महाराजा राज सिंह द्वितीय",
+      "name_en": "Maharaja Raj Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1787",
+      "reign_end": "1787",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा गज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "महारानी चंदन कँवर (नवलगढ़ परिवार)",
+        "जैसलमेर के महारावल अखै सिंह की पुत्री"
+      ],
+      "sons": [
+        "प्रताप सिंह",
+        "जय सिंह"
+      ],
+      "daughters": [
+        "सरदार कँवर"
+      ],
+      "predecessor": "महाराजा गज सिंह",
+      "successor": "महाराजा प्रताप सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-raj-singh-ii.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-ratan-singh",
+      "name_hi": "महाराजा रतन सिंह",
+      "name_en": "Maharaja Ratan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1828",
+      "reign_end": "1851",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा सूरत सिंह",
+      "mother": "महारानी सरदार कँवर (जैतसीसर के राव केसरी सिंह की पुत्री)",
+      "spouse": [
+        "महारानी राज कँवर",
+        "महारानी अजब कुमारी",
+        "महारानी चांद कँवर",
+        "महारानी उदय कँवर",
+        "महारानी उम्मेद कँवर"
+      ],
+      "sons": [
+        "शेर सिंह",
+        "सरदार सिंह",
+        "कुमन सिंह"
+      ],
+      "daughters": [
+        "गुलाब कँवर"
+      ],
+      "predecessor": "महाराजा सूरत सिंह",
+      "successor": "महाराजा सरदार सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-ratan-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-sadul-singh",
+      "name_hi": "महाराजा सादुल सिंह",
+      "name_en": "Maharaja Sadul Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1943",
+      "reign_end": "1949",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा गंगा सिंह",
+      "mother": "महारानी वल्लभ कँवर",
+      "spouse": [
+        "महारानी सुदर्शन प्रसाद कँवर (रीवा के महाराजा वेंकटरमण रामानुज प्रसाद सिंह की पुत्री)"
+      ],
+      "sons": [
+        "करणी सिंह",
+        "अमर सिंह"
+      ],
+      "daughters": [
+        "सुशीला कँवर"
+      ],
+      "predecessor": "महाराजा गंगा सिंह",
+      "successor": "महाराजा करणी सिंह (राजघराने के प्रमुख, शासक नहीं)",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-sadul-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-sardar-singh",
+      "name_hi": "महाराजा सरदार सिंह",
+      "name_en": "Maharaja Sardar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1851",
+      "reign_end": "1872",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा रतन सिंह",
+      "mother": "महारानी राज कँवर (दूंदलोद के ठाकुर रणजीत सिंह की पुत्री)",
+      "spouse": [
+        "महारानी प्रताप कँवर",
+        "महारानी मेहताब कँवर",
+        "महारानी भूर कँवर",
+        "महारानी पदम कँवर",
+        "महारानी हुकम कँवर"
+      ],
+      "sons": [
+        "मेघ सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा रतन सिंह",
+      "successor": "महाराजा डूंगर सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-sardar-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-sujan-singh",
+      "name_hi": "महाराजा सुजान सिंह",
+      "name_en": "Maharaja Sujan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1700",
+      "reign_end": "1735",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा अनूप सिंह",
+      "mother": "राजावतजी महारानी (नाम अज्ञात)",
+      "spouse": [
+        "डूंगरपुर के महारावल राम सिंह की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "जोरावर सिंह",
+        "अभय सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा स्वरूप सिंह",
+      "successor": "महाराजा जोरावर सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-sujan-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-surat-singh",
+      "name_hi": "महाराजा सूरत सिंह",
+      "name_en": "Maharaja Surat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1787",
+      "reign_end": "1828",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा गज सिंह",
+      "mother": "महारानी फूल कँवर (झलाई के राजा कुशाल सिंह की पौत्री)",
+      "spouse": [
+        "महारानी सरदार कँवर",
+        "महारानी श्याम कँवर",
+        "महारानी अभय कँवर",
+        "महारानी श्रृंगार कँवर"
+      ],
+      "sons": [
+        "रतन सिंह",
+        "मोती सिंह",
+        "लक्ष्मण सिंह",
+        "भारत सिंह",
+        "कुमन सिंह",
+        "टीकम सिंह",
+        "तिलक सिंह"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री"
+      ],
+      "predecessor": "महाराजा प्रताप सिंह",
+      "successor": "महाराजा रतन सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-surat-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-swarup-singh",
+      "name_hi": "महाराजा स्वरूप सिंह",
+      "name_en": "Maharaja Swarup Singh",
+      "childhood_name_hi": "सरूप सिंह",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1698",
+      "reign_end": "1700",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा अनूप सिंह",
+      "mother": "कल्याण कंवर",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महाराजा अनूप सिंह",
+      "successor": "महाराजा सुजान सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-swarup-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-maharaja-zorawar-singh",
+      "name_hi": "महाराजा जोरावर सिंह",
+      "name_en": "Maharaja Zorawar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1735",
+      "reign_end": "1746",
+      "capital_hi": "बीकानेर",
+      "father": "महाराजा सुजान सिंह",
+      "mother": "डूंगरपुर के महारावल राम सिंह की पुत्री (नाम अज्ञात)",
+      "spouse": [
+        "महारानी उदय कँवर (खंडेला के राजा धीरज सिंह की पुत्री)"
+      ],
+      "sons": [
+        "गज सिंह (दत्तक पुत्र)"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा सुजान सिंह",
+      "successor": "महाराजा गज सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-maharaja-zorawar-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-raja-dalpat-singh",
+      "name_hi": "राजा दलपत सिंह",
+      "name_en": "Raja Dalpat Singh",
+      "childhood_name_hi": "दलीप",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1612",
+      "reign_end": "1613",
+      "capital_hi": "बीकानेर",
+      "father": "राजा राय सिंह",
+      "mother": "जसवंत देवी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "उदय सिंह"
+      ],
+      "daughters": [
+        "रूप मंजरी"
+      ],
+      "predecessor": "राजा राय सिंह",
+      "successor": "राजा सूर सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-raja-dalpat-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-raja-karan-singh",
+      "name_hi": "राजा कर्ण सिंह",
+      "name_en": "Raja Karan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1631",
+      "reign_end": "1669",
+      "capital_hi": "बीकानेर",
+      "father": "राजा सूर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रामपुर की राजकुमारी"
+      ],
+      "sons": [
+        "महाराजा अनूप सिंह",
+        "बनमाली"
+      ],
+      "daughters": [],
+      "predecessor": "राजा सूर सिंह",
+      "successor": "महाराजा अनूप सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-raja-karan-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-raja-rai-singh",
+      "name_hi": "राजा राय सिंह",
+      "name_en": "Raja Rai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1574",
+      "reign_end": "1612",
+      "capital_hi": "बीकानेर",
+      "father": "राव कल्याण मल",
+      "mother": "रैणावती",
+      "spouse": [
+        "जसवंत देवी",
+        "गंगा देवी",
+        "ध्रुपद देवी",
+        "भान देवी",
+        "छत्र देवी",
+        "जसोदा देवी",
+        "अमोलक देवी"
+      ],
+      "sons": [
+        "भूपत सिंह",
+        "राजा दलपत सिंह",
+        "राजा सूर सिंह",
+        "हणवंत सिंह",
+        "किशन सिंह"
+      ],
+      "daughters": [
+        "सुजस देवी",
+        "यश देवी",
+        "देव देवी"
+      ],
+      "predecessor": "राव कल्याण मल",
+      "successor": "राजा दलपत सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-raja-rai-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-raja-sur-singh",
+      "name_hi": "राजा सूर सिंह",
+      "name_en": "Raja Sur Singh",
+      "childhood_name_hi": "सूरजी",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1613",
+      "reign_end": "1631",
+      "capital_hi": "बीकानेर",
+      "father": "राजा राय सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राजा कर्ण सिंह",
+        "छत्र साल",
+        "अर्जुन सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राजा दलपत सिंह",
+      "successor": "राजा कर्ण सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-raja-sur-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-rao-bika",
+      "name_hi": "राव बीका",
+      "name_en": "Rao Bika",
+      "childhood_name_hi": "विक्रम",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1465",
+      "reign_end": "1504",
+      "capital_hi": "बीकानेर",
+      "father": "राव जोधा",
+      "mother": "नवरंग देवी",
+      "spouse": [
+        "रंग देवी",
+        "उदय देवी"
+      ],
+      "sons": [
+        "राव नरो",
+        "राव लूणकरण",
+        "गढ़सी",
+        "उमरा सिंह",
+        "राज सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "कोई नहीं",
+      "successor": "राव नरो",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-rao-bika.md"
+    },
+    {
+      "id": "rathore-bikaner-rao-jait-singh",
+      "name_hi": "राव जैत सिंह",
+      "name_en": "Rao Jait Singh",
+      "childhood_name_hi": "जैतसी",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1526",
+      "reign_end": "1542",
+      "capital_hi": "बीकानेर",
+      "father": "राव लूणकरण",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव कल्याण मल",
+        "शिव सिंह",
+        "भीम राज"
+      ],
+      "daughters": [],
+      "predecessor": "राव लूणकरण",
+      "successor": "राव कल्याण मल",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-rao-jait-singh.md"
+    },
+    {
+      "id": "rathore-bikaner-rao-kalyan-mal",
+      "name_hi": "राव कल्याण मल",
+      "name_en": "Rao Kalyan Mal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1542",
+      "reign_end": "1574",
+      "capital_hi": "बीकानेर",
+      "father": "राव जैत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रैणावती",
+        "जसवंत देवी"
+      ],
+      "sons": [
+        "राजा राय सिंह",
+        "अमर सिंह",
+        "सुरतान सिंह",
+        "पृथ्वीराज",
+        "राम सिंह",
+        "राघो दास"
+      ],
+      "daughters": [
+        "पुष्पावती",
+        "जीजीबा",
+        "लाल कंवर"
+      ],
+      "predecessor": "राव जैत सिंह",
+      "successor": "राजा राय सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-rao-kalyan-mal.md"
+    },
+    {
+      "id": "rathore-bikaner-rao-lunkaran",
+      "name_hi": "राव लूणकरण",
+      "name_en": "Rao Lunkaran",
+      "childhood_name_hi": "लूणा करण",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1505",
+      "reign_end": "1526",
+      "capital_hi": "बीकानेर",
+      "father": "राव बीका",
+      "mother": "रंग देवी",
+      "spouse": [
+        "मेवाड़ की राजकुमारी"
+      ],
+      "sons": [
+        "रतन सिंह",
+        "राव जैत सिंह",
+        "प्रताप सिंह",
+        "नैत सिंह",
+        "भैरी साल"
+      ],
+      "daughters": [
+        "बाला बाई"
+      ],
+      "predecessor": "राव नरो",
+      "successor": "राव जैत सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-rao-lunkaran.md"
+    },
+    {
+      "id": "rathore-bikaner-rao-naro",
+      "name_hi": "राव नरो",
+      "name_en": "Rao Naro",
+      "childhood_name_hi": "नारायण सिंह",
+      "dynasty": "rathore",
+      "branch": "rathore-bikaner",
+      "reign_start": "1504",
+      "reign_end": "1505",
+      "capital_hi": "बीकानेर",
+      "father": "राव बीका",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव बीका",
+      "successor": "राव लूणकरण",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-bikaner-rao-naro.md"
+    },
+    {
+      "id": "rathore-kishangarh-bahadur-singh",
+      "name_hi": "बहादुर सिंह",
+      "name_en": "Bahadur Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1748",
+      "reign_end": "1781",
+      "capital_hi": "किशनगढ़",
+      "father": "राज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "बिरद सिंह",
+        "बाग सिंह",
+        "कल्पा सिंह"
+      ],
+      "daughters": [
+        "राठौड़जी महारानी (जयपुर)"
+      ],
+      "predecessor": "राज सिंह",
+      "successor": "बिरद सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-bahadur-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-birad-singh",
+      "name_hi": "बिरद सिंह",
+      "name_en": "Birad Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1781",
+      "reign_end": "1788",
+      "capital_hi": "किशनगढ़",
+      "father": "बहादुर सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रतन कँवर सिसोदिनी (शाहपुरा)"
+      ],
+      "sons": [
+        "प्रताप सिंह"
+      ],
+      "daughters": [
+        "अज्ञात नाम की पुत्री (मेवाड़)",
+        "अज्ञात नाम की पुत्री (बूंदी)",
+        "स्वरूप कँवर"
+      ],
+      "predecessor": "बहादुर सिंह",
+      "successor": "प्रताप सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-birad-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-hari-singh",
+      "name_hi": "हरि सिंह",
+      "name_en": "Hari Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1628",
+      "reign_end": "1644",
+      "capital_hi": "किशनगढ़",
+      "father": "किशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "जग मल",
+      "successor": "रूप सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-hari-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-jag-mal",
+      "name_hi": "जग मल",
+      "name_en": "Jag Mal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1618",
+      "reign_end": "1628",
+      "capital_hi": "किशनगढ़",
+      "father": "किशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "भावला देई",
+        "सुहागा देई सिसोदिनी",
+        "नारुकी महारानी"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "सहस मल",
+      "successor": "हरि सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-jag-mal.md"
+    },
+    {
+      "id": "rathore-kishangarh-kalyan-singh",
+      "name_hi": "कल्याण सिंह",
+      "name_en": "Kalyan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1798",
+      "reign_end": "1839",
+      "capital_hi": "किशनगढ़",
+      "father": "प्रताप सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "मोहकम सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "प्रताप सिंह",
+      "successor": "मोहकम सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-kalyan-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-kishan-singh",
+      "name_hi": "किशन सिंह",
+      "name_en": "Kishan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1611",
+      "reign_end": "1615",
+      "capital_hi": "किशनगढ़",
+      "father": "मोटा राजा उदय सिंह (जोधपुर)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सुजान देवी भटियाणी",
+        "फूल कँवर सिसोदिनी",
+        "रूप कँवर हाड़ी"
+      ],
+      "sons": [
+        "सहस मल",
+        "जग मल",
+        "भर मल",
+        "हरि सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "कोई नहीं (संस्थापक)",
+      "successor": "सहस मल",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-kishan-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-madan-singh",
+      "name_hi": "मदन सिंह",
+      "name_en": "Madan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1900",
+      "reign_end": "1926",
+      "capital_hi": "किशनगढ़",
+      "father": "सादुल सिंह",
+      "mother": "जस कँवर देवड़ी",
+      "spouse": [
+        "अंकरण बाई रणावत (उदयपुर)",
+        "यशवंत कुँवरबा (खिरसरा)",
+        "आनंद कँवर सिसोदिनी"
+      ],
+      "sons": [
+        "यज्ञ नारायण सिंह (गोद लिया)"
+      ],
+      "daughters": [
+        "वल्लभ कुँवर",
+        "विट्ठल कुँवरी",
+        "रसिक कुँवरी"
+      ],
+      "predecessor": "सादुल सिंह",
+      "successor": "यज्ञ नारायण सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-madan-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-man-singh",
+      "name_hi": "मान सिंह",
+      "name_en": "Man Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1658",
+      "reign_end": "1706",
+      "capital_hi": "रूपनगर",
+      "father": "रूप सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "राज सिंह"
+      ],
+      "daughters": [
+        "आनंद कँवर (बड़ा राठौड़जी)"
+      ],
+      "predecessor": "रूप सिंह",
+      "successor": "राज सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-man-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-mohkam-singh",
+      "name_hi": "मोहकम सिंह",
+      "name_en": "Mohkam Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1839",
+      "reign_end": "1841",
+      "capital_hi": "किशनगढ़",
+      "father": "कल्याण सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "कीका बाई सिसोदिनी (उदयपुर)"
+      ],
+      "sons": [
+        "पृथ्वी सिंह (गोद लिया)",
+        "अभय सिंह (अन्य संबंध से)"
+      ],
+      "daughters": [],
+      "predecessor": "कल्याण सिंह",
+      "successor": "पृथ्वी सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-mohkam-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-pratap-singh",
+      "name_hi": "प्रताप सिंह",
+      "name_en": "Pratap Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1788",
+      "reign_end": "1797",
+      "capital_hi": "किशनगढ़",
+      "father": "बिरद सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "राम कँवर कछवाही राजावत"
+      ],
+      "sons": [
+        "कल्याण सिंह"
+      ],
+      "daughters": [
+        "फतेह कुमारी"
+      ],
+      "predecessor": "बिरद सिंह",
+      "successor": "कल्याण सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-pratap-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-prithvi-singh",
+      "name_hi": "पृथ्वी सिंह",
+      "name_en": "Prithvi Singh",
+      "childhood_name_hi": "सुल्तान सिंह (जन्म का नाम; गोद के बाद पृथ्वी सिंह)",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1841",
+      "reign_end": "1879",
+      "capital_hi": "किशनगढ़",
+      "father": "भीम सिंह, कचोलिया (जन्म से); मोहकम सिंह (गोद से)",
+      "mother": "अज्ञात (जन्म से); कीका बाई (गोद से)",
+      "spouse": [
+        "शाहपुरावाला महारानी (माधो सिंह की पुत्री)"
+      ],
+      "sons": [
+        "सादुल सिंह",
+        "जवान सिंह",
+        "रघुनाथ सिंह"
+      ],
+      "daughters": [
+        "अज्ञात नाम की पुत्री (उदयपुर)",
+        "जवाहर कुँवरी",
+        "सौभाग्य कुँवरी",
+        "किशन कुँवरी"
+      ],
+      "predecessor": "मोहकम सिंह",
+      "successor": "सादुल सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-prithvi-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-raj-singh",
+      "name_hi": "राज सिंह",
+      "name_en": "Raj Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1706",
+      "reign_end": "1748",
+      "capital_hi": "रूपनगर",
+      "father": "मान सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ब्रिज कुँवरी कछवाही",
+        "छतुर कुँवरी",
+        "ब्रिज कुँवरी (तीसरी पत्नी)"
+      ],
+      "sons": [
+        "सुखा सिंह",
+        "फतेह सिंह",
+        "सावंत सिंह",
+        "बहादुर सिंह",
+        "बीर सिंह"
+      ],
+      "daughters": [
+        "अज्ञात नाम की पुत्री"
+      ],
+      "predecessor": "मान सिंह",
+      "successor": "सावंत सिंह और बहादुर सिंह (समानांतर)",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-raj-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-roop-singh",
+      "name_hi": "रूप सिंह",
+      "name_en": "Roop Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1643",
+      "reign_end": "1658",
+      "capital_hi": "रूपनगर (रूपगढ़)",
+      "father": "भर मल (जन्म से); हरि सिंह (गोद से)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "चौहानजी संचारिजी"
+      ],
+      "sons": [
+        "मान सिंह"
+      ],
+      "daughters": [
+        "चारुमती",
+        "अमृता बाई"
+      ],
+      "predecessor": "हरि सिंह",
+      "successor": "मान सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-roop-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-sadul-singh",
+      "name_hi": "सादुल सिंह",
+      "name_en": "Sadul Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1879",
+      "reign_end": "1900",
+      "capital_hi": "किशनगढ़",
+      "father": "पृथ्वी सिंह",
+      "mother": "शाहपुरावाला महारानी",
+      "spouse": [
+        "जस कँवर देवड़ी (सिरोही)"
+      ],
+      "sons": [
+        "अज्ञात नाम का ज्येष्ठ पुत्र",
+        "मदन सिंह"
+      ],
+      "daughters": [
+        "अज्ञात नाम की पुत्री",
+        "सुगन कुँवरी"
+      ],
+      "predecessor": "पृथ्वी सिंह",
+      "successor": "मदन सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-sadul-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-sahas-mal",
+      "name_hi": "सहस मल",
+      "name_en": "Sahas Mal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1615",
+      "reign_end": "1618",
+      "capital_hi": "किशनगढ़",
+      "father": "किशन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "किशन सिंह",
+      "successor": "जग मल",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-sahas-mal.md"
+    },
+    {
+      "id": "rathore-kishangarh-sardar-singh",
+      "name_hi": "सरदार सिंह",
+      "name_en": "Sardar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1757",
+      "reign_end": "1768",
+      "capital_hi": "रूपनगर",
+      "father": "सावंत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "सावंत सिंह",
+      "successor": "बहादुर सिंह (रूपनगर मिलाकर)",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-sardar-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-sawant-singh",
+      "name_hi": "सावंत सिंह",
+      "name_en": "Sawant Singh",
+      "childhood_name_hi": "अज्ञात (नागरीदास बचपन का नाम नहीं, काव्य-उपनाम है)",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1748",
+      "reign_end": "1757",
+      "capital_hi": "रूपनगर (बँटवारे के बाद); पहले किशनगढ़ का दावा",
+      "father": "राज सिंह",
+      "mother": "छतुर कुँवरी",
+      "spouse": [
+        "बणी-ठणी (सहचरी; औपचारिक पत्नी होना विवादित)"
+      ],
+      "sons": [
+        "सरदार सिंह"
+      ],
+      "daughters": [
+        "छत्र कुँवरी"
+      ],
+      "predecessor": "राज सिंह",
+      "successor": "सरदार सिंह (रूपनगर में); बहादुर सिंह समानांतर",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-sawant-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-sumer-singh",
+      "name_hi": "सुमेर सिंह",
+      "name_en": "Sumer Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1939",
+      "reign_end": "1948",
+      "capital_hi": "किशनगढ़",
+      "father": "बुद्ध सिंह, जोरावरपुरा (जन्म से); यज्ञ नारायण सिंह (गोद से)",
+      "mother": "अज्ञात (जन्म से); अंकरण बाई (गोद लेने वाली वरिष्ठ महारानी)",
+      "spouse": [
+        "गीता कुमारी (पालिताना)"
+      ],
+      "sons": [
+        "ब्रिजराज सिंह",
+        "पृथ्वीराज सिंह"
+      ],
+      "daughters": [
+        "श्री कुँवरी",
+        "नंदिनी कुँवरी"
+      ],
+      "predecessor": "यज्ञ नारायण सिंह",
+      "successor": "कोई नहीं (राज्य का विलय); ब्रिजराज सिंह नाममात्र उत्तराधिकारी",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-sumer-singh.md"
+    },
+    {
+      "id": "rathore-kishangarh-yagya-narayan-singh",
+      "name_hi": "यज्ञ नारायण सिंह",
+      "name_en": "Yagya Narayan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-kishangarh",
+      "reign_start": "1926",
+      "reign_end": "1939",
+      "capital_hi": "किशनगढ़",
+      "father": "जवान सिंह, करखेड़ी (जन्म से); मदन सिंह (गोद से)",
+      "mother": "तख्त कँवर",
+      "spouse": [
+        "खीचनजी महारानी (मकसूदनगढ़)",
+        "मकसूदनगढ़ के रतन सिंह की पुत्री"
+      ],
+      "sons": [
+        "यतींद्र सिंह",
+        "अज्ञात नाम का पुत्र",
+        "अज्ञात नाम का पुत्र"
+      ],
+      "daughters": [
+        "कल्याण कुँवरी",
+        "गोवर्धन कुँवरी"
+      ],
+      "predecessor": "मदन सिंह",
+      "successor": "सुमेर सिंह (गोद द्वारा)",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-kishangarh-yagya-narayan-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-abhai-singh",
+      "name_hi": "महाराजा अभय सिंह",
+      "name_en": "Maharaja Abhai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1724",
+      "reign_end": "1749",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा अजीत सिंह",
+      "mother": "अज्ञात (माता का नाम निश्चित नहीं)",
+      "spouse": [
+        "जस कुंवर (सिरोही)",
+        "जयपुर की राजकुमारी",
+        "अन्य रानियां"
+      ],
+      "sons": [
+        "महाराजा राम सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा अजीत सिंह",
+      "successor": "महाराजा राम सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-abhai-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-ajit-singh",
+      "name_hi": "महाराजा अजीत सिंह",
+      "name_en": "Maharaja Ajit Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1679",
+      "reign_end": "1724",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा जसवंत सिंह प्रथम",
+      "mother": "जादमजी (नाम के रूपों में अंतर मिलता है)",
+      "spouse": [
+        "कल्याण कुंवर",
+        "अनूप कुंवर",
+        "अन्य रानियां (पूरी सूची विवादित)"
+      ],
+      "sons": [
+        "महाराजा अभय सिंह",
+        "महाराजा बख्त सिंह",
+        "आनंद सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "इंदिरा कुंवर",
+        "अन्य पुत्रियां (पूरी सूची अज्ञात)"
+      ],
+      "predecessor": "महाराजा जसवंत सिंह प्रथम",
+      "successor": "महाराजा अभय सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-ajit-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-bakht-singh",
+      "name_hi": "महाराजा बख्त सिंह",
+      "name_en": "Maharaja Bakht Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1751",
+      "reign_end": "1752",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा अजीत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अनेक रानियां (निश्चित सूची अज्ञात)"
+      ],
+      "sons": [
+        "महाराजा विजय सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा राम सिंह",
+      "successor": "महाराजा विजय सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-bakht-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-bhim-singh",
+      "name_hi": "महाराजा भीम सिंह",
+      "name_en": "Maharaja Bhim Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1793",
+      "reign_end": "1803",
+      "capital_hi": "जोधपुर",
+      "father": "कुंवर भोम सिंह",
+      "mother": "इंद्र कुंवर (भावड के कल्याण सिंह की पुत्री)",
+      "spouse": [
+        "शृंगार कुंवर",
+        "सिरेह कुंवर",
+        "प्रताप कुंवर",
+        "अन्य रानियां"
+      ],
+      "sons": [
+        "धोंकल सिंह (मरणोपरांत जन्म)"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा विजय सिंह",
+      "successor": "महाराजा मानसिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-bhim-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-gaj-singh-i",
+      "name_hi": "महाराजा गज सिंह प्रथम",
+      "name_en": "Maharaja Gaj Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1619",
+      "reign_end": "1638",
+      "capital_hi": "जोधपुर",
+      "father": "सवाई राजा सूर सिंह",
+      "mother": "कछवाही सौभागदे",
+      "spouse": [
+        "कछवाही कल्याणदे",
+        "चौहान अमृतदे",
+        "सिसोदिनी प्रतापदे",
+        "सोनगरी मनसुखदे"
+      ],
+      "sons": [
+        "अमर सिंह राठौड़",
+        "महाराजा जसवंत सिंह प्रथम",
+        "अचल सिंह"
+      ],
+      "daughters": [
+        "चंद्रावती बाई",
+        "सुगधा बाई"
+      ],
+      "predecessor": "सवाई राजा सूर सिंह",
+      "successor": "महाराजा जसवंत सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-gaj-singh-i.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-hanwant-singh",
+      "name_hi": "महाराजा हणवंत सिंह",
+      "name_en": "Maharaja Hanwant Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1947",
+      "reign_end": "1949",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा उम्मेद सिंह",
+      "mother": "बदन कुंवर (ओसियां)",
+      "spouse": [
+        "कृष्णा कुमारी (ध्रांगध्रा)",
+        "जुबैदा बेगम (विद्या रानी)"
+      ],
+      "sons": [
+        "गज सिंह द्वितीय (नाममात्र उत्तराधिकारी)",
+        "हुकुम सिंह"
+      ],
+      "daughters": [
+        "चंद्रेश्वरी कुमारी",
+        "शैलेश कुमारी"
+      ],
+      "predecessor": "महाराजा उम्मेद सिंह",
+      "successor": "गज सिंह द्वितीय (नाममात्र)",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-hanwant-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-jaswant-singh-i",
+      "name_hi": "महाराजा जसवंत सिंह प्रथम",
+      "name_en": "Maharaja Jaswant Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1638",
+      "reign_end": "1678",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा गज सिंह प्रथम",
+      "mother": "सिसोदिनी प्रतापदे",
+      "spouse": [
+        "भटियाणी राम कँवर",
+        "हाड़ी जसवंतदे",
+        "रानी अतिरंगदे"
+      ],
+      "sons": [
+        "पृथ्वी सिंह",
+        "महाराजा अजीत सिंह",
+        "दलथम्भन"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा गज सिंह प्रथम",
+      "successor": "महाराजा अजीत सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-jaswant-singh-i.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-jaswant-singh-ii",
+      "name_hi": "महाराजा जसवंत सिंह द्वितीय",
+      "name_en": "Maharaja Jaswant Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1873",
+      "reign_end": "1895",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा तख्त सिंह",
+      "mother": "अज्ञात (माता का नाम निश्चित नहीं)",
+      "spouse": [
+        "बिजय कुंवर (मुख्य रानी, सरदार सिंह की माता)",
+        "अन्य रानियां"
+      ],
+      "sons": [
+        "महाराजा सरदार सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा तख्त सिंह",
+      "successor": "महाराजा सरदार सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-jaswant-singh-ii.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-man-singh",
+      "name_hi": "महाराजा मानसिंह",
+      "name_en": "Maharaja Man Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1803",
+      "reign_end": "1843",
+      "capital_hi": "जोधपुर",
+      "father": "कुंवर गुमान सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अनेक रानियां (निश्चित सूची अज्ञात)"
+      ],
+      "sons": [
+        "छत्र सिंह",
+        "अन्य पुत्र (सब पहले मरे)"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा भीम सिंह",
+      "successor": "महाराजा तख्त सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-man-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-ram-singh",
+      "name_hi": "महाराजा राम सिंह",
+      "name_en": "Maharaja Ram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1749",
+      "reign_end": "1772",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा अभय सिंह",
+      "mother": "बख्त कुंवर (लादाना के किशोर सिंह की पुत्री)",
+      "spouse": [
+        "दीप कुंवर (जयपुर)",
+        "उदय कुंवर (जामनगर)",
+        "कुशल कुंवर",
+        "शृंगार कुंवर"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महाराजा अभय सिंह",
+      "successor": "महाराजा बख्त सिंह, फिर दूसरे चरण के बाद महाराजा विजय सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-ram-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-sardar-singh",
+      "name_hi": "महाराजा सरदार सिंह",
+      "name_en": "Maharaja Sardar Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1895",
+      "reign_end": "1911",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा जसवंत सिंह द्वितीय",
+      "mother": "बिजय कुंवर",
+      "spouse": [
+        "लक्ष्मण कुंवर (बूंदी)",
+        "किशोर कुंवर (मेवाड़)"
+      ],
+      "sons": [
+        "महाराजा सुमेर सिंह",
+        "महाराजा उम्मेद सिंह",
+        "अजीत सिंह"
+      ],
+      "daughters": [
+        "मरुधर कुंवर",
+        "सूरज कुंवर"
+      ],
+      "predecessor": "महाराजा जसवंत सिंह द्वितीय",
+      "successor": "महाराजा सुमेर सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-sardar-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-sumer-singh",
+      "name_hi": "महाराजा सुमेर सिंह",
+      "name_en": "Maharaja Sumer Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1911",
+      "reign_end": "1918",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा सरदार सिंह",
+      "mother": "लक्ष्मण कुंवर (बूंदी के राम सिंह की पुत्री)",
+      "spouse": [
+        "प्रताप कुंवर (नवानगर शाखा)",
+        "उमराव कुंवर"
+      ],
+      "sons": [],
+      "daughters": [
+        "किशोर कुंवर"
+      ],
+      "predecessor": "महाराजा सरदार सिंह",
+      "successor": "महाराजा उम्मेद सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-sumer-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-takht-singh",
+      "name_hi": "महाराजा तख्त सिंह",
+      "name_en": "Maharaja Takht Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1843",
+      "reign_end": "1873",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा करण सिंह (अहमदनगर/हिम्मतनगर)",
+      "mother": "सरस कुंवर (सिरोही के उदयभान सिंह द्वितीय की पुत्री)",
+      "spouse": [
+        "गुलाब कुंवर",
+        "मान कुंवर",
+        "जतन कुंवर",
+        "अन्य अनेक रानियां"
+      ],
+      "sons": [
+        "महाराजा जसवंत सिंह द्वितीय",
+        "प्रताप सिंह (ईडर के राजा बने)",
+        "जोरावर सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [
+        "चांद कुंवर",
+        "इंद्र कुंवर",
+        "लाल कुंवर",
+        "सौभाग्य कुंवर",
+        "समर्थ कुंवर"
+      ],
+      "predecessor": "महाराजा मानसिंह",
+      "successor": "महाराजा जसवंत सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-takht-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-umaid-singh",
+      "name_hi": "महाराजा उम्मेद सिंह",
+      "name_en": "Maharaja Umaid Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1918",
+      "reign_end": "1947",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा सरदार सिंह",
+      "mother": "लक्ष्मण कुंवर (बूंदी)",
+      "spouse": [
+        "बदन कुंवर (ओसियां)"
+      ],
+      "sons": [
+        "महाराजा हणवंत सिंह",
+        "हिम्मत सिंह",
+        "हरि सिंह",
+        "देवी सिंह",
+        "दिलीप सिंह"
+      ],
+      "daughters": [
+        "राजेंद्र कुंवर"
+      ],
+      "predecessor": "महाराजा सुमेर सिंह",
+      "successor": "महाराजा हणवंत सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-umaid-singh.md"
+    },
+    {
+      "id": "rathore-marwar-maharaja-vijay-singh",
+      "name_hi": "महाराजा विजय सिंह",
+      "name_en": "Maharaja Vijay Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1752",
+      "reign_end": "1793",
+      "capital_hi": "जोधपुर",
+      "father": "महाराजा बख्त सिंह",
+      "mother": "चंद्र कुंवर (ओसियां के दौलत सिंह की पुत्री)",
+      "spouse": [
+        "जनक कुंवर",
+        "जतन कुंवर",
+        "सूरज कुंवर",
+        "रतन कुंवर",
+        "अन्य रानियां"
+      ],
+      "sons": [
+        "फतेह सिंह",
+        "भोम सिंह",
+        "गुमान सिंह",
+        "अन्य पुत्र"
+      ],
+      "daughters": [],
+      "predecessor": "महाराजा बख्त सिंह",
+      "successor": "महाराजा राम सिंह, फिर दूसरे चरण के बाद महाराजा भीम सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-maharaja-vijay-singh.md"
+    },
+    {
+      "id": "rathore-marwar-raja-indra-singh",
+      "name_hi": "राजा इंद्र सिंह",
+      "name_en": "Raja Indra Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1679",
+      "reign_end": "1679",
+      "capital_hi": "जोधपुर",
+      "father": "राय सिंह (नागौर शाखा; कुछ सारों में वंशक्रम संक्षिप्त)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महाराजा जसवंत सिंह प्रथम (विवादित क्रम)",
+      "successor": "महाराजा अजीत सिंह (प्रतिद्वंद्वी दावेदार)",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-raja-indra-singh.md"
+    },
+    {
+      "id": "rathore-marwar-raja-udai-singh",
+      "name_hi": "राजा उदय सिंह",
+      "name_en": "Raja Udai Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1583",
+      "reign_end": "1595",
+      "capital_hi": "जोधपुर",
+      "father": "राव मालदेव",
+      "mother": "झाली स्वरूपदे",
+      "spouse": [
+        "राजावत कछवाही मनरंगदे",
+        "सोलंकिनी नवरंगदे",
+        "चौहान अजयबदे",
+        "भटियाणी संतोकदे",
+        "सिसोदिनी अपूर्वदे",
+        "भटियाणी जसवंतदे"
+      ],
+      "sons": [
+        "सवाई राजा सूर सिंह",
+        "किशन सिंह",
+        "दलपत सिंह",
+        "सकत सिंह",
+        "भोपत सिंह",
+        "जय सिंह"
+      ],
+      "daughters": [
+        "मानवती बाई (जगत गोसाईं)",
+        "दामेती बाई",
+        "सत्यभामा बाई",
+        "प्राणमती बाई"
+      ],
+      "predecessor": "राव रायसिंह",
+      "successor": "सवाई राजा सूर सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-raja-udai-singh.md"
+    },
+    {
+      "id": "rathore-marwar-rao-askaran",
+      "name_hi": "राव आसकरण",
+      "name_en": "Rao Askaran",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1581",
+      "reign_end": "1581",
+      "capital_hi": "सोजत (सीमित/समानांतर अधिकार)",
+      "father": "राव चंद्रसेन",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव चंद्रसेन",
+      "successor": "राव उग्रसेन",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-askaran.md"
+    },
+    {
+      "id": "rathore-marwar-rao-asthan",
+      "name_hi": "राव आस्थान",
+      "name_en": "Rao Asthan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1273",
+      "reign_end": "1292",
+      "capital_hi": "पाली, फिर खेड़",
+      "father": "राव सीहा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "खेड़ के शासक की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "राव धूहड़"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव सीहा",
+      "successor": "राव धूहड़",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-asthan.md"
+    },
+    {
+      "id": "rathore-marwar-rao-biram-singh",
+      "name_hi": "राव बीरम सिंह",
+      "name_en": "Rao Biram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1515",
+      "reign_end": "1515",
+      "capital_hi": "जोधपुर",
+      "father": "बाघा",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव सूजा",
+      "successor": "राव गांगा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-biram-singh.md"
+    },
+    {
+      "id": "rathore-marwar-rao-chandrasen",
+      "name_hi": "राव चंद्रसेन",
+      "name_en": "Rao Chandrasen",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1562",
+      "reign_end": "1581",
+      "capital_hi": "जोधपुर, फिर भाद्राजून, सिवाना और अंत में सोजत/सारण",
+      "father": "राव मालदेव",
+      "mother": "झाली स्वरूपदे",
+      "spouse": [],
+      "sons": [
+        "राव रायसिंह",
+        "राव आसकरण",
+        "राव उग्रसेन"
+      ],
+      "daughters": [
+        "जंबवंतदे",
+        "आशादे",
+        "कमलदे",
+        "रायदे"
+      ],
+      "predecessor": "राव मालदेव",
+      "successor": "राव आसकरण",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-chandrasen.md"
+    },
+    {
+      "id": "rathore-marwar-rao-chhada",
+      "name_hi": "राव छाडा",
+      "name_en": "Rao Chhada",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1328",
+      "reign_end": "1344",
+      "capital_hi": "खेड़",
+      "father": "राव जालणसी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव टीडा"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव जालणसी",
+      "successor": "राव टीडा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-chhada.md"
+    },
+    {
+      "id": "rathore-marwar-rao-chunda",
+      "name_hi": "राव चूंडा",
+      "name_en": "Rao Chunda",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1383",
+      "reign_end": "1424",
+      "capital_hi": "मंडोर (1394-95 ईस्वी से; पहले सालोड़ी/सलावरी थाना)",
+      "father": "राव वीरमदेव",
+      "mother": "अज्ञात",
+      "spouse": [
+        "इंदा प्रतिहार राजकुमारी (नाम अज्ञात)",
+        "सुरम सांखली",
+        "सोना मोहिल"
+      ],
+      "sons": [
+        "राव रणमल",
+        "राव सत्ता",
+        "राव कन्हा",
+        "भीम"
+      ],
+      "daughters": [
+        "हंसा बाई"
+      ],
+      "predecessor": "राव वीरमदेव",
+      "successor": "राव कन्हा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-chunda.md"
+    },
+    {
+      "id": "rathore-marwar-rao-dhuhad",
+      "name_hi": "राव धूहड़",
+      "name_en": "Rao Dhuhad",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1292",
+      "reign_end": "1309",
+      "capital_hi": "खेड़ (पाली क्षेत्र सहित)",
+      "father": "राव आस्थान",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव रायपाल"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव आस्थान",
+      "successor": "राव रायपाल",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-dhuhad.md"
+    },
+    {
+      "id": "rathore-marwar-rao-ganga",
+      "name_hi": "राव गांगा",
+      "name_en": "Rao Ganga",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1515",
+      "reign_end": "1532",
+      "capital_hi": "जोधपुर",
+      "father": "बाघा",
+      "mother": "ऊदानबाई चौहान",
+      "spouse": [
+        "रानी पद्मावती",
+        "रानी माणकदे",
+        "रानी लाड़बाई",
+        "रानी जावंताबाई",
+        "रानी फूलमबाई",
+        "रानी साबिराबाई"
+      ],
+      "sons": [
+        "राव मालदेव",
+        "वैरसल",
+        "मान सिंह",
+        "किशन सिंह",
+        "सादुल",
+        "कान्ह"
+      ],
+      "daughters": [
+        "सोनबाई",
+        "राज कँवर",
+        "चंपाबाई"
+      ],
+      "predecessor": "राव बीरम सिंह",
+      "successor": "राव मालदेव",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-ganga.md"
+    },
+    {
+      "id": "rathore-marwar-rao-jalansi",
+      "name_hi": "राव जालणसी",
+      "name_en": "Rao Jalansi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1323",
+      "reign_end": "1328",
+      "capital_hi": "खेड़",
+      "father": "राव कन्हपाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव छाडा"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव कन्हपाल",
+      "successor": "राव छाडा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-jalansi.md"
+    },
+    {
+      "id": "rathore-marwar-rao-jodha",
+      "name_hi": "राव जोधा",
+      "name_en": "Rao Jodha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1438",
+      "reign_end": "1489",
+      "capital_hi": "मंडोर, फिर 1459 से जोधपुर",
+      "father": "राव रणमल",
+      "mother": "भटियाणी कोरमदे",
+      "spouse": [
+        "हाड़ी जसमादे",
+        "भटियाणी प्यारदे",
+        "सांखली नवरंगदे",
+        "सोनगरी चंपादे",
+        "सोलंकिनी वीरदे",
+        "वाघेली विनयदे",
+        "हुलणी जमनादे"
+      ],
+      "sons": [
+        "राव सातल",
+        "राव सूजा",
+        "राव बीका",
+        "राव बीदा",
+        "राव दूदा"
+      ],
+      "daughters": [
+        "शृंगारदे",
+        "ब्रजदे",
+        "रूपदे",
+        "राजदे"
+      ],
+      "predecessor": "राव रणमल",
+      "successor": "राव सातल",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-jodha.md"
+    },
+    {
+      "id": "rathore-marwar-rao-kanha",
+      "name_hi": "राव कन्हा",
+      "name_en": "Rao Kanha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1424",
+      "reign_end": "1425",
+      "capital_hi": "मंडोर",
+      "father": "राव चूंडा",
+      "mother": "सोना मोहिल",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अनेक पुत्र (नाम अज्ञात); कर्नोत परिवार के पूर्वज कहे गए हैं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव चूंडा",
+      "successor": "राव सत्ता",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-kanha.md"
+    },
+    {
+      "id": "rathore-marwar-rao-kanhadev",
+      "name_hi": "राव कन्हदेव",
+      "name_en": "Rao Kanhadev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1357",
+      "reign_end": "1374",
+      "capital_hi": "खेड़",
+      "father": "राव टीडा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव टीडा",
+      "successor": "त्रिभुवनसी (परंपरा में); पंजिका-क्रम में राव सलखा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-kanhadev.md"
+    },
+    {
+      "id": "rathore-marwar-rao-kanhapal",
+      "name_hi": "राव कन्हपाल",
+      "name_en": "Rao Kanhapal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1313",
+      "reign_end": "1323",
+      "capital_hi": "खेड़",
+      "father": "राव रायपाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "भीम",
+        "राव जालणसी"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव रायपाल",
+      "successor": "राव जालणसी",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-kanhapal.md"
+    },
+    {
+      "id": "rathore-marwar-rao-maldeo",
+      "name_hi": "राव मालदेव",
+      "name_en": "Rao Maldeo",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1532",
+      "reign_end": "1562",
+      "capital_hi": "जोधपुर",
+      "father": "राव गांगा",
+      "mother": "पद्मा कुमारी देवड़ा चौहान",
+      "spouse": [
+        "झाली स्वरूपदे",
+        "उमादे भटियाणी",
+        "कछवाही लच्छपदे",
+        "झाली हीरादे",
+        "सोनगरी लाड़बाई",
+        "झाली नवरंगदे",
+        "कछवाही सहोदरमजी",
+        "हाड़ी रामभावती"
+      ],
+      "sons": [
+        "रामचंद्र",
+        "राजा उदय सिंह",
+        "राव चंद्रसेन",
+        "रायमल",
+        "मान सिंह"
+      ],
+      "daughters": [
+        "कनकावती बाई",
+        "रुक्मावती बाई"
+      ],
+      "predecessor": "राव गांगा",
+      "successor": "राव चंद्रसेन",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-maldeo.md"
+    },
+    {
+      "id": "rathore-marwar-rao-raipal",
+      "name_hi": "राव रायपाल",
+      "name_en": "Rao Raipal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1309",
+      "reign_end": "1313",
+      "capital_hi": "खेड़",
+      "father": "राव धूहड़",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव कन्हपाल",
+        "अन्य पुत्र (कुल 13 पुत्रों की परंपरा)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव धूहड़",
+      "successor": "राव कन्हपाल",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-raipal.md"
+    },
+    {
+      "id": "rathore-marwar-rao-ranmal",
+      "name_hi": "राव रणमल",
+      "name_en": "Rao Ranmal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1427",
+      "reign_end": "1438",
+      "capital_hi": "मंडोर",
+      "father": "राव चूंडा",
+      "mother": "सुरम सांखली",
+      "spouse": [
+        "अखेर कंवर झाला",
+        "भारमली",
+        "चौहान रानी (लोलो रणावत की पुत्री)",
+        "कोडमदे (राव जोधा की माता, परंपरा)"
+      ],
+      "sons": [
+        "अखैराज",
+        "करण",
+        "पाता",
+        "रूपा",
+        "राव जोधा",
+        "चांपा",
+        "कांधल",
+        "अन्य पुत्र (कुल 24 पुत्रों की परंपरा)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव सत्ता",
+      "successor": "राव जोधा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-ranmal.md"
+    },
+    {
+      "id": "rathore-marwar-rao-rayasingh",
+      "name_hi": "राव रायसिंह",
+      "name_en": "Rao Rayasingh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1581",
+      "reign_end": "1583",
+      "capital_hi": "सोजत (सीमित/समानांतर अधिकार)",
+      "father": "राव चंद्रसेन",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव उग्रसेन",
+      "successor": "राजा उदय सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-rayasingh.md"
+    },
+    {
+      "id": "rathore-marwar-rao-salkha",
+      "name_hi": "राव सलखा",
+      "name_en": "Rao Salkha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "अज्ञात",
+      "reign_end": "1374",
+      "capital_hi": "भिरडकोट (महेवा)",
+      "father": "राव टीडा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "मल्लिनाथ",
+        "जैतमाल",
+        "राव वीरमदेव",
+        "शोभित"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव कन्हदेव (समानांतर/शाखा क्रम)",
+      "successor": "राव वीरमदेव (पंजिका-क्रम); महेवा में मल्लिनाथ",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-salkha.md"
+    },
+    {
+      "id": "rathore-marwar-rao-satal",
+      "name_hi": "राव सातल",
+      "name_en": "Rao Satal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1489",
+      "reign_end": "1492",
+      "capital_hi": "जोधपुर",
+      "father": "राव जोधा",
+      "mother": "हाड़ी जसमादे",
+      "spouse": [
+        "भटियाणी फूलदे",
+        "भटियाणी कल्याणदे",
+        "भटियाणी हरखदे"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव जोधा",
+      "successor": "राव सूजा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-satal.md"
+    },
+    {
+      "id": "rathore-marwar-rao-satta",
+      "name_hi": "राव सत्ता",
+      "name_en": "Rao Satta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1425",
+      "reign_end": "1427",
+      "capital_hi": "मंडोर",
+      "father": "राव चूंडा",
+      "mother": "मोहिल राजकुमारी (नाम अज्ञात)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव कन्हा",
+      "successor": "राव रणमल",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-satta.md"
+    },
+    {
+      "id": "rathore-marwar-rao-siha",
+      "name_hi": "राव सीहा",
+      "name_en": "Rao Siha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1226",
+      "reign_end": "1273",
+      "capital_hi": "पाली",
+      "father": "सेत कुंवर (सेतराम)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सोलंकी पार्वती"
+      ],
+      "sons": [
+        "राव आस्थान",
+        "महावो",
+        "सोनग",
+        "अजयदेव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई नहीं (मारवाड़ राठौड़ परंपरा के प्रथम)",
+      "successor": "राव आस्थान",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-siha.md"
+    },
+    {
+      "id": "rathore-marwar-rao-suja",
+      "name_hi": "राव सूजा",
+      "name_en": "Rao Suja",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1492",
+      "reign_end": "1515",
+      "capital_hi": "जोधपुर",
+      "father": "राव जोधा",
+      "mother": "हाड़ी जसमादे",
+      "spouse": [
+        "भटियाणी सारंगदे",
+        "चौहानजी",
+        "मांगलियाणी सर्वाणदे",
+        "सांखली सहोदरमजी"
+      ],
+      "sons": [
+        "शेखा",
+        "बाघा",
+        "नारा",
+        "देवीदास",
+        "ऊदा",
+        "पीराग",
+        "सांगा",
+        "पृथ्वीराज",
+        "नापो"
+      ],
+      "daughters": [
+        "खेतूबाई"
+      ],
+      "predecessor": "राव सातल",
+      "successor": "राव बीरम सिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-suja.md"
+    },
+    {
+      "id": "rathore-marwar-rao-tida",
+      "name_hi": "राव टीडा",
+      "name_en": "Rao Tida",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1344",
+      "reign_end": "1357",
+      "capital_hi": "खेड़",
+      "father": "राव छाडा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव कन्हदेव",
+        "त्रिभुवनसी",
+        "राव सलखा"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव छाडा",
+      "successor": "राव कन्हदेव",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-tida.md"
+    },
+    {
+      "id": "rathore-marwar-rao-ugrasen",
+      "name_hi": "राव उग्रसेन",
+      "name_en": "Rao Ugrasen",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1581",
+      "reign_end": "1581",
+      "capital_hi": "सोजत (सीमित/समानांतर अधिकार)",
+      "father": "राव चंद्रसेन",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राव आसकरण",
+      "successor": "राव रायसिंह",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-ugrasen.md"
+    },
+    {
+      "id": "rathore-marwar-rao-viramdev",
+      "name_hi": "राव वीरमदेव",
+      "name_en": "Rao Viramdev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "अज्ञात",
+      "reign_end": "1383",
+      "capital_hi": "खेड़/भिरडकोट (जागीर), फिर निर्वासन",
+      "father": "राव सलखा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "जय सिंह (विजय)",
+        "राव चूंडा"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव सलखा",
+      "successor": "राव चूंडा",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-rao-viramdev.md"
+    },
+    {
+      "id": "rathore-marwar-sawai-raja-sur-singh",
+      "name_hi": "सवाई राजा सूर सिंह",
+      "name_en": "Sawai Raja Sur Singh",
+      "childhood_name_hi": "सूरज मल",
+      "dynasty": "rathore",
+      "branch": "rathore-marwar",
+      "reign_start": "1595",
+      "reign_end": "1619",
+      "capital_hi": "जोधपुर",
+      "father": "राजा उदय सिंह",
+      "mother": "राजावत कछवाही मनरंगदे",
+      "spouse": [
+        "सिसोदिनी मनोरथदे",
+        "भटियाणी सुजानदे",
+        "कछवाही सौभागदे",
+        "अहाड़ी जसोदादे",
+        "देवड़ी हीरादे",
+        "भटियाणी पार्वतीदे"
+      ],
+      "sons": [
+        "महाराजा गज सिंह प्रथम",
+        "सबल सिंह",
+        "वीरमदेव",
+        "विजय सिंह"
+      ],
+      "daughters": [
+        "मनभावतदे",
+        "आसदे",
+        "मृगदे"
+      ],
+      "predecessor": "राजा उदय सिंह",
+      "successor": "महाराजा गज सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/rathore/persons/rathore-marwar-sawai-raja-sur-singh.md"
     },
     {
       "id": "alam-shah-sayyid",

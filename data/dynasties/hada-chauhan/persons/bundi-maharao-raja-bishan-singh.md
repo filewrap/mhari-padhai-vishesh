@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/", "https://en.wikipedia.org/wiki/History_of_Bundi"]
 ---
 
-# महाराव राजा बिशन सिंह
+# महाराव राजा [बिशन सिंह](../../kachhwaha/persons/bishan-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 ## क्या किया
 - 1804 में कर्नल मॉनसन की होलकर से पीछे हटती सेना की सहायता की।
 - 10 फरवरी 1818 को अंग्रेजों से सहायक संधि की, बूँदी ब्रिटिश संरक्षण में आया।
-- पुत्र रामसिंह शासक बने; मृत्यु समय लगभग 10 वर्ष के रामसिंह की देखरेख जेम्स टॉड को सौंपने की परंपरा है।
+- पुत्र [राम](../../solanki/persons/rama-vaghela.md)सिंह शासक बने; मृत्यु समय लगभग 10 वर्ष के [राम](../../solanki/persons/rama-vaghela.md)सिंह की देखरेख जेम्स टॉड को सौंपने की परंपरा है।
 
 ## निर्माण कार्य
 - महल: सुख निवास/सुख महल बूँदी के बाहर बनवाने का श्रेय इन्हें दिया जाता है।

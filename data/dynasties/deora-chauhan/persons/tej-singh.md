@@ -20,7 +20,7 @@ verified: true
 sources: ["http://indike.org/pramana/ins.general.sharma-1959.c35", "https://www.royalark.net/India/sirohi2.htm", "https://rajputs.net/view/sirohi"]
 ---
 
-# राव तेज सिंह
+# राव [तेज सिंह](../../kachhwaha/persons/tej-singh-alwar.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात; शिलालेखों में तेजसिंह नाम मिलता है।

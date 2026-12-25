@@ -35,7 +35,7 @@ sources:
 - पुत्र: [महाराव भीम सिंह द्वितीय](kota-maharao-bhim-singh-2.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [महाराव [छत्रसाल](../../deora-chauhan/persons/chattarsal.md) सिंह द्वितीय](kota-maharao-chhatar-sal-2.md)
-- उत्तराधिकारी: महाराव भीम सिंह द्वितीय
+- उत्तराधिकारी: [महाराव भीम सिंह द्वितीय](kota-maharao-bhim-singh-2.md)
 
 ## शासनकाल
 - कब से कब तक: 1889 से 1940 तक

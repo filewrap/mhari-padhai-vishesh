@@ -59,25 +59,28 @@
       "id": "rathore",
       "name_hi": "राठौड़ (मारवाड़/बीकानेर/किशनगढ़)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 84
+      "person_count": 84,
+      "person_files": 84
     },
     {
       "id": "kachhwaha",
       "name_hi": "कछवाहा (आमेर/जयपुर)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 79
+      "person_count": 79,
+      "person_files": 79
     },
     {
       "id": "bhati",
       "name_hi": "भाटी (जैसलमेर)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 38
+      "person_count": 38,
+      "person_files": 38
     },
     {
       "id": "jadaun",

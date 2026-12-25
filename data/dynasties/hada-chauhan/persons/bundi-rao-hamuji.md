@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव वीरसिंह](bundi-rao-birsingh.md), राव लल्ला
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव नापूजी
-- उत्तराधिकारी: राव वीरसिंह
+- पूर्ववर्ती शासक: [राव नापूजी](bundi-rao-napuji.md)
+- उत्तराधिकारी: [राव वीरसिंह](bundi-rao-birsingh.md)
 
 ## शासनकाल
 - कब से कब तक: 1384 से 1400 तक

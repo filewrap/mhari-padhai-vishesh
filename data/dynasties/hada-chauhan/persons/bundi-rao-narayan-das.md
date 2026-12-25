@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव सूरजमल](bundi-rao-suraj-mal.md)
 - पुत्री: महारानी सुजा बाई
-- पूर्ववर्ती शासक: राव बांडू
-- उत्तराधिकारी: राव सूरजमल
+- पूर्ववर्ती शासक: [राव बांडू](bundi-rao-bandu.md)
+- उत्तराधिकारी: [राव सूरजमल](bundi-rao-suraj-mal.md)
 
 ## शासनकाल
 - कब से कब तक: 1491 से 1527 तक

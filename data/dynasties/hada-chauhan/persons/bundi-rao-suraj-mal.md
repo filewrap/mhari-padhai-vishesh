@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: महाराणा संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की पुत्री (नाम अज्ञात)
 - पुत्र: [राव सुरतान सिंह](bundi-rao-surtan-singh.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव नारायणदास
-- उत्तराधिकारी: राव सुरतान सिंह
+- पूर्ववर्ती शासक: [राव नारायणदास](bundi-rao-narayan-das.md)
+- उत्तराधिकारी: [राव सुरतान सिंह](bundi-rao-surtan-singh.md)
 
 ## शासनकाल
 - कब से कब तक: 1527 से 1531 तक
