@@ -1,0 +1,105 @@
+{
+  "id": "pushyabhuti",
+  "name_hi": "पुष्यभूति (वर्धन) वंश",
+  "name_en": "Pushyabhuti (Vardhana) dynasty",
+  "group": "india",
+  "origin_summary_en": "Rose at Sthanvishvara/Thanesar (Haryana) in the Srikantha country, probably first under Gupta overlordship, independent as Gupta power declined amid Huna disruption. Banabhatta names Pushyabhuti as founder, but no inscription names him; the epigraphic genealogy (Banskhera/Madhuban plates, Sonpat/Nalanda seals) begins with Naravardhana. First three kings bear only Maharaja; Prabhakaravardhana is first Maharajadhiraja. Rajasthan: at most eastern Rajasthan (Matsya/Bairat-Alwar-Bharatpur fringe) plausibly in the inherited core, probable not epigraphically proven; Bhinmal/Gurjaradesa was a separate kingdom with its own young Kshatriya king in Xuanzang's account, and Mandore/Marwar a separate small Pratihara seat. Whole-Rajasthan rule is overstated.",
+  "origin_disputed": true,
+  "founder": "Pushyabhuti (literary/legendary, per Banabhatta; epigraphic line begins with Naravardhana)",
+  "branches": [
+    {
+      "id": "thaneshwar-kannauj",
+      "name_hi": "थानेश्वर–कन्नौज मुख्य वंश",
+      "name_en": "Thanesar-Kannauj main line",
+      "area": "Thanesar (Haryana) then Kannauj (Uttar Pradesh); eastern Rajasthan fringe at most, probable",
+      "period": "c.500-647 CE (7 named incl. legendary founder; 6 epigraphic)",
+      "person_count": 7,
+      "persons": [
+        {
+          "id": "pushyabhuti",
+          "name_hi": "पुष्यभूति",
+          "name_en": "Pushyabhuti",
+          "reign_start": 500,
+          "reign_end": 525,
+          "notable": true,
+          "date_approx": true
+        },
+        {
+          "id": "naravardhana",
+          "name_hi": "नरवर्धन",
+          "name_en": "Naravardhana",
+          "reign_start": 525,
+          "reign_end": 545,
+          "notable": false,
+          "date_approx": true
+        },
+        {
+          "id": "rajyavardhana-i",
+          "name_hi": "राज्यवर्धन प्रथम",
+          "name_en": "Rajyavardhana I",
+          "reign_start": 545,
+          "reign_end": 565,
+          "notable": false,
+          "date_approx": true
+        },
+        {
+          "id": "adityavardhana",
+          "name_hi": "आदित्यवर्धन",
+          "name_en": "Adityavardhana",
+          "reign_start": 565,
+          "reign_end": 585,
+          "notable": false,
+          "date_approx": true
+        },
+        {
+          "id": "prabhakaravardhana",
+          "name_hi": "प्रभाकरवर्धन",
+          "name_en": "Prabhakaravardhana",
+          "reign_start": 585,
+          "reign_end": 605,
+          "notable": true,
+          "date_approx": true
+        },
+        {
+          "id": "rajyavardhana-ii",
+          "name_hi": "राज्यवर्धन द्वितीय",
+          "name_en": "Rajyavardhana II",
+          "reign_start": 605,
+          "reign_end": 606,
+          "notable": true,
+          "date_approx": false
+        },
+        {
+          "id": "harshavardhana",
+          "name_hi": "हर्षवर्धन (हर्ष)",
+          "name_en": "Harshavardhana (Harsha)",
+          "reign_start": 606,
+          "reign_end": 647,
+          "notable": true,
+          "date_approx": false
+        }
+      ]
+    }
+  ],
+  "total_person_count": 7,
+  "golden_period": "Harsha's reign 606-c.647: unification of Thanesar and Kannauj, Kannauj assembly and Prayag Mahamoksha Parishad 643, Nalanda patronage, Banabhatta at court, three Sanskrit plays ascribed to Harsha (authorship disputed since antiquity).",
+  "connections": [
+    "Rajyashri (Prabhakaravardhana's daughter) married Grahavarman, Maukhari king of Kannauj; Grahavarman killed by Devagupta of Malwa (Shashanka his ally, not direct killer); Rajyavardhana II defeated Malwa army then killed by Shashanka; Harsha inherited Kannauj through Rajyashri/Maukhari link",
+    "Alliance with Bhaskaravarman of Kamarupa against Shashanka; Bengal divided only after Shashanka's death c.636/637",
+    "Harsha checked by Pulakeshin II on the Narmada before 634-635 (Aihole inscription date, not battle date; year disputed)",
+    "Dhruvasena II of Valabhi defeated, sheltered by Gurjara Dadda II of Broach, reinstated and married to Harsha's daughter; suzerainty disputed",
+    "Xuanzang in India c.630-643/44, studied at Nalanda, attended Kannauj/Prayag assemblies 643",
+    "Bhinmal/Gurjaradesa separate kingdom in Xuanzang; Prabhakaravardhana's claimed Gurjara victory (Bana) was not annexation",
+    "Succession: Harsha died c.647 with no male heir; minister Arunasva usurped Kannauj, attacked Wang Xuance's Tang embassy 648, defeated/captured by Nepalese-Tibetan force 648/649; dynasty extinct, no princely-state link"
+  ],
+  "sources": [
+    "https://www.britannica.com/biography/Harsha",
+    "https://egyankosh.ac.in/bitstream/123456789/115669/3/Unit-13.pdf",
+    "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty",
+    "https://en.wikipedia.org/wiki/Gurjaradesha",
+    "https://en.wikipedia.org/wiki/Arunasva",
+    "https://www.worldhistory.org/Pushyabhuti_Dynasty/"
+  ],
+  "verified": true,
+  "notes_en": "NCERT official PDF not directly accessed; NCERT/RBSE formulations checked via secondary summaries only. Pre-605 reign years are conventional approximations. No Harsha inscription or coin from Rajasthan located in search."
+}

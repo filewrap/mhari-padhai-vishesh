@@ -78,9 +78,9 @@
       "id": "jadaun",
       "name_hi": "जादौन (करौली)",
       "group": "inside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 46
     },
     {
       "id": "jhala",
@@ -110,9 +110,9 @@
       "id": "pushyabhuti",
       "name_hi": "पुष्यभूति (हर्ष)",
       "group": "india",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 7
     },
     {
       "id": "parmar",

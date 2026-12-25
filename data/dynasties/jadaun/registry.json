@@ -1,0 +1,436 @@
+{
+  "id": "jadaun",
+  "name_hi": "जादौन (करौली)",
+  "name_en": "Jadaun (Karauli)",
+  "group": "inside",
+  "origin_summary_en": "Jadaun Rajputs claiming Yaduvanshi/Chandravanshi descent from Yadu/Krishna, title Yadakul Chandra Bhal; ancestral seat claimed Mathura/Braj then Bayana. Generation counts (77th/88th/181st) are mutually inconsistent tradition, not evidence. Bijai/Vijay Pal from Mathura c.995 in Aitchison/Gazetteer tradition; Bayana fort c.1040 and 1043 CE inscription exist, but identification of that Vijaypala as Jadaun is disputed (Kielhorn: Kacchapaghata). Early numbered list 1st-23rd is not recoverable; Vritta-vilas/Hooja-derived names exceed the official 24-count before Chhatra Pal, so some are collateral/duplicated. Karauli town founded by Arjun Pal, 1348 tradition, no contemporary inscription found. Official genealogy: Chhatra Pal 24th (1643-55, Bahadurpur), Dharam Pal II 25th (1655-74, first ruling at Karauli) to Ganesh Pal Deo 42nd; 42-25+1=18 Karauli-capital rulers. Present head Krishna Chandra Pal 43rd since 1984. NCERT/Rajasthan board text not found openly accessible.",
+  "origin_disputed": true,
+  "founder": "Arjun Pal (Karauli town, 1348 tradition); Bijai/Vijay Pal claimed founder at Bayana",
+  "branches": [
+    {
+      "id": "bayana-early",
+      "name_hi": "बयाना व प्रारंभिक करौली चरण",
+      "name_en": "Bayana and early Karauli phase",
+      "area": "Mathura/Bayana/Timangarh/Mandrail/Bahadurpur/Karauli",
+      "period": "c.900-1655 (tradition-heavy)",
+      "person_count": 28,
+      "persons": [
+        {
+          "id": "brahmapala",
+          "name_hi": "ब्रह्मपाल",
+          "name_en": "Brahmapala / Ichhapal",
+          "reign_start": "c.900",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "jayendrapala",
+          "name_hi": "जयेंद्रपाल",
+          "name_en": "Jayendrapala / Jaitapal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "vijaypala-bayana",
+          "name_hi": "विजयपाल (बिजय पाल)",
+          "name_en": "Vijaypala / Bijai Pal",
+          "reign_start": "c.995/1040",
+          "reign_end": "",
+          "notable": true
+        },
+        {
+          "id": "tahanpala",
+          "name_hi": "तहनपाल (टीमन पाल)",
+          "name_en": "Tahanpala / Timan Pal",
+          "reign_start": "c.1058 / 1093",
+          "reign_end": "1140/1159",
+          "notable": true
+        },
+        {
+          "id": "kumarpala",
+          "name_hi": "कुमारपाल (कुंवरपाल)",
+          "name_en": "Kumarpala / Kunwarpal",
+          "reign_start": "",
+          "reign_end": "1195/1196",
+          "notable": true
+        },
+        {
+          "id": "ajaypal",
+          "name_hi": "अजयपाल",
+          "name_en": "Ajaypal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "haripal",
+          "name_hi": "हरिपाल",
+          "name_en": "Haripal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "sahanpal",
+          "name_hi": "सहनपाल",
+          "name_en": "Sahanpal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "anangapal",
+          "name_hi": "अनंगपाल",
+          "name_en": "Anangapal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "prithvipal-1",
+          "name_hi": "पृथ्वीपाल",
+          "name_en": "Prithvipal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "rajapal",
+          "name_hi": "राजापाल",
+          "name_en": "Rajapal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "trilokpal",
+          "name_hi": "त्रिलोकपाल",
+          "name_en": "Trilokpal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "bapal-dev",
+          "name_hi": "बापल देव",
+          "name_en": "Bapal Dev",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "aasal-dev",
+          "name_hi": "आसल देव",
+          "name_en": "Aasal Dev",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "sahas-dev",
+          "name_hi": "सहस देव",
+          "name_en": "Sahas Dev",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "gughal-dev",
+          "name_hi": "गुघल देव (गोकुल देव)",
+          "name_en": "Gughal Dev / Gokul Dev",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "arjun-pal",
+          "name_hi": "अर्जुन पाल",
+          "name_en": "Arjun Pal / Arjun Dev",
+          "reign_start": "1327",
+          "reign_end": "1361",
+          "notable": true
+        },
+        {
+          "id": "vikramaditya-jadaun",
+          "name_hi": "विक्रमादित्य",
+          "name_en": "Vikramaditya",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "abhaychand",
+          "name_hi": "अभयचंद",
+          "name_en": "Abhaychand",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "prithvipal-2",
+          "name_hi": "पृथ्वीपाल (द्वितीय)",
+          "name_en": "Prithvipal II",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "udaipal",
+          "name_hi": "उदयपाल",
+          "name_en": "Udaipal",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "rudra-pratap",
+          "name_hi": "रुद्र प्रताप",
+          "name_en": "Rudra Pratap",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "chandrapal",
+          "name_hi": "चंद्रपाल",
+          "name_en": "Chandrapal",
+          "reign_start": "",
+          "reign_end": "1454",
+          "notable": true
+        },
+        {
+          "id": "gopal-das",
+          "name_hi": "गोपाल दास",
+          "name_en": "Gopal Das",
+          "reign_start": "16th century",
+          "reign_end": "",
+          "notable": true
+        },
+        {
+          "id": "dwarka-das",
+          "name_hi": "द्वारका दास",
+          "name_en": "Dwarka Das",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "mukund-das",
+          "name_hi": "मुकुंद दास",
+          "name_en": "Mukund Das",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "jagman",
+          "name_hi": "जगमन (जगमणि)",
+          "name_en": "Jagman / Jagmani",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "chhatra-pal",
+          "name_hi": "छत्र पाल",
+          "name_en": "Chhatra Pal",
+          "reign_start": "1643",
+          "reign_end": "1655",
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "karauli-capital",
+      "name_hi": "करौली राजधानी चरण",
+      "name_en": "Karauli capital phase",
+      "area": "Karauli state",
+      "period": "1655-1949",
+      "person_count": 18,
+      "persons": [
+        {
+          "id": "dharam-pal-ii",
+          "name_hi": "धर्म पाल द्वितीय",
+          "name_en": "Dharam Pal II",
+          "reign_start": "1655",
+          "reign_end": "1674",
+          "notable": true
+        },
+        {
+          "id": "ratan-pal",
+          "name_hi": "रतन पाल",
+          "name_en": "Ratan Pal",
+          "reign_start": "1674",
+          "reign_end": "1688",
+          "notable": false
+        },
+        {
+          "id": "kunwar-pal-ii",
+          "name_hi": "कुंवर पाल द्वितीय",
+          "name_en": "Kunwar Pal II",
+          "reign_start": "1688",
+          "reign_end": "1724",
+          "notable": false
+        },
+        {
+          "id": "gopal-singh-karauli",
+          "name_hi": "गोपाल सिंह",
+          "name_en": "Gopal Singh",
+          "reign_start": "1724/1725/1734 (disputed)",
+          "reign_end": "1757",
+          "notable": true
+        },
+        {
+          "id": "tursam-pal",
+          "name_hi": "तुरसम पाल",
+          "name_en": "Tursam Pal",
+          "reign_start": "1757",
+          "reign_end": "1772",
+          "notable": false
+        },
+        {
+          "id": "manik-pal",
+          "name_hi": "माणिक पाल",
+          "name_en": "Manik Pal",
+          "reign_start": "1772",
+          "reign_end": "1804",
+          "notable": true
+        },
+        {
+          "id": "amolak-pal",
+          "name_hi": "अमोलक पाल",
+          "name_en": "Amolak Pal",
+          "reign_start": "1804",
+          "reign_end": "1805",
+          "notable": false
+        },
+        {
+          "id": "harbaksh-pal",
+          "name_hi": "हरबख्श पाल",
+          "name_en": "Harbaksh Pal",
+          "reign_start": "1805",
+          "reign_end": "1837/1838",
+          "notable": true
+        },
+        {
+          "id": "pratap-pal",
+          "name_hi": "प्रताप पाल",
+          "name_en": "Pratap Pal",
+          "reign_start": "1837/1838",
+          "reign_end": "1848/1849",
+          "notable": false
+        },
+        {
+          "id": "narsingh-pal",
+          "name_hi": "नरसिंह पाल",
+          "name_en": "Narsingh Pal",
+          "reign_start": "1849/1850",
+          "reign_end": "1852",
+          "notable": false
+        },
+        {
+          "id": "bharat-pal",
+          "name_hi": "भरत पाल",
+          "name_en": "Bharat Pal",
+          "reign_start": "1852",
+          "reign_end": "1854",
+          "notable": false
+        },
+        {
+          "id": "madan-pal",
+          "name_hi": "मदन पाल",
+          "name_en": "Madan Pal",
+          "reign_start": "1854",
+          "reign_end": "1869",
+          "notable": true
+        },
+        {
+          "id": "lakshman-pal",
+          "name_hi": "लक्ष्मण पाल",
+          "name_en": "Lakshman Pal",
+          "reign_start": "1869",
+          "reign_end": "1869 (died before installation)",
+          "notable": false
+        },
+        {
+          "id": "jaisingh-pal",
+          "name_hi": "जयसिंह पाल",
+          "name_en": "Jaisingh Pal",
+          "reign_start": "1871",
+          "reign_end": "1875",
+          "notable": false
+        },
+        {
+          "id": "arjun-pal-ii",
+          "name_hi": "अर्जुन पाल द्वितीय",
+          "name_en": "Arjun Pal II",
+          "reign_start": "1876",
+          "reign_end": "1886",
+          "notable": false
+        },
+        {
+          "id": "bhanwar-pal",
+          "name_hi": "भंवर पाल देव",
+          "name_en": "Bhanwar Pal Deo",
+          "reign_start": "1886",
+          "reign_end": "1927",
+          "notable": true
+        },
+        {
+          "id": "bhom-pal",
+          "name_hi": "भोम पाल देव",
+          "name_en": "Bhom Pal Deo",
+          "reign_start": "1927",
+          "reign_end": "1947",
+          "notable": false
+        },
+        {
+          "id": "ganesh-pal-deo",
+          "name_hi": "गणेश पाल देव",
+          "name_en": "Ganesh Pal Deo",
+          "reign_start": "1947",
+          "reign_end": "1949 (ruling; titular to 1984)",
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 46,
+  "golden_period": "Gopal Singh (1724/25-1757, accession year disputed): extended rule over 253 villages across Chambal to Vijaypur, borders within 15 km of Gwalior, built Gopal/Madan Mohan/Kalyan temples, Tripolia, Diwan-e-Aam, present City Palace form; Mahi Maratib tradition (donor/year disputed); died issueless 1757.",
+  "connections": [
+    "Cadet/heir lines: Hadoti (Rao Kirti Pal, recognised next-heir line, supplied adopted rulers), Ramathra (Bhoj Pal), Inayati (Bhup Pal), Padampura (Sujan Pal line), Jawahargarh (Jawahar Pal); no second sovereign Jadaun princely state in Rajputana; Sabalgarh/Jadonwati was a tract/refuge in Gwalior territory",
+    "Marriages Bundi: Anand Kanwarji-Chatar Sal, Shyam Kanwarji-Anirudh Singh, Amrit Kanwarji-Bishan Singh (1785 in older mirror)",
+    "Marriages Jaipur: Indra Kanwarji-Sawai Jai Singh II (probable duplicate listing in genealogy), Indra Kanwarji d/o Manik Pal-Sawai Pratap Singh; years not found",
+    "Marriages Kota: d/o Manik Pal-Kishor Singh II, d/o Pratap Pal-Shatrusal Singh II; years not found",
+    "Marriage Sirohi: Madan Pal-Phool Kunwar 1867, no issue, succession passed to Hadoti line",
+    "Mughal: Gopal Das mansabdar of 2000 under Akbar, Deccan/Daulatabad service; Agra Fort foundation by his hand is tradition ('said to have')",
+    "Maratha: Rs 25,000 annual tribute, Masalpur/Machalpur made over to Peshwa in lieu, ceded to British by Treaty of Poona 1817",
+    "British: Harbaksh Pal treaty 9 Nov 1817, first in Rajputana under Hastings subordinate-isolation series; tribute relinquished, troops on requisition, Chambal restoration guarantee refused",
+    "Lapse crisis 1852-54 reversed; Madan Pal recognised 14 Mar 1854; 1857 Kota relief, debt Rs 1,17,000 remitted, salute 15 to 17 guns, GCSI, adoption sanad 1862",
+    "Accession signed 4 Aug 1947, accepted 16 Aug 1947; Matsya Union inaugurated 18 Mar 1948 (Rajasthan sources 17 Mar), Ganesh Pal Deputy Rajpramukh; merged Greater Rajasthan 15 May 1949; privy purse Rs 1,05,000 confirmed"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Karauli_State",
+    "https://rajputs.net/view/karauli",
+    "https://en.wikipedia.org/wiki/Bijai_Garh",
+    "https://jainqq.org/explore/001744/109",
+    "https://historyofjadon.info/historical-review-on-krishnvanshi-yadava-rajputs-of-karauli/",
+    "https://archive.org/stream/in.ernet.dli.2015.14569/2015.14569.The-Imperial-Gazetteer-Of-India--vol-xv_djvu.txt",
+    "https://en.wikisource.org/wiki/Page:The_Imperial_Durbar_Album_of_the_Indian_princes,_chiefs_and_zamindars.djvu/76",
+    "https://rajras.in/ras/pre/rajasthan/districts/karauli/",
+    "https://www.tourism.rajasthan.gov.in/karauli.html",
+    "https://en.wikipedia.org/wiki/Ganesh_Pal_Deo",
+    "https://en.wikipedia.org/wiki/Madan_Pal",
+    "https://censusindia.gov.in/nada/index.php/catalog/1065/download/3274/DH_2011_0809_PART_B_DCHB_KARAULI.pdf"
+  ],
+  "verified": true,
+  "uncertain": [
+    "Numbered 1st-23rd list not recoverable; early names exceed official count, some collateral/duplicated - do not assign numbers 1-23",
+    "Jadaun identity of 1043 Bayana Vijaypala disputed (Kacchapaghata identification)",
+    "Timan Pal reign/extent, Arjun Pal 1348 founding (variants 1318/1346), capital-in-1650 claim",
+    "Gopal Singh accession 1724/1725/1734 and Mahi Maratib donor/year",
+    "Most marriage years; Jai Singh II marriage probable duplicate in genealogy",
+    "NCERT/Rajasthan board text not found openly accessible"
+  ]
+}
