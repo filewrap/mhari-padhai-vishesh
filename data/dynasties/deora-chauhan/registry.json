@@ -1,0 +1,318 @@
+{
+  "id": "deora-chauhan",
+  "name_hi": "देवड़ा चौहान (सिरोही)",
+  "name_en": "Deora Chauhan (Sirohi)",
+  "group": "inside_rajasthan",
+  "origin_summary_en": "Traditional genealogy: Deora sept of Songara Chauhans of Jalore (from Nadol Chahamanas), named from Rao Deoraj/Pratap (1228-1250), son of Man/Maha Singh, younger son of Udai Singh of Jalore; Vijayraj acquired Mandar/Badgaon; Lumba seized Abu/Chandravati from Chandravati Paramaras, conventionally 1311. Inscriptional reconstruction (Dasharatha Sharma): Manavasimha, elder son of Samarasimha of Jalor -> Pratapamalla -> Vijada -> Lavanyakarna (succeeded first, omitted in conventional lists) -> Lumbha; Abu conquest between 1299 and 1315, Deora rule proven by 1315/1320 inscriptions. Capitals Chandravati, Shivpuri (1405, Shivbhan), Sirohi (1425, Sahasmal). Counting rule: 32 proclaimed rulers Lumba to Tej Ram Singh (Varisal I from 1673, regents excluded) + Lavanyakarna pre-Lumba + regent Udai Singh II = 34 registry persons. Conventional 33 double-counts 1673-1676. Hereditary Maharao title only from 1889 (Kesari Singh); earlier rulers were Rao. No NCERT/Rajasthan Board dynastic account accessed; RBSE material covers only merger.",
+  "origin_disputed": true,
+  "founder": "Rao Lumba (traditional founder of Sirohi state, c.1311); Lavanyakarna inscriptional pre-Lumba Deora ruler",
+  "branches": [
+    {
+      "id": "sirohi",
+      "name_hi": "सिरोही",
+      "name_en": "Sirohi",
+      "area": "Sirohi-Abu-Chandravati (single ruling line; Deora thikanas are cadet estates, not ruling branches)",
+      "period": "c.1311-1947",
+      "person_count": 34,
+      "persons": [
+        {
+          "id": "lavanyakarna",
+          "name_hi": "लावण्यकर्ण",
+          "name_en": "Lavanyakarna",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": true
+        },
+        {
+          "id": "lumba",
+          "name_hi": "राव लुम्बा",
+          "name_en": "Rao Lumba",
+          "reign_start": 1311,
+          "reign_end": 1321,
+          "notable": true
+        },
+        {
+          "id": "tej-singh",
+          "name_hi": "राव तेज सिंह",
+          "name_en": "Rao Tej Singh",
+          "reign_start": 1321,
+          "reign_end": 1336,
+          "notable": false
+        },
+        {
+          "id": "kanhar-dev",
+          "name_hi": "राव कान्हर देव",
+          "name_en": "Rao Kanhar Dev",
+          "reign_start": 1336,
+          "reign_end": 1343,
+          "notable": false
+        },
+        {
+          "id": "samant-singh",
+          "name_hi": "राव सामंत सिंह",
+          "name_en": "Rao Samant Singh",
+          "reign_start": 1343,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "salkha",
+          "name_hi": "राव सलखा",
+          "name_en": "Rao Salkha",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "ranmal",
+          "name_hi": "राव रणमल",
+          "name_en": "Rao Ranmal",
+          "reign_start": null,
+          "reign_end": 1392,
+          "notable": false
+        },
+        {
+          "id": "shivbhan",
+          "name_hi": "राव शिवभाण",
+          "name_en": "Rao Shivbhan",
+          "reign_start": 1392,
+          "reign_end": 1424,
+          "notable": true
+        },
+        {
+          "id": "sahasmal",
+          "name_hi": "राव सहसमल",
+          "name_en": "Rao Sahasmal",
+          "reign_start": 1424,
+          "reign_end": 1451,
+          "notable": true
+        },
+        {
+          "id": "lakha",
+          "name_hi": "राव लाखा",
+          "name_en": "Rao Lakha",
+          "reign_start": 1451,
+          "reign_end": 1483,
+          "notable": true
+        },
+        {
+          "id": "jagmal-i",
+          "name_hi": "राव जगमाल प्रथम",
+          "name_en": "Rao Jagmal I",
+          "reign_start": 1483,
+          "reign_end": 1523,
+          "notable": true
+        },
+        {
+          "id": "akheraj-i",
+          "name_hi": "अखैराज प्रथम",
+          "name_en": "Akheraj I",
+          "reign_start": 1523,
+          "reign_end": 1533,
+          "notable": true
+        },
+        {
+          "id": "rai-singh-i",
+          "name_hi": "रायसिंह प्रथम",
+          "name_en": "Rai Singh I",
+          "reign_start": 1533,
+          "reign_end": 1543,
+          "notable": false
+        },
+        {
+          "id": "dudaji",
+          "name_hi": "दूदा",
+          "name_en": "Dudaji (Durjan Sal)",
+          "reign_start": 1543,
+          "reign_end": 1553,
+          "notable": false
+        },
+        {
+          "id": "udai-singh-i",
+          "name_hi": "उदयसिंह प्रथम",
+          "name_en": "Udai Singh I",
+          "reign_start": 1553,
+          "reign_end": 1562,
+          "notable": false
+        },
+        {
+          "id": "man-singh-ii",
+          "name_hi": "मानसिंह द्वितीय",
+          "name_en": "Man Singh II",
+          "reign_start": 1562,
+          "reign_end": 1572,
+          "notable": false
+        },
+        {
+          "id": "surtan-i",
+          "name_hi": "सुरताण प्रथम",
+          "name_en": "Surtan Singh I",
+          "reign_start": 1572,
+          "reign_end": 1610,
+          "notable": true
+        },
+        {
+          "id": "rai-singh-ii",
+          "name_hi": "रायसिंह द्वितीय",
+          "name_en": "Rai Singh II",
+          "reign_start": 1610,
+          "reign_end": 1620,
+          "notable": false
+        },
+        {
+          "id": "akheraj-ii",
+          "name_hi": "अखैराज द्वितीय",
+          "name_en": "Akheraj II",
+          "reign_start": 1620,
+          "reign_end": 1673,
+          "notable": true
+        },
+        {
+          "id": "udai-singh-ii-regent",
+          "name_hi": "उदयसिंह द्वितीय (संरक्षक)",
+          "name_en": "Udai Singh II (regent)",
+          "reign_start": 1673,
+          "reign_end": 1676,
+          "notable": false
+        },
+        {
+          "id": "varisal-i",
+          "name_hi": "वैरीसाल प्रथम",
+          "name_en": "Varisal I",
+          "reign_start": 1673,
+          "reign_end": 1697,
+          "notable": false
+        },
+        {
+          "id": "surtan-ii",
+          "name_hi": "सुरताण द्वितीय",
+          "name_en": "Surtan Singh II",
+          "reign_start": 1697,
+          "reign_end": 1697,
+          "notable": false
+        },
+        {
+          "id": "chattarsal",
+          "name_hi": "छत्रसाल",
+          "name_en": "Chattarsal",
+          "reign_start": 1697,
+          "reign_end": 1705,
+          "notable": false
+        },
+        {
+          "id": "man-singh-iii",
+          "name_hi": "मानसिंह तृतीय",
+          "name_en": "Man Singh III",
+          "reign_start": 1705,
+          "reign_end": 1749,
+          "notable": true
+        },
+        {
+          "id": "prithviraj",
+          "name_hi": "पृथ्वीराज",
+          "name_en": "Prithviraj",
+          "reign_start": 1749,
+          "reign_end": 1772,
+          "notable": false
+        },
+        {
+          "id": "takhat-singh",
+          "name_hi": "तख्तसिंह",
+          "name_en": "Takhat Singh",
+          "reign_start": 1772,
+          "reign_end": 1781,
+          "notable": false
+        },
+        {
+          "id": "jagat-singh",
+          "name_hi": "जगतसिंह",
+          "name_en": "Jagat Singh",
+          "reign_start": 1781,
+          "reign_end": 1782,
+          "notable": false
+        },
+        {
+          "id": "bairisal-ii",
+          "name_hi": "वैरीसाल द्वितीय",
+          "name_en": "Bairisal II",
+          "reign_start": 1782,
+          "reign_end": 1809,
+          "notable": false
+        },
+        {
+          "id": "udaibhan-singh",
+          "name_hi": "उदयभाणसिंह",
+          "name_en": "Udaibhan Singh",
+          "reign_start": 1809,
+          "reign_end": 1847,
+          "notable": false
+        },
+        {
+          "id": "sheo-singh",
+          "name_hi": "शिवसिंह",
+          "name_en": "Sheo Singh",
+          "reign_start": 1847,
+          "reign_end": 1862,
+          "notable": true
+        },
+        {
+          "id": "umaid-singh-ii",
+          "name_hi": "उम्मेदसिंह द्वितीय",
+          "name_en": "Umaid Singh II",
+          "reign_start": 1862,
+          "reign_end": 1875,
+          "notable": false
+        },
+        {
+          "id": "kesari-singh",
+          "name_hi": "केशरीसिंह",
+          "name_en": "Kesari Singh",
+          "reign_start": 1875,
+          "reign_end": 1920,
+          "notable": true
+        },
+        {
+          "id": "sarup-ram-singh",
+          "name_hi": "स्वरूप रामसिंह",
+          "name_en": "Sarup Ram Singh",
+          "reign_start": 1920,
+          "reign_end": 1946,
+          "notable": true
+        },
+        {
+          "id": "tej-ram-singh",
+          "name_hi": "तेज रामसिंह",
+          "name_en": "Tej Ram Singh",
+          "reign_start": 1946,
+          "reign_end": 1947,
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 34,
+  "golden_period": "No single source-established golden period. Relative peaks: 1425-1527 consolidation/recognition (Sirohi founded 1425, Abu lost to Kumbha 1452, recovered/recognised under Lakha/Jagmal I, Khanwa 1527); 1572-1610 Surtan I resistance fame (Dattani 1583, but submissions/annexation); 1875-1920 Kesari Singh administration under British paramountcy.",
+  "connections": [
+    "Mewar: Kumbha rebuilt/renamed Paramara Achalgarh 1452, master of Abu before 1452; Lakha recovered Abu 1457 (Royal Ark, Gujarat help); Jagmal I married Maharana Raimal's daughter c.1475, Abu title recognised; reverse marriages Raimal-Champa Kanwar/Raj Kanwar; Akheraj I with Sanga at Khanwa 1527 (tradition); Man Singh II's daughter married Jagmal Sisodia, Akbar gave him half Sirohi 1581, killed at Dattani 17 Oct 1583, imperial commander Rai Singh son of Chandrasen of Marwar (Ojha), not Bikaner.",
+    "Marwar: Padma Bai of Sirohi married Maldeo; Jas Kanwar daughter of Man Singh III married Abhai Singh c.1730 (not Umaid); Jodhpur suzerainty claim disallowed after inquiry before 1823 treaty.",
+    "Mughal: Surtan I submission 1573, rebellion 1576, annexation to Ajmer 1580, restoration, half-state to Jagmal 1581-83 (Royal Ark based); no verified mansab found.",
+    "British: treaty 11 Sept 1823, ratified 31 Oct 1823, last Rajputana state, Sheo Singh Rao Regent for life; Abu sanatorium consent 1843, lands leased 1845, permanent lease 1917, retroceded 19 July 1947; Kesari Singh hereditary Maharao 1889, 15-gun salute.",
+    "Integration: agreement 8 Nov 1948; Bombay administration 5 Jan 1949; partition 25 Jan 1950 Abu Road/part Delwara (304 sq miles) to Bombay, remainder Rajasthan; Abu returned 1 Nov 1956.",
+    "Excluded de facto/co-ruler names recorded, not in 34: Bija Singh disputed Surtan succession c.1572-73, Kalla Deora briefly deposed Surtan, Jagmal Sisodia co-ruler half Sirohi 1581-83; titular Abhai Singh (1950-1998) and Raghubir Singh (1998-) excluded; regent Krishna Kunverba 1946-49 excluded.",
+    "Dilwara temples and Achalgarh are not Deora builds (Jain ministers 1031/1230; Paramara fort rebuilt by Kumbha 1452); Deora role repair/patronage."
+  ],
+  "sources": [
+    "https://www.royalark.net/India/sirohi2.htm",
+    "https://www.royalark.net/India/sirohi3.htm",
+    "http://www.royalark.net/India/sirohi4.htm",
+    "https://www.royalark.net/India/sirohi6.htm",
+    "https://www.royalark.net/India/sirohi8.htm",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Sirohi",
+    "https://en.wikipedia.org/wiki/Deora_(clan)",
+    "http://indike.org/pramana/ins.general.sharma-1959.c35",
+    "https://archive.org/stream/in.ernet.dli.2015.34473/2015.34473.History-Of-Sirohi-Raj_djvu.txt",
+    "https://archive.org/stream/in.ernet.dli.2015.146822/2015.146822.Rajasthan-Distict-Gazetteers-Sirohi_djvu.txt",
+    "https://en.wikisource.org/wiki/Page:The_Imperial_Durbar_Album_of_the_Indian_princes,_chiefs_and_zamindars.djvu/114"
+  ],
+  "verified": true
+}

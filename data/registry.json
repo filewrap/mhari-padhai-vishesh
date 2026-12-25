@@ -14,9 +14,9 @@
       "id": "guhila-sisodia",
       "name_hi": "गुहिल-सिसोदिया (मेवाड़)",
       "group": "inside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 182
     },
     {
       "id": "chauhan-ajmer",
@@ -38,9 +38,9 @@
       "id": "deora-chauhan",
       "name_hi": "देवड़ा चौहान (सिरोही)",
       "group": "inside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 34
     },
     {
       "id": "songara-chauhan",
