@@ -3,9 +3,9 @@
   "name_hi": "गुप्त",
   "name_en": "Gupta",
   "group": "india",
-  "origin_summary_en": "Dynasty founded by Gupta (conventionally Sri Gupta, 'Sri' being an honorific), followed by his son Ghatotkacha; both held only the title Maharaja and are known from later genealogies, with no securely surviving inscription or coin of their own. Chandragupta 1 (c.319) first took Maharajadhiraja and married Lichchhavi princess Kumaradevi (proven by genealogy and Chandragupta-Kumaradevi coins); the Gupta era begins c.319-320. Homeland (Magadha vs northern Bengal vs lower Ganga-Yamuna Doab), caste, and what the Lichchhavi marriage brought in territory are disputed; 'dowry of Magadha' is inference, not fact. Rajasthan link: Samudragupta's Allahabad prashasti places Malava, Arjunayana and Yaudheya ganas covering parts of eastern/south-eastern/northern present Rajasthan in the tributary frontier category (tribute, obedience, court attendance), not annexed; closer feudatory sphere in eastern Rajasthan-Malwa under Chandragupta II-Kumaragupta 1 (Bayana hoard of 1,821 recovered Gupta gold coins, Aulikara Gangdhar inscription in Jhalawar 423-424). Direct imperial administration over Rajasthan as a whole, especially the western desert, is not proven; influence weakened after c.467 and was largely gone from the west by c.500.",
+  "origin_summary_en": "Dynasty founded by Gupta (conventionally Sri Gupta, 'Sri' being an honorific), followed by his son Ghatotkacha; both held only the title Maharaja and are known from later genealogies, with no securely surviving inscription or coin of their own. Chandragupta I (c.319) first took Maharajadhiraja and married Lichchhavi princess Kumaradevi (proven by genealogy and Chandragupta-Kumaradevi coins); the Gupta era begins c.319-320. Homeland (Magadha vs northern Bengal vs lower Ganga-Yamuna Doab), caste, and what the Lichchhavi marriage brought in territory are disputed; 'dowry of Magadha' is inference, not fact. Rajasthan link: Samudragupta's Allahabad prashasti places Malava, Arjunayana and Yaudheya ganas covering parts of eastern/south-eastern/northern present Rajasthan in the tributary frontier category (tribute, obedience, court attendance), not annexed; closer feudatory sphere in eastern Rajasthan-Malwa under Chandragupta II-Kumaragupta I (Bayana hoard of 1,821 recovered Gupta gold coins, Aulikara Gangdhar inscription in Jhalawar 423-424). Direct imperial administration over Rajasthan as a whole, especially the western desert, is not proven; influence weakened after c.467 and was largely gone from the west by c.500.",
   "origin_disputed": true,
-  "founder": "Gupta (Sri Gupta) for the dynasty; Chandragupta 1 for the empire",
+  "founder": "Gupta (Sri Gupta) for the dynasty; Chandragupta I for the empire",
   "branches": [
     {
       "id": "pre-imperial",
@@ -43,8 +43,8 @@
       "persons": [
         {
           "id": "chandragupta-i",
-          "name_hi": "चंद्रगुप्त 1",
-          "name_en": "Chandragupta 1",
+          "name_hi": "चंद्रगुप्त प्रथम",
+          "name_en": "Chandragupta I",
           "reign_start": "c.319",
           "reign_end": "c.335",
           "notable": true
@@ -59,16 +59,16 @@
         },
         {
           "id": "chandragupta-ii",
-          "name_hi": "चंद्रगुप्त 2 विक्रमादित्य",
-          "name_en": "Chandragupta 2 Vikramaditya",
+          "name_hi": "चंद्रगुप्त द्वितीय विक्रमादित्य",
+          "name_en": "Chandragupta II Vikramaditya",
           "reign_start": "c.375",
           "reign_end": "c.415",
           "notable": true
         },
         {
           "id": "kumaragupta-i",
-          "name_hi": "कुमारगुप्त 1",
-          "name_en": "Kumaragupta 1",
+          "name_hi": "कुमारगुप्त प्रथम",
+          "name_en": "Kumaragupta I",
           "reign_start": "c.415",
           "reign_end": "c.455",
           "notable": true
@@ -91,8 +91,8 @@
         },
         {
           "id": "kumaragupta-ii",
-          "name_hi": "कुमारगुप्त 2",
-          "name_en": "Kumaragupta 2",
+          "name_hi": "कुमारगुप्त द्वितीय",
+          "name_en": "Kumaragupta II",
           "reign_start": "c.473",
           "reign_end": "c.476",
           "notable": false
@@ -115,8 +115,8 @@
         },
         {
           "id": "kumaragupta-iii",
-          "name_hi": "कुमारगुप्त 3",
-          "name_en": "Kumaragupta 3",
+          "name_hi": "कुमारगुप्त तृतीय",
+          "name_en": "Kumaragupta III",
           "reign_start": "c.530",
           "reign_end": "c.540",
           "notable": false
@@ -207,8 +207,8 @@
         },
         {
           "id": "jivitagupta-i",
-          "name_hi": "जीवितगुप्त 1",
-          "name_en": "Jivitagupta 1",
+          "name_hi": "जीवितगुप्त प्रथम",
+          "name_en": "Jivitagupta I",
           "reign_start": "",
           "reign_end": "",
           "notable": false
@@ -255,8 +255,8 @@
         },
         {
           "id": "devagupta-ii",
-          "name_hi": "देवगुप्त 2",
-          "name_en": "Devagupta 2",
+          "name_hi": "देवगुप्त द्वितीय",
+          "name_en": "Devagupta II",
           "reign_start": "",
           "reign_end": "",
           "notable": false
@@ -271,8 +271,8 @@
         },
         {
           "id": "jivitagupta-ii",
-          "name_hi": "जीवितगुप्त 2",
-          "name_en": "Jivitagupta 2",
+          "name_hi": "जीवितगुप्त द्वितीय",
+          "name_en": "Jivitagupta II",
           "reign_start": "",
           "reign_end": "c.750",
           "notable": false
@@ -281,14 +281,14 @@
     }
   ],
   "total_person_count": 29,
-  "golden_period": "Peak Samudragupta to Skandagupta (c.335-467), cultural zenith usually Chandragupta II-Kumaragupta 1 (c.375-455): political unity, gold coinage, Sanskrit literature, mathematics/astronomy, temple art, Nalanda's rise. 'Golden age' label is debated as elite-centred; caste rigidity, untouchability and land-grant feudalisation belong to the same period.",
+  "golden_period": "Peak Samudragupta to Skandagupta (c.335-467), cultural zenith usually Chandragupta II-Kumaragupta I (c.375-455): political unity, gold coinage, Sanskrit literature, mathematics/astronomy, temple art, Nalanda's rise. 'Golden age' label is debated as elite-centred; caste rigidity, untouchability and land-grant feudalisation belong to the same period.",
   "connections": [
-    "Lichchhavi marriage: Chandragupta 1 + Kumaradevi, founding alliance; Samudragupta called Lichchhavi-dauhitra",
+    "Lichchhavi marriage: Chandragupta I + Kumaradevi, founding alliance; Samudragupta called Lichchhavi-dauhitra",
     "Naga marriage: Chandragupta 2 + Kuberanaga, mother of Prabhavatigupta",
-    "Vakataka marriage: Prabhavatigupta + Rudrasena 2; she was regent c.390 for about 20 years, Gupta influence without annexation",
+    "Vakataka marriage: Prabhavatigupta + Rudrasena II; she was regent c.390 for about 20 years, Gupta influence without annexation",
     "Kadamba marriage: Kakusthavarman's daughters married into Gupta and other houses (Talagunda inscription); exact Gupta groom not securely named",
     "Rajasthan ganas Malava/Arjunayana/Yaudheya tributary to Samudragupta per Allahabad prashasti, not annexed; Madrakas were Punjab, not Rajasthan",
-    "Chandragupta 2 defeated Western Kshatrapas (Rudrasimha 3), annexed Malwa-Gujarat-Saurashtra; fresh silver drachms imitating Kshatrapa coinage with Garuda reverse, physical overstrike not proven",
+    "Chandragupta 2 defeated Western Kshatrapas (Rudrasimha III), annexed Malwa-Gujarat-Saurashtra; fresh silver drachms imitating Kshatrapa coinage with Garuda reverse, physical overstrike not proven",
     "Skandagupta defeated Pushyamitras and repelled Hunas (Bhitari inscription); later Toramana/Mihirakula broke through late 5th-early 6th century",
     "Bayana hoard: 1,821 recovered Gupta gold coins near Bharatpur, Chandragupta 2 most numerous, none after Skandagupta; proves monetary presence, not a mint or direct administration",
     "Decline: Huna invasions, succession disputes, feudatories turning independent (Maitraka, Maukhari, Later Gupta), land grants, fiscal strain; empire dissolved c.550",

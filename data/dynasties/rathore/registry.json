@@ -251,16 +251,16 @@
         },
         {
           "id": "rathore-marwar-maharaja-gaj-singh-i",
-          "name_hi": "महाराजा गज सिंह 1",
-          "name_en": "Maharaja Gaj Singh 1",
+          "name_hi": "महाराजा गज सिंह प्रथम",
+          "name_en": "Maharaja Gaj Singh I",
           "reign_start": 1619,
           "reign_end": 1638,
           "notable": true
         },
         {
           "id": "rathore-marwar-maharaja-jaswant-singh-i",
-          "name_hi": "महाराजा जसवंत सिंह 1",
-          "name_en": "Maharaja Jaswant Singh 1",
+          "name_hi": "महाराजा जसवंत सिंह प्रथम",
+          "name_en": "Maharaja Jaswant Singh I",
           "reign_start": 1638,
           "reign_end": 1678,
           "notable": true
@@ -345,8 +345,8 @@
         },
         {
           "id": "rathore-marwar-maharaja-jaswant-singh-ii",
-          "name_hi": "महाराजा जसवंत सिंह 2",
-          "name_en": "Maharaja Jaswant Singh 2",
+          "name_hi": "महाराजा जसवंत सिंह द्वितीय",
+          "name_en": "Maharaja Jaswant Singh II",
           "reign_start": 1873,
           "reign_end": 1895,
           "notable": true
@@ -515,8 +515,8 @@
         },
         {
           "id": "rathore-bikaner-maharaja-raj-singh-ii",
-          "name_hi": "महाराजा राज सिंह 2",
-          "name_en": "Maharaja Raj Singh 2",
+          "name_hi": "महाराजा राज सिंह द्वितीय",
+          "name_en": "Maharaja Raj Singh II",
           "reign_start": 1787,
           "reign_end": 1787,
           "notable": false,
@@ -769,8 +769,8 @@
     "kishangarh": "Sawant Singh 'Nagari Das' mid-18th century, Kishangarh painting and Bani Thani"
   },
   "connections": [
-    "Mughal marriages: Bikaner princesses (Kalyan Mal nieces) to Akbar 1570 Nagaur; Jagat Gosain of Marwar to Jahangir 1586, mother of Shah Jahan; Rai Singh daughter to Jahangir; Indira Kanwar of Marwar to Farrukhsiyar 1715",
-    "Mansab service: Bikaner from 1570, Marwar from Udai Singh 1583 after Chandrasen resistance, Kishangarh born of Jahangir jagir/mansab",
+    "Mughal marriages: Bikaner princesses (Kalyan Mal nieces) to Akbar I570 Nagaur; Jagat Gosain of Marwar to Jahangir 1586, mother of Shah Jahan; Rai Singh daughter to Jahangir; Indira Kanwar of Marwar to Farrukhsiyar 1715",
+    "Mansab service: Bikaner from 1570, Marwar from Udai Singh I583 after Chandrasen resistance, Kishangarh born of Jahangir jagir/mansab",
     "Maratha: heavy tribute/partition in Marwar 1756-1790; Bikaner largely escaped; Kishangarh paid no chauth",
     "British treaties 1818: Jodhpur 6 Jan, Bikaner 9 Mar, Kishangarh 26 Mar",
     "Integration: Kishangarh Rajasthan Union 25 Mar 1948; Jodhpur and Bikaner Greater Rajasthan 30 Mar 1949"

@@ -15,7 +15,7 @@ spouse: []
 sons: []
 daughters: []
 predecessor: "तोरमाण"
-successor: "अनिश्चित (सिक्का-सूची में नराण, कश्मीर में प्रवरसेन, पश्चिम में तोरमाण 2)"
+successor: "अनिश्चित (सिक्का-सूची में नराण, कश्मीर में प्रवरसेन, पश्चिम में तोरमाण द्वितीय)"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Mihirakula", "https://en.wikipedia.org/wiki/Alchon_Hun", "https://en.wikipedia.org/wiki/Mandasor_Pillar_Inscriptions_of_Yasodharman", "https://en.wikipedia.org/wiki/Gupta%E2%80%93Hunnic_Wars", "https://www.iranicaonline.org/articles/hunnic-coinage/", "https://www.livehistoryindia.com/story/eras/the-attack-of-the-hunas", "https://en.wikipedia.org/wiki/Baroli_Temples", "https://en.wikipedia.org/wiki/Sri_Pravarasena"]
 ---
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Mihirakula", "https://en.wikipedia.org/
 - पुत्र: कोई पुत्र ज्ञात नहीं है। उसका कोई पुत्र शासक बना हो, इसका प्रमाण नहीं मिला — उत्तराधिकारी के रूप में जो नाम आते हैं, वे पुत्र सिद्ध नहीं हैं।
 - पुत्री: कोई पुत्री ज्ञात नहीं है। किसी पुत्री के विवाह, बच्चों या आगे की कड़ी का प्रमाण नहीं मिला — स्पष्ट रूप से अज्ञात है।
 - पूर्ववर्ती शासक: पिता तोरमाण, लगभग 515 ई. तक।
-- उत्तराधिकारी: अनिश्चित। पुरानी सिक्का-सूची में उसके बाद नराण/नरेंद्र आता है, कश्मीर-गंधार में प्रवरसेन उसका उत्तराधिकारी माना जाता है, और पश्चिम की ओर तोरमाण 2 आता है। कोई एक निश्चित उत्तराधिकारी सिद्ध नहीं है।
+- उत्तराधिकारी: अनिश्चित। पुरानी सिक्का-सूची में उसके बाद नराण/नरेंद्र आता है, कश्मीर-गंधार में प्रवरसेन उसका उत्तराधिकारी माना जाता है, और पश्चिम की ओर तोरमाण द्वितीय आता है। कोई एक निश्चित उत्तराधिकारी सिद्ध नहीं है।
 
 ## शासनकाल
 - कब से कब तक: लगभग 515 ई. से लगभग 540/542 ई. तक। ग्वालियर अभिलेख उसके पंद्रहवें वर्ष का है, इसलिए शासन कम से कम पंद्रह वर्ष चला, यह सिद्ध है।

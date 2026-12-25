@@ -1,7 +1,7 @@
 ---
 id: "jankoji-scindia-1"
-name_hi: "जानकोजी सिंधिया 1"
-name_en: "Jankoji Rao Scindia 1"
+name_hi: "जानकोजी सिंधिया प्रथम"
+name_en: "Jankoji Rao Scindia I"
 childhood_name_hi: "अज्ञात"
 dynasty: "maratha"
 branch: "scindia-gwalior"
@@ -24,7 +24,7 @@ sources:
   - "https://coinindia.com/galleries-gwalior.html"
 ---
 
-# जानकोजी सिंधिया 1
+# जानकोजी सिंधिया प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात

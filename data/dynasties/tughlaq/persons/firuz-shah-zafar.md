@@ -14,7 +14,7 @@ mother: "ज्ञात नहीं"
 spouse: []
 sons: ["अबू बक्र शाह (केवल यदि ये ज़फ़र ख़ान ही हों — विवादित)"]
 daughters: []
-predecessor: "ग़ियासुद्दीन तुग़लक़ शाह 2 (प्रस्तावित क्रम, सिद्ध नहीं)"
+predecessor: "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय (प्रस्तावित क्रम, सिद्ध नहीं)"
 successor: "अबू बक्र शाह (प्रस्तावित क्रम, सिद्ध नहीं)"
 verified: true
 sources: ["https://www.britishmuseum.org/collection/object/C_1922-0424-1758", "https://archive.org/stream/in.ernet.dli.2015.71215/2015.71215.Bibliography-Of-Indian-Coins-Part-I_djvu.txt", "https://archive.org/stream/coinssultnsdehl01medagoog/coinssultnsdehl01medagoog_djvu.txt", "https://zenodo.org/records/16162095/files/bhlpart367727.pdf", "https://www.metmuseum.org/toah/hd/ssar/hd_ssar.htm", "https://branded.liveauctiongroup.com/Sultans-of-Delhi-Tughluq-dynasty-silver-tanka-of-Firuz-Shah-Zafar-1389-AD-Delhi-mint-unlisted_i58916914", "https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/"]
@@ -30,7 +30,7 @@ sources: ["https://www.britishmuseum.org/collection/object/C_1922-0424-1758", "h
 - पत्नी/पति: किसी पत्नी का प्रमाण नहीं मिला।
 - पुत्र: केवल एक प्रस्ताव के अनुसार अबू बक्र शाह इनके पुत्र थे, क्योंकि अबू बक्र ज़फ़र ख़ान के पुत्र थे और इस प्रस्ताव में फ़िरोज़ शाह ज़फ़र वही ज़फ़र ख़ान हैं। यह पहचान विवादित है, इसलिए पुत्र-संबंध भी सिद्ध नहीं है।
 - पुत्री: किसी पुत्री का प्रमाण नहीं मिला। अतः किसी पुत्री के विवाह, संतान या उससे आगे क्या हुआ, इसका कोई विवरण नहीं है।
-- पूर्ववर्ती शासक: प्रस्तावित क्रम में ग़ियासुद्दीन तुग़लक़ शाह 2; यह क्रम सिक्कों से अनुमानित है, इतिवृत्त में नहीं है।
+- पूर्ववर्ती शासक: प्रस्तावित क्रम में ग़ियासुद्दीन तुग़लक़ शाह द्वितीय; यह क्रम सिक्कों से अनुमानित है, इतिवृत्त में नहीं है।
 - उत्तराधिकारी: प्रस्तावित क्रम में अबू बक्र शाह; यह भी अनुमान है, सिद्ध तथ्य नहीं।
 
 ## शासनकाल

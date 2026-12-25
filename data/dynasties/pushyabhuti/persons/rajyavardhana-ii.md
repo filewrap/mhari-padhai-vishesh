@@ -1,7 +1,7 @@
 ---
 id: "rajyavardhana-ii"
-name_hi: "राज्यवर्धन 2"
-name_en: "Rajyavardhana 2"
+name_hi: "राज्यवर्धन द्वितीय"
+name_en: "Rajyavardhana II"
 childhood_name_hi: "अज्ञात"
 dynasty: "pushyabhuti"
 branch: "thaneshwar-kannauj"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://egyankosh.ac.in/bitstream/123456789/115669/3/Unit-13.pdf", "https://en.banglapedia.org/index.php?title=Shashanka", "http://indike.org/pramana/ins.general.tripathi-1937.c10", "https://www.hinduhistory.in/granth/harshacharita/"]
 ---
 
-# राज्यवर्धन 2
+# राज्यवर्धन द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला।

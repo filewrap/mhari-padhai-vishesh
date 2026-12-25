@@ -1,7 +1,7 @@
 ---
 id: "jivitagupta-i"
-name_hi: "जीवितगुप्त 1"
-name_en: "Jivitagupta 1"
+name_hi: "जीवितगुप्त प्रथम"
+name_en: "Jivitagupta I"
 childhood_name_hi: "अज्ञात"
 dynasty: "gupta"
 branch: "later-gupta"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Aphsad_inscription_of_Ādityasena", "https://en.wikipedia.org/wiki/Later_Guptas", "https://egyankosh.ac.in/bitstream/123456789/67713/1/Unit-7.pdf"]
 ---
 
-# जीवितगुप्त 1
+# जीवितगुप्त प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला।

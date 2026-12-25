@@ -6,9 +6,10 @@
       "id": "gurjara-pratihara",
       "name_hi": "गुर्जर-प्रतिहार",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 37
+      "person_count": 37,
+      "person_files": 37
     },
     {
       "id": "guhila-sisodia",
@@ -274,9 +275,10 @@
       "id": "mughal",
       "name_hi": "मुग़ल",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 20
+      "person_count": 20,
+      "person_files": 20
     },
     {
       "id": "tonk",

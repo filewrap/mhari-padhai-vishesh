@@ -15,7 +15,7 @@ spouse: ["अज्ञात — प्रमाण नहीं मिला"]
 sons: ["अज्ञात — कोई पुत्र राजा नहीं बना"]
 daughters: ["अज्ञात — प्रमाण नहीं मिला"]
 predecessor: "राम"
-successor: "कर्णदेव 2"
+successor: "कर्णदेव द्वितीय"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Vaghela_dynasty", "https://www.edgepedia.org/sarangadeva", "https://novel.plus/book/history-of-gujarat-gazetteer-of-the-bombay-presidency/chapter-16/", "https://archive.org/stream/somnath-the-shrine-eternal-kanaiyalal-munshi/Somnath%20The%20Shrine%20Eternal%20%28Kanaiyalal%20Munshi%29_djvu.txt"]
 ---
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Vaghela_dynasty", "https://www.edgepedi
 - पुत्र: ज्ञात नहीं; कोई पुत्र राजा नहीं बना।
 - पुत्री: अज्ञात; विवाह और संतान का प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: बड़ा भाई राम, जिसका अल्प शासन अनिश्चित है; कुछ सूचियों में सीधे अर्जुनदेव के बाद रखा जाता है।
-- उत्तराधिकारी: भतीजा कर्णदेव 2, राम का पुत्र।
+- उत्तराधिकारी: भतीजा कर्णदेव द्वितीय, राम का पुत्र।
 
 ## शासनकाल
 - कब से कब तक: लगभग 1275–1296 ईस्वी; कुछ गणनाओं में 1274–75 से 1296–97।

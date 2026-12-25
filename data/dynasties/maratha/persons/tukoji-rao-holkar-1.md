@@ -1,7 +1,7 @@
 ---
 id: "tukoji-rao-holkar-1"
-name_hi: "तुकोजी राव होलकर 1"
-name_en: "Tukoji Rao Holkar 1"
+name_hi: "तुकोजी राव होलकर प्रथम"
+name_en: "Tukoji Rao Holkar I"
 childhood_name_hi: "अज्ञात"
 dynasty: "maratha"
 branch: "holkar-indore"
@@ -9,17 +9,17 @@ reign_start: "1795"
 reign_end: "1797"
 reign_years: "2 वर्ष"
 capital_hi: "इंदौर"
-father: "तानूजी होलकर, गोद पिता मल्हार राव होलकर 1"
+father: "तानूजी होलकर, गोद पिता मल्हार राव होलकर प्रथम"
 mother: "अज्ञात"
 spouse: ["रखमाबाई होलकर", "राधाबाई होलकर"]
-sons: ["काशी राव होलकर", "मल्हार राव होलकर द्वितीय", "विठोजी राव होलकर", "यशवंत राव होलकर 1"]
+sons: ["काशी राव होलकर", "मल्हार राव होलकर द्वितीय", "विठोजी राव होलकर", "यशवंत राव होलकर प्रथम"]
 daughters: []
 predecessor: "अहिल्याबाई होलकर"
 successor: "काशी राव होलकर"
 verified: true
 sources: ["http://en.wikipedia.org/wiki/Tukoji_Rao_Holkar", "https://en.wikipedia.org/wiki/Gwalior_State", "https://www.royalark.net/India/indore3.htm"]
 ---
-# तुकोजी राव होलकर 1
+# तुकोजी राव होलकर प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।

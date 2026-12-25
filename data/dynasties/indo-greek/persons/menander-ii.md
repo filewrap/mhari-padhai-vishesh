@@ -1,7 +1,7 @@
 ---
 id: "menander-ii"
-name_hi: "मेनांडर 2"
-name_en: "Menander 2 Dikaios"
+name_hi: "मेनांडर द्वितीय"
+name_en: "Menander II Dikaios"
 childhood_name_hi: "अज्ञात"
 dynasty: "indo-greek"
 branch: "later-fragmented"
@@ -22,7 +22,7 @@ sources:
   - "https://en.wikipedia.org/wiki/History_of_the_Indo-Greek_Kingdom"
 ---
 
-# मेनांडर 2
+# मेनांडर द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई बचपन का नाम नहीं मिला)।

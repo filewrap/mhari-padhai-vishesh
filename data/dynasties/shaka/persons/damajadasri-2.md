@@ -1,7 +1,7 @@
 ---
 id: "damajadasri-2"
-name_hi: "दामजदश्री 2"
-name_en: "Damajadasri 2"
+name_hi: "दामजदश्री द्वितीय"
+name_en: "Damajadasri II"
 childhood_name_hi: "अज्ञात"
 dynasty: "shaka"
 branch: "kardamaka-chashtana"
@@ -9,7 +9,7 @@ reign_start: "लगभग 232"
 reign_end: "लगभग 239"
 reign_years: "लगभग सात वर्ष, क्षत्रप के रूप में"
 capital_hi: "उज्जैन, अनुमानित"
-father: "रुद्रसेन 1"
+father: "रुद्रसेन प्रथम"
 mother: "अज्ञात"
 spouse: []
 sons: []
@@ -20,19 +20,19 @@ verified: true
 sources: ["https://coinindia.com/WK-Legends.pdf", "https://en.wikipedia.org/wiki/List_of_Indo-Scythian_dynasties_and_rulers", "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_27/032581/350", "https://www.whatisindia.com/inscriptions/earlyguptakings/politicalhistory53.html", "https://esnible.github.io/jons/ONS_203.html", "http://okgw.hmlibrary.ac.in:8080/jspui/bitstream/123456789/448/8/08_chapter%202.pdf"]
 ---
 
-# दामजदश्री 2
+# दामजदश्री द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
 - जन्म: अज्ञात।
-- पिता: रुद्रसेन 1।
+- पिता: रुद्रसेन प्रथम।
 - माता: अज्ञात, प्रमाण नहीं मिला।
 - पत्नी/पति: अज्ञात, प्रमाण नहीं मिला।
 - पुत्र: अज्ञात।
 - पुत्री: अज्ञात।
 - पूर्ववर्ती शासक: दामसेन।
 - उत्तराधिकारी: वीरदामन।
-- ये रुद्रसेन 1 के पुत्र और पृथिवीसेन के भाई थे। सिक्के के पितृनाम-लेख से पिता का नाम ज्ञात होता है। ये दामसेन के पुत्र नहीं थे।
+- ये रुद्रसेन प्रथम के पुत्र और पृथिवीसेन के भाई थे। सिक्के के पितृनाम-लेख से पिता का नाम ज्ञात होता है। ये दामसेन के पुत्र नहीं थे।
 
 ## शासनकाल
 - कब से कब तक: सूची अनुसार लगभग 232 ईस्वी से लगभग 239 ईस्वी तक। तिथियां सिक्कों पर लिखे शक वर्षों से निकाली जाती हैं, इसलिए लगभग हैं।

@@ -3,9 +3,9 @@
   "name_hi": "हिंद-यवन",
   "name_en": "Indo-Greek",
   "group": "outside",
-  "origin_summary_en": "From Greco-Bactria north of Hindu Kush. Diodotus made Bactria independent c.255-250 BCE; Euthydemus 1 c.230-200 BCE; his son Demetrius 1 crossed Hindu Kush c.200-180 BCE into Kabul valley/Arachosia/Gandhara. Apollodotus 1 c.180-160 BCE often first properly Indo-Greek king south of Hindu Kush. Eucratides 1 usurped Bactria c.171-145 BCE creating western line. Never one unified kingdom; competing regional kingdoms, chronology mainly numismatic and disputed. Rajasthan: Yavana siege of Madhyamika (Nagari) in Patanjali c.150 BCE, attribution Demetrius/Menander disputed, Menander preferred; Bairat hoard 28 Indo-Greek coins incl. 16 Menander. Sustained rule over Rajasthan unproven; incursion + coin circulation/contact.",
+  "origin_summary_en": "From Greco-Bactria north of Hindu Kush. Diodotus made Bactria independent c.255-250 BCE; Euthydemus 1 c.230-200 BCE; his son Demetrius I crossed Hindu Kush c.200-180 BCE into Kabul valley/Arachosia/Gandhara. Apollodotus I c.180-160 BCE often first properly Indo-Greek king south of Hindu Kush. Eucratides 1 usurped Bactria c.171-145 BCE creating western line. Never one unified kingdom; competing regional kingdoms, chronology mainly numismatic and disputed. Rajasthan: Yavana siege of Madhyamika (Nagari) in Patanjali c.150 BCE, attribution Demetrius/Menander disputed, Menander preferred; Bairat hoard 28 Indo-Greek coins incl. 16 Menander. Sustained rule over Rajasthan unproven; incursion + coin circulation/contact.",
   "origin_disputed": true,
-  "founder": "Demetrius 1 (conventional); Apollodotus 1 first properly Indo-Greek south of Hindu Kush",
+  "founder": "Demetrius I (conventional); Apollodotus I first properly Indo-Greek south of Hindu Kush",
   "branches": [
     {
       "id": "euthydemid-eastern",
@@ -17,8 +17,8 @@
       "persons": [
         {
           "id": "demetrius-i",
-          "name_hi": "देमेत्रियस 1",
-          "name_en": "Demetrius 1",
+          "name_hi": "देमेत्रियस प्रथम",
+          "name_en": "Demetrius I",
           "reign_start": "c. 200 BCE",
           "reign_end": "c. 180/170 BCE",
           "notable": true,
@@ -47,8 +47,8 @@
         },
         {
           "id": "apollodotus-i",
-          "name_hi": "अपोलोडोटस 1",
-          "name_en": "Apollodotus 1",
+          "name_hi": "अपोलोडोटस प्रथम",
+          "name_en": "Apollodotus I",
           "reign_start": "c. 180 BCE",
           "reign_end": "c. 160 BCE",
           "notable": true,
@@ -57,8 +57,8 @@
         },
         {
           "id": "antimachus-ii",
-          "name_hi": "अंतिमाखस 2",
-          "name_en": "Antimachus 2 Nikephoros",
+          "name_hi": "अंतिमाखस द्वितीय",
+          "name_en": "Antimachus II Nikephoros",
           "reign_start": "c. 174/160 BCE",
           "reign_end": "c. 165/155 BCE",
           "notable": false,
@@ -67,8 +67,8 @@
         },
         {
           "id": "demetrius-ii",
-          "name_hi": "देमेत्रियस 2",
-          "name_en": "Demetrius 2",
+          "name_hi": "देमेत्रियस द्वितीय",
+          "name_en": "Demetrius II",
           "reign_start": "c. 175/155 BCE",
           "reign_end": "c. 170/150 BCE",
           "notable": false,
@@ -77,8 +77,8 @@
         },
         {
           "id": "menander-i",
-          "name_hi": "मेनांडर 1 (मिलिंद)",
-          "name_en": "Menander 1 Soter",
+          "name_hi": "मेनांडर प्रथम (मिलिंद)",
+          "name_en": "Menander I Soter",
           "reign_start": "c. 165/155 BCE",
           "reign_end": "c. 130 BCE",
           "notable": true,
@@ -97,8 +97,8 @@
         },
         {
           "id": "strato-i",
-          "name_hi": "स्त्रातो 1",
-          "name_en": "Strato 1",
+          "name_hi": "स्त्रातो प्रथम",
+          "name_en": "Strato I",
           "reign_start": "c. 130/125 BCE",
           "reign_end": "c. 110 BCE",
           "notable": false,
@@ -107,8 +107,8 @@
         },
         {
           "id": "heliokles-ii",
-          "name_hi": "हेलिओक्लीस 2",
-          "name_en": "Heliokles 2",
+          "name_hi": "हेलिओक्लीस द्वितीय",
+          "name_en": "Heliokles II",
           "reign_start": "c. 110 BCE",
           "reign_end": "c. 100 BCE",
           "notable": false,
@@ -127,8 +127,8 @@
         },
         {
           "id": "demetrius-iii",
-          "name_hi": "देमेत्रियस 3",
-          "name_en": "Demetrius 3 Aniketos",
+          "name_hi": "देमेत्रियस तृतीय",
+          "name_en": "Demetrius III Aniketos",
           "reign_start": "c. 100 BCE",
           "reign_end": "c. 100 BCE",
           "notable": false,
@@ -137,8 +137,8 @@
         },
         {
           "id": "apollodotus-ii",
-          "name_hi": "अपोलोडोटस 2",
-          "name_en": "Apollodotus 2",
+          "name_hi": "अपोलोडोटस द्वितीय",
+          "name_en": "Apollodotus II",
           "reign_start": "c. 80 BCE",
           "reign_end": "c. 65 BCE",
           "notable": false,
@@ -157,8 +157,8 @@
         },
         {
           "id": "zoilos-ii",
-          "name_hi": "ज़ोइलोस 2",
-          "name_en": "Zoilos 2",
+          "name_hi": "ज़ोइलोस द्वितीय",
+          "name_en": "Zoilos II",
           "reign_start": "c. 55 BCE",
           "reign_end": "c. 35 BCE",
           "notable": false,
@@ -177,8 +177,8 @@
         },
         {
           "id": "strato-ii",
-          "name_hi": "स्त्रातो 2",
-          "name_en": "Strato 2",
+          "name_hi": "स्त्रातो द्वितीय",
+          "name_en": "Strato II",
           "reign_start": "c. 25 BCE",
           "reign_end": "c. 10 CE",
           "notable": true,
@@ -187,8 +187,8 @@
         },
         {
           "id": "strato-iii",
-          "name_hi": "स्त्रातो 3",
-          "name_en": "Strato 3",
+          "name_hi": "स्त्रातो तृतीय",
+          "name_en": "Strato III",
           "reign_start": "c. 25 BCE",
           "reign_end": "c. 10 CE",
           "notable": false,
@@ -207,8 +207,8 @@
       "persons": [
         {
           "id": "zoilos-i",
-          "name_hi": "ज़ोइलोस 1",
-          "name_en": "Zoilos 1",
+          "name_hi": "ज़ोइलोस प्रथम",
+          "name_en": "Zoilos I",
           "reign_start": "c. 130 BCE",
           "reign_end": "c. 120 BCE",
           "notable": false,
@@ -337,8 +337,8 @@
         },
         {
           "id": "menander-ii",
-          "name_hi": "मेनांडर 2",
-          "name_en": "Menander 2 Dikaios",
+          "name_hi": "मेनांडर द्वितीय",
+          "name_en": "Menander II Dikaios",
           "reign_start": "c. 90 BCE (Senior: c. 65 BCE)",
           "reign_end": "c. 85 BCE",
           "notable": false,
@@ -399,12 +399,12 @@
     }
   ],
   "total_person_count": 36,
-  "counting_rule": "36 = 35 coin-issuing rulers south of Hindu Kush incl. Queen Agathokleia and Strato 3, plus inscription-only Theodamas. Conventional Bopearachchi-based count; over 30 is safest general wording. Borderline Bactrian rulers (Euthydemus 2, Antimachus 1, Eucratides 1, Plato, Eucratides 2, Heliocles 1) excluded from total; Heliocles 1 has 1 Bairat coin.",
+  "counting_rule": "36 = 35 coin-issuing rulers south of Hindu Kush incl. Queen Agathokleia and Strato III, plus inscription-only Theodamas. Conventional Bopearachchi-based count; over 30 is safest general wording. Borderline Bactrian rulers (Euthydemus 2, Antimachus 1, Eucratides 1, Plato, Eucratides 2, Heliocles 1) excluded from total; Heliocles 1 has 1 Bairat coin.",
   "golden_period": "Menander 1 (Milinda), c.165/155-130 BCE: largest extent Kabul valley to Punjab toward Mathura, capital Sagala/Sialkot, most widespread coinage, Milindapanha dialogue with Nagasena. Far campaigns/annexations disputed.",
   "connections": [
     "Shunga wars: Patanjali Saketa and Madhyamika sieges; Yuga Purana Yavana advance; Vasumitra defeated Yavanas on Sindhu (later Kalidasa)",
     "Heliodorus, envoy of Antialcidas of Taxila, Besnagar Garuda pillar to Vasudeva at Bhagabhadra court, late 2nd c. BCE conventionally c.113 BCE — diplomacy, not rule over Vidisha/Rajasthan",
-    "Bairat coin hoard: Heliocles 1 1, Apollodotus 1, Menander 16, Antialcidas 1, Strato 1 2, Antimachus 2 1, Hermaeus+Calliope 2, Hermaeus 4 = 28 Indo-Greek + 8 punch-marked",
+    "Bairat coin hoard: Heliocles 1 1, Apollodotus I, Menander 16, Antialcidas 1, Strato I 2, Antimachus 2 1, Hermaeus+Calliope 2, Hermaeus 4 = 28 Indo-Greek + 8 punch-marked",
     "Decline: Yuezhi took Bactria c.130 BCE; Maues/Moga Indo-Scythian c.90-80 BCE; Azes 1 ended Gandhara Greek rule c.55-47 BCE; Rajuvula ended Strato II/III eastern Punjab c.10 CE; Kushans inherited Greek script/coin forms",
     "No Indo-Greek royal inscription, mint or administrative record found in Rajasthan; Hathibada-Ghosundi inscription is local Sarvatata, not Greek"
   ],

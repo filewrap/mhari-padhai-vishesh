@@ -1,7 +1,7 @@
 ---
 id: "masud-2"
-name_hi: "मसऊद 2"
-name_en: "Masud 2"
+name_hi: "मसऊद द्वितीय"
+name_en: "Masud II"
 childhood_name_hi: "अज्ञात"
 dynasty: "ghaznavid"
 branch: "ghazni-lahore"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.iranicaonline.org/articles/ghaznavids/", "https://en.wikipedia.org/wiki/Mas%27ud_II_of_Ghazni"]
 ---
 
-# मसऊद 2
+# मसऊद द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात; वह स्वयं शिशु अथवा बालक था। अबू जाफ़र कुन्नियत बताई जाती है, बचपन का नाम नहीं।

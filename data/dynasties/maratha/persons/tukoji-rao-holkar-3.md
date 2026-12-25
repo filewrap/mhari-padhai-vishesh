@@ -1,7 +1,7 @@
 ---
 id: "tukoji-rao-holkar-3"
-name_hi: "तुकोजी राव होलकर 3"
-name_en: "Tukoji Rao Holkar 3"
+name_hi: "तुकोजी राव होलकर तृतीय"
+name_en: "Tukoji Rao Holkar III"
 childhood_name_hi: "अज्ञात"
 dynasty: "maratha"
 branch: "holkar-indore"
@@ -12,15 +12,15 @@ capital_hi: "इंदौर"
 father: "शिवाजी राव होलकर"
 mother: "सीताबाई होलकर"
 spouse: ["चंद्रावती गावड़े होलकर", "इंदिरा तालचेरकर होलकर", "शर्मिष्ठा देवी होलकर (नैन्सी ऐन मिलर, विवाह त्याग के बाद 1928)"]
-sons: ["यशवंत राव होलकर 2"]
+sons: ["यशवंत राव होलकर द्वितीय"]
 daughters: ["मनोरमा राजे होलकर", "सीता राजे घाटगे", "सुमित्रा राजे होलकर", "अज्ञात नाम की तीन पुत्रियां"]
 predecessor: "शिवाजी राव होलकर"
-successor: "यशवंत राव होलकर 2"
+successor: "यशवंत राव होलकर द्वितीय"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Tukojirao_Holkar_III", "https://testbook.com/mppsc-preparation/holkar-dynasty", "https://censusindia.gov.in/nada/index.php/catalog/713/download/2500/DH_2011_2322_PART_B_DCHB_INDORE.pdf", "https://centipedia.org/articles/indore-state"]
 ---
 
-# तुकोजी राव होलकर 3
+# तुकोजी राव होलकर तृतीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Tukojirao_Holkar_III", "https://testboo
 - पुत्र: एकमात्र पुत्र यशवंत राव द्वितीय (चंद्रावती से, उत्तराधिकारी)।
 - पुत्री: कुल छह पुत्रियां बताई जाती हैं — मनोरमा राजे (चंद्रावती से, युवावस्था में क्षय रोग से मृत्यु), इंदिरा से एक पुत्री (मृत्यु 1925, आयु 10 वर्ष), शर्मिष्ठा से चार पुत्रियां जिनमें सुमित्रा राजे व सीता राजे के नाम मिलते हैं; शेष नाम अज्ञात।
 - पूर्ववर्ती शासक: शिवाजी राव होलकर (पिता)।
-- उत्तराधिकारी: यशवंत राव होलकर 2 (पुत्र)।
+- उत्तराधिकारी: यशवंत राव होलकर द्वितीय (पुत्र)।
 
 ## शासनकाल
 - कब से कब तक: 31 जनवरी 1903 से 26 फरवरी 1926 (त्यागपत्र)।

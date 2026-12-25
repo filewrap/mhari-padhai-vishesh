@@ -1,7 +1,7 @@
 ---
 id: "rajyavardhana-i"
-name_hi: "राज्यवर्धन 1"
-name_en: "Rajyavardhana 1"
+name_hi: "राज्यवर्धन प्रथम"
+name_en: "Rajyavardhana I"
 childhood_name_hi: "अज्ञात"
 dynasty: "pushyabhuti"
 branch: "thaneshwar-kannauj"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Vardhana_dynasty", "https://egyankosh.ac.in/bitstream/123456789/115669/3/Unit-13.pdf", "https://jainqq.org/explore/032575/96", "https://jainqq.org/explore/032555/91", "https://www.worldhistory.org/Pushyabhuti_Dynasty/"]
 ---
 
-# राज्यवर्धन 1
+# राज्यवर्धन प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला।
@@ -32,7 +32,7 @@ sources: ["https://en.wikipedia.org/wiki/Vardhana_dynasty", "https://egyankosh.a
 - पुत्री: अज्ञात — प्रमाण नहीं मिला; अतः किसी पुत्री के विवाह या आगे की वंश-शृंखला का प्रश्न नहीं उठता।
 - पूर्ववर्ती शासक: पिता नरवर्धन।
 - उत्तराधिकारी: पुत्र आदित्यवर्धन।
-- टिप्पणी: इन्हें "प्रथम" इसलिए कहा जाता है ताकि हर्ष के बड़े भाई राज्यवर्धन 2 (605–606) से भ्रम न हो; अभिलेखों में केवल "राज्यवर्धन" है।
+- टिप्पणी: इन्हें "प्रथम" इसलिए कहा जाता है ताकि हर्ष के बड़े भाई राज्यवर्धन द्वितीय (605–606) से भ्रम न हो; अभिलेखों में केवल "राज्यवर्धन" है।
 
 ## शासनकाल
 - कब से कब तक: लगभग 545–565 ईस्वी। यह परंपरागत अनुमान है, निश्चित तिथि नहीं; सन् 605 से पहले की सभी तिथियां अनुमानित हैं। कुछ सूचियों में लगभग 525–555 भी दिया जाता है।

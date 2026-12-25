@@ -36,11 +36,11 @@
       "reign_start": "685",
       "reign_end": "705",
       "capital_hi": "दमिश्क़",
-      "father": "मरवान 1",
+      "father": "मरवान प्रथम",
       "mother": "आइशा बिन्त मुआविया इब्न अल-मुग़ीरा",
       "spouse": [
         "वल्लादा बिन्त अल-अब्बास",
-        "आतिका बिन्त यज़ीद 1",
+        "आतिका बिन्त यज़ीद प्रथम",
         "आइशा बिन्त हिशाम इब्न इस्माईल अल-मख़ज़ूमी",
         "उम्म अय्यूब बिन्त अम्र",
         "आइशा बिन्त मूसा",
@@ -49,9 +49,9 @@
         "शक़रा बिन्त सलामा"
       ],
       "sons": [
-        "अल-वलीद 1",
+        "अल-वलीद प्रथम",
         "सुलैमान",
-        "यज़ीद 2",
+        "यज़ीद द्वितीय",
         "हिशाम",
         "अब्द अल्लाह",
         "मसलमा",
@@ -71,8 +71,8 @@
         "आइशा",
         "फ़ातिमा"
       ],
-      "predecessor": "मरवान 1 (पिता)",
-      "successor": "अल-वलीद 1 (पुत्र)",
+      "predecessor": "मरवान प्रथम (पिता)",
+      "successor": "अल-वलीद प्रथम (पुत्र)",
       "verified": true,
       "file": "data/dynasties/arab/persons/abd-al-malik.md"
     },
@@ -104,8 +104,8 @@
     },
     {
       "id": "al-walid-i",
-      "name_hi": "अल-वलीद 1",
-      "name_en": "al-Walid 1",
+      "name_hi": "अल-वलीद प्रथम",
+      "name_en": "al-Walid I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
@@ -130,7 +130,7 @@
         "उमर",
         "बिश्र",
         "मसरूर",
-        "यज़ीद 3",
+        "यज़ीद तृतीय",
         "इब्राहीम",
         "अनबसा",
         "मरवान",
@@ -149,15 +149,15 @@
     },
     {
       "id": "al-walid-ii",
-      "name_hi": "अल-वलीद 2",
-      "name_en": "al-Walid 2",
+      "name_hi": "अल-वलीद द्वितीय",
+      "name_en": "al-Walid II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
       "reign_start": "743",
       "reign_end": "744",
       "capital_hi": "दमिश्क़",
-      "father": "यज़ीद 2",
+      "father": "यज़ीद द्वितीय",
       "mother": "उम्म अल-हज्जाज बिन्त मुहम्मद इब्न यूसुफ़",
       "spouse": [
         "आतिका बिन्त उस्मान इब्न मुहम्मद"
@@ -170,7 +170,7 @@
         "अज्ञात"
       ],
       "predecessor": "हिशाम इब्न अब्द अल-मलिक",
-      "successor": "यज़ीद 3",
+      "successor": "यज़ीद तृतीय",
       "verified": true,
       "file": "data/dynasties/arab/persons/al-walid-ii.md"
     },
@@ -207,7 +207,7 @@
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "sindh-governors",
-      "reign_start": "अनिश्चित (लगभग 717–720 के बीच, ख़लीफ़ा उमर 2 के समय)",
+      "reign_start": "अनिश्चित (लगभग 717–720 के बीच, ख़लीफ़ा उमर द्वितीय के समय)",
       "reign_end": "720",
       "capital_hi": "अज्ञात (सिंध प्रांत; निश्चित राजधानी का प्रमाण नहीं मिला)",
       "father": "मुस्लिम इब्न अम्र अल-बाहिली",
@@ -294,7 +294,7 @@
         "उम्म हकीम बिन्त याहया इब्न अल-हकम",
         "रुक़य्या बिन्त अब्द अल्लाह इब्न अम्र इब्न उस्मान",
         "उम्म उस्मान बिन्त सईद इब्न ख़ालिद",
-        "अब्दा बिन्त अब्द अल्लाह इब्न यज़ीद 1"
+        "अब्दा बिन्त अब्द अल्लाह इब्न यज़ीद प्रथम"
       ],
       "sons": [
         "मसलमा",
@@ -312,8 +312,8 @@
         "आइशा",
         "उम्म हिशाम"
       ],
-      "predecessor": "यज़ीद 2",
-      "successor": "अल-वलीद 2",
+      "predecessor": "यज़ीद द्वितीय",
+      "successor": "अल-वलीद द्वितीय",
       "verified": true,
       "file": "data/dynasties/arab/persons/hisham.md"
     },
@@ -327,7 +327,7 @@
       "reign_start": "744",
       "reign_end": "744",
       "capital_hi": "दमिश्क़",
-      "father": "अल-वलीद 1",
+      "father": "अल-वलीद प्रथम",
       "mother": "सुआर (या बुदैरा)",
       "spouse": [
         "अज्ञात"
@@ -338,8 +338,8 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "यज़ीद 3",
-      "successor": "मरवान 2",
+      "predecessor": "यज़ीद तृतीय",
+      "successor": "मरवान द्वितीय",
       "verified": true,
       "file": "data/dynasties/arab/persons/ibrahim-ibn-al-walid.md"
     },
@@ -423,8 +423,8 @@
     },
     {
       "id": "marwan-i",
-      "name_hi": "मरवान 1",
-      "name_en": "Marwan 1",
+      "name_hi": "मरवान प्रथम",
+      "name_en": "Marwan I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
@@ -439,7 +439,7 @@
         "क़ुतैया बिन्त बिश्र",
         "उम्म अबान बिन्त उस्मान इब्न अफ़्फ़ान",
         "ज़ैनब बिन्त उमर अल-मख़ज़ूमिया",
-        "उम्म हाशिम फ़ाख़िता (यज़ीद 1 की विधवा)"
+        "उम्म हाशिम फ़ाख़िता (यज़ीद प्रथम की विधवा)"
       ],
       "sons": [
         "अब्द अल-मलिक",
@@ -461,15 +461,15 @@
         "उम्म उस्मान",
         "रमला"
       ],
-      "predecessor": "मुआविया 2",
+      "predecessor": "मुआविया द्वितीय",
       "successor": "अब्द अल-मलिक (पुत्र)",
       "verified": true,
       "file": "data/dynasties/arab/persons/marwan-i.md"
     },
     {
       "id": "marwan-ii",
-      "name_hi": "मरवान 2",
-      "name_en": "Marwan 2",
+      "name_hi": "मरवान द्वितीय",
+      "name_en": "Marwan II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
@@ -497,8 +497,8 @@
     },
     {
       "id": "muawiya-i",
-      "name_hi": "मुआविया 1",
-      "name_en": "Mu'awiya 1",
+      "name_hi": "मुआविया प्रथम",
+      "name_en": "Mu'awiya I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
@@ -514,28 +514,28 @@
         "नाइला बिन्त उमारा अल-कलबिया"
       ],
       "sons": [
-        "यज़ीद 1",
+        "यज़ीद प्रथम",
         "अब्द अल्लाह"
       ],
       "daughters": [
         "रमला"
       ],
       "predecessor": "हसन इब्न अली (ख़लीफ़ा के रूप में); उमय्यद ख़िलाफ़त के संस्थापक स्वयं",
-      "successor": "यज़ीद 1 (पुत्र)",
+      "successor": "यज़ीद प्रथम (पुत्र)",
       "verified": true,
       "file": "data/dynasties/arab/persons/muawiya-i.md"
     },
     {
       "id": "muawiya-ii",
-      "name_hi": "मुआविया 2",
-      "name_en": "Mu'awiya 2",
+      "name_hi": "मुआविया द्वितीय",
+      "name_en": "Mu'awiya II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
       "reign_start": "683",
       "reign_end": "684",
       "capital_hi": "दमिश्क़",
-      "father": "यज़ीद 1",
+      "father": "यज़ीद प्रथम",
       "mother": "अज्ञात (बनू कलब से बताई जाती हैं; फ़ाख़िता से भ्रम होता है)",
       "spouse": [
         "अज्ञात"
@@ -546,8 +546,8 @@
       "daughters": [
         "अज्ञात (संतान नहीं बताई जाती)"
       ],
-      "predecessor": "यज़ीद 1 (पिता)",
-      "successor": "मरवान 1",
+      "predecessor": "यज़ीद प्रथम (पिता)",
+      "successor": "मरवान प्रथम",
       "verified": true,
       "file": "data/dynasties/arab/persons/muawiya-ii.md"
     },
@@ -614,8 +614,8 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "अल-वलीद 1 (भाई)",
-      "successor": "उमर 2 (चचेरा भाई)",
+      "predecessor": "अल-वलीद प्रथम (भाई)",
+      "successor": "उमर द्वितीय (चचेरा भाई)",
       "verified": true,
       "file": "data/dynasties/arab/persons/sulayman.md"
     },
@@ -725,8 +725,8 @@
     },
     {
       "id": "umar-ii",
-      "name_hi": "उमर 2",
-      "name_en": "Umar 2",
+      "name_hi": "उमर द्वितीय",
+      "name_en": "Umar II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
@@ -759,36 +759,36 @@
         "उम्म अब्द अल्लाह (विवादित सूची)"
       ],
       "predecessor": "सुलैमान इब्न अब्द अल-मलिक",
-      "successor": "यज़ीद 2",
+      "successor": "यज़ीद द्वितीय",
       "verified": true,
       "file": "data/dynasties/arab/persons/umar-ii.md"
     },
     {
       "id": "yazid-i",
-      "name_hi": "यज़ीद 1",
-      "name_en": "Yazid 1",
+      "name_hi": "यज़ीद प्रथम",
+      "name_en": "Yazid I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
       "reign_start": "680",
       "reign_end": "683",
       "capital_hi": "दमिश्क़",
-      "father": "मुआविया 1",
+      "father": "मुआविया प्रथम",
       "mother": "मैसून बिन्त बहदल",
       "spouse": [
         "फ़ाख़िता बिन्त अबी हिशाम (उम्म ख़ालिद)",
         "उम्म कुलसूम बिन्त अब्द अल्लाह"
       ],
       "sons": [
-        "मुआविया 2",
+        "मुआविया द्वितीय",
         "ख़ालिद",
         "अब्द अल्लाह"
       ],
       "daughters": [
         "आतिका"
       ],
-      "predecessor": "मुआविया 1 (पिता)",
-      "successor": "मुआविया 2 (पुत्र)",
+      "predecessor": "मुआविया प्रथम (पिता)",
+      "successor": "मुआविया द्वितीय (पुत्र)",
       "verified": true,
       "file": "data/dynasties/arab/persons/yazid-i.md"
     },
@@ -846,8 +846,8 @@
     },
     {
       "id": "yazid-ii",
-      "name_hi": "यज़ीद 2",
-      "name_en": "Yazid 2",
+      "name_hi": "यज़ीद द्वितीय",
+      "name_en": "Yazid II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
@@ -862,7 +862,7 @@
       ],
       "sons": [
         "अल-हज्जाज",
-        "अल-वलीद 2",
+        "अल-वलीद द्वितीय",
         "अल-ग़म्र",
         "अल-नुमान",
         "अब्द अल-जब्बार",
@@ -878,22 +878,22 @@
       "daughters": [
         "आइशा"
       ],
-      "predecessor": "उमर 2",
+      "predecessor": "उमर द्वितीय",
       "successor": "हिशाम इब्न अब्द अल-मलिक",
       "verified": true,
       "file": "data/dynasties/arab/persons/yazid-ii.md"
     },
     {
       "id": "yazid-iii",
-      "name_hi": "यज़ीद 3",
-      "name_en": "Yazid 3",
+      "name_hi": "यज़ीद तृतीय",
+      "name_en": "Yazid III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "arab",
       "branch": "caliphs",
       "reign_start": "744",
       "reign_end": "744",
       "capital_hi": "दमिश्क़",
-      "father": "अल-वलीद 1",
+      "father": "अल-वलीद प्रथम",
       "mother": "शाह-ए-आफ़रीद बिन्त पेरोज़ तृतीय",
       "spouse": [
         "अज्ञात"
@@ -904,7 +904,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "अल-वलीद 2",
+      "predecessor": "अल-वलीद द्वितीय",
       "successor": "इब्राहीम इब्न अल-वलीद",
       "verified": true,
       "file": "data/dynasties/arab/persons/yazid-iii.md"
@@ -945,7 +945,7 @@
       "reign_start": "1048",
       "reign_end": "1049",
       "capital_hi": "ग़ज़ना (ग़ज़नी)",
-      "father": "मसऊद 1",
+      "father": "मसऊद प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -956,7 +956,7 @@
       "daughters": [
         "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
       ],
-      "predecessor": "मसऊद 2",
+      "predecessor": "मसऊद द्वितीय",
       "successor": "अब्दुर्रशीद",
       "verified": true,
       "file": "data/dynasties/ghaznavid/persons/ali.md"
@@ -971,7 +971,7 @@
       "reign_start": "1116",
       "reign_end": "1117",
       "capital_hi": "ग़ज़ना (ग़ज़नी)",
-      "father": "मसऊद 3",
+      "father": "मसऊद तृतीय",
       "mother": "गौहर ख़ातून, मलकशाह प्रथम की पुत्री",
       "spouse": [
         "अज्ञात"
@@ -997,7 +997,7 @@
       "reign_start": "1117",
       "reign_end": "1157",
       "capital_hi": "ग़ज़नी; लाहौर द्वितीय राजधानी और शरण-स्थान",
-      "father": "मसऊद 3",
+      "father": "मसऊद तृतीय",
       "mother": "विवादित — संभवतः गौहर ख़ातून नहीं, अन्य पत्नी (नाम अज्ञात)",
       "spouse": [
         "नाम अज्ञात"
@@ -1024,7 +1024,7 @@
       "reign_start": "1053",
       "reign_end": "1059",
       "capital_hi": "ग़ज़ना (ग़ज़नी)",
-      "father": "मसऊद 1",
+      "father": "मसऊद प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -1050,13 +1050,13 @@
       "reign_start": "1059",
       "reign_end": "1099",
       "capital_hi": "ग़ज़ना (ग़ज़नी); लाहौर ग़ज़नवी भारत की राजधानी",
-      "father": "मसऊद 1",
+      "father": "मसऊद प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "नाम अज्ञात"
       ],
       "sons": [
-        "मसऊद 3 — शासक बना",
+        "मसऊद तृतीय — शासक बना",
         "मह्मूद — भारत का राज्यपाल, ग़ज़ना का शासक नहीं बना",
         "नस्र — शासक नहीं बना"
       ],
@@ -1065,7 +1065,7 @@
         "नाम अज्ञात — अल्प अर्सलान के पुत्र अर्सलान शाह से विवाह का कथन, विवादित"
       ],
       "predecessor": "फ़र्रुख़ज़ाद",
-      "successor": "मसऊद 3",
+      "successor": "मसऊद तृतीय",
       "verified": true,
       "file": "data/dynasties/ghaznavid/persons/ibrahim.md"
     },
@@ -1164,7 +1164,7 @@
         "क़राख़ानी ईलीग ख़ान की पुत्री (नाम अज्ञात)"
       ],
       "sons": [
-        "मसऊद 1 — शासक बना",
+        "मसऊद प्रथम — शासक बना",
         "मुहम्मद — शासक बना",
         "अब्दुर्रशीद — शासक बना",
         "सुलैमान — शासक नहीं बना",
@@ -1184,8 +1184,8 @@
     },
     {
       "id": "masud-1",
-      "name_hi": "मसऊद 1",
-      "name_en": "Masud 1",
+      "name_hi": "मसऊद प्रथम",
+      "name_en": "Masud I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "ghaznavid",
       "branch": "ghazni-lahore",
@@ -1218,8 +1218,8 @@
     },
     {
       "id": "masud-2",
-      "name_hi": "मसऊद 2",
-      "name_en": "Masud 2",
+      "name_hi": "मसऊद द्वितीय",
+      "name_en": "Masud II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "ghaznavid",
       "branch": "ghazni-lahore",
@@ -1244,8 +1244,8 @@
     },
     {
       "id": "masud-3",
-      "name_hi": "मसऊद 3",
-      "name_en": "Masud 3",
+      "name_hi": "मसऊद तृतीय",
+      "name_en": "Masud III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "ghaznavid",
       "branch": "ghazni-lahore",
@@ -1280,19 +1280,19 @@
       "reign_start": "1041",
       "reign_end": "1048",
       "capital_hi": "ग़ज़ना (ग़ज़नी)",
-      "father": "मसऊद 1",
+      "father": "मसऊद प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "सेल्जुक चग़री बेग की पुत्री — एक पुराने वर्णन में कथित, सत्यापन आवश्यक"
       ],
       "sons": [
-        "मसऊद 2 — शासक बना, शिशु"
+        "मसऊद द्वितीय — शासक बना, शिशु"
       ],
       "daughters": [
         "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
       ],
       "predecessor": "मुहम्मद",
-      "successor": "मसऊद 2",
+      "successor": "मसऊद द्वितीय",
       "verified": true,
       "file": "data/dynasties/ghaznavid/persons/mawdud.md"
     },
@@ -1319,7 +1319,7 @@
         "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
       ],
       "predecessor": "मह्मूद ग़ज़नवी",
-      "successor": "मसऊद 1",
+      "successor": "मसऊद प्रथम",
       "verified": true,
       "file": "data/dynasties/ghaznavid/persons/muhammad.md"
     },
@@ -1363,7 +1363,7 @@
       "reign_start": "1115",
       "reign_end": "1116",
       "capital_hi": "ग़ज़ना (ग़ज़नी)",
-      "father": "मसऊद 3",
+      "father": "मसऊद तृतीय",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -1374,7 +1374,7 @@
       "daughters": [
         "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
       ],
-      "predecessor": "मसऊद 3",
+      "predecessor": "मसऊद तृतीय",
       "successor": "अर्सलान शाह",
       "verified": true,
       "file": "data/dynasties/ghaznavid/persons/shir-zad.md"
@@ -1392,7 +1392,7 @@
       "father": "अज्ञात",
       "mother": "अज्ञात",
       "spouse": [
-        "मसऊद 1 की नाम अज्ञात पुत्री"
+        "मसऊद प्रथम की नाम अज्ञात पुत्री"
       ],
       "sons": [
         "अज्ञात — कोई पुत्र दर्ज नहीं मिला"
@@ -1541,7 +1541,7 @@
       "daughters": [
         "गौहर मलिक (विवाह ग़ियासुद्दीन मुहम्मद से, जूज़जानी-परंपरा)"
       ],
-      "predecessor": "बहाउद्दीन साम 1",
+      "predecessor": "बहाउद्दीन साम प्रथम",
       "successor": "सैफ़ुद्दीन मुहम्मद",
       "verified": true,
       "file": "data/dynasties/ghurid/persons/ala-al-din-husayn-jahansuz.md"
@@ -1557,7 +1557,7 @@
       "reign_end": "1206",
       "capital_hi": "बामियान",
       "father": "शम्सुद्दीन मुहम्मद",
-      "mother": "हुर्रा-ए-जलाली (बहाउद्दीन साम 1 की पुत्री, नाम के रूप में उपाधि ही मिलती है)",
+      "mother": "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री, नाम के रूप में उपाधि ही मिलती है)",
       "spouse": [
         "अज्ञात (वख़्श के मलिकशाह की पुत्री बताई गई है)"
       ],
@@ -1575,8 +1575,8 @@
     },
     {
       "id": "baha-al-din-sam-i",
-      "name_hi": "बहाउद्दीन साम 1",
-      "name_en": "Baha al-Din Sam 1",
+      "name_hi": "बहाउद्दीन साम प्रथम",
+      "name_en": "Baha al-Din Sam I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "ghurid",
       "branch": "early-shansabani",
@@ -1688,7 +1688,7 @@
       "reign_start": "1163",
       "reign_end": "1203",
       "capital_hi": "फ़िरोज़कोह, बाद में हेरात भी",
-      "father": "बहाउद्दीन साम 1",
+      "father": "बहाउद्दीन साम प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "गौहर मलिक (अलाउद्दीन हुसैन की पुत्री, जूज़जानी-परंपरा)"
@@ -1722,7 +1722,7 @@
       "sons": [
         "सैफ़ुद्दीन सूरी — शासक बना (1146–1149), इस्तिया रखा",
         "कुतुबुद्दीन मुहम्मद — वारशाद/वारशार का मालिक, फ़िरोज़कोह का संस्थापक; ग़ज़नी में बह्राम शाह द्वारा विष से मारा गया",
-        "बहाउद्दीन साम 1 — शासक बना (1149)",
+        "बहाउद्दीन साम प्रथम — शासक बना (1149)",
         "अलाउद्दीन हुसैन जहाँसोज़ — शासक बना (1149–1161), स्वतंत्र सल्तनत का संस्थापक",
         "फ़ख़रुद्दीन मसूद — बामियान शाखा का संस्थापक शासक बना",
         "शुजाउद्दीन अली — जर्मास का भाग मिला (नाम-रूपों में भेद है)",
@@ -1811,7 +1811,7 @@
       "reign_start": "1173 (ग़ज़नी), एकमात्र सुल्तान 1203",
       "reign_end": "1206",
       "capital_hi": "ग़ज़नी, 1203 के बाद फ़िरोज़कोह भी",
-      "father": "बहाउद्दीन साम 1",
+      "father": "बहाउद्दीन साम प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात (भट्टी राजकुमारी से विवाह की कथा फ़िरिश्ता की है, विवादित)"
@@ -1891,7 +1891,7 @@
       "sons": [],
       "daughters": [],
       "predecessor": "इज़्ज़ुद्दीन हुसैन (पिता)",
-      "successor": "बहाउद्दीन साम 1 (भाई)",
+      "successor": "बहाउद्दीन साम प्रथम (भाई)",
       "verified": true,
       "file": "data/dynasties/ghurid/persons/sayf-al-din-suri.md"
     },
@@ -1908,7 +1908,7 @@
       "father": "फ़ख़रुद्दीन मसूद",
       "mother": "अज्ञात",
       "spouse": [
-        "हुर्रा-ए-जलाली (बहाउद्दीन साम 1 की पुत्री)",
+        "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री)",
         "अज्ञात तुर्क पत्नी (अब्बास की माता)"
       ],
       "sons": [
@@ -1938,13 +1938,13 @@
         "कोणादेवी"
       ],
       "sons": [
-        "देवगुप्त 2"
+        "देवगुप्त द्वितीय"
       ],
       "daughters": [
         "अज्ञात नाम (मौखरि भोगवर्मन की पत्नी)"
       ],
       "predecessor": "माधवगुप्त",
-      "successor": "देवगुप्त 2",
+      "successor": "देवगुप्त द्वितीय",
       "verified": true,
       "file": "data/dynasties/gupta/persons/adityasena.md"
     },
@@ -1995,15 +1995,15 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "कुमारगुप्त 2",
+      "predecessor": "कुमारगुप्त द्वितीय",
       "successor": "नरसिंहगुप्त",
       "verified": true,
       "file": "data/dynasties/gupta/persons/budhagupta.md"
     },
     {
       "id": "chandragupta-i",
-      "name_hi": "चंद्रगुप्त 1",
-      "name_en": "Chandragupta 1",
+      "name_hi": "चंद्रगुप्त प्रथम",
+      "name_en": "Chandragupta I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "imperial-main",
@@ -2028,8 +2028,8 @@
     },
     {
       "id": "chandragupta-ii",
-      "name_hi": "चंद्रगुप्त 2 विक्रमादित्य",
-      "name_en": "Chandragupta 2 Vikramaditya",
+      "name_hi": "चंद्रगुप्त द्वितीय विक्रमादित्य",
+      "name_en": "Chandragupta II Vikramaditya",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "imperial-main",
@@ -2043,14 +2043,14 @@
         "कुबेरनागा"
       ],
       "sons": [
-        "कुमारगुप्त 1",
+        "कुमारगुप्त प्रथम",
         "गोविंदगुप्त"
       ],
       "daughters": [
         "प्रभावतीगुप्ता"
       ],
       "predecessor": "समुद्रगुप्त",
-      "successor": "कुमारगुप्त 1",
+      "successor": "कुमारगुप्त प्रथम",
       "verified": true,
       "file": "data/dynasties/gupta/persons/chandragupta-ii.md"
     },
@@ -2082,8 +2082,8 @@
     },
     {
       "id": "devagupta-ii",
-      "name_hi": "देवगुप्त 2",
-      "name_en": "Devagupta 2",
+      "name_hi": "देवगुप्त द्वितीय",
+      "name_en": "Devagupta II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "later-gupta",
@@ -2122,13 +2122,13 @@
         "अज्ञात"
       ],
       "sons": [
-        "चंद्रगुप्त 1"
+        "चंद्रगुप्त प्रथम"
       ],
       "daughters": [
         "अज्ञात"
       ],
       "predecessor": "श्रीगुप्त (गुप्त)",
-      "successor": "चंद्रगुप्त 1",
+      "successor": "चंद्रगुप्त प्रथम",
       "verified": true,
       "file": "data/dynasties/gupta/persons/ghatotkacha.md"
     },
@@ -2142,7 +2142,7 @@
       "reign_start": "लगभग 435 ईस्वी",
       "reign_end": "लगभग 435 ईस्वी",
       "capital_hi": "अज्ञात",
-      "father": "कुमारगुप्त 1",
+      "father": "कुमारगुप्त प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -2174,20 +2174,20 @@
         "अज्ञात"
       ],
       "sons": [
-        "जीवितगुप्त 1"
+        "जीवितगुप्त प्रथम"
       ],
       "daughters": [
         "अज्ञात"
       ],
       "predecessor": "कृष्णगुप्त",
-      "successor": "जीवितगुप्त 1",
+      "successor": "जीवितगुप्त प्रथम",
       "verified": true,
       "file": "data/dynasties/gupta/persons/harshagupta.md"
     },
     {
       "id": "jivitagupta-i",
-      "name_hi": "जीवितगुप्त 1",
-      "name_en": "Jivitagupta 1",
+      "name_hi": "जीवितगुप्त प्रथम",
+      "name_en": "Jivitagupta I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "later-gupta",
@@ -2212,8 +2212,8 @@
     },
     {
       "id": "jivitagupta-ii",
-      "name_hi": "जीवितगुप्त 2",
-      "name_en": "Jivitagupta 2",
+      "name_hi": "जीवितगुप्त द्वितीय",
+      "name_en": "Jivitagupta II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "later-gupta",
@@ -2290,8 +2290,8 @@
     },
     {
       "id": "kumaragupta-i",
-      "name_hi": "कुमारगुप्त 1",
-      "name_en": "Kumaragupta 1",
+      "name_hi": "कुमारगुप्त प्रथम",
+      "name_en": "Kumaragupta I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "imperial-main",
@@ -2317,8 +2317,8 @@
     },
     {
       "id": "kumaragupta-ii",
-      "name_hi": "कुमारगुप्त 2",
-      "name_en": "Kumaragupta 2",
+      "name_hi": "कुमारगुप्त द्वितीय",
+      "name_en": "Kumaragupta II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "imperial-main",
@@ -2343,8 +2343,8 @@
     },
     {
       "id": "kumaragupta-iii",
-      "name_hi": "कुमारगुप्त 3",
-      "name_en": "Kumaragupta 3",
+      "name_hi": "कुमारगुप्त तृतीय",
+      "name_en": "Kumaragupta III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "gupta",
       "branch": "imperial-main",
@@ -2377,7 +2377,7 @@
       "reign_start": "लगभग 550",
       "reign_end": "लगभग 560",
       "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
-      "father": "जीवितगुप्त 1",
+      "father": "जीवितगुप्त प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -2388,7 +2388,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "जीवितगुप्त 1",
+      "predecessor": "जीवितगुप्त प्रथम",
       "successor": "दामोदरगुप्त",
       "verified": true,
       "file": "data/dynasties/gupta/persons/kumaragupta-later.md"
@@ -2463,13 +2463,13 @@
         "श्रीमित्रदेवी"
       ],
       "sons": [
-        "कुमारगुप्त 3"
+        "कुमारगुप्त तृतीय"
       ],
       "daughters": [
         "अज्ञात"
       ],
       "predecessor": "बुधगुप्त",
-      "successor": "कुमारगुप्त 3",
+      "successor": "कुमारगुप्त तृतीय",
       "verified": true,
       "file": "data/dynasties/gupta/persons/narasimhagupta.md"
     },
@@ -2483,7 +2483,7 @@
       "reign_start": "लगभग 467 ईस्वी",
       "reign_end": "लगभग 473 ईस्वी",
       "capital_hi": "अज्ञात, पाटलिपुत्र सामान्य राजधानी",
-      "father": "कुमारगुप्त 1",
+      "father": "कुमारगुप्त प्रथम",
       "mother": "अनंतदेवी",
       "spouse": [
         "चंद्रदेवी"
@@ -2497,7 +2497,7 @@
         "अज्ञात"
       ],
       "predecessor": "स्कंदगुप्त",
-      "successor": "कुमारगुप्त 2",
+      "successor": "कुमारगुप्त द्वितीय",
       "verified": true,
       "file": "data/dynasties/gupta/persons/purugupta.md"
     },
@@ -2537,7 +2537,7 @@
       "reign_start": "लगभग 335 ईस्वी",
       "reign_end": "लगभग 375 ईस्वी",
       "capital_hi": "पाटलिपुत्र",
-      "father": "चंद्रगुप्त 1",
+      "father": "चंद्रगुप्त प्रथम",
       "mother": "कुमारदेवी",
       "spouse": [
         "दत्तदेवी"
@@ -2548,7 +2548,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "चंद्रगुप्त 1",
+      "predecessor": "चंद्रगुप्त प्रथम",
       "successor": "चंद्रगुप्त द्वितीय",
       "verified": true,
       "file": "data/dynasties/gupta/persons/samudragupta.md"
@@ -2563,7 +2563,7 @@
       "reign_start": "लगभग 455 ईस्वी",
       "reign_end": "लगभग 467 ईस्वी",
       "capital_hi": "पाटलिपुत्र",
-      "father": "कुमारगुप्त 1",
+      "father": "कुमारगुप्त प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -2574,7 +2574,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "कुमारगुप्त 1",
+      "predecessor": "कुमारगुप्त प्रथम",
       "successor": "पुरुगुप्त",
       "verified": true,
       "file": "data/dynasties/gupta/persons/skandagupta.md"
@@ -2641,19 +2641,19 @@
       "reign_start": "लगभग 700",
       "reign_end": "लगभग 710 या उसके बाद",
       "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
-      "father": "देवगुप्त 2",
+      "father": "देवगुप्त द्वितीय",
       "mother": "कमलादेवी (संभावित, अभिलेख में स्पष्ट नहीं)",
       "spouse": [
         "इज्जादेवी"
       ],
       "sons": [
-        "जीवितगुप्त 2"
+        "जीवितगुप्त द्वितीय"
       ],
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "देवगुप्त 2",
-      "successor": "जीवितगुप्त 2",
+      "predecessor": "देवगुप्त द्वितीय",
+      "successor": "जीवितगुप्त द्वितीय",
       "verified": true,
       "file": "data/dynasties/gupta/persons/vishnugupta-later.md"
     },
@@ -2667,7 +2667,7 @@
       "reign_start": "लगभग 540 ईस्वी",
       "reign_end": "लगभग 550 ईस्वी",
       "capital_hi": "अज्ञात",
-      "father": "कुमारगुप्त 3",
+      "father": "कुमारगुप्त तृतीय",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -2678,10 +2678,821 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "कुमारगुप्त 3",
+      "predecessor": "कुमारगुप्त तृतीय",
       "successor": "कोई नहीं, मुख्य वंश समाप्त",
       "verified": true,
       "file": "data/dynasties/gupta/persons/vishnugupta.md"
+    },
+    {
+      "id": "bauka",
+      "name_hi": "बाउक",
+      "name_en": "Bauka",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 825 (अनुमानित); अभिलेख 837",
+      "reign_end": "अज्ञात (837 के बाद; कक्कुक 861 में शासक थे)",
+      "capital_hi": "मांडव्यपुर (मंडोर)",
+      "father": "कक्क",
+      "mother": "पद्मिनी (भट्टि वंश)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "कक्क (पिता)",
+      "successor": "कक्कुक (सौतेले भाई)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/bauka.md"
+    },
+    {
+      "id": "bhilladitya",
+      "name_hi": "भिल्लादित्य",
+      "name_en": "Bhilladitya",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला; भिल्लुक वर्तनी-भेद है",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 775 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)/मेडंतक (मेड़ता) — स्पष्ट उल्लेख नहीं",
+      "father": "झोट",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "कक्क"
+      ],
+      "daughters": [],
+      "predecessor": "झोट (पिता)",
+      "successor": "कक्क (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/bhilladitya.md"
+    },
+    {
+      "id": "bhogabhatta",
+      "name_hi": "भोगभट्ट",
+      "name_en": "Bhogabhatta",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "अज्ञात",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)",
+      "father": "हरिश्चंद्र",
+      "mother": "भद्रा (क्षत्रिय कुल)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "हरिश्चंद्र (पिता)",
+      "successor": "अज्ञात — वंशावली भाई राजिल्ल से आगे चली; इनका अलग उत्तराधिकारी अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/bhogabhatta.md"
+    },
+    {
+      "id": "bhoja-2",
+      "name_hi": "भोज द्वितीय",
+      "name_en": "Bhoja II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "910",
+      "reign_end": "913",
+      "capital_hi": "कन्नौज",
+      "father": "महेंद्रपाल प्रथम",
+      "mother": "देहनागादेवी",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महेंद्रपाल प्रथम",
+      "successor": "महिपाल प्रथम",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/bhoja-2.md"
+    },
+    {
+      "id": "bhoja-mandore",
+      "name_hi": "भोज (मंडोर)",
+      "name_en": "Bhoja of Mandore",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 650 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मेडंतक (मेड़ता)/मांडव्यपुर (मंडोर) — स्पष्ट उल्लेख नहीं",
+      "father": "नागभट्ट (नाहड़)",
+      "mother": "जज्जिकादेवी",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "टाट (बड़े भाई)",
+      "successor": "यशोवर्धन (भतीजा, टाट के पुत्र) — क्रम विवादित/अस्पष्ट",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/bhoja-mandore.md"
+    },
+    {
+      "id": "chanduka",
+      "name_hi": "चंडुक",
+      "name_en": "Chanduka",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 700 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)/मेडंतक (मेड़ता) — स्पष्ट उल्लेख नहीं",
+      "father": "यशोवर्धन",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "शिलुक"
+      ],
+      "daughters": [],
+      "predecessor": "यशोवर्धन (पिता)",
+      "successor": "शिलुक (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/chanduka.md"
+    },
+    {
+      "id": "dadda",
+      "name_hi": "दद्द",
+      "name_en": "Dadda",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "अज्ञात",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)",
+      "father": "हरिश्चंद्र",
+      "mother": "भद्रा (क्षत्रिय कुल)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "हरिश्चंद्र (पिता)",
+      "successor": "अज्ञात — वंशावली भाई राजिल्ल से आगे चली; इनका अलग उत्तराधिकारी अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/dadda.md"
+    },
+    {
+      "id": "devapala",
+      "name_hi": "देवपाल",
+      "name_en": "Devapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "948",
+      "reign_end": "954",
+      "capital_hi": "कन्नौज",
+      "father": "महिपाल प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महेंद्रपाल द्वितीय",
+      "successor": "विनायकपाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/devapala.md"
+    },
+    {
+      "id": "devaraja",
+      "name_hi": "देवराज",
+      "name_en": "Devaraja (Devasakti)",
+      "childhood_name_hi": "अज्ञात (देवशक्ति नाम भी मिलता है)",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "760",
+      "reign_end": "780",
+      "capital_hi": "अवंती/उज्जैन",
+      "father": "अज्ञात (नागभट्ट प्रथम के भाई के पुत्र बताए जाते हैं)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "भुयिकादेवी"
+      ],
+      "sons": [
+        "वत्सराज"
+      ],
+      "daughters": [],
+      "predecessor": "काकुस्थ",
+      "successor": "वत्सराज",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/devaraja.md"
+    },
+    {
+      "id": "harichandra",
+      "name_hi": "हरिश्चंद्र (रोहिल्लद्धि)",
+      "name_en": "Harichandra (Rohilladhi)",
+      "childhood_name_hi": "अज्ञात — रोहिल्लद्धि उपाधि/दूसरा नाम है; बचपन का नाम होने का प्रमाण नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 550 (अनुमानित; 600 और 640 के मत भी हैं)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "अज्ञात — मांडव्यपुर (मंडोर) उनके पुत्रों ने जीता; उससे पहले परिवार कहाँ था, अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात नाम वाली ब्राह्मण पत्नी (पहली)",
+        "भद्रा — क्षत्रिय कुल की, दूसरी पत्नी"
+      ],
+      "sons": [
+        "भोगभट्ट",
+        "कक्क (ज्येष्ठ)",
+        "राजिल्ल",
+        "दद्द"
+      ],
+      "daughters": [],
+      "predecessor": "अज्ञात — इस शाखा के सबसे पहले ज्ञात व्यक्ति",
+      "successor": "राजिल्ल से वंश चला; चारों पुत्रों में से किसी एक का एकल उत्तराधिकार सिद्ध नहीं",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/harichandra.md"
+    },
+    {
+      "id": "jhota",
+      "name_hi": "झोट",
+      "name_en": "Jhota",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 750 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)/मेडंतक (मेड़ता) — स्पष्ट उल्लेख नहीं",
+      "father": "शिलुक",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "भिल्लादित्य"
+      ],
+      "daughters": [],
+      "predecessor": "शिलुक (पिता)",
+      "successor": "भिल्लादित्य (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/jhota.md"
+    },
+    {
+      "id": "kakka-elder",
+      "name_hi": "कक्क (ज्येष्ठ)",
+      "name_en": "Kakka the elder",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "अज्ञात",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)",
+      "father": "हरिश्चंद्र",
+      "mother": "भद्रा (क्षत्रिय कुल)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "हरिश्चंद्र (पिता)",
+      "successor": "अज्ञात — वंशावली भाई राजिल्ल से आगे चली; इनका अलग उत्तराधिकारी अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/kakka-elder.md"
+    },
+    {
+      "id": "kakka",
+      "name_hi": "कक्क",
+      "name_en": "Kakka",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 800 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)",
+      "father": "भिल्लादित्य",
+      "mother": "अज्ञात",
+      "spouse": [
+        "पद्मिनी — भट्टि वंश की महारानी",
+        "दुर्लभादेवी"
+      ],
+      "sons": [
+        "बाउक (पद्मिनी से)",
+        "कक्कुक (दुर्लभादेवी से)"
+      ],
+      "daughters": [],
+      "predecessor": "भिल्लादित्य (पिता)",
+      "successor": "बाउक (पुत्र); बाद में कक्कुक (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/kakka.md"
+    },
+    {
+      "id": "kakkuka",
+      "name_hi": "कक्कुक",
+      "name_en": "Kakkuka",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "अज्ञात (837 के बाद); अभिलेख 861",
+      "reign_end": "अज्ञात (861 के बाद)",
+      "capital_hi": "मांडव्यपुर (मंडोर); रोहिन्सकूपक (घटियाला) में भी स्तंभ और हाट",
+      "father": "कक्क",
+      "mother": "दुर्लभादेवी",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "बाउक (सौतेले भाई)",
+      "successor": "अज्ञात — इस शाखा के अंतिम ज्ञात शासक; राज्य संभवतः साम्राज्य-प्रतिहारों के क्षेत्र में मिल गया",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/kakkuka.md"
+    },
+    {
+      "id": "kakustha",
+      "name_hi": "काकुस्थ",
+      "name_en": "Kakustha (Kakkuka)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "760",
+      "reign_end": "780",
+      "capital_hi": "अवंती/उज्जैन",
+      "father": "अज्ञात (नागभट्ट प्रथम के भाई के पुत्र बताए जाते हैं)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "नागभट्ट प्रथम",
+      "successor": "देवराज",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/kakustha.md"
+    },
+    {
+      "id": "mahendrapala-1",
+      "name_hi": "महेंद्रपाल प्रथम",
+      "name_en": "Mahendrapala I",
+      "childhood_name_hi": "अज्ञात (निर्भयराज उपाधि/नाम भी)",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "885",
+      "reign_end": "910",
+      "capital_hi": "कन्नौज",
+      "father": "मिहिर भोज (भोज 1)",
+      "mother": "चंद्रभट्टारिकादेवी",
+      "spouse": [
+        "देहनागादेवी",
+        "महीदेवी"
+      ],
+      "sons": [
+        "भोज द्वितीय",
+        "महिपाल प्रथम"
+      ],
+      "daughters": [],
+      "predecessor": "मिहिर भोज (भोज 1)",
+      "successor": "भोज द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/mahendrapala-1.md"
+    },
+    {
+      "id": "mahendrapala-2",
+      "name_hi": "महेंद्रपाल द्वितीय",
+      "name_en": "Mahendrapala II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "944",
+      "reign_end": "948",
+      "capital_hi": "कन्नौज",
+      "father": "महिपाल प्रथम",
+      "mother": "प्रसाधनादेवी",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महिपाल प्रथम",
+      "successor": "देवपाल",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/mahendrapala-2.md"
+    },
+    {
+      "id": "mahipala-1",
+      "name_hi": "महिपाल प्रथम",
+      "name_en": "Mahipala I",
+      "childhood_name_hi": "अज्ञात (क्षितिपाल/विनायकपाल/हेरंबपाल नाम भी)",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "913",
+      "reign_end": "944",
+      "capital_hi": "कन्नौज",
+      "father": "महेंद्रपाल प्रथम",
+      "mother": "महीदेवी",
+      "spouse": [],
+      "sons": [
+        "महेंद्रपाल द्वितीय",
+        "देवपाल"
+      ],
+      "daughters": [],
+      "predecessor": "भोज द्वितीय",
+      "successor": "महेंद्रपाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/mahipala-1.md"
+    },
+    {
+      "id": "mahipala-2",
+      "name_hi": "महिपाल द्वितीय",
+      "name_en": "Mahipala II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "955",
+      "reign_end": "956",
+      "capital_hi": "कन्नौज",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "विनायकपाल द्वितीय",
+      "successor": "विजयपाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/mahipala-2.md"
+    },
+    {
+      "id": "mathanadeva",
+      "name_hi": "मथनदेव",
+      "name_en": "Mathanadeva",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "rajor",
+      "reign_start": "अज्ञात",
+      "reign_end": "अज्ञात (960 ईस्वी में प्रमाणित)",
+      "capital_hi": "राजोर (राज्यपुर/राजोरगढ़), अलवर जिला",
+      "father": "सावत",
+      "mother": "लच्छुका",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "सावत",
+      "successor": "अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/mathanadeva.md"
+    },
+    {
+      "id": "mihira-bhoja",
+      "name_hi": "मिहिर भोज (भोज 1)",
+      "name_en": "Mihira Bhoja (Bhoja 1)",
+      "childhood_name_hi": "अज्ञात (मिहिर/प्रभास नाम भी मिलते हैं)",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "836",
+      "reign_end": "885",
+      "capital_hi": "कन्नौज",
+      "father": "रामभद्र",
+      "mother": "अप्पादेवी",
+      "spouse": [
+        "चंद्रभट्टारिकादेवी",
+        "कलावती (परंपरा, विवादित)"
+      ],
+      "sons": [
+        "महेंद्रपाल प्रथम"
+      ],
+      "daughters": [],
+      "predecessor": "रामभद्र",
+      "successor": "महेंद्रपाल प्रथम",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/mihira-bhoja.md"
+    },
+    {
+      "id": "nagabhata-1",
+      "name_hi": "नागभट्ट प्रथम",
+      "name_en": "Nagabhata I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "730",
+      "reign_end": "760",
+      "capital_hi": "अवंती/उज्जैन (जालोर/भीनमाल मत भी विवादित)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "कोई नहीं (साम्राज्य-शाखा के संस्थापक)",
+      "successor": "काकुस्थ",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/nagabhata-1.md"
+    },
+    {
+      "id": "nagabhata-2",
+      "name_hi": "नागभट्ट द्वितीय",
+      "name_en": "Nagabhata II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "800",
+      "reign_end": "833",
+      "capital_hi": "कन्नौज (लगभग 816 ई. से; पहले उज्जैन)",
+      "father": "वत्सराज",
+      "mother": "सुंदरीदेवी",
+      "spouse": [
+        "ईशतादेवी"
+      ],
+      "sons": [
+        "रामभद्र"
+      ],
+      "daughters": [],
+      "predecessor": "वत्सराज",
+      "successor": "रामभद्र",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/nagabhata-2.md"
+    },
+    {
+      "id": "nagabhata-mandore",
+      "name_hi": "नागभट्ट (नाहड़)",
+      "name_en": "Nagabhata (Nahada) of Mandore",
+      "childhood_name_hi": "अज्ञात — नाहड़ उपाधि/दूसरा नाम है; बचपन का नाम होने का प्रमाण नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 625 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मेडंतक (मेड़ता) — राजधानी मांडव्यपुर से यहाँ ले गए; मंडोर का महत्त्व बना रहा",
+      "father": "नरभट्ट",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जज्जिकादेवी"
+      ],
+      "sons": [
+        "टाट",
+        "भोज (मंडोर)"
+      ],
+      "daughters": [],
+      "predecessor": "नरभट्ट (पिता)",
+      "successor": "टाट (बड़े पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/nagabhata-mandore.md"
+    },
+    {
+      "id": "narabhatta",
+      "name_hi": "नरभट्ट (पेल्लापेल्ली)",
+      "name_en": "Narabhatta (Pellapelli)",
+      "childhood_name_hi": "अज्ञात — पेल्लापेल्ली दूसरा नाम है, जो अभिलेख के अनुसार पराक्रम के कारण पड़ा; बचपन का नाम नहीं है",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 600 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर) — अनुमानित; स्पष्ट उल्लेख नहीं",
+      "father": "राजिल्ल",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "नागभट्ट (नाहड़)"
+      ],
+      "daughters": [],
+      "predecessor": "राजिल्ल (पिता)",
+      "successor": "नागभट्ट (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/narabhatta.md"
+    },
+    {
+      "id": "rajilla",
+      "name_hi": "राजिल्ल",
+      "name_en": "Rajilla (Rajjila)",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 575 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)",
+      "father": "हरिश्चंद्र",
+      "mother": "भद्रा (क्षत्रिय कुल)",
+      "spouse": [],
+      "sons": [
+        "नरभट्ट"
+      ],
+      "daughters": [],
+      "predecessor": "हरिश्चंद्र (पिता); चारों भाइयों ने मांडव्यपुर जीता था",
+      "successor": "नरभट्ट (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/rajilla.md"
+    },
+    {
+      "id": "rajyapala",
+      "name_hi": "राज्यपाल",
+      "name_en": "Rajyapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "960",
+      "reign_end": "1018",
+      "capital_hi": "कन्नौज (बाद में बारी की ओर भागे)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "त्रिलोचनपाल"
+      ],
+      "daughters": [],
+      "predecessor": "विजयपाल द्वितीय",
+      "successor": "त्रिलोचनपाल",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/rajyapala.md"
+    },
+    {
+      "id": "ramabhadra",
+      "name_hi": "रामभद्र",
+      "name_en": "Ramabhadra",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "833",
+      "reign_end": "836",
+      "capital_hi": "कन्नौज",
+      "father": "नागभट्ट द्वितीय",
+      "mother": "ईशतादेवी",
+      "spouse": [
+        "अप्पादेवी"
+      ],
+      "sons": [
+        "मिहिर भोज (भोज 1)"
+      ],
+      "daughters": [],
+      "predecessor": "नागभट्ट द्वितीय",
+      "successor": "मिहिर भोज (भोज 1)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/ramabhadra.md"
+    },
+    {
+      "id": "savata",
+      "name_hi": "सावत",
+      "name_en": "Savata",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "rajor",
+      "reign_start": "अज्ञात",
+      "reign_end": "अज्ञात",
+      "capital_hi": "राजोर (राज्यपुर/राजोरगढ़), अलवर जिला — पुत्र के निवास-स्थान से अनुमानित, स्वयं के लिए प्रत्यक्ष प्रमाण नहीं",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "मथनदेव"
+      ],
+      "daughters": [],
+      "predecessor": "अज्ञात",
+      "successor": "मथनदेव",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/savata.md"
+    },
+    {
+      "id": "shiluka",
+      "name_hi": "शिलुक",
+      "name_en": "Shiluka",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला; सिल्लुक वर्तनी-भेद है",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 725 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)/मेडंतक (मेड़ता) — स्पष्ट उल्लेख नहीं; वल्ल-मंडल के रक्षक कहे गए",
+      "father": "चंडुक",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "झोट"
+      ],
+      "daughters": [],
+      "predecessor": "चंडुक (पिता)",
+      "successor": "झोट (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/shiluka.md"
+    },
+    {
+      "id": "tata",
+      "name_hi": "टाट",
+      "name_en": "Tata",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 650 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मेडंतक (मेड़ता) अनुमानित; सेवानिवृत्ति मांडव्य आश्रम (मंडोर) में",
+      "father": "नागभट्ट (नाहड़)",
+      "mother": "जज्जिकादेवी",
+      "spouse": [],
+      "sons": [
+        "यशोवर्धन"
+      ],
+      "daughters": [],
+      "predecessor": "नागभट्ट (पिता)",
+      "successor": "भोज (छोटे भाई) — राज्य उन्हें सौंपा; बाद में पुत्र यशोवर्धन शासक बने",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/tata.md"
+    },
+    {
+      "id": "trilochanapala",
+      "name_hi": "त्रिलोचनपाल",
+      "name_en": "Trilochanapala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "1018",
+      "reign_end": "1027",
+      "capital_hi": "कन्नौज/बारी",
+      "father": "राज्यपाल",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "यशःपाल (संभावित)"
+      ],
+      "daughters": [],
+      "predecessor": "राज्यपाल",
+      "successor": "यशःपाल",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/trilochanapala.md"
+    },
+    {
+      "id": "vatsaraja",
+      "name_hi": "वत्सराज",
+      "name_en": "Vatsaraja",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "780",
+      "reign_end": "800",
+      "capital_hi": "अवंती/उज्जैन (जालोर/भीनमाल मत भी विवादित)",
+      "father": "देवराज",
+      "mother": "भुयिकादेवी",
+      "spouse": [
+        "सुंदरीदेवी"
+      ],
+      "sons": [
+        "नागभट्ट द्वितीय"
+      ],
+      "daughters": [],
+      "predecessor": "देवराज",
+      "successor": "नागभट्ट द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/vatsaraja.md"
+    },
+    {
+      "id": "vijayapala-2",
+      "name_hi": "विजयपाल द्वितीय",
+      "name_en": "Vijayapala II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "956",
+      "reign_end": "960",
+      "capital_hi": "कन्नौज",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "महिपाल द्वितीय",
+      "successor": "राज्यपाल",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/vijayapala-2.md"
+    },
+    {
+      "id": "vinayakapala-2",
+      "name_hi": "विनायकपाल द्वितीय",
+      "name_en": "Vinayakapala II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "954",
+      "reign_end": "955",
+      "capital_hi": "कन्नौज",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "देवपाल",
+      "successor": "महिपाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/vinayakapala-2.md"
+    },
+    {
+      "id": "yasahpala",
+      "name_hi": "यशःपाल",
+      "name_en": "Yasahpala",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gurjara-pratihara",
+      "branch": "imperial-kannauj",
+      "reign_start": "1024",
+      "reign_end": "1036",
+      "capital_hi": "कन्नौज",
+      "father": "त्रिलोचनपाल (संभावित)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "त्रिलोचनपाल",
+      "successor": "कोई नहीं (अंतिम ज्ञात शासक)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/yasahpala.md"
+    },
+    {
+      "id": "yashovardhana",
+      "name_hi": "यशोवर्धन",
+      "name_en": "Yashovardhana",
+      "childhood_name_hi": "अज्ञात — बचपन का नाम प्रमाण में नहीं मिला",
+      "dynasty": "gurjara-pratihara",
+      "branch": "mandore",
+      "reign_start": "लगभग 675 (पीढ़ी-गणना से अनुमानित)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "मांडव्यपुर (मंडोर)/मेडंतक (मेड़ता) — स्पष्ट उल्लेख नहीं",
+      "father": "टाट",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "चंडुक"
+      ],
+      "daughters": [],
+      "predecessor": "भोज (चाचा) या टाट (पिता) — क्रम अस्पष्ट",
+      "successor": "चंडुक (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/gurjara-pratihara/persons/yashovardhana.md"
     },
     {
       "id": "aduman",
@@ -2821,7 +3632,7 @@
       "sons": [],
       "daughters": [],
       "predecessor": "तोरमाण",
-      "successor": "अनिश्चित (सिक्का-सूची में नराण, कश्मीर में प्रवरसेन, पश्चिम में तोरमाण 2)",
+      "successor": "अनिश्चित (सिक्का-सूची में नराण, कश्मीर में प्रवरसेन, पश्चिम में तोरमाण द्वितीय)",
       "verified": true,
       "file": "data/dynasties/huna/persons/mihirakula.md"
     },
@@ -2882,15 +3693,15 @@
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "मिहिरकुल का संभावित उत्तराधिकारी कश्मीर-गंधार में; तोरमाण 2 से क्रम अनिश्चित और काल अतिव्याप्त",
+      "predecessor": "मिहिरकुल का संभावित उत्तराधिकारी कश्मीर-गंधार में; तोरमाण द्वितीय से क्रम अनिश्चित और काल अतिव्याप्त",
       "successor": "गोकर्ण (संभावित; काल अतिव्याप्त है, साफ़ उत्तराधिकार सिद्ध नहीं)",
       "verified": true,
       "file": "data/dynasties/huna/persons/pravarasena.md"
     },
     {
       "id": "toramana-ii",
-      "name_hi": "तोरमाण 2",
-      "name_en": "Toramana 2",
+      "name_hi": "तोरमाण द्वितीय",
+      "name_en": "Toramana II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "huna",
       "branch": "kashmir-descendant",
@@ -2976,7 +3787,7 @@
         "अज्ञात"
       ],
       "predecessor": "पंतालेओन",
-      "successor": "अपोलोडोटस 1 या अंतिमाखस 1 (अनिश्चित)",
+      "successor": "अपोलोडोटस प्रथम या अंतिमाखस 1 (अनिश्चित)",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/agathocles.md"
     },
@@ -2996,13 +3807,13 @@
         "मेनांडर 1 (पति होना परंपरागत मत, अनिश्चित)"
       ],
       "sons": [
-        "स्त्रातो 1 (परंपरागत मत, अनिश्चित)"
+        "स्त्रातो प्रथम (परंपरागत मत, अनिश्चित)"
       ],
       "daughters": [
         "अज्ञात"
       ],
       "predecessor": "मेनांडर 1",
-      "successor": "स्त्रातो 1",
+      "successor": "स्त्रातो प्रथम",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/agathokleia.md"
     },
@@ -3060,8 +3871,8 @@
     },
     {
       "id": "antimachus-ii",
-      "name_hi": "अंतिमाखस 2",
-      "name_en": "Antimachus 2 Nikephoros",
+      "name_hi": "अंतिमाखस द्वितीय",
+      "name_en": "Antimachus II Nikephoros",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3079,15 +3890,15 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "अंतिमाखस 1 और अपोलोडोटस 1 के समकालीन; ठीक पूर्ववर्ती अनिश्चित",
+      "predecessor": "अंतिमाखस 1 और अपोलोडोटस प्रथम के समकालीन; ठीक पूर्ववर्ती अनिश्चित",
       "successor": "मेनांडर 1",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/antimachus-ii.md"
     },
     {
       "id": "apollodotus-i",
-      "name_hi": "अपोलोडोटस 1",
-      "name_en": "Apollodotus 1",
+      "name_hi": "अपोलोडोटस प्रथम",
+      "name_en": "Apollodotus I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3106,14 +3917,14 @@
         "अज्ञात"
       ],
       "predecessor": "अगाथोक्लीस (अनिश्चित)",
-      "successor": "अंतिमाखस 2 या देमेत्रियस 2 (अनिश्चित)",
+      "successor": "अंतिमाखस द्वितीय या देमेत्रियस द्वितीय (अनिश्चित)",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/apollodotus-i.md"
     },
     {
       "id": "apollodotus-ii",
-      "name_hi": "अपोलोडोटस 2",
-      "name_en": "Apollodotus 2",
+      "name_hi": "अपोलोडोटस द्वितीय",
+      "name_en": "Apollodotus II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3131,7 +3942,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "देमेत्रियस 3",
+      "predecessor": "देमेत्रियस तृतीय",
       "successor": "दिओनीसिओस",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/apollodotus-ii.md"
@@ -3157,8 +3968,8 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "ज़ोइलोस 2",
-      "successor": "स्त्रातो 2",
+      "predecessor": "ज़ोइलोस द्वितीय",
+      "successor": "स्त्रातो द्वितीय",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/apollophanes.md"
     },
@@ -3216,8 +4027,8 @@
     },
     {
       "id": "demetrius-i",
-      "name_hi": "देमेत्रियस 1",
-      "name_en": "Demetrius 1",
+      "name_hi": "देमेत्रियस प्रथम",
+      "name_en": "Demetrius I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3232,7 +4043,7 @@
       "sons": [
         "यूथिदेमस 2",
         "अगाथोक्लीस (पुत्र होना अनिश्चित)",
-        "देमेत्रियस 2 (पुत्र होना अनिश्चित)"
+        "देमेत्रियस द्वितीय (पुत्र होना अनिश्चित)"
       ],
       "daughters": [
         "बेरेनिके (पुत्री होना अनिश्चित)"
@@ -3244,8 +4055,8 @@
     },
     {
       "id": "demetrius-ii",
-      "name_hi": "देमेत्रियस 2",
-      "name_en": "Demetrius 2",
+      "name_hi": "देमेत्रियस द्वितीय",
+      "name_en": "Demetrius II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3270,8 +4081,8 @@
     },
     {
       "id": "demetrius-iii",
-      "name_hi": "देमेत्रियस 3",
-      "name_en": "Demetrius 3 Aniketos",
+      "name_hi": "देमेत्रियस तृतीय",
+      "name_en": "Demetrius III Aniketos",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3290,7 +4101,7 @@
         "अज्ञात"
       ],
       "predecessor": "पोलीक्सेनोस",
-      "successor": "अपोलोडोटस 2",
+      "successor": "अपोलोडोटस द्वितीय",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/demetrius-iii.md"
     },
@@ -3341,8 +4152,8 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "अपोलोडोटस 2",
-      "successor": "ज़ोइलोस 2",
+      "predecessor": "अपोलोडोटस द्वितीय",
+      "successor": "ज़ोइलोस द्वितीय",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/dionysios.md"
     },
@@ -3374,8 +4185,8 @@
     },
     {
       "id": "heliokles-ii",
-      "name_hi": "हेलिओक्लीस 2",
-      "name_en": "Heliokles 2",
+      "name_hi": "हेलिओक्लीस द्वितीय",
+      "name_en": "Heliokles II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3393,7 +4204,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "स्त्रातो 1",
+      "predecessor": "स्त्रातो प्रथम",
       "successor": "पोलीक्सेनोस",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/heliokles-ii.md"
@@ -3445,7 +4256,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "अपोलोडोटस 2 (बोपेआराची पुनर्निर्माण में; अनिश्चित)",
+      "predecessor": "अपोलोडोटस द्वितीय (बोपेआराची पुनर्निर्माण में; अनिश्चित)",
       "successor": "अज़ेस 1 (पश्चिमी क्षेत्र में प्रतिस्थापक; वंश-उत्तराधिकारी नहीं)",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/hippostratos.md"
@@ -3478,8 +4289,8 @@
     },
     {
       "id": "menander-i",
-      "name_hi": "मेनांडर 1 (मिलिंद)",
-      "name_en": "Menander 1 Soter",
+      "name_hi": "मेनांडर प्रथम (मिलिंद)",
+      "name_en": "Menander I Soter",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3492,20 +4303,20 @@
         "अगाथोक्लेइआ (पत्नी होना परंपरागत मत, अनिश्चित)"
       ],
       "sons": [
-        "स्त्रातो 1 (परंपरागत मत, अनिश्चित)"
+        "स्त्रातो प्रथम (परंपरागत मत, अनिश्चित)"
       ],
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "अंतिमाखस 2",
-      "successor": "अगाथोक्लेइआ संरक्षिका के रूप में और स्त्रातो 1 (परंपरागत मत)",
+      "predecessor": "अंतिमाखस द्वितीय",
+      "successor": "अगाथोक्लेइआ संरक्षिका के रूप में और स्त्रातो प्रथम (परंपरागत मत)",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/menander-i.md"
     },
     {
       "id": "menander-ii",
-      "name_hi": "मेनांडर 2",
-      "name_en": "Menander 2 Dikaios",
+      "name_hi": "मेनांडर द्वितीय",
+      "name_en": "Menander II Dikaios",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "later-fragmented",
@@ -3575,7 +4386,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "देमेत्रियस 1",
+      "predecessor": "देमेत्रियस प्रथम",
       "successor": "अगाथोक्लीस",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/pantaleon.md"
@@ -3653,15 +4464,15 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "हेलिओक्लीस 2",
-      "successor": "देमेत्रियस 3",
+      "predecessor": "हेलिओक्लीस द्वितीय",
+      "successor": "देमेत्रियस तृतीय",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/polyxenos.md"
     },
     {
       "id": "strato-i",
-      "name_hi": "स्त्रातो 1",
-      "name_en": "Strato 1",
+      "name_hi": "स्त्रातो प्रथम",
+      "name_en": "Strato I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3680,14 +4491,14 @@
         "अज्ञात"
       ],
       "predecessor": "अगाथोक्लेइआ",
-      "successor": "हेलिओक्लीस 2 (प्रतिद्वंद्वी; ठीक उत्तराधिकारी अनिश्चित)",
+      "successor": "हेलिओक्लीस द्वितीय (प्रतिद्वंद्वी; ठीक उत्तराधिकारी अनिश्चित)",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/strato-i.md"
     },
     {
       "id": "strato-ii",
-      "name_hi": "स्त्रातो 2",
-      "name_en": "Strato 2",
+      "name_hi": "स्त्रातो द्वितीय",
+      "name_en": "Strato II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3700,27 +4511,27 @@
         "अज्ञात"
       ],
       "sons": [
-        "स्त्रातो 3 (सह-शासक; पुत्र या पौत्र विवादित)"
+        "स्त्रातो तृतीय (सह-शासक; पुत्र या पौत्र विवादित)"
       ],
       "daughters": [
         "अज्ञात"
       ],
       "predecessor": "अपोलोफानेस",
-      "successor": "स्त्रातो 3",
+      "successor": "स्त्रातो तृतीय",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/strato-ii.md"
     },
     {
       "id": "strato-iii",
-      "name_hi": "स्त्रातो 3",
-      "name_en": "Strato 3",
+      "name_hi": "स्त्रातो तृतीय",
+      "name_en": "Strato III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
       "reign_start": "c. 25 BCE",
       "reign_end": "c. 10 CE",
       "capital_hi": "सागल संभव, निश्चित नहीं",
-      "father": "स्त्रातो 2 (पुत्र या पौत्र विवादित)",
+      "father": "स्त्रातो द्वितीय (पुत्र या पौत्र विवादित)",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -3731,7 +4542,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "स्त्रातो 2",
+      "predecessor": "स्त्रातो द्वितीय",
       "successor": "कोई हिंद-यवन उत्तराधिकारी नहीं",
       "verified": true,
       "file": "data/dynasties/indo-greek/persons/strato-iii.md"
@@ -3842,8 +4653,8 @@
     },
     {
       "id": "zoilos-i",
-      "name_hi": "ज़ोइलोस 1",
-      "name_en": "Zoilos 1",
+      "name_hi": "ज़ोइलोस प्रथम",
+      "name_en": "Zoilos I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "eucratidid-western",
@@ -3868,8 +4679,8 @@
     },
     {
       "id": "zoilos-ii",
-      "name_hi": "ज़ोइलोस 2",
-      "name_en": "Zoilos 2",
+      "name_hi": "ज़ोइलोस द्वितीय",
+      "name_en": "Zoilos II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "indo-greek",
       "branch": "euthydemid-eastern",
@@ -3911,7 +4722,7 @@
         "राजेंद्र सिंह"
       ],
       "daughters": [],
-      "predecessor": "अंतराल (ज़ालिम सिंह 2 पदच्युत 1896)",
+      "predecessor": "अंतराल (ज़ालिम सिंह द्वितीय पदच्युत 1896)",
       "successor": "राजेंद्र सिंह",
       "verified": true,
       "file": "data/dynasties/jhala/persons/bhawani-singh.md"
@@ -3977,20 +4788,20 @@
       "reign_start": "लगभग 1753",
       "reign_end": "1758",
       "capital_hi": "कोटा (नांता)",
-      "father": "विवादित — मदन सिंह 1 अथवा माधो सिंह 1",
+      "father": "विवादित — मदन सिंह प्रथम अथवा माधो सिंह प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
       ],
       "sons": [
         "भीम सिंह",
-        "ज़ालिम सिंह 1 (दत्तक)"
+        "ज़ालिम सिंह प्रथम (दत्तक)"
       ],
       "daughters": [
         "गंगा बाई (विवादित आरोपण)"
       ],
-      "predecessor": "मदन सिंह 1",
-      "successor": "ज़ालिम सिंह 1",
+      "predecessor": "मदन सिंह प्रथम",
+      "successor": "ज़ालिम सिंह प्रथम",
       "verified": true,
       "file": "data/dynasties/jhala/persons/himmat-singh.md"
     },
@@ -4023,15 +4834,15 @@
     },
     {
       "id": "madan-singh-i",
-      "name_hi": "मदन सिंह 1",
-      "name_en": "Madan Singh 1",
+      "name_hi": "मदन सिंह प्रथम",
+      "name_en": "Madan Singh I",
       "childhood_name_hi": "",
       "dynasty": "झाला",
       "branch": "kota-dewans",
       "reign_start": "लगभग 1740",
       "reign_end": "लगभग 1753",
       "capital_hi": "कोटा (नांता)",
-      "father": "माधो सिंह 1",
+      "father": "माधो सिंह प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -4041,22 +4852,22 @@
         "पृथ्वी सिंह"
       ],
       "daughters": [],
-      "predecessor": "माधो सिंह 1",
+      "predecessor": "माधो सिंह प्रथम",
       "successor": "हिम्मत सिंह",
       "verified": true,
       "file": "data/dynasties/jhala/persons/madan-singh-i.md"
     },
     {
       "id": "madan-singh-ii",
-      "name_hi": "मदन सिंह 2",
-      "name_en": "Madan Singh 2",
+      "name_hi": "मदन सिंह द्वितीय",
+      "name_en": "Madan Singh II",
       "childhood_name_hi": "",
       "dynasty": "झाला",
       "branch": "jhalawar-rulers",
       "reign_start": "8 अप्रैल 1838 (झालावाड़); इससे पूर्व 26 फरवरी 1834 से कोटा के मुसाहिब-ए-आला",
       "reign_end": "1845",
       "capital_hi": "झालरापाटन / झालावाड़",
-      "father": "माधो सिंह 2",
+      "father": "माधो सिंह द्वितीय",
       "mother": "अज्ञात",
       "spouse": [
         "सूरज कुमारी (पत्नी-सूची विवादित)",
@@ -4072,15 +4883,15 @@
       "daughters": [
         "उदय कँवर बाई"
       ],
-      "predecessor": "कोई नहीं (झालावाड़ पद स्थापित); कोटा पद में माधो सिंह 2",
+      "predecessor": "कोई नहीं (झालावाड़ पद स्थापित); कोटा पद में माधो सिंह द्वितीय",
       "successor": "पृथ्वीराज सिंह",
       "verified": true,
       "file": "data/dynasties/jhala/persons/madan-singh-ii.md"
     },
     {
       "id": "madho-singh-i",
-      "name_hi": "माधो सिंह 1",
-      "name_en": "Madho Singh 1",
+      "name_hi": "माधो सिंह प्रथम",
+      "name_en": "Madho Singh I",
       "childhood_name_hi": "",
       "dynasty": "झाला",
       "branch": "kota-dewans",
@@ -4093,37 +4904,37 @@
         "अज्ञात"
       ],
       "sons": [
-        "मदन सिंह 1",
+        "मदन सिंह प्रथम",
         "गोपाल सिंह"
       ],
       "daughters": [],
       "predecessor": "कोई नहीं (प्रथम झाला फौजदार)",
-      "successor": "मदन सिंह 1",
+      "successor": "मदन सिंह प्रथम",
       "verified": true,
       "file": "data/dynasties/jhala/persons/madho-singh-i.md"
     },
     {
       "id": "madho-singh-ii",
-      "name_hi": "माधो सिंह 2",
-      "name_en": "Madho Singh 2",
+      "name_hi": "माधो सिंह द्वितीय",
+      "name_en": "Madho Singh II",
       "childhood_name_hi": "",
       "dynasty": "झाला",
       "branch": "kota-dewans",
       "reign_start": "1820 (कार्यवाहक); 1824 (औपचारिक)",
       "reign_end": "1834",
       "capital_hi": "कोटा",
-      "father": "ज़ालिम सिंह 1",
+      "father": "ज़ालिम सिंह प्रथम",
       "mother": "रणावत सरदार की पुत्री (नाम अज्ञात)",
       "spouse": [
         "चैन कँवरजी",
         "दीप कँवरजी"
       ],
       "sons": [
-        "मदन सिंह 2"
+        "मदन सिंह द्वितीय"
       ],
       "daughters": [],
-      "predecessor": "ज़ालिम सिंह 1",
-      "successor": "मदन सिंह 2",
+      "predecessor": "ज़ालिम सिंह प्रथम",
+      "successor": "मदन सिंह द्वितीय",
       "verified": true,
       "file": "data/dynasties/jhala/persons/madho-singh-ii.md"
     },
@@ -4137,7 +4948,7 @@
       "reign_start": "1845",
       "reign_end": "29 अगस्त 1875",
       "capital_hi": "झालरापाटन / झालावाड़ दुर्ग",
-      "father": "मदन सिंह 2",
+      "father": "मदन सिंह द्वितीय",
       "mother": "जैसलमेर की भाटी रानी",
       "spouse": [
         "जड़ाव कँवर",
@@ -4145,13 +4956,13 @@
         "लुणावाड़ा की सोलंकी रानी"
       ],
       "sons": [
-        "ज़ालिम सिंह 2 (दत्तक)"
+        "ज़ालिम सिंह द्वितीय (दत्तक)"
       ],
       "daughters": [
         "अज्ञात नाम वाली पुत्री"
       ],
-      "predecessor": "मदन सिंह 2",
-      "successor": "ज़ालिम सिंह 2 (दत्तक पुत्र)",
+      "predecessor": "मदन सिंह द्वितीय",
+      "successor": "ज़ालिम सिंह द्वितीय (दत्तक पुत्र)",
       "verified": true,
       "file": "data/dynasties/jhala/persons/prithviraj-singh.md"
     },
@@ -4181,8 +4992,8 @@
     },
     {
       "id": "zalim-singh-i",
-      "name_hi": "ज़ालिम सिंह 1",
-      "name_en": "Zalim Singh 1",
+      "name_hi": "ज़ालिम सिंह प्रथम",
+      "name_en": "Zalim Singh I",
       "childhood_name_hi": "",
       "dynasty": "झाला",
       "branch": "kota-dewans",
@@ -4196,7 +5007,7 @@
         "मन्नी बाई"
       ],
       "sons": [
-        "माधो सिंह 2",
+        "माधो सिंह द्वितीय",
         "मदन सिंह",
         "पृथ्वीराज सिंह",
         "गोवर्धन दास",
@@ -4206,14 +5017,14 @@
         "अजब कँवर बाई"
       ],
       "predecessor": "हिम्मत सिंह",
-      "successor": "माधो सिंह 2",
+      "successor": "माधो सिंह द्वितीय",
       "verified": true,
       "file": "data/dynasties/jhala/persons/zalim-singh-i.md"
     },
     {
       "id": "zalim-singh-ii",
-      "name_hi": "ज़ालिम सिंह 2",
-      "name_en": "Zalim Singh 2",
+      "name_hi": "ज़ालिम सिंह द्वितीय",
+      "name_en": "Zalim Singh II",
       "childhood_name_hi": "वखत सिंह (बख्त सिंह)",
       "dynasty": "झाला",
       "branch": "jhalawar-rulers",
@@ -4431,26 +5242,26 @@
       "reign_start": "c. 151 CE",
       "reign_end": "c. 190 CE",
       "capital_hi": "पुरुषपुर और मथुरा; ग्रीष्मकालीन कपिशा",
-      "father": "कनिष्क 1, सामान्य मत; वंशावली-प्रमाण नहीं",
+      "father": "कनिष्क प्रथम, सामान्य मत; वंशावली-प्रमाण नहीं",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
       ],
       "sons": [
-        "कोई प्रमाणित पुत्र नहीं; वासुदेव 1 पुत्र माना जाता है, प्रमाण नहीं"
+        "कोई प्रमाणित पुत्र नहीं; वासुदेव प्रथम पुत्र माना जाता है, प्रमाण नहीं"
       ],
       "daughters": [
         "कोई ज्ञात नहीं"
       ],
-      "predecessor": "कनिष्क 1",
-      "successor": "वासुदेव 1",
+      "predecessor": "कनिष्क प्रथम",
+      "successor": "वासुदेव प्रथम",
       "verified": true,
       "file": "data/dynasties/kushan/persons/huvishka.md"
     },
     {
       "id": "kanishka-1",
-      "name_hi": "कनिष्क 1",
-      "name_en": "Kanishka 1",
+      "name_hi": "कनिष्क प्रथम",
+      "name_en": "Kanishka I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "kushan",
       "branch": "great-kushans",
@@ -4475,8 +5286,8 @@
     },
     {
       "id": "kanishka-2",
-      "name_hi": "कनिष्क 2",
-      "name_en": "Kanishka 2",
+      "name_hi": "कनिष्क द्वितीय",
+      "name_en": "Kanishka II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "kushan",
       "branch": "great-kushans",
@@ -4494,15 +5305,15 @@
       "daughters": [
         "कोई ज्ञात नहीं"
       ],
-      "predecessor": "वासुदेव 1",
+      "predecessor": "वासुदेव प्रथम",
       "successor": "वसिष्क",
       "verified": true,
       "file": "data/dynasties/kushan/persons/kanishka-2.md"
     },
     {
       "id": "kanishka-3",
-      "name_hi": "कनिष्क 3",
-      "name_en": "Kanishka 3",
+      "name_hi": "कनिष्क तृतीय",
+      "name_en": "Kanishka III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "kushan",
       "branch": "little-kushans",
@@ -4521,7 +5332,7 @@
         "कोई ज्ञात नहीं"
       ],
       "predecessor": "वसिष्क",
-      "successor": "वासुदेव 2",
+      "successor": "वासुदेव द्वितीय",
       "verified": true,
       "file": "data/dynasties/kushan/persons/kanishka-3.md"
     },
@@ -4599,7 +5410,7 @@
       "daughters": [
         "कोई ज्ञात नहीं"
       ],
-      "predecessor": "वासुदेव 2",
+      "predecessor": "वासुदेव द्वितीय",
       "successor": "शक",
       "verified": true,
       "file": "data/dynasties/kushan/persons/mahi.md"
@@ -4646,20 +5457,20 @@
         "अज्ञात"
       ],
       "sons": [
-        "कनिष्क 3, जो शासक बना"
+        "कनिष्क तृतीय, जो शासक बना"
       ],
       "daughters": [
         "कोई ज्ञात नहीं"
       ],
-      "predecessor": "कनिष्क 2",
-      "successor": "कनिष्क 3",
+      "predecessor": "कनिष्क द्वितीय",
+      "successor": "कनिष्क तृतीय",
       "verified": true,
       "file": "data/dynasties/kushan/persons/vashishka.md"
     },
     {
       "id": "vasudeva-1",
-      "name_hi": "वासुदेव 1",
-      "name_en": "Vasudeva 1",
+      "name_hi": "वासुदेव प्रथम",
+      "name_en": "Vasudeva I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "kushan",
       "branch": "great-kushans",
@@ -4678,14 +5489,14 @@
         "कोई ज्ञात नहीं"
       ],
       "predecessor": "हुविष्क",
-      "successor": "कनिष्क 2",
+      "successor": "कनिष्क द्वितीय",
       "verified": true,
       "file": "data/dynasties/kushan/persons/vasudeva-1.md"
     },
     {
       "id": "vasudeva-2",
-      "name_hi": "वासुदेव 2",
-      "name_en": "Vasudeva 2",
+      "name_hi": "वासुदेव द्वितीय",
+      "name_en": "Vasudeva II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "kushan",
       "branch": "little-kushans",
@@ -4703,7 +5514,7 @@
       "daughters": [
         "कोई ज्ञात नहीं"
       ],
-      "predecessor": "कनिष्क 3",
+      "predecessor": "कनिष्क तृतीय",
       "successor": "माही",
       "verified": true,
       "file": "data/dynasties/kushan/persons/vasudeva-2.md"
@@ -4724,13 +5535,13 @@
         "अज्ञात"
       ],
       "sons": [
-        "कनिष्क 1, जो शासक बना"
+        "कनिष्क प्रथम, जो शासक बना"
       ],
       "daughters": [
         "कोई ज्ञात नहीं"
       ],
       "predecessor": "विम तक्तो",
-      "successor": "कनिष्क 1",
+      "successor": "कनिष्क प्रथम",
       "verified": true,
       "file": "data/dynasties/kushan/persons/vima-kadphises.md"
     },
@@ -5181,7 +5992,7 @@
         "मुक्ताबाई होलकर"
       ],
       "predecessor": "माले राव होलकर",
-      "successor": "तुकोजी राव होलकर 1",
+      "successor": "तुकोजी राव होलकर प्रथम",
       "verified": true,
       "file": "data/dynasties/maratha/persons/ahilyabai-holkar.md"
     },
@@ -5205,7 +6016,7 @@
       ],
       "sons": [
         "माधोराव सिंधिया (अल्पायु में मृत्यु बताई जाती है)",
-        "जानकोजी सिंधिया 2 (विधवा बाईजाबाई द्वारा दत्तक)"
+        "जानकोजी सिंधिया द्वितीय (विधवा बाईजाबाई द्वारा दत्तक)"
       ],
       "daughters": [
         "चिमनाबाई",
@@ -5214,7 +6025,7 @@
         "अज्ञात नाम वाली पुत्री"
       ],
       "predecessor": "महादजी सिंधिया",
-      "successor": "जानकोजी सिंधिया 2",
+      "successor": "जानकोजी सिंधिया द्वितीय",
       "verified": true,
       "file": "data/dynasties/maratha/persons/daulat-rao-scindia.md"
     },
@@ -5228,28 +6039,28 @@
       "reign_start": "1834",
       "reign_end": "1843",
       "capital_hi": "इंदौर",
-      "father": "विठोजी राव होलकर (जन्म-पिता); मल्हार राव होलकर 3 (दत्तक-पिता, विधवा गौतमाबाई द्वारा गोद)",
+      "father": "विठोजी राव होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, विधवा गौतमाबाई द्वारा गोद)",
       "mother": "अज्ञात (जन्म-माता); गौतमाबाई होलकर (दत्तक-माता)",
       "spouse": [
         "घैनाबाई होलकर (हीराबाई)",
         "हरिकाबाई होलकर"
       ],
       "sons": [
-        "खंडे राव होलकर 2 (दत्तक पुत्र, गोद 2 जुलाई 1841)"
+        "खंडे राव होलकर द्वितीय (दत्तक पुत्र, गोद 2 जुलाई 1841)"
       ],
       "daughters": [
         "सखाबाई होलकर",
         "अज्ञात नाम की पुत्री"
       ],
       "predecessor": "मार्तंड राव होलकर",
-      "successor": "खंडे राव होलकर 2",
+      "successor": "खंडे राव होलकर द्वितीय",
       "verified": true,
       "file": "data/dynasties/maratha/persons/hari-rao-holkar.md"
     },
     {
       "id": "jankoji-scindia-1",
-      "name_hi": "जानकोजी सिंधिया 1",
-      "name_en": "Jankoji Rao Scindia 1",
+      "name_hi": "जानकोजी सिंधिया प्रथम",
+      "name_en": "Jankoji Rao Scindia I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "scindia-gwalior",
@@ -5270,8 +6081,8 @@
     },
     {
       "id": "jankoji-scindia-2",
-      "name_hi": "जानकोजी सिंधिया 2",
-      "name_en": "Jankoji Rao Scindia 2",
+      "name_hi": "जानकोजी सिंधिया द्वितीय",
+      "name_en": "Jankoji Rao Scindia II",
       "childhood_name_hi": "मुकुट राव (मुगट राव)",
       "dynasty": "maratha",
       "branch": "scindia-gwalior",
@@ -5304,7 +6115,7 @@
       "reign_start": "1843",
       "reign_end": "1886",
       "capital_hi": "लश्कर (ग्वालियर)",
-      "father": "हनवंत राव सिंधिया (दत्तक पिता जानकोजी सिंधिया 2)",
+      "father": "हनवंत राव सिंधिया (दत्तक पिता जानकोजी सिंधिया द्वितीय)",
       "mother": "अज्ञात (दत्तक माता ताराबाई)",
       "spouse": [
         "चिमनाबाई कदम",
@@ -5322,7 +6133,7 @@
         "गुणवंताबाई",
         "मनुबाई"
       ],
-      "predecessor": "जानकोजी सिंधिया 2",
+      "predecessor": "जानकोजी सिंधिया द्वितीय",
       "successor": "माधो राव सिंधिया",
       "verified": true,
       "file": "data/dynasties/maratha/persons/jayajirao-scindia.md"
@@ -5343,14 +6154,14 @@
         "सखुबाई"
       ],
       "sons": [
-        "जानकोजी सिंधिया 1"
+        "जानकोजी सिंधिया प्रथम"
       ],
       "daughters": [
         "राजसाबाई",
         "राधाबाई"
       ],
       "predecessor": "राणोजी सिंधिया",
-      "successor": "जानकोजी सिंधिया 1",
+      "successor": "जानकोजी सिंधिया प्रथम",
       "verified": true,
       "file": "data/dynasties/maratha/persons/jayappa-scindia.md"
     },
@@ -5401,7 +6212,7 @@
       ],
       "sons": [],
       "daughters": [],
-      "predecessor": "जानकोजी सिंधिया 1 (1761–1763 रिक्त काल के बाद)",
+      "predecessor": "जानकोजी सिंधिया प्रथम (1761–1763 रिक्त काल के बाद)",
       "successor": "मानाजी सिंधिया",
       "verified": true,
       "file": "data/dynasties/maratha/persons/kadarji-scindia.md"
@@ -5416,12 +6227,12 @@
       "reign_start": "1797",
       "reign_end": "1799",
       "capital_hi": "इंदौर",
-      "father": "तुकोजी राव होलकर 1",
+      "father": "तुकोजी राव होलकर प्रथम",
       "mother": "अज्ञात, प्रथम पत्नी",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "तुकोजी राव होलकर 1",
+      "predecessor": "तुकोजी राव होलकर प्रथम",
       "successor": "खंडे राव होलकर (शिशु)",
       "verified": true,
       "file": "data/dynasties/maratha/persons/kashi-rao-holkar.md"
@@ -5442,14 +6253,14 @@
       "sons": [],
       "daughters": [],
       "predecessor": "काशी राव होलकर",
-      "successor": "यशवंत राव होलकर 1",
+      "successor": "यशवंत राव होलकर प्रथम",
       "verified": true,
       "file": "data/dynasties/maratha/persons/khande-rao-holkar-1.md"
     },
     {
       "id": "khande-rao-holkar-2",
-      "name_hi": "खंडे राव होलकर 2",
-      "name_en": "Khande Rao Holkar 2",
+      "name_hi": "खंडे राव होलकर द्वितीय",
+      "name_en": "Khande Rao Holkar II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "holkar-indore",
@@ -5462,7 +6273,7 @@
       "sons": [],
       "daughters": [],
       "predecessor": "हरि राव होलकर",
-      "successor": "तुकोजी राव होलकर 2",
+      "successor": "तुकोजी राव होलकर द्वितीय",
       "verified": true,
       "file": "data/dynasties/maratha/persons/khande-rao-holkar-2.md"
     },
@@ -5546,15 +6357,15 @@
       ],
       "sons": [],
       "daughters": [],
-      "predecessor": "मल्हार राव होलकर 1",
+      "predecessor": "मल्हार राव होलकर प्रथम",
       "successor": "अहिल्याबाई होलकर",
       "verified": true,
       "file": "data/dynasties/maratha/persons/male-rao-holkar.md"
     },
     {
       "id": "malhar-rao-holkar-1",
-      "name_hi": "मल्हार राव होलकर 1",
-      "name_en": "Malhar Rao Holkar 1",
+      "name_hi": "मल्हार राव होलकर प्रथम",
+      "name_en": "Malhar Rao Holkar I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "holkar-indore",
@@ -5583,22 +6394,22 @@
     },
     {
       "id": "malhar-rao-holkar-3",
-      "name_hi": "मल्हार राव होलकर 3",
-      "name_en": "Malhar Rao Holkar 3",
+      "name_hi": "मल्हार राव होलकर तृतीय",
+      "name_en": "Malhar Rao Holkar III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "holkar-indore",
       "reign_start": "1811",
       "reign_end": "1833",
       "capital_hi": "भानपुरा, फिर इंदौर",
-      "father": "यशवंत राव होलकर 1",
+      "father": "यशवंत राव होलकर प्रथम",
       "mother": "कृष्णा बाई होलकर",
       "spouse": [
         "गौतमा बाई होलकर"
       ],
       "sons": [],
       "daughters": [],
-      "predecessor": "यशवंत राव होलकर 1",
+      "predecessor": "यशवंत राव होलकर प्रथम",
       "successor": "मार्तंड राव होलकर",
       "verified": true,
       "file": "data/dynasties/maratha/persons/malhar-rao-holkar-3.md"
@@ -5635,14 +6446,14 @@
       "reign_start": "1833",
       "reign_end": "1834",
       "capital_hi": "इंदौर",
-      "father": "बापू साहेब होलकर (जन्म-पिता); मल्हार राव होलकर 3 (दत्तक-पिता, उनकी विधवा गौतमाबाई द्वारा गोद)",
+      "father": "बापू साहेब होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, उनकी विधवा गौतमाबाई द्वारा गोद)",
       "mother": "अज्ञात (जन्म-माता); गौतमाबाई होलकर (दत्तक-माता)",
       "spouse": [
         "अज्ञात नाम की पत्नी"
       ],
       "sons": [],
       "daughters": [],
-      "predecessor": "मल्हार राव होलकर 3",
+      "predecessor": "मल्हार राव होलकर तृतीय",
       "successor": "हरि राव होलकर",
       "verified": true,
       "file": "data/dynasties/maratha/persons/martand-rao-holkar.md"
@@ -5694,7 +6505,7 @@
       "reign_start": "1886",
       "reign_end": "1903",
       "capital_hi": "इंदौर",
-      "father": "तुकोजी राव होलकर 2",
+      "father": "तुकोजी राव होलकर द्वितीय",
       "mother": "भागीरथीबाई होलकर (वंशावली स्रोत); पार्वतीबाई का उल्लेख अन्य स्रोत में विवादित",
       "spouse": [
         "गिरजाबाई होलकर",
@@ -5703,7 +6514,7 @@
         "सीताबाई होलकर"
       ],
       "sons": [
-        "तुकोजी राव होलकर 3",
+        "तुकोजी राव होलकर तृतीय",
         "अज्ञात नाम का द्वितीय पुत्र"
       ],
       "daughters": [
@@ -5713,22 +6524,22 @@
         "ठाकूबाई होलकर",
         "अज्ञात नाम की दो पुत्रियां"
       ],
-      "predecessor": "तुकोजी राव होलकर 2",
-      "successor": "तुकोजी राव होलकर 3",
+      "predecessor": "तुकोजी राव होलकर द्वितीय",
+      "successor": "तुकोजी राव होलकर तृतीय",
       "verified": true,
       "file": "data/dynasties/maratha/persons/shivaji-rao-holkar.md"
     },
     {
       "id": "tukoji-rao-holkar-1",
-      "name_hi": "तुकोजी राव होलकर 1",
-      "name_en": "Tukoji Rao Holkar 1",
+      "name_hi": "तुकोजी राव होलकर प्रथम",
+      "name_en": "Tukoji Rao Holkar I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "holkar-indore",
       "reign_start": "1795",
       "reign_end": "1797",
       "capital_hi": "इंदौर",
-      "father": "तानूजी होलकर, गोद पिता मल्हार राव होलकर 1",
+      "father": "तानूजी होलकर, गोद पिता मल्हार राव होलकर प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "रखमाबाई होलकर",
@@ -5738,7 +6549,7 @@
         "काशी राव होलकर",
         "मल्हार राव होलकर द्वितीय",
         "विठोजी राव होलकर",
-        "यशवंत राव होलकर 1"
+        "यशवंत राव होलकर प्रथम"
       ],
       "daughters": [],
       "predecessor": "अहिल्याबाई होलकर",
@@ -5748,8 +6559,8 @@
     },
     {
       "id": "tukoji-rao-holkar-2",
-      "name_hi": "तुकोजी राव होलकर 2",
-      "name_en": "Tukoji Rao Holkar 2",
+      "name_hi": "तुकोजी राव होलकर द्वितीय",
+      "name_en": "Tukoji Rao Holkar II",
       "childhood_name_hi": "मुल्हाजी राव / जशवंत होलकर (विवादित)",
       "dynasty": "maratha",
       "branch": "holkar-indore",
@@ -5776,15 +6587,15 @@
         "केशरीबाई होलकर",
         "सीताबाई होलकर"
       ],
-      "predecessor": "खंडे राव होलकर 2",
+      "predecessor": "खंडे राव होलकर द्वितीय",
       "successor": "शिवाजी राव होलकर",
       "verified": true,
       "file": "data/dynasties/maratha/persons/tukoji-rao-holkar-2.md"
     },
     {
       "id": "tukoji-rao-holkar-3",
-      "name_hi": "तुकोजी राव होलकर 3",
-      "name_en": "Tukoji Rao Holkar 3",
+      "name_hi": "तुकोजी राव होलकर तृतीय",
+      "name_en": "Tukoji Rao Holkar III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "holkar-indore",
@@ -5799,7 +6610,7 @@
         "शर्मिष्ठा देवी होलकर (नैन्सी ऐन मिलर, विवाह त्याग के बाद 1928)"
       ],
       "sons": [
-        "यशवंत राव होलकर 2"
+        "यशवंत राव होलकर द्वितीय"
       ],
       "daughters": [
         "मनोरमा राजे होलकर",
@@ -5808,21 +6619,21 @@
         "अज्ञात नाम की तीन पुत्रियां"
       ],
       "predecessor": "शिवाजी राव होलकर",
-      "successor": "यशवंत राव होलकर 2",
+      "successor": "यशवंत राव होलकर द्वितीय",
       "verified": true,
       "file": "data/dynasties/maratha/persons/tukoji-rao-holkar-3.md"
     },
     {
       "id": "yashwant-rao-holkar-1",
-      "name_hi": "यशवंत राव होलकर 1",
-      "name_en": "Yashwant Rao Holkar 1",
+      "name_hi": "यशवंत राव होलकर प्रथम",
+      "name_en": "Yashwant Rao Holkar I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "holkar-indore",
       "reign_start": "1806",
       "reign_end": "1811",
       "capital_hi": "इंदौर, भानपुरा भी केंद्र",
-      "father": "तुकोजी राव होलकर 1",
+      "father": "तुकोजी राव होलकर प्रथम",
       "mother": "यमुनाबाई होलकर",
       "spouse": [
         "लाडाबाई होलकर",
@@ -5830,27 +6641,27 @@
         "तुलसाबाई होलकर"
       ],
       "sons": [
-        "मल्हार राव होलकर 3"
+        "मल्हार राव होलकर तृतीय"
       ],
       "daughters": [
         "भीमाबाई होलकर"
       ],
       "predecessor": "खंडे राव होलकर (शिशु)",
-      "successor": "मल्हार राव होलकर 3",
+      "successor": "मल्हार राव होलकर तृतीय",
       "verified": true,
       "file": "data/dynasties/maratha/persons/yashwant-rao-holkar-1.md"
     },
     {
       "id": "yashwant-rao-holkar-2",
-      "name_hi": "यशवंत राव होलकर 2",
-      "name_en": "Yashwant Rao Holkar 2",
+      "name_hi": "यशवंत राव होलकर द्वितीय",
+      "name_en": "Yashwant Rao Holkar II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "maratha",
       "branch": "holkar-indore",
       "reign_start": "1926",
       "reign_end": "1947",
       "capital_hi": "इंदौर",
-      "father": "तुकोजी राव होलकर 3",
+      "father": "तुकोजी राव होलकर तृतीय",
       "mother": "चंद्रावती गावड़े होलकर",
       "spouse": [
         "संयोगिता बाई होलकर",
@@ -5863,7 +6674,7 @@
       "daughters": [
         "उषा राजे होलकर"
       ],
-      "predecessor": "तुकोजी राव होलकर 3",
+      "predecessor": "तुकोजी राव होलकर तृतीय",
       "successor": "उषा देवी होलकर (नाममात्र उत्तराधिकारिणी, 1961 से)",
       "verified": true,
       "file": "data/dynasties/maratha/persons/yashwant-rao-holkar-2.md"
@@ -6082,6 +6893,696 @@
       "file": "data/dynasties/mauryan/persons/shatadhanvan.md"
     },
     {
+      "id": "ahmad-shah-bahadur",
+      "name_hi": "अहमद शाह बहादुर",
+      "name_en": "Ahmad Shah Bahadur",
+      "childhood_name_hi": "मिर्ज़ा अहमद शाह",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1748",
+      "reign_end": "1754",
+      "capital_hi": "दिल्ली (शाहजहाँनाबाद)",
+      "father": "मुहम्मद शाह",
+      "mother": "क़ुदसिया बेगम",
+      "spouse": [
+        "इनायतपुरी महल",
+        "सरफ़राज़ महल",
+        "रानी उत्तम कुँवारी"
+      ],
+      "sons": [
+        "बेदार बख़्त महमूद शाह (शाहजहाँ 4)",
+        "हामिद शाह बहादुर",
+        "मुहम्मद जमीयत शाह",
+        "मुहम्मद दिलावर शाह"
+      ],
+      "daughters": [
+        "मुहतरम-उन-निसा बेगम",
+        "दिल अफ़रोज़ बानू बेगम"
+      ],
+      "predecessor": "मुहम्मद शाह",
+      "successor": "आलमगीर द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/ahmad-shah-bahadur.md"
+    },
+    {
+      "id": "akbar-shah-ii",
+      "name_hi": "अकबर शाह द्वितीय",
+      "name_en": "Akbar Shah II",
+      "childhood_name_hi": "मिर्ज़ा अकबर (मुइनुद्दीन अबू नसर मुहम्मद)",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1806",
+      "reign_end": "1837",
+      "capital_hi": "दिल्ली (लाल क़िला)",
+      "father": "शाह आलम द्वितीय",
+      "mother": "क़ुदसिया बेगम",
+      "spouse": [
+        "मुमताज़ महल",
+        "अनवर महल",
+        "लाल बाई"
+      ],
+      "sons": [
+        "मिर्ज़ा फ़िरोज़ बख़्त",
+        "बहादुर शाह 2",
+        "मिर्ज़ा बुलंद बख़्त",
+        "मिर्ज़ा जहाँगीर",
+        "मिर्ज़ा जहाँ शाह",
+        "मिर्ज़ा तैमूर शाह",
+        "मिर्ज़ा कैकुबाद",
+        "मिर्ज़ा कैकाउस",
+        "मिर्ज़ा नाली",
+        "मिर्ज़ा बाबर",
+        "मिर्ज़ा सलीम",
+        "मिर्ज़ा नाज़िम शाह",
+        "मिर्ज़ा जहाँ ख़ुसरू",
+        "मिर्ज़ा शुजाअत शाह"
+      ],
+      "daughters": [
+        "आठ पुत्रियाँ बताई जाती हैं, नाम अज्ञात"
+      ],
+      "predecessor": "शाह आलम द्वितीय",
+      "successor": "बहादुर शाह 2",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/akbar-shah-ii.md"
+    },
+    {
+      "id": "akbar",
+      "name_hi": "अकबर प्रथम",
+      "name_en": "Akbar I",
+      "childhood_name_hi": "जलालुद्दीन मुहम्मद",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1556",
+      "reign_end": "1605",
+      "capital_hi": "आगरा, फ़तेहपुर सीकरी, लाहौर, फिर आगरा",
+      "father": "हुमायूँ",
+      "mother": "हमीदा बानो बेगम",
+      "spouse": [
+        "रुक़ैया सुल्तान बेगम",
+        "सलीमा सुल्तान बेगम",
+        "मरियम-उज़-ज़मानी (आमेर की राजकुमारी)",
+        "राज कुंवरी (बीकानेर)",
+        "नाथी बाई (जैसलमेर)",
+        "भक्करी बेगम",
+        "क़ासिमा बानो बेगम",
+        "बीबी दौलत शाद",
+        "भानुमती (बीकानेर)",
+        "गौहर-उन-निसा बेगम",
+        "रुक्मावती"
+      ],
+      "sons": [
+        "हसन मिर्ज़ा",
+        "हुसैन मिर्ज़ा",
+        "सलीम (जहाँगीर)",
+        "मुराद मिर्ज़ा",
+        "दानियाल मिर्ज़ा"
+      ],
+      "daughters": [
+        "शाहज़ादा ख़ानम",
+        "शक्र-उन-निसा बेगम",
+        "आराम बानो बेगम",
+        "माही बेगम"
+      ],
+      "predecessor": "हुमायूँ",
+      "successor": "जहाँगीर",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/akbar.md"
+    },
+    {
+      "id": "alamgir-ii",
+      "name_hi": "आलमगीर द्वितीय",
+      "name_en": "Alamgir II",
+      "childhood_name_hi": "मिर्ज़ा अज़ीज़ुद्दीन मुहम्मद",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1754",
+      "reign_end": "1759",
+      "capital_hi": "दिल्ली (शाहजहानाबाद)",
+      "father": "जहाँदार शाह",
+      "mother": "अनूप बाई",
+      "spouse": [
+        "ज़ीनत महल",
+        "ज़ीनत अफ़रोज़ बेगम",
+        "फ़ैज़ बख़्त बेगम",
+        "अज़ीज़ाबादी महल",
+        "लतीफ़ा बेगम",
+        "औरंगाबादी महल"
+      ],
+      "sons": [
+        "अली गौहर (शाह आलम द्वितीय)",
+        "मिर्ज़ा हिदायत बख़्श"
+      ],
+      "daughters": [
+        "ज़ुहरा बेगम (मुहम्मदी बेगम)",
+        "गौहर-उन-निसा बेगम",
+        "ख़ैर-उन-निसा बेगम",
+        "दौलत-उन-निसा बेगम"
+      ],
+      "predecessor": "अहमद शाह बहादुर",
+      "successor": "शाहजहाँ तृतीय",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/alamgir-ii.md"
+    },
+    {
+      "id": "aurangzeb",
+      "name_hi": "औरंगज़ेब (आलमगीर 1)",
+      "name_en": "Aurangzeb (Alamgir 1)",
+      "childhood_name_hi": "मुहीउद्दीन मुहम्मद",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1658",
+      "reign_end": "1707",
+      "capital_hi": "शाहजहानाबाद (दिल्ली), अंतिम वर्षों में दक्कन का शाही शिविर",
+      "father": "शाहजहाँ प्रथम",
+      "mother": "मुमताज़ महल (अर्जुमंद बानू बेगम)",
+      "spouse": [
+        "दिलरस बानू बेगम (राबिया-उद-दौरानी)",
+        "नवाब बाई (रहमत-उन-निसा)",
+        "औरंगाबादी महल",
+        "उदयपुरी महल"
+      ],
+      "sons": [
+        "मुहम्मद सुल्तान",
+        "बहादुर शाह 1 (मुहम्मद मुअज़्ज़म)",
+        "आज़म शाह",
+        "मुहम्मद अकबर",
+        "मुहम्मद काम बख़्श"
+      ],
+      "daughters": [
+        "ज़ेब-उन-निसा",
+        "ज़ीनत-उन-निसा बेगम",
+        "बदर-उन-निसा बेगम",
+        "ज़ुब्दत-उन-निसा बेगम",
+        "मेहर-उन-निसा बेगम"
+      ],
+      "predecessor": "शाहजहाँ प्रथम",
+      "successor": "आज़म शाह",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/aurangzeb.md"
+    },
+    {
+      "id": "azam-shah",
+      "name_hi": "आज़म शाह",
+      "name_en": "Azam Shah",
+      "childhood_name_hi": "क़ुतबुद्दीन मुहम्मद आज़म",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1707",
+      "reign_end": "1707",
+      "capital_hi": "अहमदनगर (घोषणा), दिल्ली पहुँच नहीं सके",
+      "father": "औरंगज़ेब (आलमगीर 1)",
+      "mother": "दिलरस बानू बेगम (राबिया-उद-दौरानी)",
+      "spouse": [
+        "रहमत बानू बेगम",
+        "जहाँज़ेब बानू बेगम",
+        "शहर बानू बेगम"
+      ],
+      "sons": [
+        "बेदार बख़्त",
+        "जवान बख़्त",
+        "सिकंदर शान",
+        "वाला जाह",
+        "ज़िह जाह",
+        "वाला शान",
+        "अली तबर"
+      ],
+      "daughters": [
+        "गीतीआरा बेगम",
+        "इफ़्फ़तआरा बेगम",
+        "नजीब-उन-निसा बेगम"
+      ],
+      "predecessor": "औरंगज़ेब (आलमगीर 1)",
+      "successor": "बहादुर शाह 1",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/azam-shah.md"
+    },
+    {
+      "id": "babur",
+      "name_hi": "बाबर",
+      "name_en": "Babur",
+      "childhood_name_hi": "ज़हीरुद्दीन मुहम्मद",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1526",
+      "reign_end": "1530",
+      "capital_hi": "आगरा (इससे पहले काबुल)",
+      "father": "उमर शेख़ मिर्ज़ा",
+      "mother": "क़ुतलुग़ निगार ख़ानम",
+      "spouse": [
+        "आयशा सुल्तान बेगम",
+        "ज़ैनब सुल्तान बेगम",
+        "माहम बेगम",
+        "मासूमा सुल्तान बेगम",
+        "गुलरुख़ बेगम",
+        "दिलदार बेगम",
+        "बीबी मुबारिका"
+      ],
+      "sons": [
+        "हुमायूँ",
+        "कामरान मिर्ज़ा",
+        "अस्करी मिर्ज़ा",
+        "हिंदाल मिर्ज़ा"
+      ],
+      "daughters": [
+        "फ़ख़्र-उन-निसा बेगम",
+        "मासूमा सुल्तान बेगम",
+        "गुलरुख़ बेगम (गुलबर्ग बेगम)",
+        "गुलरंग बेगम",
+        "गुलचेहरा बेगम",
+        "गुलबदन बेगम"
+      ],
+      "predecessor": "कोई मुग़ल पूर्ववर्ती नहीं; दिल्ली में इब्राहिम लोदी",
+      "successor": "हुमायूँ",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/babur.md"
+    },
+    {
+      "id": "bahadur-shah-i",
+      "name_hi": "बहादुर शाह प्रथम (शाह आलम 1)",
+      "name_en": "Bahadur Shah I",
+      "childhood_name_hi": "मुहम्मद मुअज़्ज़म",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1707",
+      "reign_end": "1712",
+      "capital_hi": "शाहजहानाबाद (दिल्ली)",
+      "father": "औरंगज़ेब (आलमगीर 1)",
+      "mother": "नवाब बाई (रहमत-उन-निसा)",
+      "spouse": [
+        "नूर-उन-निसा बेगम",
+        "निज़ाम बाई",
+        "छत्तर बाई",
+        "मेहर परवर",
+        "अमत-उल-हबीब"
+      ],
+      "sons": [
+        "जहाँदार शाह",
+        "अज़्ज़-उद्दीन मिर्ज़ा",
+        "अज़ीम-उश-शान",
+        "रफ़ी-उश-शान",
+        "दौलत अफ़ज़ा मिर्ज़ा",
+        "जहाँ शाह",
+        "हुमायूँ मिर्ज़ा"
+      ],
+      "daughters": [
+        "दहर अफ़रोज़ बानू बेगम"
+      ],
+      "predecessor": "आज़म शाह",
+      "successor": "जहाँदार शाह",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/bahadur-shah-i.md"
+    },
+    {
+      "id": "bahadur-shah-ii",
+      "name_hi": "बहादुर शाह द्वितीय ज़फ़र",
+      "name_en": "Bahadur Shah II Zafar",
+      "childhood_name_hi": "मिर्ज़ा अबू ज़फ़र सिराजुद्दीन मुहम्मद",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1837",
+      "reign_end": "1857",
+      "capital_hi": "दिल्ली (लाल क़िला)",
+      "father": "अकबर शाह द्वितीय",
+      "mother": "लाल बाई",
+      "spouse": [
+        "अशरफ़ महल",
+        "अख़्तर महल",
+        "ज़ीनत महल",
+        "ताज महल"
+      ],
+      "sons": [
+        "मिर्ज़ा दारा बख़्त",
+        "मिर्ज़ा मुग़ल",
+        "मिर्ज़ा फ़तह-उल-मुल्क बहादुर (मिर्ज़ा फ़ख़रू)",
+        "मिर्ज़ा ख़िज़्र सुल्तान",
+        "मिर्ज़ा जवाँ बख़्त",
+        "मिर्ज़ा शाह अब्बास",
+        "मिर्ज़ा अबू बक्र"
+      ],
+      "daughters": [
+        "राबिया बेगम",
+        "बेगम फ़ातिमा सुल्तान",
+        "कुलसुम ज़मानी बेगम",
+        "रौनक़ ज़मानी बेगम"
+      ],
+      "predecessor": "अकबर शाह द्वितीय",
+      "successor": "कोई नहीं, मुग़ल साम्राज्य समाप्त",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/bahadur-shah-ii.md"
+    },
+    {
+      "id": "farrukhsiyar",
+      "name_hi": "फ़र्रुख़सियर",
+      "name_en": "Farrukhsiyar",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1713",
+      "reign_end": "1719",
+      "capital_hi": "दिल्ली (शाहजहाँनाबाद)",
+      "father": "अज़ीम-उश-शान",
+      "mother": "साहिबा निस्वान",
+      "spouse": [
+        "फ़ख़्र-उन-निसा बेगम (गौहर-उन-निसा)",
+        "इंदिरा कुँवर",
+        "भूप देवी"
+      ],
+      "sons": [
+        "फ़र्रुख़ुंदा बख़्त",
+        "जहान मुराद शाह",
+        "जहाँगीर शाह"
+      ],
+      "daughters": [
+        "बादशाह बेगम"
+      ],
+      "predecessor": "जहाँदार शाह",
+      "successor": "रफ़ी-उद-दरजात",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/farrukhsiyar.md"
+    },
+    {
+      "id": "humayun",
+      "name_hi": "हुमायूँ",
+      "name_en": "Humayun",
+      "childhood_name_hi": "नासिरुद्दीन मुहम्मद",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1530",
+      "reign_end": "1556",
+      "capital_hi": "आगरा और दिल्ली (दीनपनाह)",
+      "father": "बाबर",
+      "mother": "माहम बेगम",
+      "spouse": [
+        "बेगा बेगम (हाजी बेगम)",
+        "गुलबर्ग बेगम",
+        "मेवा जान",
+        "हमीदा बानो बेगम",
+        "मह चूचक बेगम",
+        "ख़ानिश आग़ाचा",
+        "चाँद बीबी",
+        "शाद बीबी",
+        "गुनवर बीबी"
+      ],
+      "sons": [
+        "अल-अमान मिर्ज़ा",
+        "अकबर",
+        "फ़र्रुख़-फ़ाल मिर्ज़ा",
+        "मिर्ज़ा मुहम्मद हकीम",
+        "इब्राहिम सुल्तान मिर्ज़ा"
+      ],
+      "daughters": [
+        "अक़ीक़ा सुल्तान बेगम",
+        "बख़्शी बानो बेगम",
+        "जहाँ सुल्तान बेगम",
+        "बख़्त-उन-निसा बेगम",
+        "सकीना बानो बेगम",
+        "आमीना बानो बेगम"
+      ],
+      "predecessor": "बाबर",
+      "successor": "अकबर प्रथम",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/humayun.md"
+    },
+    {
+      "id": "jahandar-shah",
+      "name_hi": "जहाँदार शाह",
+      "name_en": "Jahandar Shah",
+      "childhood_name_hi": "मिर्ज़ा मुइज़्ज़-उद-दीन बेग मुहम्मद ख़ान",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1712",
+      "reign_end": "1713",
+      "capital_hi": "दिल्ली (शाहजहाँनाबाद); राज्याभिषेक लाहौर से जुड़ा",
+      "father": "बहादुर शाह 1",
+      "mother": "निज़ाम बाई",
+      "spouse": [
+        "मिर्ज़ा मुकर्रम ख़ान सफ़वी की पुत्री (नाम अज्ञात)",
+        "सैयद-उन-निसा बेगम",
+        "लाल कुँवर (इम्तियाज़ महल)",
+        "मुअज़्ज़माबादी महल",
+        "अनूप बाई"
+      ],
+      "sons": [
+        "इज़्ज़-उद-दीन मिर्ज़ा",
+        "अज़ीज़-उद-दीन मिर्ज़ा (आलमगीर द्वितीय)",
+        "अज़्ज़-उद-दौला",
+        "मुइज़्ज़-उद-दौला"
+      ],
+      "daughters": [
+        "राबिह बेगम",
+        "इफ़्फ़त आरा बेगम"
+      ],
+      "predecessor": "बहादुर शाह 1",
+      "successor": "फ़र्रुख़सियर",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/jahandar-shah.md"
+    },
+    {
+      "id": "jahangir",
+      "name_hi": "जहाँगीर",
+      "name_en": "Jahangir",
+      "childhood_name_hi": "सलीम",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1605",
+      "reign_end": "1627",
+      "capital_hi": "आगरा और लाहौर",
+      "father": "अकबर",
+      "mother": "मरियम-उज़-ज़मानी (आमेर की राजकुमारी)",
+      "spouse": [
+        "मान बाई (शाह बेगम, आमेर)",
+        "जगत गोसाईं (जोध बाई, मारवाड़)",
+        "साहिब-ए-जमाल",
+        "करमसी बाई",
+        "मलिका जहाँ (जैसलमेर)",
+        "नूर-उन-निसा बेगम",
+        "सालिहा बानो बेगम",
+        "नूर जहाँ (मेहर-उन-निसा)",
+        "बीकानेर के राजा राय सिंह की पुत्री",
+        "ख़ास महल"
+      ],
+      "sons": [
+        "ख़ुसरो मिर्ज़ा",
+        "परवेज़ मिर्ज़ा",
+        "ख़ुर्रम (शाहजहाँ)",
+        "जहाँदार मिर्ज़ा",
+        "शहरयार मिर्ज़ा"
+      ],
+      "daughters": [
+        "सुल्तान-उन-निसा बेगम",
+        "बहार बानो बेगम"
+      ],
+      "predecessor": "अकबर प्रथम",
+      "successor": "शाहजहाँ प्रथम",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/jahangir.md"
+    },
+    {
+      "id": "muhammad-shah",
+      "name_hi": "मुहम्मद शाह रंगीला",
+      "name_en": "Muhammad Shah",
+      "childhood_name_hi": "रोशन अख़्तर",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1719",
+      "reign_end": "1748",
+      "capital_hi": "दिल्ली (शाहजहाँनाबाद)",
+      "father": "जहान शाह",
+      "mother": "फ़ख़्र-उन-निसा बेगम",
+      "spouse": [
+        "बादशाह बेगम",
+        "साहिबा महल",
+        "क़ुदसिया बेगम",
+        "फ़तेहपुरी महल",
+        "रोशनाबादी महल",
+        "रूप बाई"
+      ],
+      "sons": [
+        "शहरयार शाह बहादुर",
+        "अहमद शाह बहादुर",
+        "ताज महमूद मिर्ज़ा"
+      ],
+      "daughters": [
+        "जहान अफ़रोज़ बानू बेगम",
+        "हज़रत बेगम"
+      ],
+      "predecessor": "शाहजहाँ 2",
+      "successor": "अहमद शाह बहादुर",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/muhammad-shah.md"
+    },
+    {
+      "id": "rafi-ud-darajat",
+      "name_hi": "रफ़ी-उद-दरजात",
+      "name_en": "Rafi ud-Darajat",
+      "childhood_name_hi": "मिर्ज़ा रफ़ी-उद-दरजात",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1719",
+      "reign_end": "1719",
+      "capital_hi": "दिल्ली (शाहजहाँनाबाद)",
+      "father": "रफ़ी-उश-शान",
+      "mother": "नूर-उन-निसा बेगम",
+      "spouse": [
+        "इनायत बानू बेगम"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "फ़र्रुख़सियर",
+      "successor": "शाहजहाँ 2",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/rafi-ud-darajat.md"
+    },
+    {
+      "id": "shah-alam-ii",
+      "name_hi": "शाह आलम द्वितीय",
+      "name_en": "Shah Alam II",
+      "childhood_name_hi": "मिर्ज़ा अली गौहर",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1760",
+      "reign_end": "1806",
+      "capital_hi": "दिल्ली (शाहजहानाबाद); 1765–1771 इलाहाबाद",
+      "father": "आलमगीर द्वितीय",
+      "mother": "ज़ीनत महल",
+      "spouse": [
+        "ताज महल",
+        "जमील-उन-निसा बेगम",
+        "मुबारक महल",
+        "मुराद बख़्त बेगम",
+        "क़ुदसिया बेगम",
+        "शाहाबादी महल",
+        "नवाब महल",
+        "नज़ाकत महल",
+        "अज़ीज़न",
+        "मलिका-ए-आलम"
+      ],
+      "sons": [
+        "मिर्ज़ा जवाँ बख़्त (जहाँदार शाह)",
+        "अकबर शाह द्वितीय",
+        "मिर्ज़ा सुलेमान शिकोह",
+        "मिर्ज़ा सिकंदर शिकोह",
+        "मिर्ज़ा इज़्ज़त बख़्श",
+        "मिर्ज़ा जमशेद बख़्त",
+        "फ़रख़ुंदा अख़्तर",
+        "मिर्ज़ा जहान शाह"
+      ],
+      "daughters": [
+        "बेगम जान बेगम",
+        "अज़ीज़-उन-निसा बेगम",
+        "रूफ़ा-उल-निसा बेगम",
+        "आलियत-उन-निसा बेगम",
+        "सआदत-उन-निसा बेगम",
+        "अकबराबादी बेगम",
+        "दिल अफ़रोज़ बानू बेगम"
+      ],
+      "predecessor": "शाहजहाँ तृतीय",
+      "successor": "अकबर शाह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/shah-alam-ii.md"
+    },
+    {
+      "id": "shah-jahan-ii",
+      "name_hi": "शाहजहाँ द्वितीय (रफ़ी-उद-दौला)",
+      "name_en": "Shah Jahan II",
+      "childhood_name_hi": "मिर्ज़ा रफ़ी-उद-दौला",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1719",
+      "reign_end": "1719",
+      "capital_hi": "दिल्ली (शाहजहाँनाबाद)",
+      "father": "रफ़ी-उश-शान",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "रफ़ी-उद-दरजात",
+      "successor": "मुहम्मद शाह",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/shah-jahan-ii.md"
+    },
+    {
+      "id": "shah-jahan-iii",
+      "name_hi": "शाहजहाँ तृतीय",
+      "name_en": "Shah Jahan III",
+      "childhood_name_hi": "मिर्ज़ा मुही-उल-मिल्लत",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1759",
+      "reign_end": "1760",
+      "capital_hi": "दिल्ली (शाहजहानाबाद)",
+      "father": "मुही-उस-सुन्नत",
+      "mother": "रुश्क़िमी बेगम",
+      "spouse": [
+        "सादात बेगम"
+      ],
+      "sons": [
+        "मिर्ज़ा सआदत बख़्त बहादुर",
+        "मिर्ज़ा इकराम बहादुर"
+      ],
+      "daughters": [],
+      "predecessor": "आलमगीर द्वितीय",
+      "successor": "शाह आलम द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/shah-jahan-iii.md"
+    },
+    {
+      "id": "shah-jahan-iv",
+      "name_hi": "शाहजहाँ चतुर्थ (बेदार बख़्त)",
+      "name_en": "Shah Jahan IV (Bidar Bakht)",
+      "childhood_name_hi": "मिर्ज़ा बेदार बख़्त महमूद शाह बहादुर",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1788",
+      "reign_end": "1788",
+      "capital_hi": "दिल्ली (शाहजहानाबाद)",
+      "father": "अहमद शाह बहादुर",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "शाह आलम द्वितीय",
+      "successor": "शाह आलम द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/shah-jahan-iv.md"
+    },
+    {
+      "id": "shah-jahan",
+      "name_hi": "शाहजहाँ प्रथम",
+      "name_en": "Shah Jahan I",
+      "childhood_name_hi": "ख़ुर्रम (शहाबुद्दीन मुहम्मद ख़ुर्रम)",
+      "dynasty": "mughal",
+      "branch": "imperial-line",
+      "reign_start": "1628",
+      "reign_end": "1658",
+      "capital_hi": "आगरा, फिर शाहजहानाबाद (दिल्ली)",
+      "father": "जहाँगीर",
+      "mother": "जगत गोसाईं (जोध बाई, ताज बीबी बिलक़ीस मकानी, मनावती बाई नाम भी मिलता है)",
+      "spouse": [
+        "कंधारी बेगम",
+        "मुमताज़ महल (अर्जुमंद बानू बेगम)",
+        "इज़्ज़-उन-निसा / अकबराबादी महल",
+        "कुँवरी लीलावती देई / फ़तेहपुरी बेगम"
+      ],
+      "sons": [
+        "दारा शिकोह",
+        "शाह शुजा",
+        "औरंगज़ेब",
+        "मुराद बख़्श"
+      ],
+      "daughters": [
+        "परहेज़ बानू बेगम",
+        "हूर-उन-निसा बेगम",
+        "जहाँआरा बेगम",
+        "रोशनआरा बेगम",
+        "गौहरआरा बेगम"
+      ],
+      "predecessor": "जहाँगीर (वस्तुतः कुछ समय शहरयार)",
+      "successor": "औरंगज़ेब (आलमगीर 1)",
+      "verified": true,
+      "file": "data/dynasties/mughal/persons/shah-jahan.md"
+    },
+    {
       "id": "adityavardhana",
       "name_hi": "आदित्यवर्धन",
       "name_en": "Adityavardhana",
@@ -6091,7 +7592,7 @@
       "reign_start": "लगभग 565",
       "reign_end": "लगभग 585",
       "capital_hi": "स्थान्वीश्वर (आधुनिक थानेश्वर, हरियाणा)",
-      "father": "राज्यवर्धन 1",
+      "father": "राज्यवर्धन प्रथम",
       "mother": "अप्सरोदेवी",
       "spouse": [
         "महासेनगुप्तादेवी"
@@ -6102,7 +7603,7 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "राज्यवर्धन 1",
+      "predecessor": "राज्यवर्धन प्रथम",
       "successor": "प्रभाकरवर्धन",
       "verified": true,
       "file": "data/dynasties/pushyabhuti/persons/adityavardhana.md"
@@ -6128,7 +7629,7 @@
       "daughters": [
         "नाम अज्ञात — वलभी के मैत्रक राजा ध्रुवसेन द्वितीय (ध्रुवभट) से विवाह"
       ],
-      "predecessor": "राज्यवर्धन 2 (ज्येष्ठ भाई)",
+      "predecessor": "राज्यवर्धन द्वितीय (ज्येष्ठ भाई)",
       "successor": "कोई वैध उत्तराधिकारी नहीं; मंत्री अरुणाश्व ने कन्नौज हड़पा",
       "verified": true,
       "file": "data/dynasties/pushyabhuti/persons/harshavardhana.md"
@@ -6149,13 +7650,13 @@
         "वज्रिणीदेवी"
       ],
       "sons": [
-        "राज्यवर्धन 1"
+        "राज्यवर्धन प्रथम"
       ],
       "daughters": [
         "अज्ञात"
       ],
       "predecessor": "पुष्यभूति (केवल साहित्यिक परंपरा में)",
-      "successor": "राज्यवर्धन 1",
+      "successor": "राज्यवर्धन प्रथम",
       "verified": true,
       "file": "data/dynasties/pushyabhuti/persons/naravardhana.md"
     },
@@ -6175,14 +7676,14 @@
         "यशोमती"
       ],
       "sons": [
-        "राज्यवर्धन 2",
+        "राज्यवर्धन द्वितीय",
         "हर्षवर्धन (हर्ष)"
       ],
       "daughters": [
         "राज्यश्री"
       ],
       "predecessor": "आदित्यवर्धन",
-      "successor": "राज्यवर्धन 2",
+      "successor": "राज्यवर्धन द्वितीय",
       "verified": true,
       "file": "data/dynasties/pushyabhuti/persons/prabhakaravardhana.md"
     },
@@ -6214,8 +7715,8 @@
     },
     {
       "id": "rajyavardhana-i",
-      "name_hi": "राज्यवर्धन 1",
-      "name_en": "Rajyavardhana 1",
+      "name_hi": "राज्यवर्धन प्रथम",
+      "name_en": "Rajyavardhana I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "pushyabhuti",
       "branch": "thaneshwar-kannauj",
@@ -6240,8 +7741,8 @@
     },
     {
       "id": "rajyavardhana-ii",
-      "name_hi": "राज्यवर्धन 2",
-      "name_en": "Rajyavardhana 2",
+      "name_hi": "राज्यवर्धन द्वितीय",
+      "name_en": "Rajyavardhana II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "pushyabhuti",
       "branch": "thaneshwar-kannauj",
@@ -6266,43 +7767,43 @@
     },
     {
       "id": "amoghavarsha-i",
-      "name_hi": "अमोघवर्ष 1",
-      "name_en": "Amoghavarsha 1",
+      "name_hi": "अमोघवर्ष प्रथम",
+      "name_en": "Amoghavarsha I",
       "childhood_name_hi": "शर्व (श्रवण पाठांतर)",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "814",
       "reign_end": "878",
       "capital_hi": "मान्यखेट (आधुनिक मलखेड, कलबुर्गी जिला) — इन्हीं ने राजधानी बनाया",
-      "father": "गोविंद 3",
+      "father": "गोविंद तृतीय",
       "mother": "अज्ञात (पिता की मुख्य रानी गमुंडब्बे थीं)",
       "spouse": [
         "असगव्वे"
       ],
       "sons": [
-        "कृष्ण 2 (राजा बने)"
+        "कृष्ण द्वितीय (राजा बने)"
       ],
       "daughters": [
         "चंद्रब्बलाब्बे — पश्चिमी गंग बूतुग प्रथम से विवाह",
         "रेवकनिम्मडि — गंग राजकुमार एरेयंग से विवाह",
         "शंखा — पल्लव नंदिवर्मन तृतीय से विवाह (पहचान पर मत)"
       ],
-      "predecessor": "गोविंद 3 (पिता)",
-      "successor": "कृष्ण 2 (पुत्र)",
+      "predecessor": "गोविंद तृतीय (पिता)",
+      "successor": "कृष्ण द्वितीय (पुत्र)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/amoghavarsha-i.md"
     },
     {
       "id": "amoghavarsha-ii",
-      "name_hi": "अमोघवर्ष 2",
-      "name_en": "Amoghavarsha 2",
+      "name_hi": "अमोघवर्ष द्वितीय",
+      "name_en": "Amoghavarsha II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "929",
       "reign_end": "930",
       "capital_hi": "मान्यखेट (आधुनिक मलखेड, कर्नाटक)",
-      "father": "इंद्र 3",
+      "father": "इंद्र तृतीय",
       "mother": "अज्ञात (पिता की पत्नी कलचुरि राजकुमारी विजाम्बा थीं; इनकी माता होना अलग से प्रमाणित नहीं)",
       "spouse": [
         "अज्ञात"
@@ -6313,15 +7814,15 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "इंद्र 3",
-      "successor": "गोविंद 4",
+      "predecessor": "इंद्र तृतीय",
+      "successor": "गोविंद चतुर्थ",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/amoghavarsha-ii.md"
     },
     {
       "id": "amoghavarsha-iii",
-      "name_hi": "अमोघवर्ष 3",
-      "name_en": "Amoghavarsha 3",
+      "name_hi": "अमोघवर्ष तृतीय",
+      "name_en": "Amoghavarsha III",
       "childhood_name_hi": "बद्दिग (वद्दिग/बद्देग)",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
@@ -6334,7 +7835,7 @@
         "कुंदकादेवी (कंदकादेवी, त्रिपुरी कलचुरि राजकुमारी)"
       ],
       "sons": [
-        "कृष्ण 3",
+        "कृष्ण तृतीय",
         "जगत्तुंग तृतीय",
         "खोट्टिग",
         "निरुपम"
@@ -6342,8 +7843,8 @@
       "daughters": [
         "रेवकनिम्मडी — पश्चिमी गंग बूतुग द्वितीय से विवाह"
       ],
-      "predecessor": "गोविंद 4",
-      "successor": "कृष्ण 3",
+      "predecessor": "गोविंद चतुर्थ",
+      "successor": "कृष्ण तृतीय",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/amoghavarsha-iii.md"
     },
@@ -6395,7 +7896,7 @@
         "पुत्री (नाम विवादित, बाद की परंपरा में रेवा) — पल्लव नंदिवर्मन द्वितीय से विवाह"
       ],
       "predecessor": "इंद्र द्वितीय (सामंत-काल); साम्राज्यवादी वंश के संस्थापक",
-      "successor": "कृष्ण 1 (चाचा)",
+      "successor": "कृष्ण प्रथम (चाचा)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/dantidurga.md"
     },
@@ -6435,7 +7936,7 @@
       "reign_start": "780",
       "reign_end": "793",
       "capital_hi": "अनिश्चित — मयूरखंडि क्षेत्र का मत; मान्यखेट बाद में राजधानी बनी",
-      "father": "कृष्ण 1",
+      "father": "कृष्ण प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "शीलमहादेवी (पूर्वी चालुक्य विष्णुवर्धन चतुर्थ की पुत्री)"
@@ -6443,28 +7944,28 @@
       "sons": [
         "स्तंभ रणावलोक (कंबरस) — गंगवाड़ी के उपराजा",
         "कर्क सुवर्णवर्ष — खानदेश प्रशासक",
-        "गोविंद 3 (राजा बने)",
+        "गोविंद तृतीय (राजा बने)",
         "इंद्र — लाट (गुजरात) शाखा के संस्थापक"
       ],
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
       ],
-      "predecessor": "गोविंद 2 (बड़ा भाई)",
-      "successor": "गोविंद 3 (पुत्र)",
+      "predecessor": "गोविंद द्वितीय (बड़ा भाई)",
+      "successor": "गोविंद तृतीय (पुत्र)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/dhruva.md"
     },
     {
       "id": "govinda-ii",
-      "name_hi": "गोविंद 2",
-      "name_en": "Govinda 2",
+      "name_hi": "गोविंद द्वितीय",
+      "name_en": "Govinda II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "774",
       "reign_end": "780",
       "capital_hi": "अनिश्चित — मयूरखंडि क्षेत्र का मत; मान्यखेट बाद में राजधानी बनी",
-      "father": "कृष्ण 1",
+      "father": "कृष्ण प्रथम",
       "mother": "अज्ञात",
       "spouse": [
         "अज्ञात"
@@ -6475,48 +7976,48 @@
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
       ],
-      "predecessor": "कृष्ण 1 (पिता)",
+      "predecessor": "कृष्ण प्रथम (पिता)",
       "successor": "ध्रुव धारावर्ष (छोटा भाई)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/govinda-ii.md"
     },
     {
       "id": "govinda-iii",
-      "name_hi": "गोविंद 3",
-      "name_en": "Govinda 3",
+      "name_hi": "गोविंद तृतीय",
+      "name_en": "Govinda III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "793",
       "reign_end": "814",
-      "capital_hi": "मयूरखंडि (वर्तमान बीदर जिला); मान्यखेट पुत्र अमोघवर्ष 1 ने राजधानी बनाई",
+      "capital_hi": "मयूरखंडि (वर्तमान बीदर जिला); मान्यखेट पुत्र अमोघवर्ष प्रथम ने राजधानी बनाई",
       "father": "ध्रुव धारावर्ष",
       "mother": "शीलमहादेवी (पूर्वी चालुक्य विष्णुवर्धन चतुर्थ की पुत्री)",
       "spouse": [
         "गमुंडब्बे (मुख्य रानी)"
       ],
       "sons": [
-        "अमोघवर्ष 1 (राजा बने)"
+        "अमोघवर्ष प्रथम (राजा बने)"
       ],
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
       ],
       "predecessor": "ध्रुव धारावर्ष (पिता)",
-      "successor": "अमोघवर्ष 1 (पुत्र)",
+      "successor": "अमोघवर्ष प्रथम (पुत्र)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/govinda-iii.md"
     },
     {
       "id": "govinda-iv",
-      "name_hi": "गोविंद 4",
-      "name_en": "Govinda 4",
+      "name_hi": "गोविंद चतुर्थ",
+      "name_en": "Govinda IV",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "930",
       "reign_end": "936",
       "capital_hi": "मान्यखेट (आधुनिक मलखेड, कर्नाटक)",
-      "father": "इंद्र 3",
+      "father": "इंद्र तृतीय",
       "mother": "अज्ञात (पिता की पत्नी कलचुरि राजकुमारी विजाम्बा थीं; इनकी माता होना अलग से प्रमाणित नहीं)",
       "spouse": [
         "वीरमादेवी (चोल परांतक प्रथम की पुत्री)"
@@ -6527,8 +8028,8 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "अमोघवर्ष 2",
-      "successor": "अमोघवर्ष 3",
+      "predecessor": "अमोघवर्ष द्वितीय",
+      "successor": "अमोघवर्ष तृतीय",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/govinda-iv.md"
     },
@@ -6560,42 +8061,42 @@
     },
     {
       "id": "indra-iii",
-      "name_hi": "इंद्र 3",
-      "name_en": "Indra 3",
+      "name_hi": "इंद्र तृतीय",
+      "name_en": "Indra III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "914",
       "reign_end": "929",
       "capital_hi": "मान्यखेट (आधुनिक मलखेड)",
-      "father": "जगत्तुंग (कृष्ण 2 के पुत्र, राजा नहीं बने)",
+      "father": "जगत्तुंग (कृष्ण द्वितीय के पुत्र, राजा नहीं बने)",
       "mother": "लक्ष्मी (कलचुरि रणविग्रह की पुत्री)",
       "spouse": [
         "विजंबा (कलचुरि/चेदि राजकुमारी)"
       ],
       "sons": [
-        "अमोघवर्ष 2 (राजा बने)",
-        "गोविंद 4 (राजा बने)"
+        "अमोघवर्ष द्वितीय (राजा बने)",
+        "गोविंद चतुर्थ (राजा बने)"
       ],
       "daughters": [
         "रेवकनिम्मडी — वेमुलवाडा चालुक्य अरकेसरी द्वितीय से विवाह"
       ],
-      "predecessor": "कृष्ण 2 (दादा)",
-      "successor": "अमोघवर्ष 2 (ज्येष्ठ पुत्र)",
+      "predecessor": "कृष्ण द्वितीय (दादा)",
+      "successor": "अमोघवर्ष द्वितीय (ज्येष्ठ पुत्र)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/indra-iii.md"
     },
     {
       "id": "indra-iv",
-      "name_hi": "इंद्र 4 (दावेदार)",
-      "name_en": "Indra 4 (claimant)",
+      "name_hi": "इंद्र चतुर्थ (दावेदार)",
+      "name_en": "Indra IV (claimant)",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "973",
       "reign_end": "982",
       "capital_hi": "मान्यखेट का दावा; व्यवहार में बंकापुर और बाद में श्रवणबेलगोला के पास इंद्रनहल्ली",
-      "father": "विवादित — मुख्यधारा के अनुसार कृष्ण 3 का नाम अज्ञात पुत्र",
+      "father": "विवादित — मुख्यधारा के अनुसार कृष्ण तृतीय का नाम अज्ञात पुत्र",
       "mother": "विवादित — मारसिंह द्वितीय की बहन बताई जाती हैं, नाम निश्चित नहीं",
       "spouse": [
         "अज्ञात"
@@ -6606,15 +8107,15 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "कर्क 2",
+      "predecessor": "कर्क द्वितीय",
       "successor": "कोई राष्ट्रकूट उत्तराधिकारी नहीं; वास्तविक सत्ता तैलप द्वितीय (पश्चिमी चालुक्य)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/indra-iv.md"
     },
     {
       "id": "karka-ii",
-      "name_hi": "कर्क 2",
-      "name_en": "Karka 2",
+      "name_hi": "कर्क द्वितीय",
+      "name_en": "Karka II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
@@ -6633,7 +8134,7 @@
         "अज्ञात"
       ],
       "predecessor": "खोट्टिग अमोघवर्ष",
-      "successor": "इंद्र 4 (दावेदार)",
+      "successor": "इंद्र चतुर्थ (दावेदार)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/karka-ii.md"
     },
@@ -6647,8 +8148,8 @@
       "reign_start": "967",
       "reign_end": "972",
       "capital_hi": "मान्यखेट (आधुनिक मलखेड, कर्नाटक)",
-      "father": "अमोघवर्ष 3 (बद्दिग)",
-      "mother": "अज्ञात (कुंदकादेवी होना अलग से प्रमाणित नहीं; कुछ विवरणों में कृष्ण 3 के सौतेले भाई बताए गए हैं)",
+      "father": "अमोघवर्ष तृतीय (बद्दिग)",
+      "mother": "अज्ञात (कुंदकादेवी होना अलग से प्रमाणित नहीं; कुछ विवरणों में कृष्ण तृतीय के सौतेले भाई बताए गए हैं)",
       "spouse": [
         "अज्ञात"
       ],
@@ -6658,15 +8159,15 @@
       "daughters": [
         "अज्ञात"
       ],
-      "predecessor": "कृष्ण 3",
-      "successor": "कर्क 2",
+      "predecessor": "कृष्ण तृतीय",
+      "successor": "कर्क द्वितीय",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/khottiga.md"
     },
     {
       "id": "krishna-i",
-      "name_hi": "कृष्ण 1",
-      "name_en": "Krishna 1",
+      "name_hi": "कृष्ण प्रथम",
+      "name_en": "Krishna I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
@@ -6679,28 +8180,28 @@
         "अज्ञात"
       ],
       "sons": [
-        "गोविंद 2 (राजा बने)",
+        "गोविंद द्वितीय (राजा बने)",
         "ध्रुव धारावर्ष (राजा बने)"
       ],
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
       ],
       "predecessor": "दंतिदुर्ग (भतीजा)",
-      "successor": "गोविंद 2 (ज्येष्ठ पुत्र)",
+      "successor": "गोविंद द्वितीय (ज्येष्ठ पुत्र)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/krishna-i.md"
     },
     {
       "id": "krishna-ii",
-      "name_hi": "कृष्ण 2",
-      "name_en": "Krishna 2",
+      "name_hi": "कृष्ण द्वितीय",
+      "name_en": "Krishna II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "878",
       "reign_end": "914",
       "capital_hi": "मान्यखेट (आधुनिक मलखेड)",
-      "father": "अमोघवर्ष 1",
+      "father": "अमोघवर्ष प्रथम",
       "mother": "अज्ञात (पिता की रानी असगव्वे थीं)",
       "spouse": [
         "महादेवी (चेदि के हैहय/कलचुरि राजा कोक्कल्ल की पुत्री)"
@@ -6711,22 +8212,22 @@
       "daughters": [
         "पुत्री (इलंगोन पिच्चि से पहचान का मत) — चोल आदित्य प्रथम से विवाह, पुत्र कन्नरदेव"
       ],
-      "predecessor": "अमोघवर्ष 1 (पिता)",
-      "successor": "इंद्र 3 (पौत्र, जगत्तुंग के पुत्र)",
+      "predecessor": "अमोघवर्ष प्रथम (पिता)",
+      "successor": "इंद्र तृतीय (पौत्र, जगत्तुंग के पुत्र)",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/krishna-ii.md"
     },
     {
       "id": "krishna-iii",
-      "name_hi": "कृष्ण 3",
-      "name_en": "Krishna 3",
+      "name_hi": "कृष्ण तृतीय",
+      "name_en": "Krishna III",
       "childhood_name_hi": "कन्नरदेव (कन्नर)",
       "dynasty": "rashtrakuta",
       "branch": "imperial-manyakheta",
       "reign_start": "939",
       "reign_end": "967",
       "capital_hi": "मान्यखेट (आधुनिक मलखेड, कर्नाटक)",
-      "father": "अमोघवर्ष 3 (बद्दिग)",
+      "father": "अमोघवर्ष तृतीय (बद्दिग)",
       "mother": "कुंदकादेवी (कलचुरि राजकुमारी)",
       "spouse": [
         "चेदी (कलचुरि) राजकुमारी, नाम अज्ञात"
@@ -6737,7 +8238,7 @@
       "daughters": [
         "बिज्जब्बे — मरुलदेव (बूतुग द्वितीय और रेवकनिम्मडी के ज्येष्ठ पुत्र) से विवाह"
       ],
-      "predecessor": "अमोघवर्ष 3",
+      "predecessor": "अमोघवर्ष तृतीय",
       "successor": "खोट्टिग",
       "verified": true,
       "file": "data/dynasties/rashtrakuta/persons/krishna-iii.md"
@@ -6921,7 +8422,7 @@
       "reign_start": "लगभग 282",
       "reign_end": "लगभग 295",
       "capital_hi": "उज्जैन परंपरागत केंद्र; निश्चित राजधानी का प्रमाण नहीं मिला",
-      "father": "रुद्रसेन 2",
+      "father": "रुद्रसेन द्वितीय",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
@@ -6973,21 +8474,21 @@
       ],
       "daughters": [],
       "predecessor": "अज्ञात",
-      "successor": "जयदामन, फिर पौत्र रुद्रदामन 1 के साथ सह-शासन का प्रमाण",
+      "successor": "जयदामन, फिर पौत्र रुद्रदामन प्रथम के साथ सह-शासन का प्रमाण",
       "verified": true,
       "file": "data/dynasties/shaka/persons/chashtana.md"
     },
     {
       "id": "damajadasri-1",
-      "name_hi": "दामजदश्री 1",
-      "name_en": "Damajadasri 1",
+      "name_hi": "दामजदश्री प्रथम",
+      "name_en": "Damajadasri I",
       "childhood_name_hi": "अज्ञात, प्रमाण नहीं मिला",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
       "reign_start": "लगभग 170",
       "reign_end": "लगभग 175",
       "capital_hi": "उज्जैन, माना जाता है",
-      "father": "रुद्रदामन 1",
+      "father": "रुद्रदामन प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
@@ -6995,22 +8496,22 @@
         "सत्यदामन"
       ],
       "daughters": [],
-      "predecessor": "रुद्रदामन 1",
+      "predecessor": "रुद्रदामन प्रथम",
       "successor": "जीवदामन",
       "verified": true,
       "file": "data/dynasties/shaka/persons/damajadasri-1.md"
     },
     {
       "id": "damajadasri-2",
-      "name_hi": "दामजदश्री 2",
-      "name_en": "Damajadasri 2",
+      "name_hi": "दामजदश्री द्वितीय",
+      "name_en": "Damajadasri II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
       "reign_start": "लगभग 232",
       "reign_end": "लगभग 239",
       "capital_hi": "उज्जैन, अनुमानित",
-      "father": "रुद्रसेन 1",
+      "father": "रुद्रसेन प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
@@ -7022,8 +8523,8 @@
     },
     {
       "id": "damajadasri-3",
-      "name_hi": "दामजदश्री 3",
-      "name_en": "Damajadasri 3",
+      "name_hi": "दामजदश्री तृतीय",
+      "name_en": "Damajadasri III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
@@ -7036,7 +8537,7 @@
       "sons": [],
       "daughters": [],
       "predecessor": "विजयसेन",
-      "successor": "रुद्रसेन 2",
+      "successor": "रुद्रसेन द्वितीय",
       "verified": true,
       "file": "data/dynasties/shaka/persons/damajadasri-3.md"
     },
@@ -7050,18 +8551,18 @@
       "reign_start": "लगभग 223",
       "reign_end": "लगभग 232",
       "capital_hi": "उज्जैन, अनुमानित",
-      "father": "रुद्रसिंह 1",
+      "father": "रुद्रसिंह प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
         "वीरदामन",
-        "यशोदामन 1",
+        "यशोदामन प्रथम",
         "विजयसेन",
-        "दामजदश्री 3"
+        "दामजदश्री तृतीय"
       ],
       "daughters": [],
       "predecessor": "संघदामन",
-      "successor": "दामजदश्री 2",
+      "successor": "दामजदश्री द्वितीय",
       "verified": true,
       "file": "data/dynasties/shaka/persons/damasena.md"
     },
@@ -7079,11 +8580,11 @@
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
-        "रुद्रदामन 1"
+        "रुद्रदामन प्रथम"
       ],
       "daughters": [],
       "predecessor": "चष्टन",
-      "successor": "रुद्रदामन 1",
+      "successor": "रुद्रदामन प्रथम",
       "verified": true,
       "file": "data/dynasties/shaka/persons/jayadaman.md"
     },
@@ -7097,13 +8598,13 @@
       "reign_start": "178",
       "reign_end": "181, पुनः 197-199",
       "capital_hi": "उज्जैन, माना जाता है",
-      "father": "दामजदश्री 1",
+      "father": "दामजदश्री प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "दामजदश्री 1, दूसरे काल में रुद्रसिंह 1",
-      "successor": "रुद्रसिंह 1, दूसरे काल के बाद रुद्रसेन 1",
+      "predecessor": "दामजदश्री प्रथम, दूसरे काल में रुद्रसिंह प्रथम",
+      "successor": "रुद्रसिंह प्रथम, दूसरे काल के बाद रुद्रसेन प्रथम",
       "verified": true,
       "file": "data/dynasties/shaka/persons/jivadaman.md"
     },
@@ -7139,20 +8640,20 @@
       "reign_start": "लगभग 222",
       "reign_end": "लगभग 222",
       "capital_hi": "उज्जैन, अनुमानित",
-      "father": "रुद्रसेन 1",
+      "father": "रुद्रसेन प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "रुद्रसेन 1",
+      "predecessor": "रुद्रसेन प्रथम",
       "successor": "संघदामन",
       "verified": true,
       "file": "data/dynasties/shaka/persons/prthivisena.md"
     },
     {
       "id": "rudradaman-1",
-      "name_hi": "रुद्रदामन 1",
-      "name_en": "Rudradaman 1",
+      "name_hi": "रुद्रदामन प्रथम",
+      "name_en": "Rudradaman I",
       "childhood_name_hi": "अज्ञात, प्रमाण नहीं मिला",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
@@ -7163,55 +8664,55 @@
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
-        "दामजदश्री 1",
-        "रुद्रसिंह 1"
+        "दामजदश्री प्रथम",
+        "रुद्रसिंह प्रथम"
       ],
       "daughters": [
         "नाम अज्ञात"
       ],
       "predecessor": "जयदामन और चष्टन",
-      "successor": "दामजदश्री 1",
+      "successor": "दामजदश्री प्रथम",
       "verified": true,
       "file": "data/dynasties/shaka/persons/rudradaman-1.md"
     },
     {
       "id": "rudradaman-2",
-      "name_hi": "रुद्रदामन 2",
-      "name_en": "Rudradaman 2",
+      "name_hi": "रुद्रदामन द्वितीय",
+      "name_en": "Rudradaman II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-rudrasimha-2",
       "reign_start": "लगभग 332",
       "reign_end": "लगभग 348",
       "capital_hi": "उज्जैन परंपरागत केंद्र; निश्चित राजधानी का प्रमाण नहीं मिला",
-      "father": "अज्ञात (रुद्रसिंह 2 का पुत्र होना विवादित)",
+      "father": "अज्ञात (रुद्रसिंह द्वितीय का पुत्र होना विवादित)",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
-        "रुद्रसेन 3"
+        "रुद्रसेन तृतीय"
       ],
       "daughters": [],
-      "predecessor": "यशोदामन 2",
-      "successor": "रुद्रसेन 3 (पुत्र)",
+      "predecessor": "यशोदामन द्वितीय",
+      "successor": "रुद्रसेन तृतीय (पुत्र)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/rudradaman-2.md"
     },
     {
       "id": "rudrasena-1",
-      "name_hi": "रुद्रसेन 1",
-      "name_en": "Rudrasena 1",
+      "name_hi": "रुद्रसेन प्रथम",
+      "name_en": "Rudrasena I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
       "reign_start": "लगभग 200",
       "reign_end": "लगभग 222",
       "capital_hi": "उज्जैन, अनुमानित",
-      "father": "रुद्रसिंह 1",
+      "father": "रुद्रसिंह प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
         "पृथिवीसेन",
-        "दामजदश्री 2"
+        "दामजदश्री द्वितीय"
       ],
       "daughters": [],
       "predecessor": "जीवदामन",
@@ -7221,8 +8722,8 @@
     },
     {
       "id": "rudrasena-2",
-      "name_hi": "रुद्रसेन 2",
-      "name_en": "Rudrasena 2",
+      "name_hi": "रुद्रसेन द्वितीय",
+      "name_en": "Rudrasena II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
@@ -7239,35 +8740,35 @@
       "daughters": [
         "रुद्रधर-भट्टारिका, संबंध संभावित"
       ],
-      "predecessor": "दामजदश्री 3",
+      "predecessor": "दामजदश्री तृतीय",
       "successor": "विश्वसिंह",
       "verified": true,
       "file": "data/dynasties/shaka/persons/rudrasena-2.md"
     },
     {
       "id": "rudrasena-3",
-      "name_hi": "रुद्रसेन 3",
-      "name_en": "Rudrasena 3",
+      "name_hi": "रुद्रसेन तृतीय",
+      "name_en": "Rudrasena III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-rudrasimha-2",
       "reign_start": "लगभग 348",
       "reign_end": "लगभग 380",
       "capital_hi": "उज्जैन परंपरागत केंद्र; निश्चित राजधानी का प्रमाण नहीं मिला",
-      "father": "स्वामी रुद्रदामन 2",
+      "father": "स्वामी रुद्रदामन द्वितीय",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "रुद्रदामन 2 (पिता)",
+      "predecessor": "रुद्रदामन द्वितीय (पिता)",
       "successor": "सिंहसेन (बहन का पुत्र)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/rudrasena-3.md"
     },
     {
       "id": "rudrasena-4",
-      "name_hi": "रुद्रसेन 4",
-      "name_en": "Rudrasena 4",
+      "name_hi": "रुद्रसेन चतुर्थ",
+      "name_en": "Rudrasena IV",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-rudrasimha-2",
@@ -7280,25 +8781,25 @@
       "sons": [],
       "daughters": [],
       "predecessor": "सिंहसेन (पिता)",
-      "successor": "रुद्रसिंह 3 (सत्यसिंह का पुत्र; पुत्र नहीं)",
+      "successor": "रुद्रसिंह तृतीय (सत्यसिंह का पुत्र; पुत्र नहीं)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/rudrasena-4.md"
     },
     {
       "id": "rudrasimha-1",
-      "name_hi": "रुद्रसिंह 1",
-      "name_en": "Rudrasimha 1",
+      "name_hi": "रुद्रसिंह प्रथम",
+      "name_en": "Rudrasimha I",
       "childhood_name_hi": "अज्ञात, प्रमाण नहीं मिला",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
       "reign_start": "180",
       "reign_end": "188, पुनः 191-197",
       "capital_hi": "उज्जैन, माना जाता है",
-      "father": "रुद्रदामन 1",
+      "father": "रुद्रदामन प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
-        "रुद्रसेन 1",
+        "रुद्रसेन प्रथम",
         "संघदामन",
         "दामसेन"
       ],
@@ -7310,8 +8811,8 @@
     },
     {
       "id": "rudrasimha-2",
-      "name_hi": "रुद्रसिंह 2",
-      "name_en": "Rudrasimha 2",
+      "name_hi": "रुद्रसिंह द्वितीय",
+      "name_en": "Rudrasimha II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-rudrasimha-2",
@@ -7322,19 +8823,19 @@
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
-        "यशोदामन 2",
-        "रुद्रदामन 2 (पुत्र होना विवादित)"
+        "यशोदामन द्वितीय",
+        "रुद्रदामन द्वितीय (पुत्र होना विवादित)"
       ],
       "daughters": [],
       "predecessor": "विश्वसेन",
-      "successor": "यशोदामन 2 (पुत्र, सह-शासक)",
+      "successor": "यशोदामन द्वितीय (पुत्र, सह-शासक)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/rudrasimha-2.md"
     },
     {
       "id": "rudrasimha-3",
-      "name_hi": "रुद्रसिंह 3",
-      "name_en": "Rudrasimha 3",
+      "name_hi": "रुद्रसिंह तृतीय",
+      "name_en": "Rudrasimha III",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-rudrasimha-2",
@@ -7346,7 +8847,7 @@
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "रुद्रसेन 4",
+      "predecessor": "रुद्रसेन चतुर्थ",
       "successor": "कोई नहीं; पश्चिमी क्षत्रप शासन समाप्त",
       "verified": true,
       "file": "data/dynasties/shaka/persons/rudrasimha-3.md"
@@ -7361,7 +8862,7 @@
       "reign_start": "लगभग 222",
       "reign_end": "लगभग 223",
       "capital_hi": "उज्जैन, अनुमानित",
-      "father": "रुद्रसिंह 1",
+      "father": "रुद्रसिंह प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
@@ -7381,13 +8882,13 @@
       "reign_start": "लगभग 197",
       "reign_end": "लगभग 198",
       "capital_hi": "उज्जैन, अनुमानित",
-      "father": "दामजदश्री 1",
+      "father": "दामजदश्री प्रथम",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "रुद्रसिंह 1",
-      "successor": "रुद्रसेन 1",
+      "predecessor": "रुद्रसिंह प्रथम",
+      "successor": "रुद्रसेन प्रथम",
       "verified": true,
       "file": "data/dynasties/shaka/persons/satyadaman.md"
     },
@@ -7402,14 +8903,14 @@
       "reign_end": "लगभग 384/385",
       "capital_hi": "उज्जैन परंपरागत केंद्र; निश्चित राजधानी का प्रमाण नहीं मिला",
       "father": "अज्ञात",
-      "mother": "रुद्रसेन 3 की बहन (नाम अज्ञात)",
+      "mother": "रुद्रसेन तृतीय की बहन (नाम अज्ञात)",
       "spouse": [],
       "sons": [
-        "रुद्रसेन 4"
+        "रुद्रसेन चतुर्थ"
       ],
       "daughters": [],
-      "predecessor": "रुद्रसेन 3 (मामा)",
-      "successor": "रुद्रसेन 4 (पुत्र)",
+      "predecessor": "रुद्रसेन तृतीय (मामा)",
+      "successor": "रुद्रसेन चतुर्थ (पुत्र)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/simhasena.md"
     },
@@ -7428,8 +8929,8 @@
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "यशोदामन 1",
-      "successor": "दामजदश्री 3",
+      "predecessor": "यशोदामन प्रथम",
+      "successor": "दामजदश्री तृतीय",
       "verified": true,
       "file": "data/dynasties/shaka/persons/vijayasena.md"
     },
@@ -7447,11 +8948,11 @@
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [
-        "रुद्रसेन 2"
+        "रुद्रसेन द्वितीय"
       ],
       "daughters": [],
-      "predecessor": "दामजदश्री 2",
-      "successor": "यशोदामन 1",
+      "predecessor": "दामजदश्री द्वितीय",
+      "successor": "यशोदामन प्रथम",
       "verified": true,
       "file": "data/dynasties/shaka/persons/viradaman.md"
     },
@@ -7471,7 +8972,7 @@
       "sons": [],
       "daughters": [],
       "predecessor": "भर्तृदामन (पिता)",
-      "successor": "रुद्रसिंह 2 (नया परिवार)",
+      "successor": "रुद्रसिंह द्वितीय (नया परिवार)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/visvasena.md"
     },
@@ -7485,20 +8986,20 @@
       "reign_start": "लगभग 277",
       "reign_end": "लगभग 282",
       "capital_hi": "उज्जैन परंपरागत केंद्र; निश्चित राजधानी का प्रमाण नहीं मिला",
-      "father": "रुद्रसेन 2",
+      "father": "रुद्रसेन द्वितीय",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "रुद्रसेन 2",
+      "predecessor": "रुद्रसेन द्वितीय",
       "successor": "भर्तृदामन (भाई)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/visvasimha.md"
     },
     {
       "id": "yasodaman-1",
-      "name_hi": "यशोदामन 1",
-      "name_en": "Yasodaman 1",
+      "name_hi": "यशोदामन प्रथम",
+      "name_en": "Yasodaman I",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-chashtana",
@@ -7517,21 +9018,21 @@
     },
     {
       "id": "yasodaman-2",
-      "name_hi": "यशोदामन 2",
-      "name_en": "Yasodaman 2",
+      "name_hi": "यशोदामन द्वितीय",
+      "name_en": "Yasodaman II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "shaka",
       "branch": "kardamaka-rudrasimha-2",
       "reign_start": "लगभग 317",
       "reign_end": "लगभग 332",
       "capital_hi": "उज्जैन परंपरागत केंद्र; निश्चित राजधानी का प्रमाण नहीं मिला",
-      "father": "रुद्रसिंह 2",
+      "father": "रुद्रसिंह द्वितीय",
       "mother": "अज्ञात",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "रुद्रसिंह 2 (पिता, सह-शासन)",
-      "successor": "रुद्रदामन 2 (संबंध विवादित)",
+      "predecessor": "रुद्रसिंह द्वितीय (पिता, सह-शासन)",
+      "successor": "रुद्रदामन द्वितीय (संबंध विवादित)",
       "verified": true,
       "file": "data/dynasties/shaka/persons/yasodaman-2.md"
     },
@@ -7551,14 +9052,14 @@
         "नायिकादेवी"
       ],
       "sons": [
-        "मूलराज 2",
-        "भीमदेव 2"
+        "मूलराज द्वितीय",
+        "भीमदेव द्वितीय"
       ],
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
       ],
       "predecessor": "कुमारपाल",
-      "successor": "मूलराज 2 (पुत्र)",
+      "successor": "मूलराज द्वितीय (पुत्र)",
       "verified": true,
       "file": "data/dynasties/solanki/persons/ajayapala.md"
     },
@@ -7591,8 +9092,8 @@
     },
     {
       "id": "bhima-i",
-      "name_hi": "भीमदेव 1",
-      "name_en": "Bhima 1",
+      "name_hi": "भीमदेव प्रथम",
+      "name_en": "Bhima I",
       "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला; भीमदेव नाम भी मिलता है",
       "dynasty": "solanki",
       "branch": "chaulukya-main",
@@ -7608,21 +9109,21 @@
       "sons": [
         "मूलराज (पिता के जीवनकाल में मृत्यु)",
         "क्षेमराज (हेमचंद्र अनुसार सिंहासन त्यागा)",
-        "कर्ण 1 (शासक हुआ)",
+        "कर्ण प्रथम (शासक हुआ)",
         "हरिपाल (मेरुतुंग अनुसार बकुलादेवी से)"
       ],
       "daughters": [
         "अज्ञात — पुत्री का प्रमाण नहीं मिला"
       ],
       "predecessor": "दुर्लभराज (चाचा)",
-      "successor": "कर्ण 1 (पुत्र)",
+      "successor": "कर्ण प्रथम (पुत्र)",
       "verified": true,
       "file": "data/dynasties/solanki/persons/bhima-i.md"
     },
     {
       "id": "bhima-ii",
-      "name_hi": "भीमदेव 2",
-      "name_en": "Bhima 2",
+      "name_hi": "भीमदेव द्वितीय",
+      "name_en": "Bhima II",
       "childhood_name_hi": "भोला भीम (उपनाम)",
       "dynasty": "solanki",
       "branch": "chaulukya-main",
@@ -7641,7 +9142,7 @@
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
       ],
-      "predecessor": "मूलराज 2 (बड़ा भाई)",
+      "predecessor": "मूलराज द्वितीय (बड़ा भाई)",
       "successor": "त्रिभुवनपाल",
       "verified": true,
       "file": "data/dynasties/solanki/persons/bhima-ii.md"
@@ -7656,7 +9157,7 @@
       "reign_start": "c.996",
       "reign_end": "c.1008",
       "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
-      "father": "मूलराज 1",
+      "father": "मूलराज प्रथम",
       "mother": "अज्ञात — प्रमाण नहीं मिला",
       "spouse": [
         "अज्ञात — नाम का प्रमाण नहीं मिला"
@@ -7669,7 +9170,7 @@
       "daughters": [
         "अज्ञात — पुत्री का प्रमाण नहीं मिला"
       ],
-      "predecessor": "मूलराज 1",
+      "predecessor": "मूलराज प्रथम",
       "successor": "वल्लभराज",
       "verified": true,
       "file": "data/dynasties/solanki/persons/chamundaraja.md"
@@ -7696,7 +9197,7 @@
         "अज्ञात — प्रमाण नहीं मिला"
       ],
       "predecessor": "वल्लभराज",
-      "successor": "भीमदेव 1 (भतीजा)",
+      "successor": "भीमदेव प्रथम (भतीजा)",
       "verified": true,
       "file": "data/dynasties/solanki/persons/durlabharaja.md"
     },
@@ -7710,7 +9211,7 @@
       "reign_start": "c.1092",
       "reign_end": "c.1142",
       "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
-      "father": "कर्ण 1",
+      "father": "कर्ण प्रथम",
       "mother": "मयणल्लदेवी",
       "spouse": [
         "लीलावतीदेवी"
@@ -7721,22 +9222,22 @@
       "daughters": [
         "कांचनदेवी"
       ],
-      "predecessor": "कर्ण 1 (पिता)",
+      "predecessor": "कर्ण प्रथम (पिता)",
       "successor": "कुमारपाल",
       "verified": true,
       "file": "data/dynasties/solanki/persons/jayasimha-siddharaja.md"
     },
     {
       "id": "karna-i",
-      "name_hi": "कर्ण 1",
-      "name_en": "Karna 1",
+      "name_hi": "कर्ण प्रथम",
+      "name_en": "Karna I",
       "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला; कर्णदेव नाम भी मिलता है",
       "dynasty": "solanki",
       "branch": "chaulukya-main",
       "reign_start": "c.1064",
       "reign_end": "c.1092",
       "capital_hi": "अणहिलवाड़ा/अणहिलपाटक (आधुनिक पाटन)",
-      "father": "भीमदेव 1",
+      "father": "भीमदेव प्रथम",
       "mother": "उदयमती",
       "spouse": [
         "मयणल्लदेवी (कदंब राजकुमारी)"
@@ -7747,15 +9248,15 @@
       "daughters": [
         "अज्ञात — पुत्री का प्रमाण नहीं मिला"
       ],
-      "predecessor": "भीमदेव 1",
+      "predecessor": "भीमदेव प्रथम",
       "successor": "जयसिंह सिद्धराज (पुत्र)",
       "verified": true,
       "file": "data/dynasties/solanki/persons/karna-i.md"
     },
     {
       "id": "karna-ii",
-      "name_hi": "कर्णदेव 2",
-      "name_en": "Karna 2",
+      "name_hi": "कर्णदेव द्वितीय",
+      "name_en": "Karna II",
       "childhood_name_hi": "अज्ञात",
       "dynasty": "solanki",
       "branch": "vaghela-successor",
@@ -7788,7 +9289,7 @@
       "reign_start": "c.1142",
       "reign_end": "c.1171",
       "capital_hi": "अणहिलपाटक (आधुनिक पाटन)",
-      "father": "त्रिभुवनपाल (भीमदेव 1 का वंशज, शाखा-परिवार)",
+      "father": "त्रिभुवनपाल (भीमदेव प्रथम का वंशज, शाखा-परिवार)",
       "mother": "काश्मीरादेवी",
       "spouse": [
         "भोपालदेवी",
@@ -7808,8 +9309,8 @@
     },
     {
       "id": "mularaja-i",
-      "name_hi": "मूलराज 1",
-      "name_en": "Mularaja 1",
+      "name_hi": "मूलराज प्रथम",
+      "name_en": "Mularaja I",
       "childhood_name_hi": "अज्ञात — अलग बचपन का नाम प्रमाण नहीं मिला; 'मूल' नक्षत्र में जन्म की कथा से मूलराज नाम जुड़ा",
       "dynasty": "solanki",
       "branch": "chaulukya-main",
@@ -7834,8 +9335,8 @@
     },
     {
       "id": "mularaja-ii",
-      "name_hi": "मूलराज 2",
-      "name_en": "Mularaja 2",
+      "name_hi": "मूलराज द्वितीय",
+      "name_en": "Mularaja II",
       "childhood_name_hi": "बाल मूलराज (उपाधि/संबोधन)",
       "dynasty": "solanki",
       "branch": "chaulukya-main",
@@ -7854,7 +9355,7 @@
         "कोई नहीं ज्ञात"
       ],
       "predecessor": "अजयपाल (पिता)",
-      "successor": "भीमदेव 2 (छोटा भाई)",
+      "successor": "भीमदेव द्वितीय (छोटा भाई)",
       "verified": true,
       "file": "data/dynasties/solanki/persons/mularaja-ii.md"
     },
@@ -7874,7 +9375,7 @@
         "अज्ञात — प्रमाण नहीं मिला"
       ],
       "sons": [
-        "कर्णदेव 2"
+        "कर्णदेव द्वितीय"
       ],
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
@@ -7906,7 +9407,7 @@
         "अज्ञात — प्रमाण नहीं मिला"
       ],
       "predecessor": "राम",
-      "successor": "कर्णदेव 2",
+      "successor": "कर्णदेव द्वितीय",
       "verified": true,
       "file": "data/dynasties/solanki/persons/sarangadeva.md"
     },
@@ -7931,7 +9432,7 @@
       "daughters": [
         "अज्ञात — प्रमाण नहीं मिला"
       ],
-      "predecessor": "भीमदेव 2",
+      "predecessor": "भीमदेव द्वितीय",
       "successor": "वीसलदेव (वाघेला वंश)",
       "verified": true,
       "file": "data/dynasties/solanki/persons/tribhuvanapala.md"
@@ -8485,8 +9986,8 @@
         "फ़िरोज़ शाह (केवल सिक्कों से ज्ञात, शासक नहीं बने)"
       ],
       "daughters": [],
-      "predecessor": "ग़ियासुद्दीन तुग़लक़ शाह 2",
-      "successor": "नासिरुद्दीन मुहम्मद शाह 3",
+      "predecessor": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय",
+      "successor": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "verified": true,
       "file": "data/dynasties/tughlaq/persons/abu-bakr-shah.md"
     },
@@ -8509,13 +10010,13 @@
         "फ़िरोज़ खान",
         "ज़फ़र खान",
         "शादी खान",
-        "नासिरुद्दीन मुहम्मद शाह 3"
+        "नासिरुद्दीन मुहम्मद शाह तृतीय"
       ],
       "daughters": [
         "एक पुत्री, कश्मीर के सुल्तान शिहाबुद्दीन शाह की पत्नी (नाम ज्ञात नहीं)"
       ],
       "predecessor": "मुहम्मद बिन तुग़लक़",
-      "successor": "ग़ियासुद्दीन तुग़लक़ शाह 2 (तुग़लक़ खान)",
+      "successor": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय (तुग़लक़ खान)",
       "verified": true,
       "file": "data/dynasties/tughlaq/persons/firuz-shah-tughlaq.md"
     },
@@ -8536,7 +10037,7 @@
         "अबू बक्र शाह (केवल यदि ये ज़फ़र ख़ान ही हों — विवादित)"
       ],
       "daughters": [],
-      "predecessor": "ग़ियासुद्दीन तुग़लक़ शाह 2 (प्रस्तावित क्रम, सिद्ध नहीं)",
+      "predecessor": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय (प्रस्तावित क्रम, सिद्ध नहीं)",
       "successor": "अबू बक्र शाह (प्रस्तावित क्रम, सिद्ध नहीं)",
       "verified": true,
       "file": "data/dynasties/tughlaq/persons/firuz-shah-zafar.md"
@@ -8608,7 +10109,7 @@
       "reign_start": "1394",
       "reign_end": "1413",
       "capital_hi": "दिल्ली, बीच में कन्नौज",
-      "father": "नासिरुद्दीन मुहम्मद शाह 3",
+      "father": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "mother": "ज्ञात नहीं",
       "spouse": [],
       "sons": [],
@@ -8644,8 +10145,8 @@
     },
     {
       "id": "muhammad-shah-iii",
-      "name_hi": "नासिरुद्दीन मुहम्मद शाह 3",
-      "name_en": "Nasir al-Din Muhammad Shah 3",
+      "name_hi": "नासिरुद्दीन मुहम्मद शाह तृतीय",
+      "name_en": "Nasir al-Din Muhammad Shah III",
       "childhood_name_hi": "मुहम्मद ख़ान (राजकुमार मुहम्मद)",
       "dynasty": "tughlaq",
       "branch": "delhi-main-line",
@@ -8695,20 +10196,20 @@
       "reign_start": "1394",
       "reign_end": "1394",
       "capital_hi": "दिल्ली",
-      "father": "नासिरुद्दीन मुहम्मद शाह 3",
+      "father": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "mother": "ज्ञात नहीं",
       "spouse": [],
       "sons": [],
       "daughters": [],
-      "predecessor": "नासिरुद्दीन मुहम्मद शाह 3",
+      "predecessor": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "successor": "नासिरुद्दीन महमूद शाह",
       "verified": true,
       "file": "data/dynasties/tughlaq/persons/sikandar-shah.md"
     },
     {
       "id": "tughluq-shah-ii",
-      "name_hi": "ग़ियासुद्दीन तुग़लक़ शाह 2",
-      "name_en": "Ghiyath al-Din Tughluq Shah 2",
+      "name_hi": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय",
+      "name_en": "Ghiyath al-Din Tughluq Shah II",
       "childhood_name_hi": "तुग़लक़ ख़ान",
       "dynasty": "tughlaq",
       "branch": "delhi-main-line",

@@ -37,7 +37,7 @@
     },
     {
       "from": "abd-al-malik",
-      "to_name": "मरवान 1",
+      "to_name": "मरवान प्रथम",
       "type": "father"
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "from": "abd-al-malik",
-      "to_name": "मरवान 1 (पिता)",
+      "to_name": "मरवान प्रथम (पिता)",
       "type": "predecessor"
     },
     {
       "from": "abd-al-malik",
-      "to_name": "अल-वलीद 1 (पुत्र)",
+      "to_name": "अल-वलीद प्रथम (पुत्र)",
       "type": "successor"
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "from": "abd-al-malik",
-      "to_name": "आतिका बिन्त यज़ीद 1",
+      "to_name": "आतिका बिन्त यज़ीद प्रथम",
       "type": "spouse"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "from": "abd-al-malik",
-      "to_name": "अल-वलीद 1",
+      "to_name": "अल-वलीद प्रथम",
       "type": "son"
     },
     {
@@ -107,7 +107,7 @@
     },
     {
       "from": "abd-al-malik",
-      "to_name": "यज़ीद 2",
+      "to_name": "यज़ीद द्वितीय",
       "type": "son"
     },
     {
@@ -312,7 +312,7 @@
     },
     {
       "from": "al-walid-i",
-      "to_name": "यज़ीद 3",
+      "to_name": "यज़ीद तृतीय",
       "type": "son"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "from": "al-walid-ii",
-      "to_name": "यज़ीद 2",
+      "to_name": "यज़ीद द्वितीय",
       "type": "father"
     },
     {
@@ -372,7 +372,7 @@
     },
     {
       "from": "al-walid-ii",
-      "to_name": "यज़ीद 3",
+      "to_name": "यज़ीद तृतीय",
       "type": "successor"
     },
     {
@@ -547,12 +547,12 @@
     },
     {
       "from": "hisham",
-      "to_name": "यज़ीद 2",
+      "to_name": "यज़ीद द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "hisham",
-      "to_name": "अल-वलीद 2",
+      "to_name": "अल-वलीद द्वितीय",
       "type": "successor"
     },
     {
@@ -572,7 +572,7 @@
     },
     {
       "from": "hisham",
-      "to_name": "अब्दा बिन्त अब्द अल्लाह इब्न यज़ीद 1",
+      "to_name": "अब्दा बिन्त अब्द अल्लाह इब्न यज़ीद प्रथम",
       "type": "spouse"
     },
     {
@@ -637,7 +637,7 @@
     },
     {
       "from": "ibrahim-ibn-al-walid",
-      "to_name": "अल-वलीद 1",
+      "to_name": "अल-वलीद प्रथम",
       "type": "father"
     },
     {
@@ -647,12 +647,12 @@
     },
     {
       "from": "ibrahim-ibn-al-walid",
-      "to_name": "यज़ीद 3",
+      "to_name": "यज़ीद तृतीय",
       "type": "predecessor"
     },
     {
       "from": "ibrahim-ibn-al-walid",
-      "to_name": "मरवान 2",
+      "to_name": "मरवान द्वितीय",
       "type": "successor"
     },
     {
@@ -787,7 +787,7 @@
     },
     {
       "from": "marwan-i",
-      "to_name": "मुआविया 2",
+      "to_name": "मुआविया द्वितीय",
       "type": "predecessor"
     },
     {
@@ -822,7 +822,7 @@
     },
     {
       "from": "marwan-i",
-      "to_name": "उम्म हाशिम फ़ाख़िता (यज़ीद 1 की विधवा)",
+      "to_name": "उम्म हाशिम फ़ाख़िता (यज़ीद प्रथम की विधवा)",
       "type": "spouse"
     },
     {
@@ -972,7 +972,7 @@
     },
     {
       "from": "muawiya-i",
-      "to_name": "यज़ीद 1 (पुत्र)",
+      "to_name": "यज़ीद प्रथम (पुत्र)",
       "type": "successor"
     },
     {
@@ -997,7 +997,7 @@
     },
     {
       "from": "muawiya-i",
-      "to_name": "यज़ीद 1",
+      "to_name": "यज़ीद प्रथम",
       "type": "son"
     },
     {
@@ -1012,7 +1012,7 @@
     },
     {
       "from": "muawiya-ii",
-      "to_name": "यज़ीद 1",
+      "to_name": "यज़ीद प्रथम",
       "type": "father"
     },
     {
@@ -1022,12 +1022,12 @@
     },
     {
       "from": "muawiya-ii",
-      "to_name": "यज़ीद 1 (पिता)",
+      "to_name": "यज़ीद प्रथम (पिता)",
       "type": "predecessor"
     },
     {
       "from": "muawiya-ii",
-      "to_name": "मरवान 1",
+      "to_name": "मरवान प्रथम",
       "type": "successor"
     },
     {
@@ -1092,12 +1092,12 @@
     },
     {
       "from": "sulayman",
-      "to_name": "अल-वलीद 1 (भाई)",
+      "to_name": "अल-वलीद प्रथम (भाई)",
       "type": "predecessor"
     },
     {
       "from": "sulayman",
-      "to_name": "उमर 2 (चचेरा भाई)",
+      "to_name": "उमर द्वितीय (चचेरा भाई)",
       "type": "successor"
     },
     {
@@ -1352,7 +1352,7 @@
     },
     {
       "from": "umar-ii",
-      "to_name": "यज़ीद 2",
+      "to_name": "यज़ीद द्वितीय",
       "type": "successor"
     },
     {
@@ -1442,7 +1442,7 @@
     },
     {
       "from": "yazid-i",
-      "to_name": "मुआविया 1",
+      "to_name": "मुआविया प्रथम",
       "type": "father"
     },
     {
@@ -1452,12 +1452,12 @@
     },
     {
       "from": "yazid-i",
-      "to_name": "मुआविया 1 (पिता)",
+      "to_name": "मुआविया प्रथम (पिता)",
       "type": "predecessor"
     },
     {
       "from": "yazid-i",
-      "to_name": "मुआविया 2 (पुत्र)",
+      "to_name": "मुआविया द्वितीय (पुत्र)",
       "type": "successor"
     },
     {
@@ -1472,7 +1472,7 @@
     },
     {
       "from": "yazid-i",
-      "to_name": "मुआविया 2",
+      "to_name": "मुआविया द्वितीय",
       "type": "son"
     },
     {
@@ -1572,7 +1572,7 @@
     },
     {
       "from": "yazid-ii",
-      "to_name": "उमर 2",
+      "to_name": "उमर द्वितीय",
       "type": "predecessor"
     },
     {
@@ -1597,7 +1597,7 @@
     },
     {
       "from": "yazid-ii",
-      "to_name": "अल-वलीद 2",
+      "to_name": "अल-वलीद द्वितीय",
       "type": "son"
     },
     {
@@ -1662,7 +1662,7 @@
     },
     {
       "from": "yazid-iii",
-      "to_name": "अल-वलीद 1",
+      "to_name": "अल-वलीद प्रथम",
       "type": "father"
     },
     {
@@ -1672,7 +1672,7 @@
     },
     {
       "from": "yazid-iii",
-      "to_name": "अल-वलीद 2",
+      "to_name": "अल-वलीद द्वितीय",
       "type": "predecessor"
     },
     {
@@ -1732,7 +1732,7 @@
     },
     {
       "from": "ali",
-      "to_name": "मसऊद 1",
+      "to_name": "मसऊद प्रथम",
       "type": "father"
     },
     {
@@ -1742,7 +1742,7 @@
     },
     {
       "from": "ali",
-      "to_name": "मसऊद 2",
+      "to_name": "मसऊद द्वितीय",
       "type": "predecessor"
     },
     {
@@ -1767,7 +1767,7 @@
     },
     {
       "from": "arslan-shah",
-      "to_name": "मसऊद 3",
+      "to_name": "मसऊद तृतीय",
       "type": "father"
     },
     {
@@ -1802,7 +1802,7 @@
     },
     {
       "from": "bahram-shah",
-      "to_name": "मसऊद 3",
+      "to_name": "मसऊद तृतीय",
       "type": "father"
     },
     {
@@ -1842,7 +1842,7 @@
     },
     {
       "from": "farrukh-zad",
-      "to_name": "मसऊद 1",
+      "to_name": "मसऊद प्रथम",
       "type": "father"
     },
     {
@@ -1877,7 +1877,7 @@
     },
     {
       "from": "ibrahim",
-      "to_name": "मसऊद 1",
+      "to_name": "मसऊद प्रथम",
       "type": "father"
     },
     {
@@ -1892,7 +1892,7 @@
     },
     {
       "from": "ibrahim",
-      "to_name": "मसऊद 3",
+      "to_name": "मसऊद तृतीय",
       "type": "successor"
     },
     {
@@ -1902,7 +1902,7 @@
     },
     {
       "from": "ibrahim",
-      "to_name": "मसऊद 3 — शासक बना",
+      "to_name": "मसऊद तृतीय — शासक बना",
       "type": "son"
     },
     {
@@ -2062,7 +2062,7 @@
     },
     {
       "from": "mahmud",
-      "to_name": "मसऊद 1 — शासक बना",
+      "to_name": "मसऊद प्रथम — शासक बना",
       "type": "son"
     },
     {
@@ -2267,7 +2267,7 @@
     },
     {
       "from": "mawdud",
-      "to_name": "मसऊद 1",
+      "to_name": "मसऊद प्रथम",
       "type": "father"
     },
     {
@@ -2282,7 +2282,7 @@
     },
     {
       "from": "mawdud",
-      "to_name": "मसऊद 2",
+      "to_name": "मसऊद द्वितीय",
       "type": "successor"
     },
     {
@@ -2292,7 +2292,7 @@
     },
     {
       "from": "mawdud",
-      "to_name": "मसऊद 2 — शासक बना, शिशु",
+      "to_name": "मसऊद द्वितीय — शासक बना, शिशु",
       "type": "son"
     },
     {
@@ -2317,7 +2317,7 @@
     },
     {
       "from": "muhammad",
-      "to_name": "मसऊद 1",
+      "to_name": "मसऊद प्रथम",
       "type": "successor"
     },
     {
@@ -2397,7 +2397,7 @@
     },
     {
       "from": "shir-zad",
-      "to_name": "मसऊद 3",
+      "to_name": "मसऊद तृतीय",
       "type": "father"
     },
     {
@@ -2407,7 +2407,7 @@
     },
     {
       "from": "shir-zad",
-      "to_name": "मसऊद 3",
+      "to_name": "मसऊद तृतीय",
       "type": "predecessor"
     },
     {
@@ -2452,7 +2452,7 @@
     },
     {
       "from": "toghrul",
-      "to_name": "मसऊद 1 की नाम अज्ञात पुत्री",
+      "to_name": "मसऊद प्रथम की नाम अज्ञात पुत्री",
       "type": "spouse"
     },
     {
@@ -2612,7 +2612,7 @@
     },
     {
       "from": "ala-al-din-husayn-jahansuz",
-      "to_name": "बहाउद्दीन साम 1",
+      "to_name": "बहाउद्दीन साम प्रथम",
       "type": "predecessor"
     },
     {
@@ -2647,7 +2647,7 @@
     },
     {
       "from": "baha-al-din-sam-bamiyan",
-      "to_name": "हुर्रा-ए-जलाली (बहाउद्दीन साम 1 की पुत्री, नाम के रूप में उपाधि ही मिलती है)",
+      "to_name": "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री, नाम के रूप में उपाधि ही मिलती है)",
       "type": "mother"
     },
     {
@@ -2837,7 +2837,7 @@
     },
     {
       "from": "ghiyath-al-din-muhammad",
-      "to_name": "बहाउद्दीन साम 1",
+      "to_name": "बहाउद्दीन साम प्रथम",
       "type": "father"
     },
     {
@@ -2907,7 +2907,7 @@
     },
     {
       "from": "izz-al-din-husayn",
-      "to_name": "बहाउद्दीन साम 1 — शासक बना (1149)",
+      "to_name": "बहाउद्दीन साम प्रथम — शासक बना (1149)",
       "type": "son"
     },
     {
@@ -3012,7 +3012,7 @@
     },
     {
       "from": "muizz-al-din-muhammad-ghori",
-      "to_name": "बहाउद्दीन साम 1",
+      "to_name": "बहाउद्दीन साम प्रथम",
       "type": "father"
     },
     {
@@ -3122,7 +3122,7 @@
     },
     {
       "from": "sayf-al-din-suri",
-      "to_name": "बहाउद्दीन साम 1 (भाई)",
+      "to_name": "बहाउद्दीन साम प्रथम (भाई)",
       "type": "successor"
     },
     {
@@ -3147,7 +3147,7 @@
     },
     {
       "from": "shams-al-din-muhammad-masud",
-      "to_name": "हुर्रा-ए-जलाली (बहाउद्दीन साम 1 की पुत्री)",
+      "to_name": "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री)",
       "type": "spouse"
     },
     {
@@ -3187,7 +3187,7 @@
     },
     {
       "from": "adityasena",
-      "to_name": "देवगुप्त 2",
+      "to_name": "देवगुप्त द्वितीय",
       "type": "successor"
     },
     {
@@ -3197,7 +3197,7 @@
     },
     {
       "from": "adityasena",
-      "to_name": "देवगुप्त 2",
+      "to_name": "देवगुप्त द्वितीय",
       "type": "son"
     },
     {
@@ -3252,7 +3252,7 @@
     },
     {
       "from": "budhagupta",
-      "to_name": "कुमारगुप्त 2",
+      "to_name": "कुमारगुप्त द्वितीय",
       "type": "predecessor"
     },
     {
@@ -3327,7 +3327,7 @@
     },
     {
       "from": "chandragupta-ii",
-      "to_name": "कुमारगुप्त 1",
+      "to_name": "कुमारगुप्त प्रथम",
       "type": "successor"
     },
     {
@@ -3342,7 +3342,7 @@
     },
     {
       "from": "chandragupta-ii",
-      "to_name": "कुमारगुप्त 1",
+      "to_name": "कुमारगुप्त प्रथम",
       "type": "son"
     },
     {
@@ -3442,7 +3442,7 @@
     },
     {
       "from": "ghatotkacha",
-      "to_name": "चंद्रगुप्त 1",
+      "to_name": "चंद्रगुप्त प्रथम",
       "type": "successor"
     },
     {
@@ -3452,7 +3452,7 @@
     },
     {
       "from": "ghatotkacha",
-      "to_name": "चंद्रगुप्त 1",
+      "to_name": "चंद्रगुप्त प्रथम",
       "type": "son"
     },
     {
@@ -3462,7 +3462,7 @@
     },
     {
       "from": "ghatotkachagupta",
-      "to_name": "कुमारगुप्त 1",
+      "to_name": "कुमारगुप्त प्रथम",
       "type": "father"
     },
     {
@@ -3512,7 +3512,7 @@
     },
     {
       "from": "harshagupta",
-      "to_name": "जीवितगुप्त 1",
+      "to_name": "जीवितगुप्त प्रथम",
       "type": "successor"
     },
     {
@@ -3522,7 +3522,7 @@
     },
     {
       "from": "harshagupta",
-      "to_name": "जीवितगुप्त 1",
+      "to_name": "जीवितगुप्त प्रथम",
       "type": "son"
     },
     {
@@ -3782,7 +3782,7 @@
     },
     {
       "from": "kumaragupta-later",
-      "to_name": "जीवितगुप्त 1",
+      "to_name": "जीवितगुप्त प्रथम",
       "type": "father"
     },
     {
@@ -3792,7 +3792,7 @@
     },
     {
       "from": "kumaragupta-later",
-      "to_name": "जीवितगुप्त 1",
+      "to_name": "जीवितगुप्त प्रथम",
       "type": "predecessor"
     },
     {
@@ -3912,7 +3912,7 @@
     },
     {
       "from": "narasimhagupta",
-      "to_name": "कुमारगुप्त 3",
+      "to_name": "कुमारगुप्त तृतीय",
       "type": "successor"
     },
     {
@@ -3922,7 +3922,7 @@
     },
     {
       "from": "narasimhagupta",
-      "to_name": "कुमारगुप्त 3",
+      "to_name": "कुमारगुप्त तृतीय",
       "type": "son"
     },
     {
@@ -3932,7 +3932,7 @@
     },
     {
       "from": "purugupta",
-      "to_name": "कुमारगुप्त 1",
+      "to_name": "कुमारगुप्त प्रथम",
       "type": "father"
     },
     {
@@ -3947,7 +3947,7 @@
     },
     {
       "from": "purugupta",
-      "to_name": "कुमारगुप्त 2",
+      "to_name": "कुमारगुप्त द्वितीय",
       "type": "successor"
     },
     {
@@ -4012,7 +4012,7 @@
     },
     {
       "from": "samudragupta",
-      "to_name": "चंद्रगुप्त 1",
+      "to_name": "चंद्रगुप्त प्रथम",
       "type": "father"
     },
     {
@@ -4022,7 +4022,7 @@
     },
     {
       "from": "samudragupta",
-      "to_name": "चंद्रगुप्त 1",
+      "to_name": "चंद्रगुप्त प्रथम",
       "type": "predecessor"
     },
     {
@@ -4047,7 +4047,7 @@
     },
     {
       "from": "skandagupta",
-      "to_name": "कुमारगुप्त 1",
+      "to_name": "कुमारगुप्त प्रथम",
       "type": "father"
     },
     {
@@ -4057,7 +4057,7 @@
     },
     {
       "from": "skandagupta",
-      "to_name": "कुमारगुप्त 1",
+      "to_name": "कुमारगुप्त प्रथम",
       "type": "predecessor"
     },
     {
@@ -4152,7 +4152,7 @@
     },
     {
       "from": "vishnugupta-later",
-      "to_name": "देवगुप्त 2",
+      "to_name": "देवगुप्त द्वितीय",
       "type": "father"
     },
     {
@@ -4162,12 +4162,12 @@
     },
     {
       "from": "vishnugupta-later",
-      "to_name": "देवगुप्त 2",
+      "to_name": "देवगुप्त द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "vishnugupta-later",
-      "to_name": "जीवितगुप्त 2",
+      "to_name": "जीवितगुप्त द्वितीय",
       "type": "successor"
     },
     {
@@ -4177,7 +4177,7 @@
     },
     {
       "from": "vishnugupta-later",
-      "to_name": "जीवितगुप्त 2",
+      "to_name": "जीवितगुप्त द्वितीय",
       "type": "son"
     },
     {
@@ -4187,7 +4187,7 @@
     },
     {
       "from": "vishnugupta",
-      "to_name": "कुमारगुप्त 3",
+      "to_name": "कुमारगुप्त तृतीय",
       "type": "father"
     },
     {
@@ -4197,7 +4197,7 @@
     },
     {
       "from": "vishnugupta",
-      "to_name": "कुमारगुप्त 3",
+      "to_name": "कुमारगुप्त तृतीय",
       "type": "predecessor"
     },
     {
@@ -4219,6 +4219,951 @@
       "from": "vishnugupta",
       "to_name": "अज्ञात",
       "type": "daughter"
+    },
+    {
+      "from": "bauka",
+      "to_name": "कक्क",
+      "type": "father"
+    },
+    {
+      "from": "bauka",
+      "to_name": "पद्मिनी (भट्टि वंश)",
+      "type": "mother"
+    },
+    {
+      "from": "bauka",
+      "to_name": "कक्क (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bauka",
+      "to_name": "कक्कुक (सौतेले भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "bhilladitya",
+      "to_name": "झोट",
+      "type": "father"
+    },
+    {
+      "from": "bhilladitya",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhilladitya",
+      "to_name": "झोट (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhilladitya",
+      "to_name": "कक्क (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "bhilladitya",
+      "to_name": "कक्क",
+      "type": "son"
+    },
+    {
+      "from": "bhogabhatta",
+      "to_name": "हरिश्चंद्र",
+      "type": "father"
+    },
+    {
+      "from": "bhogabhatta",
+      "to_name": "भद्रा (क्षत्रिय कुल)",
+      "type": "mother"
+    },
+    {
+      "from": "bhogabhatta",
+      "to_name": "हरिश्चंद्र (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhogabhatta",
+      "to_name": "अज्ञात — वंशावली भाई राजिल्ल से आगे चली; इनका अलग उत्तराधिकारी अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "महेंद्रपाल प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "देहनागादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "महेंद्रपाल प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "महिपाल प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "bhoja-mandore",
+      "to_name": "नागभट्ट (नाहड़)",
+      "type": "father"
+    },
+    {
+      "from": "bhoja-mandore",
+      "to_name": "जज्जिकादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "bhoja-mandore",
+      "to_name": "टाट (बड़े भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhoja-mandore",
+      "to_name": "यशोवर्धन (भतीजा, टाट के पुत्र) — क्रम विवादित/अस्पष्ट",
+      "type": "successor"
+    },
+    {
+      "from": "chanduka",
+      "to_name": "यशोवर्धन",
+      "type": "father"
+    },
+    {
+      "from": "chanduka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chanduka",
+      "to_name": "यशोवर्धन (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chanduka",
+      "to_name": "शिलुक (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "chanduka",
+      "to_name": "शिलुक",
+      "type": "son"
+    },
+    {
+      "from": "dadda",
+      "to_name": "हरिश्चंद्र",
+      "type": "father"
+    },
+    {
+      "from": "dadda",
+      "to_name": "भद्रा (क्षत्रिय कुल)",
+      "type": "mother"
+    },
+    {
+      "from": "dadda",
+      "to_name": "हरिश्चंद्र (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "dadda",
+      "to_name": "अज्ञात — वंशावली भाई राजिल्ल से आगे चली; इनका अलग उत्तराधिकारी अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "devapala",
+      "to_name": "महिपाल प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "devapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "devapala",
+      "to_name": "महेंद्रपाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "devapala",
+      "to_name": "विनायकपाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "devaraja",
+      "to_name": "अज्ञात (नागभट्ट प्रथम के भाई के पुत्र बताए जाते हैं)",
+      "type": "father"
+    },
+    {
+      "from": "devaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "devaraja",
+      "to_name": "काकुस्थ",
+      "type": "predecessor"
+    },
+    {
+      "from": "devaraja",
+      "to_name": "वत्सराज",
+      "type": "successor"
+    },
+    {
+      "from": "devaraja",
+      "to_name": "भुयिकादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "devaraja",
+      "to_name": "वत्सराज",
+      "type": "son"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "अज्ञात — इस शाखा के सबसे पहले ज्ञात व्यक्ति",
+      "type": "predecessor"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "राजिल्ल से वंश चला; चारों पुत्रों में से किसी एक का एकल उत्तराधिकार सिद्ध नहीं",
+      "type": "successor"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "अज्ञात नाम वाली ब्राह्मण पत्नी (पहली)",
+      "type": "spouse"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "भद्रा — क्षत्रिय कुल की, दूसरी पत्नी",
+      "type": "spouse"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "भोगभट्ट",
+      "type": "son"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "कक्क (ज्येष्ठ)",
+      "type": "son"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "राजिल्ल",
+      "type": "son"
+    },
+    {
+      "from": "harichandra",
+      "to_name": "दद्द",
+      "type": "son"
+    },
+    {
+      "from": "jhota",
+      "to_name": "शिलुक",
+      "type": "father"
+    },
+    {
+      "from": "jhota",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jhota",
+      "to_name": "शिलुक (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "jhota",
+      "to_name": "भिल्लादित्य (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "jhota",
+      "to_name": "भिल्लादित्य",
+      "type": "son"
+    },
+    {
+      "from": "kakka-elder",
+      "to_name": "हरिश्चंद्र",
+      "type": "father"
+    },
+    {
+      "from": "kakka-elder",
+      "to_name": "भद्रा (क्षत्रिय कुल)",
+      "type": "mother"
+    },
+    {
+      "from": "kakka-elder",
+      "to_name": "हरिश्चंद्र (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kakka-elder",
+      "to_name": "अज्ञात — वंशावली भाई राजिल्ल से आगे चली; इनका अलग उत्तराधिकारी अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "kakka",
+      "to_name": "भिल्लादित्य",
+      "type": "father"
+    },
+    {
+      "from": "kakka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kakka",
+      "to_name": "भिल्लादित्य (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kakka",
+      "to_name": "बाउक (पुत्र); बाद में कक्कुक (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "kakka",
+      "to_name": "पद्मिनी — भट्टि वंश की महारानी",
+      "type": "spouse"
+    },
+    {
+      "from": "kakka",
+      "to_name": "दुर्लभादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "kakka",
+      "to_name": "बाउक (पद्मिनी से)",
+      "type": "son"
+    },
+    {
+      "from": "kakka",
+      "to_name": "कक्कुक (दुर्लभादेवी से)",
+      "type": "son"
+    },
+    {
+      "from": "kakkuka",
+      "to_name": "कक्क",
+      "type": "father"
+    },
+    {
+      "from": "kakkuka",
+      "to_name": "दुर्लभादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "kakkuka",
+      "to_name": "बाउक (सौतेले भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kakkuka",
+      "to_name": "अज्ञात — इस शाखा के अंतिम ज्ञात शासक; राज्य संभवतः साम्राज्य-प्रतिहारों के क्षेत्र में मिल गया",
+      "type": "successor"
+    },
+    {
+      "from": "kakustha",
+      "to_name": "अज्ञात (नागभट्ट प्रथम के भाई के पुत्र बताए जाते हैं)",
+      "type": "father"
+    },
+    {
+      "from": "kakustha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kakustha",
+      "to_name": "नागभट्ट प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kakustha",
+      "to_name": "देवराज",
+      "type": "successor"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "मिहिर भोज (भोज 1)",
+      "type": "father"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "चंद्रभट्टारिकादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "मिहिर भोज (भोज 1)",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "भोज द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "देहनागादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "महीदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "भोज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "mahendrapala-1",
+      "to_name": "महिपाल प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "mahendrapala-2",
+      "to_name": "महिपाल प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "mahendrapala-2",
+      "to_name": "प्रसाधनादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "mahendrapala-2",
+      "to_name": "महिपाल प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahendrapala-2",
+      "to_name": "देवपाल",
+      "type": "successor"
+    },
+    {
+      "from": "mahipala-1",
+      "to_name": "महेंद्रपाल प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "mahipala-1",
+      "to_name": "महीदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "mahipala-1",
+      "to_name": "भोज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahipala-1",
+      "to_name": "महेंद्रपाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "mahipala-1",
+      "to_name": "महेंद्रपाल द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "mahipala-1",
+      "to_name": "देवपाल",
+      "type": "son"
+    },
+    {
+      "from": "mahipala-2",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "mahipala-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mahipala-2",
+      "to_name": "विनायकपाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahipala-2",
+      "to_name": "विजयपाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "mathanadeva",
+      "to_name": "सावत",
+      "type": "father"
+    },
+    {
+      "from": "mathanadeva",
+      "to_name": "लच्छुका",
+      "type": "mother"
+    },
+    {
+      "from": "mathanadeva",
+      "to_name": "सावत",
+      "type": "predecessor"
+    },
+    {
+      "from": "mathanadeva",
+      "to_name": "अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "mihira-bhoja",
+      "to_name": "रामभद्र",
+      "type": "father"
+    },
+    {
+      "from": "mihira-bhoja",
+      "to_name": "अप्पादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "mihira-bhoja",
+      "to_name": "रामभद्र",
+      "type": "predecessor"
+    },
+    {
+      "from": "mihira-bhoja",
+      "to_name": "महेंद्रपाल प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "mihira-bhoja",
+      "to_name": "चंद्रभट्टारिकादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "mihira-bhoja",
+      "to_name": "कलावती (परंपरा, विवादित)",
+      "type": "spouse"
+    },
+    {
+      "from": "mihira-bhoja",
+      "to_name": "महेंद्रपाल प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "nagabhata-1",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "nagabhata-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "nagabhata-1",
+      "to_name": "कोई नहीं (साम्राज्य-शाखा के संस्थापक)",
+      "type": "predecessor"
+    },
+    {
+      "from": "nagabhata-1",
+      "to_name": "काकुस्थ",
+      "type": "successor"
+    },
+    {
+      "from": "nagabhata-2",
+      "to_name": "वत्सराज",
+      "type": "father"
+    },
+    {
+      "from": "nagabhata-2",
+      "to_name": "सुंदरीदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "nagabhata-2",
+      "to_name": "वत्सराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "nagabhata-2",
+      "to_name": "रामभद्र",
+      "type": "successor"
+    },
+    {
+      "from": "nagabhata-2",
+      "to_name": "ईशतादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "nagabhata-2",
+      "to_name": "रामभद्र",
+      "type": "son"
+    },
+    {
+      "from": "nagabhata-mandore",
+      "to_name": "नरभट्ट",
+      "type": "father"
+    },
+    {
+      "from": "nagabhata-mandore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "nagabhata-mandore",
+      "to_name": "नरभट्ट (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "nagabhata-mandore",
+      "to_name": "टाट (बड़े पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "nagabhata-mandore",
+      "to_name": "जज्जिकादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "nagabhata-mandore",
+      "to_name": "टाट",
+      "type": "son"
+    },
+    {
+      "from": "nagabhata-mandore",
+      "to_name": "भोज (मंडोर)",
+      "type": "son"
+    },
+    {
+      "from": "narabhatta",
+      "to_name": "राजिल्ल",
+      "type": "father"
+    },
+    {
+      "from": "narabhatta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "narabhatta",
+      "to_name": "राजिल्ल (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "narabhatta",
+      "to_name": "नागभट्ट (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "narabhatta",
+      "to_name": "नागभट्ट (नाहड़)",
+      "type": "son"
+    },
+    {
+      "from": "rajilla",
+      "to_name": "हरिश्चंद्र",
+      "type": "father"
+    },
+    {
+      "from": "rajilla",
+      "to_name": "भद्रा (क्षत्रिय कुल)",
+      "type": "mother"
+    },
+    {
+      "from": "rajilla",
+      "to_name": "हरिश्चंद्र (पिता); चारों भाइयों ने मांडव्यपुर जीता था",
+      "type": "predecessor"
+    },
+    {
+      "from": "rajilla",
+      "to_name": "नरभट्ट (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "rajilla",
+      "to_name": "नरभट्ट",
+      "type": "son"
+    },
+    {
+      "from": "rajyapala",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "rajyapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rajyapala",
+      "to_name": "विजयपाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "rajyapala",
+      "to_name": "त्रिलोचनपाल",
+      "type": "successor"
+    },
+    {
+      "from": "rajyapala",
+      "to_name": "त्रिलोचनपाल",
+      "type": "son"
+    },
+    {
+      "from": "ramabhadra",
+      "to_name": "नागभट्ट द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "ramabhadra",
+      "to_name": "ईशतादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "ramabhadra",
+      "to_name": "नागभट्ट द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "ramabhadra",
+      "to_name": "मिहिर भोज (भोज 1)",
+      "type": "successor"
+    },
+    {
+      "from": "ramabhadra",
+      "to_name": "अप्पादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "ramabhadra",
+      "to_name": "मिहिर भोज (भोज 1)",
+      "type": "son"
+    },
+    {
+      "from": "savata",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "savata",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "savata",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "savata",
+      "to_name": "मथनदेव",
+      "type": "successor"
+    },
+    {
+      "from": "savata",
+      "to_name": "मथनदेव",
+      "type": "son"
+    },
+    {
+      "from": "shiluka",
+      "to_name": "चंडुक",
+      "type": "father"
+    },
+    {
+      "from": "shiluka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shiluka",
+      "to_name": "चंडुक (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "shiluka",
+      "to_name": "झोट (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "shiluka",
+      "to_name": "झोट",
+      "type": "son"
+    },
+    {
+      "from": "tata",
+      "to_name": "नागभट्ट (नाहड़)",
+      "type": "father"
+    },
+    {
+      "from": "tata",
+      "to_name": "जज्जिकादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "tata",
+      "to_name": "नागभट्ट (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "tata",
+      "to_name": "भोज (छोटे भाई) — राज्य उन्हें सौंपा; बाद में पुत्र यशोवर्धन शासक बने",
+      "type": "successor"
+    },
+    {
+      "from": "tata",
+      "to_name": "यशोवर्धन",
+      "type": "son"
+    },
+    {
+      "from": "trilochanapala",
+      "to_name": "राज्यपाल",
+      "type": "father"
+    },
+    {
+      "from": "trilochanapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "trilochanapala",
+      "to_name": "राज्यपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "trilochanapala",
+      "to_name": "यशःपाल",
+      "type": "successor"
+    },
+    {
+      "from": "trilochanapala",
+      "to_name": "यशःपाल (संभावित)",
+      "type": "son"
+    },
+    {
+      "from": "vatsaraja",
+      "to_name": "देवराज",
+      "type": "father"
+    },
+    {
+      "from": "vatsaraja",
+      "to_name": "भुयिकादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "vatsaraja",
+      "to_name": "देवराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "vatsaraja",
+      "to_name": "नागभट्ट द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "vatsaraja",
+      "to_name": "सुंदरीदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "vatsaraja",
+      "to_name": "नागभट्ट द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "vijayapala-2",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vijayapala-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vijayapala-2",
+      "to_name": "महिपाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "vijayapala-2",
+      "to_name": "राज्यपाल",
+      "type": "successor"
+    },
+    {
+      "from": "vinayakapala-2",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vinayakapala-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vinayakapala-2",
+      "to_name": "देवपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "vinayakapala-2",
+      "to_name": "महिपाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "yasahpala",
+      "to_name": "त्रिलोचनपाल (संभावित)",
+      "type": "father"
+    },
+    {
+      "from": "yasahpala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yasahpala",
+      "to_name": "त्रिलोचनपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "yasahpala",
+      "to_name": "कोई नहीं (अंतिम ज्ञात शासक)",
+      "type": "successor"
+    },
+    {
+      "from": "yashovardhana",
+      "to_name": "टाट",
+      "type": "father"
+    },
+    {
+      "from": "yashovardhana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yashovardhana",
+      "to_name": "भोज (चाचा) या टाट (पिता) — क्रम अस्पष्ट",
+      "type": "predecessor"
+    },
+    {
+      "from": "yashovardhana",
+      "to_name": "चंडुक (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "yashovardhana",
+      "to_name": "चंडुक",
+      "type": "son"
     },
     {
       "from": "aduman",
@@ -4362,7 +5307,7 @@
     },
     {
       "from": "mihirakula",
-      "to_name": "अनिश्चित (सिक्का-सूची में नराण, कश्मीर में प्रवरसेन, पश्चिम में तोरमाण 2)",
+      "to_name": "अनिश्चित (सिक्का-सूची में नराण, कश्मीर में प्रवरसेन, पश्चिम में तोरमाण द्वितीय)",
       "type": "successor"
     },
     {
@@ -4422,7 +5367,7 @@
     },
     {
       "from": "pravarasena",
-      "to_name": "मिहिरकुल का संभावित उत्तराधिकारी कश्मीर-गंधार में; तोरमाण 2 से क्रम अनिश्चित और काल अतिव्याप्त",
+      "to_name": "मिहिरकुल का संभावित उत्तराधिकारी कश्मीर-गंधार में; तोरमाण द्वितीय से क्रम अनिश्चित और काल अतिव्याप्त",
       "type": "predecessor"
     },
     {
@@ -4527,7 +5472,7 @@
     },
     {
       "from": "agathocles",
-      "to_name": "अपोलोडोटस 1 या अंतिमाखस 1 (अनिश्चित)",
+      "to_name": "अपोलोडोटस प्रथम या अंतिमाखस 1 (अनिश्चित)",
       "type": "successor"
     },
     {
@@ -4562,7 +5507,7 @@
     },
     {
       "from": "agathokleia",
-      "to_name": "स्त्रातो 1",
+      "to_name": "स्त्रातो प्रथम",
       "type": "successor"
     },
     {
@@ -4572,7 +5517,7 @@
     },
     {
       "from": "agathokleia",
-      "to_name": "स्त्रातो 1 (परंपरागत मत, अनिश्चित)",
+      "to_name": "स्त्रातो प्रथम (परंपरागत मत, अनिश्चित)",
       "type": "son"
     },
     {
@@ -4662,7 +5607,7 @@
     },
     {
       "from": "antimachus-ii",
-      "to_name": "अंतिमाखस 1 और अपोलोडोटस 1 के समकालीन; ठीक पूर्ववर्ती अनिश्चित",
+      "to_name": "अंतिमाखस 1 और अपोलोडोटस प्रथम के समकालीन; ठीक पूर्ववर्ती अनिश्चित",
       "type": "predecessor"
     },
     {
@@ -4702,7 +5647,7 @@
     },
     {
       "from": "apollodotus-i",
-      "to_name": "अंतिमाखस 2 या देमेत्रियस 2 (अनिश्चित)",
+      "to_name": "अंतिमाखस द्वितीय या देमेत्रियस द्वितीय (अनिश्चित)",
       "type": "successor"
     },
     {
@@ -4732,7 +5677,7 @@
     },
     {
       "from": "apollodotus-ii",
-      "to_name": "देमेत्रियस 3",
+      "to_name": "देमेत्रियस तृतीय",
       "type": "predecessor"
     },
     {
@@ -4767,12 +5712,12 @@
     },
     {
       "from": "apollophanes",
-      "to_name": "ज़ोइलोस 2",
+      "to_name": "ज़ोइलोस द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "apollophanes",
-      "to_name": "स्त्रातो 2",
+      "to_name": "स्त्रातो द्वितीय",
       "type": "successor"
     },
     {
@@ -4897,7 +5842,7 @@
     },
     {
       "from": "demetrius-i",
-      "to_name": "देमेत्रियस 2 (पुत्र होना अनिश्चित)",
+      "to_name": "देमेत्रियस द्वितीय (पुत्र होना अनिश्चित)",
       "type": "son"
     },
     {
@@ -4957,7 +5902,7 @@
     },
     {
       "from": "demetrius-iii",
-      "to_name": "अपोलोडोटस 2",
+      "to_name": "अपोलोडोटस द्वितीय",
       "type": "successor"
     },
     {
@@ -5022,12 +5967,12 @@
     },
     {
       "from": "dionysios",
-      "to_name": "अपोलोडोटस 2",
+      "to_name": "अपोलोडोटस द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "dionysios",
-      "to_name": "ज़ोइलोस 2",
+      "to_name": "ज़ोइलोस द्वितीय",
       "type": "successor"
     },
     {
@@ -5092,7 +6037,7 @@
     },
     {
       "from": "heliokles-ii",
-      "to_name": "स्त्रातो 1",
+      "to_name": "स्त्रातो प्रथम",
       "type": "predecessor"
     },
     {
@@ -5162,7 +6107,7 @@
     },
     {
       "from": "hippostratos",
-      "to_name": "अपोलोडोटस 2 (बोपेआराची पुनर्निर्माण में; अनिश्चित)",
+      "to_name": "अपोलोडोटस द्वितीय (बोपेआराची पुनर्निर्माण में; अनिश्चित)",
       "type": "predecessor"
     },
     {
@@ -5232,12 +6177,12 @@
     },
     {
       "from": "menander-i",
-      "to_name": "अंतिमाखस 2",
+      "to_name": "अंतिमाखस द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "menander-i",
-      "to_name": "अगाथोक्लेइआ संरक्षिका के रूप में और स्त्रातो 1 (परंपरागत मत)",
+      "to_name": "अगाथोक्लेइआ संरक्षिका के रूप में और स्त्रातो प्रथम (परंपरागत मत)",
       "type": "successor"
     },
     {
@@ -5247,7 +6192,7 @@
     },
     {
       "from": "menander-i",
-      "to_name": "स्त्रातो 1 (परंपरागत मत, अनिश्चित)",
+      "to_name": "स्त्रातो प्रथम (परंपरागत मत, अनिश्चित)",
       "type": "son"
     },
     {
@@ -5337,7 +6282,7 @@
     },
     {
       "from": "pantaleon",
-      "to_name": "देमेत्रियस 1",
+      "to_name": "देमेत्रियस प्रथम",
       "type": "predecessor"
     },
     {
@@ -5442,12 +6387,12 @@
     },
     {
       "from": "polyxenos",
-      "to_name": "हेलिओक्लीस 2",
+      "to_name": "हेलिओक्लीस द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "polyxenos",
-      "to_name": "देमेत्रियस 3",
+      "to_name": "देमेत्रियस तृतीय",
       "type": "successor"
     },
     {
@@ -5482,7 +6427,7 @@
     },
     {
       "from": "strato-i",
-      "to_name": "हेलिओक्लीस 2 (प्रतिद्वंद्वी; ठीक उत्तराधिकारी अनिश्चित)",
+      "to_name": "हेलिओक्लीस द्वितीय (प्रतिद्वंद्वी; ठीक उत्तराधिकारी अनिश्चित)",
       "type": "successor"
     },
     {
@@ -5517,7 +6462,7 @@
     },
     {
       "from": "strato-ii",
-      "to_name": "स्त्रातो 3",
+      "to_name": "स्त्रातो तृतीय",
       "type": "successor"
     },
     {
@@ -5527,7 +6472,7 @@
     },
     {
       "from": "strato-ii",
-      "to_name": "स्त्रातो 3 (सह-शासक; पुत्र या पौत्र विवादित)",
+      "to_name": "स्त्रातो तृतीय (सह-शासक; पुत्र या पौत्र विवादित)",
       "type": "son"
     },
     {
@@ -5537,7 +6482,7 @@
     },
     {
       "from": "strato-iii",
-      "to_name": "स्त्रातो 2 (पुत्र या पौत्र विवादित)",
+      "to_name": "स्त्रातो द्वितीय (पुत्र या पौत्र विवादित)",
       "type": "father"
     },
     {
@@ -5547,7 +6492,7 @@
     },
     {
       "from": "strato-iii",
-      "to_name": "स्त्रातो 2",
+      "to_name": "स्त्रातो द्वितीय",
       "type": "predecessor"
     },
     {
@@ -5792,7 +6737,7 @@
     },
     {
       "from": "bhawani-singh",
-      "to_name": "अंतराल (ज़ालिम सिंह 2 पदच्युत 1896)",
+      "to_name": "अंतराल (ज़ालिम सिंह द्वितीय पदच्युत 1896)",
       "type": "predecessor"
     },
     {
@@ -5882,7 +6827,7 @@
     },
     {
       "from": "himmat-singh",
-      "to_name": "विवादित — मदन सिंह 1 अथवा माधो सिंह 1",
+      "to_name": "विवादित — मदन सिंह प्रथम अथवा माधो सिंह प्रथम",
       "type": "father"
     },
     {
@@ -5892,12 +6837,12 @@
     },
     {
       "from": "himmat-singh",
-      "to_name": "मदन सिंह 1",
+      "to_name": "मदन सिंह प्रथम",
       "type": "predecessor"
     },
     {
       "from": "himmat-singh",
-      "to_name": "ज़ालिम सिंह 1",
+      "to_name": "ज़ालिम सिंह प्रथम",
       "type": "successor"
     },
     {
@@ -5912,7 +6857,7 @@
     },
     {
       "from": "himmat-singh",
-      "to_name": "ज़ालिम सिंह 1 (दत्तक)",
+      "to_name": "ज़ालिम सिंह प्रथम (दत्तक)",
       "type": "son"
     },
     {
@@ -5962,7 +6907,7 @@
     },
     {
       "from": "madan-singh-i",
-      "to_name": "माधो सिंह 1",
+      "to_name": "माधो सिंह प्रथम",
       "type": "father"
     },
     {
@@ -5972,7 +6917,7 @@
     },
     {
       "from": "madan-singh-i",
-      "to_name": "माधो सिंह 1",
+      "to_name": "माधो सिंह प्रथम",
       "type": "predecessor"
     },
     {
@@ -5997,7 +6942,7 @@
     },
     {
       "from": "madan-singh-ii",
-      "to_name": "माधो सिंह 2",
+      "to_name": "माधो सिंह द्वितीय",
       "type": "father"
     },
     {
@@ -6007,7 +6952,7 @@
     },
     {
       "from": "madan-singh-ii",
-      "to_name": "कोई नहीं (झालावाड़ पद स्थापित); कोटा पद में माधो सिंह 2",
+      "to_name": "कोई नहीं (झालावाड़ पद स्थापित); कोटा पद में माधो सिंह द्वितीय",
       "type": "predecessor"
     },
     {
@@ -6072,7 +7017,7 @@
     },
     {
       "from": "madho-singh-i",
-      "to_name": "मदन सिंह 1",
+      "to_name": "मदन सिंह प्रथम",
       "type": "successor"
     },
     {
@@ -6082,7 +7027,7 @@
     },
     {
       "from": "madho-singh-i",
-      "to_name": "मदन सिंह 1",
+      "to_name": "मदन सिंह प्रथम",
       "type": "son"
     },
     {
@@ -6092,7 +7037,7 @@
     },
     {
       "from": "madho-singh-ii",
-      "to_name": "ज़ालिम सिंह 1",
+      "to_name": "ज़ालिम सिंह प्रथम",
       "type": "father"
     },
     {
@@ -6102,12 +7047,12 @@
     },
     {
       "from": "madho-singh-ii",
-      "to_name": "ज़ालिम सिंह 1",
+      "to_name": "ज़ालिम सिंह प्रथम",
       "type": "predecessor"
     },
     {
       "from": "madho-singh-ii",
-      "to_name": "मदन सिंह 2",
+      "to_name": "मदन सिंह द्वितीय",
       "type": "successor"
     },
     {
@@ -6122,12 +7067,12 @@
     },
     {
       "from": "madho-singh-ii",
-      "to_name": "मदन सिंह 2",
+      "to_name": "मदन सिंह द्वितीय",
       "type": "son"
     },
     {
       "from": "prithviraj-singh",
-      "to_name": "मदन सिंह 2",
+      "to_name": "मदन सिंह द्वितीय",
       "type": "father"
     },
     {
@@ -6137,12 +7082,12 @@
     },
     {
       "from": "prithviraj-singh",
-      "to_name": "मदन सिंह 2",
+      "to_name": "मदन सिंह द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "prithviraj-singh",
-      "to_name": "ज़ालिम सिंह 2 (दत्तक पुत्र)",
+      "to_name": "ज़ालिम सिंह द्वितीय (दत्तक पुत्र)",
       "type": "successor"
     },
     {
@@ -6162,7 +7107,7 @@
     },
     {
       "from": "prithviraj-singh",
-      "to_name": "ज़ालिम सिंह 2 (दत्तक)",
+      "to_name": "ज़ालिम सिंह द्वितीय (दत्तक)",
       "type": "son"
     },
     {
@@ -6217,7 +7162,7 @@
     },
     {
       "from": "zalim-singh-i",
-      "to_name": "माधो सिंह 2",
+      "to_name": "माधो सिंह द्वितीय",
       "type": "successor"
     },
     {
@@ -6232,7 +7177,7 @@
     },
     {
       "from": "zalim-singh-i",
-      "to_name": "माधो सिंह 2",
+      "to_name": "माधो सिंह द्वितीय",
       "type": "son"
     },
     {
@@ -6602,7 +7547,7 @@
     },
     {
       "from": "huvishka",
-      "to_name": "कनिष्क 1, सामान्य मत; वंशावली-प्रमाण नहीं",
+      "to_name": "कनिष्क प्रथम, सामान्य मत; वंशावली-प्रमाण नहीं",
       "type": "father"
     },
     {
@@ -6612,12 +7557,12 @@
     },
     {
       "from": "huvishka",
-      "to_name": "कनिष्क 1",
+      "to_name": "कनिष्क प्रथम",
       "type": "predecessor"
     },
     {
       "from": "huvishka",
-      "to_name": "वासुदेव 1",
+      "to_name": "वासुदेव प्रथम",
       "type": "successor"
     },
     {
@@ -6627,7 +7572,7 @@
     },
     {
       "from": "huvishka",
-      "to_name": "कोई प्रमाणित पुत्र नहीं; वासुदेव 1 पुत्र माना जाता है, प्रमाण नहीं",
+      "to_name": "कोई प्रमाणित पुत्र नहीं; वासुदेव प्रथम पुत्र माना जाता है, प्रमाण नहीं",
       "type": "son"
     },
     {
@@ -6682,7 +7627,7 @@
     },
     {
       "from": "kanishka-2",
-      "to_name": "वासुदेव 1",
+      "to_name": "वासुदेव प्रथम",
       "type": "predecessor"
     },
     {
@@ -6722,7 +7667,7 @@
     },
     {
       "from": "kanishka-3",
-      "to_name": "वासुदेव 2",
+      "to_name": "वासुदेव द्वितीय",
       "type": "successor"
     },
     {
@@ -6827,7 +7772,7 @@
     },
     {
       "from": "mahi",
-      "to_name": "वासुदेव 2",
+      "to_name": "वासुदेव द्वितीय",
       "type": "predecessor"
     },
     {
@@ -6897,12 +7842,12 @@
     },
     {
       "from": "vashishka",
-      "to_name": "कनिष्क 2",
+      "to_name": "कनिष्क द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "vashishka",
-      "to_name": "कनिष्क 3",
+      "to_name": "कनिष्क तृतीय",
       "type": "successor"
     },
     {
@@ -6912,7 +7857,7 @@
     },
     {
       "from": "vashishka",
-      "to_name": "कनिष्क 3, जो शासक बना",
+      "to_name": "कनिष्क तृतीय, जो शासक बना",
       "type": "son"
     },
     {
@@ -6937,7 +7882,7 @@
     },
     {
       "from": "vasudeva-1",
-      "to_name": "कनिष्क 2",
+      "to_name": "कनिष्क द्वितीय",
       "type": "successor"
     },
     {
@@ -6967,7 +7912,7 @@
     },
     {
       "from": "vasudeva-2",
-      "to_name": "कनिष्क 3",
+      "to_name": "कनिष्क तृतीय",
       "type": "predecessor"
     },
     {
@@ -7007,7 +7952,7 @@
     },
     {
       "from": "vima-kadphises",
-      "to_name": "कनिष्क 1",
+      "to_name": "कनिष्क प्रथम",
       "type": "successor"
     },
     {
@@ -7017,7 +7962,7 @@
     },
     {
       "from": "vima-kadphises",
-      "to_name": "कनिष्क 1, जो शासक बना",
+      "to_name": "कनिष्क प्रथम, जो शासक बना",
       "type": "son"
     },
     {
@@ -7742,7 +8687,7 @@
     },
     {
       "from": "ahilyabai-holkar",
-      "to_name": "तुकोजी राव होलकर 1",
+      "to_name": "तुकोजी राव होलकर प्रथम",
       "type": "successor"
     },
     {
@@ -7777,7 +8722,7 @@
     },
     {
       "from": "daulat-rao-scindia",
-      "to_name": "जानकोजी सिंधिया 2",
+      "to_name": "जानकोजी सिंधिया द्वितीय",
       "type": "successor"
     },
     {
@@ -7807,7 +8752,7 @@
     },
     {
       "from": "daulat-rao-scindia",
-      "to_name": "जानकोजी सिंधिया 2 (विधवा बाईजाबाई द्वारा दत्तक)",
+      "to_name": "जानकोजी सिंधिया द्वितीय (विधवा बाईजाबाई द्वारा दत्तक)",
       "type": "son"
     },
     {
@@ -7832,7 +8777,7 @@
     },
     {
       "from": "hari-rao-holkar",
-      "to_name": "विठोजी राव होलकर (जन्म-पिता); मल्हार राव होलकर 3 (दत्तक-पिता, विधवा गौतमाबाई द्वारा गोद)",
+      "to_name": "विठोजी राव होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, विधवा गौतमाबाई द्वारा गोद)",
       "type": "father"
     },
     {
@@ -7847,7 +8792,7 @@
     },
     {
       "from": "hari-rao-holkar",
-      "to_name": "खंडे राव होलकर 2",
+      "to_name": "खंडे राव होलकर द्वितीय",
       "type": "successor"
     },
     {
@@ -7862,7 +8807,7 @@
     },
     {
       "from": "hari-rao-holkar",
-      "to_name": "खंडे राव होलकर 2 (दत्तक पुत्र, गोद 2 जुलाई 1841)",
+      "to_name": "खंडे राव होलकर द्वितीय (दत्तक पुत्र, गोद 2 जुलाई 1841)",
       "type": "son"
     },
     {
@@ -7942,7 +8887,7 @@
     },
     {
       "from": "jayajirao-scindia",
-      "to_name": "हनवंत राव सिंधिया (दत्तक पिता जानकोजी सिंधिया 2)",
+      "to_name": "हनवंत राव सिंधिया (दत्तक पिता जानकोजी सिंधिया द्वितीय)",
       "type": "father"
     },
     {
@@ -7952,7 +8897,7 @@
     },
     {
       "from": "jayajirao-scindia",
-      "to_name": "जानकोजी सिंधिया 2",
+      "to_name": "जानकोजी सिंधिया द्वितीय",
       "type": "predecessor"
     },
     {
@@ -8027,7 +8972,7 @@
     },
     {
       "from": "jayappa-scindia",
-      "to_name": "जानकोजी सिंधिया 1",
+      "to_name": "जानकोजी सिंधिया प्रथम",
       "type": "successor"
     },
     {
@@ -8037,7 +8982,7 @@
     },
     {
       "from": "jayappa-scindia",
-      "to_name": "जानकोजी सिंधिया 1",
+      "to_name": "जानकोजी सिंधिया प्रथम",
       "type": "son"
     },
     {
@@ -8112,7 +9057,7 @@
     },
     {
       "from": "kadarji-scindia",
-      "to_name": "जानकोजी सिंधिया 1 (1761–1763 रिक्त काल के बाद)",
+      "to_name": "जानकोजी सिंधिया प्रथम (1761–1763 रिक्त काल के बाद)",
       "type": "predecessor"
     },
     {
@@ -8132,7 +9077,7 @@
     },
     {
       "from": "kashi-rao-holkar",
-      "to_name": "तुकोजी राव होलकर 1",
+      "to_name": "तुकोजी राव होलकर प्रथम",
       "type": "father"
     },
     {
@@ -8142,7 +9087,7 @@
     },
     {
       "from": "kashi-rao-holkar",
-      "to_name": "तुकोजी राव होलकर 1",
+      "to_name": "तुकोजी राव होलकर प्रथम",
       "type": "predecessor"
     },
     {
@@ -8167,7 +9112,7 @@
     },
     {
       "from": "khande-rao-holkar-1",
-      "to_name": "यशवंत राव होलकर 1",
+      "to_name": "यशवंत राव होलकर प्रथम",
       "type": "successor"
     },
     {
@@ -8187,7 +9132,7 @@
     },
     {
       "from": "khande-rao-holkar-2",
-      "to_name": "तुकोजी राव होलकर 2",
+      "to_name": "तुकोजी राव होलकर द्वितीय",
       "type": "successor"
     },
     {
@@ -8322,7 +9267,7 @@
     },
     {
       "from": "male-rao-holkar",
-      "to_name": "मल्हार राव होलकर 1",
+      "to_name": "मल्हार राव होलकर प्रथम",
       "type": "predecessor"
     },
     {
@@ -8397,7 +9342,7 @@
     },
     {
       "from": "malhar-rao-holkar-3",
-      "to_name": "यशवंत राव होलकर 1",
+      "to_name": "यशवंत राव होलकर प्रथम",
       "type": "father"
     },
     {
@@ -8407,7 +9352,7 @@
     },
     {
       "from": "malhar-rao-holkar-3",
-      "to_name": "यशवंत राव होलकर 1",
+      "to_name": "यशवंत राव होलकर प्रथम",
       "type": "predecessor"
     },
     {
@@ -8447,7 +9392,7 @@
     },
     {
       "from": "martand-rao-holkar",
-      "to_name": "बापू साहेब होलकर (जन्म-पिता); मल्हार राव होलकर 3 (दत्तक-पिता, उनकी विधवा गौतमाबाई द्वारा गोद)",
+      "to_name": "बापू साहेब होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, उनकी विधवा गौतमाबाई द्वारा गोद)",
       "type": "father"
     },
     {
@@ -8457,7 +9402,7 @@
     },
     {
       "from": "martand-rao-holkar",
-      "to_name": "मल्हार राव होलकर 3",
+      "to_name": "मल्हार राव होलकर तृतीय",
       "type": "predecessor"
     },
     {
@@ -8562,7 +9507,7 @@
     },
     {
       "from": "shivaji-rao-holkar",
-      "to_name": "तुकोजी राव होलकर 2",
+      "to_name": "तुकोजी राव होलकर द्वितीय",
       "type": "father"
     },
     {
@@ -8572,12 +9517,12 @@
     },
     {
       "from": "shivaji-rao-holkar",
-      "to_name": "तुकोजी राव होलकर 2",
+      "to_name": "तुकोजी राव होलकर द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "shivaji-rao-holkar",
-      "to_name": "तुकोजी राव होलकर 3",
+      "to_name": "तुकोजी राव होलकर तृतीय",
       "type": "successor"
     },
     {
@@ -8602,7 +9547,7 @@
     },
     {
       "from": "shivaji-rao-holkar",
-      "to_name": "तुकोजी राव होलकर 3",
+      "to_name": "तुकोजी राव होलकर तृतीय",
       "type": "son"
     },
     {
@@ -8637,7 +9582,7 @@
     },
     {
       "from": "tukoji-rao-holkar-1",
-      "to_name": "तानूजी होलकर, गोद पिता मल्हार राव होलकर 1",
+      "to_name": "तानूजी होलकर, गोद पिता मल्हार राव होलकर प्रथम",
       "type": "father"
     },
     {
@@ -8682,7 +9627,7 @@
     },
     {
       "from": "tukoji-rao-holkar-1",
-      "to_name": "यशवंत राव होलकर 1",
+      "to_name": "यशवंत राव होलकर प्रथम",
       "type": "son"
     },
     {
@@ -8697,7 +9642,7 @@
     },
     {
       "from": "tukoji-rao-holkar-2",
-      "to_name": "खंडे राव होलकर 2",
+      "to_name": "खंडे राव होलकर द्वितीय",
       "type": "predecessor"
     },
     {
@@ -8782,7 +9727,7 @@
     },
     {
       "from": "tukoji-rao-holkar-3",
-      "to_name": "यशवंत राव होलकर 2",
+      "to_name": "यशवंत राव होलकर द्वितीय",
       "type": "successor"
     },
     {
@@ -8802,7 +9747,7 @@
     },
     {
       "from": "tukoji-rao-holkar-3",
-      "to_name": "यशवंत राव होलकर 2",
+      "to_name": "यशवंत राव होलकर द्वितीय",
       "type": "son"
     },
     {
@@ -8827,7 +9772,7 @@
     },
     {
       "from": "yashwant-rao-holkar-1",
-      "to_name": "तुकोजी राव होलकर 1",
+      "to_name": "तुकोजी राव होलकर प्रथम",
       "type": "father"
     },
     {
@@ -8842,7 +9787,7 @@
     },
     {
       "from": "yashwant-rao-holkar-1",
-      "to_name": "मल्हार राव होलकर 3",
+      "to_name": "मल्हार राव होलकर तृतीय",
       "type": "successor"
     },
     {
@@ -8862,7 +9807,7 @@
     },
     {
       "from": "yashwant-rao-holkar-1",
-      "to_name": "मल्हार राव होलकर 3",
+      "to_name": "मल्हार राव होलकर तृतीय",
       "type": "son"
     },
     {
@@ -8872,7 +9817,7 @@
     },
     {
       "from": "yashwant-rao-holkar-2",
-      "to_name": "तुकोजी राव होलकर 3",
+      "to_name": "तुकोजी राव होलकर तृतीय",
       "type": "father"
     },
     {
@@ -8882,7 +9827,7 @@
     },
     {
       "from": "yashwant-rao-holkar-2",
-      "to_name": "तुकोजी राव होलकर 3",
+      "to_name": "तुकोजी राव होलकर तृतीय",
       "type": "predecessor"
     },
     {
@@ -9206,8 +10151,1603 @@
       "type": "son"
     },
     {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "मुहम्मद शाह",
+      "type": "father"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "क़ुदसिया बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "मुहम्मद शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "आलमगीर द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "इनायतपुरी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "सरफ़राज़ महल",
+      "type": "spouse"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "रानी उत्तम कुँवारी",
+      "type": "spouse"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "बेदार बख़्त महमूद शाह (शाहजहाँ 4)",
+      "type": "son"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "हामिद शाह बहादुर",
+      "type": "son"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "मुहम्मद जमीयत शाह",
+      "type": "son"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "मुहम्मद दिलावर शाह",
+      "type": "son"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "मुहतरम-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "ahmad-shah-bahadur",
+      "to_name": "दिल अफ़रोज़ बानू बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "शाह आलम द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "क़ुदसिया बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "शाह आलम द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "बहादुर शाह 2",
+      "type": "successor"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मुमताज़ महल",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "अनवर महल",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "लाल बाई",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा फ़िरोज़ बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "बहादुर शाह 2",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा बुलंद बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा जहाँगीर",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा जहाँ शाह",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा तैमूर शाह",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा कैकुबाद",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा कैकाउस",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा नाली",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा बाबर",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा सलीम",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा नाज़िम शाह",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा जहाँ ख़ुसरू",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "मिर्ज़ा शुजाअत शाह",
+      "type": "son"
+    },
+    {
+      "from": "akbar-shah-ii",
+      "to_name": "आठ पुत्रियाँ बताई जाती हैं, नाम अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "akbar",
+      "to_name": "हुमायूँ",
+      "type": "father"
+    },
+    {
+      "from": "akbar",
+      "to_name": "हमीदा बानो बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "akbar",
+      "to_name": "हुमायूँ",
+      "type": "predecessor"
+    },
+    {
+      "from": "akbar",
+      "to_name": "जहाँगीर",
+      "type": "successor"
+    },
+    {
+      "from": "akbar",
+      "to_name": "रुक़ैया सुल्तान बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "सलीमा सुल्तान बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "मरियम-उज़-ज़मानी (आमेर की राजकुमारी)",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "राज कुंवरी (बीकानेर)",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "नाथी बाई (जैसलमेर)",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "भक्करी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "क़ासिमा बानो बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "बीबी दौलत शाद",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "भानुमती (बीकानेर)",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "गौहर-उन-निसा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "रुक्मावती",
+      "type": "spouse"
+    },
+    {
+      "from": "akbar",
+      "to_name": "हसन मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "akbar",
+      "to_name": "हुसैन मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "akbar",
+      "to_name": "सलीम (जहाँगीर)",
+      "type": "son"
+    },
+    {
+      "from": "akbar",
+      "to_name": "मुराद मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "akbar",
+      "to_name": "दानियाल मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "akbar",
+      "to_name": "शाहज़ादा ख़ानम",
+      "type": "daughter"
+    },
+    {
+      "from": "akbar",
+      "to_name": "शक्र-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "akbar",
+      "to_name": "आराम बानो बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "akbar",
+      "to_name": "माही बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "जहाँदार शाह",
+      "type": "father"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "अनूप बाई",
+      "type": "mother"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "अहमद शाह बहादुर",
+      "type": "predecessor"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "शाहजहाँ तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "ज़ीनत महल",
+      "type": "spouse"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "ज़ीनत अफ़रोज़ बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "फ़ैज़ बख़्त बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "अज़ीज़ाबादी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "लतीफ़ा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "औरंगाबादी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "अली गौहर (शाह आलम द्वितीय)",
+      "type": "son"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "मिर्ज़ा हिदायत बख़्श",
+      "type": "son"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "ज़ुहरा बेगम (मुहम्मदी बेगम)",
+      "type": "daughter"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "गौहर-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "ख़ैर-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "alamgir-ii",
+      "to_name": "दौलत-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "शाहजहाँ प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "मुमताज़ महल (अर्जुमंद बानू बेगम)",
+      "type": "mother"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "शाहजहाँ प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "आज़म शाह",
+      "type": "successor"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "दिलरस बानू बेगम (राबिया-उद-दौरानी)",
+      "type": "spouse"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "नवाब बाई (रहमत-उन-निसा)",
+      "type": "spouse"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "औरंगाबादी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "उदयपुरी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "मुहम्मद सुल्तान",
+      "type": "son"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "बहादुर शाह 1 (मुहम्मद मुअज़्ज़म)",
+      "type": "son"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "आज़म शाह",
+      "type": "son"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "मुहम्मद अकबर",
+      "type": "son"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "मुहम्मद काम बख़्श",
+      "type": "son"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "ज़ेब-उन-निसा",
+      "type": "daughter"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "ज़ीनत-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "बदर-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "ज़ुब्दत-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "aurangzeb",
+      "to_name": "मेहर-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "औरंगज़ेब (आलमगीर 1)",
+      "type": "father"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "दिलरस बानू बेगम (राबिया-उद-दौरानी)",
+      "type": "mother"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "औरंगज़ेब (आलमगीर 1)",
+      "type": "predecessor"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "बहादुर शाह 1",
+      "type": "successor"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "रहमत बानू बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "जहाँज़ेब बानू बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "शहर बानू बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "बेदार बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "जवान बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "सिकंदर शान",
+      "type": "son"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "वाला जाह",
+      "type": "son"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "ज़िह जाह",
+      "type": "son"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "वाला शान",
+      "type": "son"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "अली तबर",
+      "type": "son"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "गीतीआरा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "इफ़्फ़तआरा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "azam-shah",
+      "to_name": "नजीब-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "babur",
+      "to_name": "उमर शेख़ मिर्ज़ा",
+      "type": "father"
+    },
+    {
+      "from": "babur",
+      "to_name": "क़ुतलुग़ निगार ख़ानम",
+      "type": "mother"
+    },
+    {
+      "from": "babur",
+      "to_name": "कोई मुग़ल पूर्ववर्ती नहीं; दिल्ली में इब्राहिम लोदी",
+      "type": "predecessor"
+    },
+    {
+      "from": "babur",
+      "to_name": "हुमायूँ",
+      "type": "successor"
+    },
+    {
+      "from": "babur",
+      "to_name": "आयशा सुल्तान बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "babur",
+      "to_name": "ज़ैनब सुल्तान बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "babur",
+      "to_name": "माहम बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "babur",
+      "to_name": "मासूमा सुल्तान बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "babur",
+      "to_name": "गुलरुख़ बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "babur",
+      "to_name": "दिलदार बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "babur",
+      "to_name": "बीबी मुबारिका",
+      "type": "spouse"
+    },
+    {
+      "from": "babur",
+      "to_name": "हुमायूँ",
+      "type": "son"
+    },
+    {
+      "from": "babur",
+      "to_name": "कामरान मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "babur",
+      "to_name": "अस्करी मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "babur",
+      "to_name": "हिंदाल मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "babur",
+      "to_name": "फ़ख़्र-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "babur",
+      "to_name": "मासूमा सुल्तान बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "babur",
+      "to_name": "गुलरुख़ बेगम (गुलबर्ग बेगम)",
+      "type": "daughter"
+    },
+    {
+      "from": "babur",
+      "to_name": "गुलरंग बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "babur",
+      "to_name": "गुलचेहरा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "babur",
+      "to_name": "गुलबदन बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "औरंगज़ेब (आलमगीर 1)",
+      "type": "father"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "नवाब बाई (रहमत-उन-निसा)",
+      "type": "mother"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "आज़म शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "जहाँदार शाह",
+      "type": "successor"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "नूर-उन-निसा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "निज़ाम बाई",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "छत्तर बाई",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "मेहर परवर",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "अमत-उल-हबीब",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "जहाँदार शाह",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "अज़्ज़-उद्दीन मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "अज़ीम-उश-शान",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "रफ़ी-उश-शान",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "दौलत अफ़ज़ा मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "जहाँ शाह",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "हुमायूँ मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-i",
+      "to_name": "दहर अफ़रोज़ बानू बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "अकबर शाह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "लाल बाई",
+      "type": "mother"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "अकबर शाह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "कोई नहीं, मुग़ल साम्राज्य समाप्त",
+      "type": "successor"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "अशरफ़ महल",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "अख़्तर महल",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "ज़ीनत महल",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "ताज महल",
+      "type": "spouse"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "मिर्ज़ा दारा बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "मिर्ज़ा मुग़ल",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "मिर्ज़ा फ़तह-उल-मुल्क बहादुर (मिर्ज़ा फ़ख़रू)",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "मिर्ज़ा ख़िज़्र सुल्तान",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "मिर्ज़ा जवाँ बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "मिर्ज़ा शाह अब्बास",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "मिर्ज़ा अबू बक्र",
+      "type": "son"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "राबिया बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "बेगम फ़ातिमा सुल्तान",
+      "type": "daughter"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "कुलसुम ज़मानी बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "bahadur-shah-ii",
+      "to_name": "रौनक़ ज़मानी बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "अज़ीम-उश-शान",
+      "type": "father"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "साहिबा निस्वान",
+      "type": "mother"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "जहाँदार शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "रफ़ी-उद-दरजात",
+      "type": "successor"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "फ़ख़्र-उन-निसा बेगम (गौहर-उन-निसा)",
+      "type": "spouse"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "इंदिरा कुँवर",
+      "type": "spouse"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "भूप देवी",
+      "type": "spouse"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "फ़र्रुख़ुंदा बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "जहान मुराद शाह",
+      "type": "son"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "जहाँगीर शाह",
+      "type": "son"
+    },
+    {
+      "from": "farrukhsiyar",
+      "to_name": "बादशाह बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "humayun",
+      "to_name": "बाबर",
+      "type": "father"
+    },
+    {
+      "from": "humayun",
+      "to_name": "माहम बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "humayun",
+      "to_name": "बाबर",
+      "type": "predecessor"
+    },
+    {
+      "from": "humayun",
+      "to_name": "अकबर प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "humayun",
+      "to_name": "बेगा बेगम (हाजी बेगम)",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "गुलबर्ग बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "मेवा जान",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "हमीदा बानो बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "मह चूचक बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "ख़ानिश आग़ाचा",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "चाँद बीबी",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "शाद बीबी",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "गुनवर बीबी",
+      "type": "spouse"
+    },
+    {
+      "from": "humayun",
+      "to_name": "अल-अमान मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "humayun",
+      "to_name": "अकबर",
+      "type": "son"
+    },
+    {
+      "from": "humayun",
+      "to_name": "फ़र्रुख़-फ़ाल मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "humayun",
+      "to_name": "मिर्ज़ा मुहम्मद हकीम",
+      "type": "son"
+    },
+    {
+      "from": "humayun",
+      "to_name": "इब्राहिम सुल्तान मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "humayun",
+      "to_name": "अक़ीक़ा सुल्तान बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "humayun",
+      "to_name": "बख़्शी बानो बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "humayun",
+      "to_name": "जहाँ सुल्तान बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "humayun",
+      "to_name": "बख़्त-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "humayun",
+      "to_name": "सकीना बानो बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "humayun",
+      "to_name": "आमीना बानो बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "बहादुर शाह 1",
+      "type": "father"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "निज़ाम बाई",
+      "type": "mother"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "बहादुर शाह 1",
+      "type": "predecessor"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "फ़र्रुख़सियर",
+      "type": "successor"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "मिर्ज़ा मुकर्रम ख़ान सफ़वी की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "सैयद-उन-निसा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "लाल कुँवर (इम्तियाज़ महल)",
+      "type": "spouse"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "मुअज़्ज़माबादी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "अनूप बाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "इज़्ज़-उद-दीन मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "अज़ीज़-उद-दीन मिर्ज़ा (आलमगीर द्वितीय)",
+      "type": "son"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "अज़्ज़-उद-दौला",
+      "type": "son"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "मुइज़्ज़-उद-दौला",
+      "type": "son"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "राबिह बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "jahandar-shah",
+      "to_name": "इफ़्फ़त आरा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "अकबर",
+      "type": "father"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "मरियम-उज़-ज़मानी (आमेर की राजकुमारी)",
+      "type": "mother"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "अकबर प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "शाहजहाँ प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "मान बाई (शाह बेगम, आमेर)",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "जगत गोसाईं (जोध बाई, मारवाड़)",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "साहिब-ए-जमाल",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "करमसी बाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "मलिका जहाँ (जैसलमेर)",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "नूर-उन-निसा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "सालिहा बानो बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "नूर जहाँ (मेहर-उन-निसा)",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "बीकानेर के राजा राय सिंह की पुत्री",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "ख़ास महल",
+      "type": "spouse"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "ख़ुसरो मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "परवेज़ मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "ख़ुर्रम (शाहजहाँ)",
+      "type": "son"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "जहाँदार मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "शहरयार मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "सुल्तान-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "jahangir",
+      "to_name": "बहार बानो बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "जहान शाह",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "फ़ख़्र-उन-निसा बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "शाहजहाँ 2",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "अहमद शाह बहादुर",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "बादशाह बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "साहिबा महल",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "क़ुदसिया बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "फ़तेहपुरी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "रोशनाबादी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "रूप बाई",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "शहरयार शाह बहादुर",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "अहमद शाह बहादुर",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "ताज महमूद मिर्ज़ा",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "जहान अफ़रोज़ बानू बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-shah",
+      "to_name": "हज़रत बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "rafi-ud-darajat",
+      "to_name": "रफ़ी-उश-शान",
+      "type": "father"
+    },
+    {
+      "from": "rafi-ud-darajat",
+      "to_name": "नूर-उन-निसा बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "rafi-ud-darajat",
+      "to_name": "फ़र्रुख़सियर",
+      "type": "predecessor"
+    },
+    {
+      "from": "rafi-ud-darajat",
+      "to_name": "शाहजहाँ 2",
+      "type": "successor"
+    },
+    {
+      "from": "rafi-ud-darajat",
+      "to_name": "इनायत बानू बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "आलमगीर द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "ज़ीनत महल",
+      "type": "mother"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "शाहजहाँ तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "अकबर शाह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "ताज महल",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "जमील-उन-निसा बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मुबारक महल",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मुराद बख़्त बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "क़ुदसिया बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "शाहाबादी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "नवाब महल",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "नज़ाकत महल",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "अज़ीज़न",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मलिका-ए-आलम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मिर्ज़ा जवाँ बख़्त (जहाँदार शाह)",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "अकबर शाह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मिर्ज़ा सुलेमान शिकोह",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मिर्ज़ा सिकंदर शिकोह",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मिर्ज़ा इज़्ज़त बख़्श",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मिर्ज़ा जमशेद बख़्त",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "फ़रख़ुंदा अख़्तर",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "मिर्ज़ा जहान शाह",
+      "type": "son"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "बेगम जान बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "अज़ीज़-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "रूफ़ा-उल-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "आलियत-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "सआदत-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "अकबराबादी बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-alam-ii",
+      "to_name": "दिल अफ़रोज़ बानू बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-jahan-ii",
+      "to_name": "रफ़ी-उश-शान",
+      "type": "father"
+    },
+    {
+      "from": "shah-jahan-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shah-jahan-ii",
+      "to_name": "रफ़ी-उद-दरजात",
+      "type": "predecessor"
+    },
+    {
+      "from": "shah-jahan-ii",
+      "to_name": "मुहम्मद शाह",
+      "type": "successor"
+    },
+    {
+      "from": "shah-jahan-iii",
+      "to_name": "मुही-उस-सुन्नत",
+      "type": "father"
+    },
+    {
+      "from": "shah-jahan-iii",
+      "to_name": "रुश्क़िमी बेगम",
+      "type": "mother"
+    },
+    {
+      "from": "shah-jahan-iii",
+      "to_name": "आलमगीर द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "shah-jahan-iii",
+      "to_name": "शाह आलम द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "shah-jahan-iii",
+      "to_name": "सादात बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-jahan-iii",
+      "to_name": "मिर्ज़ा सआदत बख़्त बहादुर",
+      "type": "son"
+    },
+    {
+      "from": "shah-jahan-iii",
+      "to_name": "मिर्ज़ा इकराम बहादुर",
+      "type": "son"
+    },
+    {
+      "from": "shah-jahan-iv",
+      "to_name": "अहमद शाह बहादुर",
+      "type": "father"
+    },
+    {
+      "from": "shah-jahan-iv",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shah-jahan-iv",
+      "to_name": "शाह आलम द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "shah-jahan-iv",
+      "to_name": "शाह आलम द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "जहाँगीर",
+      "type": "father"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "जगत गोसाईं (जोध बाई, ताज बीबी बिलक़ीस मकानी, मनावती बाई नाम भी मिलता है)",
+      "type": "mother"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "जहाँगीर (वस्तुतः कुछ समय शहरयार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "औरंगज़ेब (आलमगीर 1)",
+      "type": "successor"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "कंधारी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "मुमताज़ महल (अर्जुमंद बानू बेगम)",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "इज़्ज़-उन-निसा / अकबराबादी महल",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "कुँवरी लीलावती देई / फ़तेहपुरी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "दारा शिकोह",
+      "type": "son"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "शाह शुजा",
+      "type": "son"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "औरंगज़ेब",
+      "type": "son"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "मुराद बख़्श",
+      "type": "son"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "परहेज़ बानू बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "हूर-उन-निसा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "जहाँआरा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "रोशनआरा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "shah-jahan",
+      "to_name": "गौहरआरा बेगम",
+      "type": "daughter"
+    },
+    {
       "from": "adityavardhana",
-      "to_name": "राज्यवर्धन 1",
+      "to_name": "राज्यवर्धन प्रथम",
       "type": "father"
     },
     {
@@ -9217,7 +11757,7 @@
     },
     {
       "from": "adityavardhana",
-      "to_name": "राज्यवर्धन 1",
+      "to_name": "राज्यवर्धन प्रथम",
       "type": "predecessor"
     },
     {
@@ -9252,7 +11792,7 @@
     },
     {
       "from": "harshavardhana",
-      "to_name": "राज्यवर्धन 2 (ज्येष्ठ भाई)",
+      "to_name": "राज्यवर्धन द्वितीय (ज्येष्ठ भाई)",
       "type": "predecessor"
     },
     {
@@ -9292,7 +11832,7 @@
     },
     {
       "from": "naravardhana",
-      "to_name": "राज्यवर्धन 1",
+      "to_name": "राज्यवर्धन प्रथम",
       "type": "successor"
     },
     {
@@ -9302,7 +11842,7 @@
     },
     {
       "from": "naravardhana",
-      "to_name": "राज्यवर्धन 1",
+      "to_name": "राज्यवर्धन प्रथम",
       "type": "son"
     },
     {
@@ -9327,7 +11867,7 @@
     },
     {
       "from": "prabhakaravardhana",
-      "to_name": "राज्यवर्धन 2",
+      "to_name": "राज्यवर्धन द्वितीय",
       "type": "successor"
     },
     {
@@ -9337,7 +11877,7 @@
     },
     {
       "from": "prabhakaravardhana",
-      "to_name": "राज्यवर्धन 2",
+      "to_name": "राज्यवर्धन द्वितीय",
       "type": "son"
     },
     {
@@ -9457,7 +11997,7 @@
     },
     {
       "from": "amoghavarsha-i",
-      "to_name": "गोविंद 3",
+      "to_name": "गोविंद तृतीय",
       "type": "father"
     },
     {
@@ -9467,12 +12007,12 @@
     },
     {
       "from": "amoghavarsha-i",
-      "to_name": "गोविंद 3 (पिता)",
+      "to_name": "गोविंद तृतीय (पिता)",
       "type": "predecessor"
     },
     {
       "from": "amoghavarsha-i",
-      "to_name": "कृष्ण 2 (पुत्र)",
+      "to_name": "कृष्ण द्वितीय (पुत्र)",
       "type": "successor"
     },
     {
@@ -9482,7 +12022,7 @@
     },
     {
       "from": "amoghavarsha-i",
-      "to_name": "कृष्ण 2 (राजा बने)",
+      "to_name": "कृष्ण द्वितीय (राजा बने)",
       "type": "son"
     },
     {
@@ -9502,7 +12042,7 @@
     },
     {
       "from": "amoghavarsha-ii",
-      "to_name": "इंद्र 3",
+      "to_name": "इंद्र तृतीय",
       "type": "father"
     },
     {
@@ -9512,12 +12052,12 @@
     },
     {
       "from": "amoghavarsha-ii",
-      "to_name": "इंद्र 3",
+      "to_name": "इंद्र तृतीय",
       "type": "predecessor"
     },
     {
       "from": "amoghavarsha-ii",
-      "to_name": "गोविंद 4",
+      "to_name": "गोविंद चतुर्थ",
       "type": "successor"
     },
     {
@@ -9547,12 +12087,12 @@
     },
     {
       "from": "amoghavarsha-iii",
-      "to_name": "गोविंद 4",
+      "to_name": "गोविंद चतुर्थ",
       "type": "predecessor"
     },
     {
       "from": "amoghavarsha-iii",
-      "to_name": "कृष्ण 3",
+      "to_name": "कृष्ण तृतीय",
       "type": "successor"
     },
     {
@@ -9562,7 +12102,7 @@
     },
     {
       "from": "amoghavarsha-iii",
-      "to_name": "कृष्ण 3",
+      "to_name": "कृष्ण तृतीय",
       "type": "son"
     },
     {
@@ -9637,7 +12177,7 @@
     },
     {
       "from": "dantidurga",
-      "to_name": "कृष्ण 1 (चाचा)",
+      "to_name": "कृष्ण प्रथम (चाचा)",
       "type": "successor"
     },
     {
@@ -9692,7 +12232,7 @@
     },
     {
       "from": "dhruva",
-      "to_name": "कृष्ण 1",
+      "to_name": "कृष्ण प्रथम",
       "type": "father"
     },
     {
@@ -9702,12 +12242,12 @@
     },
     {
       "from": "dhruva",
-      "to_name": "गोविंद 2 (बड़ा भाई)",
+      "to_name": "गोविंद द्वितीय (बड़ा भाई)",
       "type": "predecessor"
     },
     {
       "from": "dhruva",
-      "to_name": "गोविंद 3 (पुत्र)",
+      "to_name": "गोविंद तृतीय (पुत्र)",
       "type": "successor"
     },
     {
@@ -9727,7 +12267,7 @@
     },
     {
       "from": "dhruva",
-      "to_name": "गोविंद 3 (राजा बने)",
+      "to_name": "गोविंद तृतीय (राजा बने)",
       "type": "son"
     },
     {
@@ -9742,7 +12282,7 @@
     },
     {
       "from": "govinda-ii",
-      "to_name": "कृष्ण 1",
+      "to_name": "कृष्ण प्रथम",
       "type": "father"
     },
     {
@@ -9752,7 +12292,7 @@
     },
     {
       "from": "govinda-ii",
-      "to_name": "कृष्ण 1 (पिता)",
+      "to_name": "कृष्ण प्रथम (पिता)",
       "type": "predecessor"
     },
     {
@@ -9792,7 +12332,7 @@
     },
     {
       "from": "govinda-iii",
-      "to_name": "अमोघवर्ष 1 (पुत्र)",
+      "to_name": "अमोघवर्ष प्रथम (पुत्र)",
       "type": "successor"
     },
     {
@@ -9802,7 +12342,7 @@
     },
     {
       "from": "govinda-iii",
-      "to_name": "अमोघवर्ष 1 (राजा बने)",
+      "to_name": "अमोघवर्ष प्रथम (राजा बने)",
       "type": "son"
     },
     {
@@ -9812,7 +12352,7 @@
     },
     {
       "from": "govinda-iv",
-      "to_name": "इंद्र 3",
+      "to_name": "इंद्र तृतीय",
       "type": "father"
     },
     {
@@ -9822,12 +12362,12 @@
     },
     {
       "from": "govinda-iv",
-      "to_name": "अमोघवर्ष 2",
+      "to_name": "अमोघवर्ष द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "govinda-iv",
-      "to_name": "अमोघवर्ष 3",
+      "to_name": "अमोघवर्ष तृतीय",
       "type": "successor"
     },
     {
@@ -9882,7 +12422,7 @@
     },
     {
       "from": "indra-iii",
-      "to_name": "जगत्तुंग (कृष्ण 2 के पुत्र, राजा नहीं बने)",
+      "to_name": "जगत्तुंग (कृष्ण द्वितीय के पुत्र, राजा नहीं बने)",
       "type": "father"
     },
     {
@@ -9892,12 +12432,12 @@
     },
     {
       "from": "indra-iii",
-      "to_name": "कृष्ण 2 (दादा)",
+      "to_name": "कृष्ण द्वितीय (दादा)",
       "type": "predecessor"
     },
     {
       "from": "indra-iii",
-      "to_name": "अमोघवर्ष 2 (ज्येष्ठ पुत्र)",
+      "to_name": "अमोघवर्ष द्वितीय (ज्येष्ठ पुत्र)",
       "type": "successor"
     },
     {
@@ -9907,12 +12447,12 @@
     },
     {
       "from": "indra-iii",
-      "to_name": "अमोघवर्ष 2 (राजा बने)",
+      "to_name": "अमोघवर्ष द्वितीय (राजा बने)",
       "type": "son"
     },
     {
       "from": "indra-iii",
-      "to_name": "गोविंद 4 (राजा बने)",
+      "to_name": "गोविंद चतुर्थ (राजा बने)",
       "type": "son"
     },
     {
@@ -9922,7 +12462,7 @@
     },
     {
       "from": "indra-iv",
-      "to_name": "विवादित — मुख्यधारा के अनुसार कृष्ण 3 का नाम अज्ञात पुत्र",
+      "to_name": "विवादित — मुख्यधारा के अनुसार कृष्ण तृतीय का नाम अज्ञात पुत्र",
       "type": "father"
     },
     {
@@ -9932,7 +12472,7 @@
     },
     {
       "from": "indra-iv",
-      "to_name": "कर्क 2",
+      "to_name": "कर्क द्वितीय",
       "type": "predecessor"
     },
     {
@@ -9972,7 +12512,7 @@
     },
     {
       "from": "karka-ii",
-      "to_name": "इंद्र 4 (दावेदार)",
+      "to_name": "इंद्र चतुर्थ (दावेदार)",
       "type": "successor"
     },
     {
@@ -9992,22 +12532,22 @@
     },
     {
       "from": "khottiga",
-      "to_name": "अमोघवर्ष 3 (बद्दिग)",
+      "to_name": "अमोघवर्ष तृतीय (बद्दिग)",
       "type": "father"
     },
     {
       "from": "khottiga",
-      "to_name": "अज्ञात (कुंदकादेवी होना अलग से प्रमाणित नहीं; कुछ विवरणों में कृष्ण 3 के सौतेले भाई बताए गए हैं)",
+      "to_name": "अज्ञात (कुंदकादेवी होना अलग से प्रमाणित नहीं; कुछ विवरणों में कृष्ण तृतीय के सौतेले भाई बताए गए हैं)",
       "type": "mother"
     },
     {
       "from": "khottiga",
-      "to_name": "कृष्ण 3",
+      "to_name": "कृष्ण तृतीय",
       "type": "predecessor"
     },
     {
       "from": "khottiga",
-      "to_name": "कर्क 2",
+      "to_name": "कर्क द्वितीय",
       "type": "successor"
     },
     {
@@ -10042,7 +12582,7 @@
     },
     {
       "from": "krishna-i",
-      "to_name": "गोविंद 2 (ज्येष्ठ पुत्र)",
+      "to_name": "गोविंद द्वितीय (ज्येष्ठ पुत्र)",
       "type": "successor"
     },
     {
@@ -10052,7 +12592,7 @@
     },
     {
       "from": "krishna-i",
-      "to_name": "गोविंद 2 (राजा बने)",
+      "to_name": "गोविंद द्वितीय (राजा बने)",
       "type": "son"
     },
     {
@@ -10067,7 +12607,7 @@
     },
     {
       "from": "krishna-ii",
-      "to_name": "अमोघवर्ष 1",
+      "to_name": "अमोघवर्ष प्रथम",
       "type": "father"
     },
     {
@@ -10077,12 +12617,12 @@
     },
     {
       "from": "krishna-ii",
-      "to_name": "अमोघवर्ष 1 (पिता)",
+      "to_name": "अमोघवर्ष प्रथम (पिता)",
       "type": "predecessor"
     },
     {
       "from": "krishna-ii",
-      "to_name": "इंद्र 3 (पौत्र, जगत्तुंग के पुत्र)",
+      "to_name": "इंद्र तृतीय (पौत्र, जगत्तुंग के पुत्र)",
       "type": "successor"
     },
     {
@@ -10102,7 +12642,7 @@
     },
     {
       "from": "krishna-iii",
-      "to_name": "अमोघवर्ष 3 (बद्दिग)",
+      "to_name": "अमोघवर्ष तृतीय (बद्दिग)",
       "type": "father"
     },
     {
@@ -10112,7 +12652,7 @@
     },
     {
       "from": "krishna-iii",
-      "to_name": "अमोघवर्ष 3",
+      "to_name": "अमोघवर्ष तृतीय",
       "type": "predecessor"
     },
     {
@@ -10352,7 +12892,7 @@
     },
     {
       "from": "bhartrdaman",
-      "to_name": "रुद्रसेन 2",
+      "to_name": "रुद्रसेन द्वितीय",
       "type": "father"
     },
     {
@@ -10417,7 +12957,7 @@
     },
     {
       "from": "chashtana",
-      "to_name": "जयदामन, फिर पौत्र रुद्रदामन 1 के साथ सह-शासन का प्रमाण",
+      "to_name": "जयदामन, फिर पौत्र रुद्रदामन प्रथम के साथ सह-शासन का प्रमाण",
       "type": "successor"
     },
     {
@@ -10427,7 +12967,7 @@
     },
     {
       "from": "damajadasri-1",
-      "to_name": "रुद्रदामन 1",
+      "to_name": "रुद्रदामन प्रथम",
       "type": "father"
     },
     {
@@ -10437,7 +12977,7 @@
     },
     {
       "from": "damajadasri-1",
-      "to_name": "रुद्रदामन 1",
+      "to_name": "रुद्रदामन प्रथम",
       "type": "predecessor"
     },
     {
@@ -10457,7 +12997,7 @@
     },
     {
       "from": "damajadasri-2",
-      "to_name": "रुद्रसेन 1",
+      "to_name": "रुद्रसेन प्रथम",
       "type": "father"
     },
     {
@@ -10492,12 +13032,12 @@
     },
     {
       "from": "damajadasri-3",
-      "to_name": "रुद्रसेन 2",
+      "to_name": "रुद्रसेन द्वितीय",
       "type": "successor"
     },
     {
       "from": "damasena",
-      "to_name": "रुद्रसिंह 1",
+      "to_name": "रुद्रसिंह प्रथम",
       "type": "father"
     },
     {
@@ -10512,7 +13052,7 @@
     },
     {
       "from": "damasena",
-      "to_name": "दामजदश्री 2",
+      "to_name": "दामजदश्री द्वितीय",
       "type": "successor"
     },
     {
@@ -10522,7 +13062,7 @@
     },
     {
       "from": "damasena",
-      "to_name": "यशोदामन 1",
+      "to_name": "यशोदामन प्रथम",
       "type": "son"
     },
     {
@@ -10532,7 +13072,7 @@
     },
     {
       "from": "damasena",
-      "to_name": "दामजदश्री 3",
+      "to_name": "दामजदश्री तृतीय",
       "type": "son"
     },
     {
@@ -10552,17 +13092,17 @@
     },
     {
       "from": "jayadaman",
-      "to_name": "रुद्रदामन 1",
+      "to_name": "रुद्रदामन प्रथम",
       "type": "successor"
     },
     {
       "from": "jayadaman",
-      "to_name": "रुद्रदामन 1",
+      "to_name": "रुद्रदामन प्रथम",
       "type": "son"
     },
     {
       "from": "jivadaman",
-      "to_name": "दामजदश्री 1",
+      "to_name": "दामजदश्री प्रथम",
       "type": "father"
     },
     {
@@ -10572,12 +13112,12 @@
     },
     {
       "from": "jivadaman",
-      "to_name": "दामजदश्री 1, दूसरे काल में रुद्रसिंह 1",
+      "to_name": "दामजदश्री प्रथम, दूसरे काल में रुद्रसिंह प्रथम",
       "type": "predecessor"
     },
     {
       "from": "jivadaman",
-      "to_name": "रुद्रसिंह 1, दूसरे काल के बाद रुद्रसेन 1",
+      "to_name": "रुद्रसिंह प्रथम, दूसरे काल के बाद रुद्रसेन प्रथम",
       "type": "successor"
     },
     {
@@ -10607,7 +13147,7 @@
     },
     {
       "from": "prthivisena",
-      "to_name": "रुद्रसेन 1",
+      "to_name": "रुद्रसेन प्रथम",
       "type": "father"
     },
     {
@@ -10617,7 +13157,7 @@
     },
     {
       "from": "prthivisena",
-      "to_name": "रुद्रसेन 1",
+      "to_name": "रुद्रसेन प्रथम",
       "type": "predecessor"
     },
     {
@@ -10642,17 +13182,17 @@
     },
     {
       "from": "rudradaman-1",
-      "to_name": "दामजदश्री 1",
+      "to_name": "दामजदश्री प्रथम",
       "type": "successor"
     },
     {
       "from": "rudradaman-1",
-      "to_name": "दामजदश्री 1",
+      "to_name": "दामजदश्री प्रथम",
       "type": "son"
     },
     {
       "from": "rudradaman-1",
-      "to_name": "रुद्रसिंह 1",
+      "to_name": "रुद्रसिंह प्रथम",
       "type": "son"
     },
     {
@@ -10662,7 +13202,7 @@
     },
     {
       "from": "rudradaman-2",
-      "to_name": "अज्ञात (रुद्रसिंह 2 का पुत्र होना विवादित)",
+      "to_name": "अज्ञात (रुद्रसिंह द्वितीय का पुत्र होना विवादित)",
       "type": "father"
     },
     {
@@ -10672,22 +13212,22 @@
     },
     {
       "from": "rudradaman-2",
-      "to_name": "यशोदामन 2",
+      "to_name": "यशोदामन द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "rudradaman-2",
-      "to_name": "रुद्रसेन 3 (पुत्र)",
+      "to_name": "रुद्रसेन तृतीय (पुत्र)",
       "type": "successor"
     },
     {
       "from": "rudradaman-2",
-      "to_name": "रुद्रसेन 3",
+      "to_name": "रुद्रसेन तृतीय",
       "type": "son"
     },
     {
       "from": "rudrasena-1",
-      "to_name": "रुद्रसिंह 1",
+      "to_name": "रुद्रसिंह प्रथम",
       "type": "father"
     },
     {
@@ -10712,7 +13252,7 @@
     },
     {
       "from": "rudrasena-1",
-      "to_name": "दामजदश्री 2",
+      "to_name": "दामजदश्री द्वितीय",
       "type": "son"
     },
     {
@@ -10727,7 +13267,7 @@
     },
     {
       "from": "rudrasena-2",
-      "to_name": "दामजदश्री 3",
+      "to_name": "दामजदश्री तृतीय",
       "type": "predecessor"
     },
     {
@@ -10752,7 +13292,7 @@
     },
     {
       "from": "rudrasena-3",
-      "to_name": "स्वामी रुद्रदामन 2",
+      "to_name": "स्वामी रुद्रदामन द्वितीय",
       "type": "father"
     },
     {
@@ -10762,7 +13302,7 @@
     },
     {
       "from": "rudrasena-3",
-      "to_name": "रुद्रदामन 2 (पिता)",
+      "to_name": "रुद्रदामन द्वितीय (पिता)",
       "type": "predecessor"
     },
     {
@@ -10787,12 +13327,12 @@
     },
     {
       "from": "rudrasena-4",
-      "to_name": "रुद्रसिंह 3 (सत्यसिंह का पुत्र; पुत्र नहीं)",
+      "to_name": "रुद्रसिंह तृतीय (सत्यसिंह का पुत्र; पुत्र नहीं)",
       "type": "successor"
     },
     {
       "from": "rudrasimha-1",
-      "to_name": "रुद्रदामन 1",
+      "to_name": "रुद्रदामन प्रथम",
       "type": "father"
     },
     {
@@ -10812,7 +13352,7 @@
     },
     {
       "from": "rudrasimha-1",
-      "to_name": "रुद्रसेन 1",
+      "to_name": "रुद्रसेन प्रथम",
       "type": "son"
     },
     {
@@ -10842,17 +13382,17 @@
     },
     {
       "from": "rudrasimha-2",
-      "to_name": "यशोदामन 2 (पुत्र, सह-शासक)",
+      "to_name": "यशोदामन द्वितीय (पुत्र, सह-शासक)",
       "type": "successor"
     },
     {
       "from": "rudrasimha-2",
-      "to_name": "यशोदामन 2",
+      "to_name": "यशोदामन द्वितीय",
       "type": "son"
     },
     {
       "from": "rudrasimha-2",
-      "to_name": "रुद्रदामन 2 (पुत्र होना विवादित)",
+      "to_name": "रुद्रदामन द्वितीय (पुत्र होना विवादित)",
       "type": "son"
     },
     {
@@ -10867,7 +13407,7 @@
     },
     {
       "from": "rudrasimha-3",
-      "to_name": "रुद्रसेन 4",
+      "to_name": "रुद्रसेन चतुर्थ",
       "type": "predecessor"
     },
     {
@@ -10877,7 +13417,7 @@
     },
     {
       "from": "samghadaman",
-      "to_name": "रुद्रसिंह 1",
+      "to_name": "रुद्रसिंह प्रथम",
       "type": "father"
     },
     {
@@ -10897,7 +13437,7 @@
     },
     {
       "from": "satyadaman",
-      "to_name": "दामजदश्री 1",
+      "to_name": "दामजदश्री प्रथम",
       "type": "father"
     },
     {
@@ -10907,12 +13447,12 @@
     },
     {
       "from": "satyadaman",
-      "to_name": "रुद्रसिंह 1",
+      "to_name": "रुद्रसिंह प्रथम",
       "type": "predecessor"
     },
     {
       "from": "satyadaman",
-      "to_name": "रुद्रसेन 1",
+      "to_name": "रुद्रसेन प्रथम",
       "type": "successor"
     },
     {
@@ -10922,22 +13462,22 @@
     },
     {
       "from": "simhasena",
-      "to_name": "रुद्रसेन 3 की बहन (नाम अज्ञात)",
+      "to_name": "रुद्रसेन तृतीय की बहन (नाम अज्ञात)",
       "type": "mother"
     },
     {
       "from": "simhasena",
-      "to_name": "रुद्रसेन 3 (मामा)",
+      "to_name": "रुद्रसेन तृतीय (मामा)",
       "type": "predecessor"
     },
     {
       "from": "simhasena",
-      "to_name": "रुद्रसेन 4 (पुत्र)",
+      "to_name": "रुद्रसेन चतुर्थ (पुत्र)",
       "type": "successor"
     },
     {
       "from": "simhasena",
-      "to_name": "रुद्रसेन 4",
+      "to_name": "रुद्रसेन चतुर्थ",
       "type": "son"
     },
     {
@@ -10952,12 +13492,12 @@
     },
     {
       "from": "vijayasena",
-      "to_name": "यशोदामन 1",
+      "to_name": "यशोदामन प्रथम",
       "type": "predecessor"
     },
     {
       "from": "vijayasena",
-      "to_name": "दामजदश्री 3",
+      "to_name": "दामजदश्री तृतीय",
       "type": "successor"
     },
     {
@@ -10972,17 +13512,17 @@
     },
     {
       "from": "viradaman",
-      "to_name": "दामजदश्री 2",
+      "to_name": "दामजदश्री द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "viradaman",
-      "to_name": "यशोदामन 1",
+      "to_name": "यशोदामन प्रथम",
       "type": "successor"
     },
     {
       "from": "viradaman",
-      "to_name": "रुद्रसेन 2",
+      "to_name": "रुद्रसेन द्वितीय",
       "type": "son"
     },
     {
@@ -11002,12 +13542,12 @@
     },
     {
       "from": "visvasena",
-      "to_name": "रुद्रसिंह 2 (नया परिवार)",
+      "to_name": "रुद्रसिंह द्वितीय (नया परिवार)",
       "type": "successor"
     },
     {
       "from": "visvasimha",
-      "to_name": "रुद्रसेन 2",
+      "to_name": "रुद्रसेन द्वितीय",
       "type": "father"
     },
     {
@@ -11017,7 +13557,7 @@
     },
     {
       "from": "visvasimha",
-      "to_name": "रुद्रसेन 2",
+      "to_name": "रुद्रसेन द्वितीय",
       "type": "predecessor"
     },
     {
@@ -11047,7 +13587,7 @@
     },
     {
       "from": "yasodaman-2",
-      "to_name": "रुद्रसिंह 2",
+      "to_name": "रुद्रसिंह द्वितीय",
       "type": "father"
     },
     {
@@ -11057,12 +13597,12 @@
     },
     {
       "from": "yasodaman-2",
-      "to_name": "रुद्रसिंह 2 (पिता, सह-शासन)",
+      "to_name": "रुद्रसिंह द्वितीय (पिता, सह-शासन)",
       "type": "predecessor"
     },
     {
       "from": "yasodaman-2",
-      "to_name": "रुद्रदामन 2 (संबंध विवादित)",
+      "to_name": "रुद्रदामन द्वितीय (संबंध विवादित)",
       "type": "successor"
     },
     {
@@ -11082,7 +13622,7 @@
     },
     {
       "from": "ajayapala",
-      "to_name": "मूलराज 2 (पुत्र)",
+      "to_name": "मूलराज द्वितीय (पुत्र)",
       "type": "successor"
     },
     {
@@ -11092,12 +13632,12 @@
     },
     {
       "from": "ajayapala",
-      "to_name": "मूलराज 2",
+      "to_name": "मूलराज द्वितीय",
       "type": "son"
     },
     {
       "from": "ajayapala",
-      "to_name": "भीमदेव 2",
+      "to_name": "भीमदेव द्वितीय",
       "type": "son"
     },
     {
@@ -11162,7 +13702,7 @@
     },
     {
       "from": "bhima-i",
-      "to_name": "कर्ण 1 (पुत्र)",
+      "to_name": "कर्ण प्रथम (पुत्र)",
       "type": "successor"
     },
     {
@@ -11187,7 +13727,7 @@
     },
     {
       "from": "bhima-i",
-      "to_name": "कर्ण 1 (शासक हुआ)",
+      "to_name": "कर्ण प्रथम (शासक हुआ)",
       "type": "son"
     },
     {
@@ -11212,7 +13752,7 @@
     },
     {
       "from": "bhima-ii",
-      "to_name": "मूलराज 2 (बड़ा भाई)",
+      "to_name": "मूलराज द्वितीय (बड़ा भाई)",
       "type": "predecessor"
     },
     {
@@ -11242,7 +13782,7 @@
     },
     {
       "from": "chamundaraja",
-      "to_name": "मूलराज 1",
+      "to_name": "मूलराज प्रथम",
       "type": "father"
     },
     {
@@ -11252,7 +13792,7 @@
     },
     {
       "from": "chamundaraja",
-      "to_name": "मूलराज 1",
+      "to_name": "मूलराज प्रथम",
       "type": "predecessor"
     },
     {
@@ -11302,7 +13842,7 @@
     },
     {
       "from": "durlabharaja",
-      "to_name": "भीमदेव 1 (भतीजा)",
+      "to_name": "भीमदेव प्रथम (भतीजा)",
       "type": "successor"
     },
     {
@@ -11322,7 +13862,7 @@
     },
     {
       "from": "jayasimha-siddharaja",
-      "to_name": "कर्ण 1",
+      "to_name": "कर्ण प्रथम",
       "type": "father"
     },
     {
@@ -11332,7 +13872,7 @@
     },
     {
       "from": "jayasimha-siddharaja",
-      "to_name": "कर्ण 1 (पिता)",
+      "to_name": "कर्ण प्रथम (पिता)",
       "type": "predecessor"
     },
     {
@@ -11357,7 +13897,7 @@
     },
     {
       "from": "karna-i",
-      "to_name": "भीमदेव 1",
+      "to_name": "भीमदेव प्रथम",
       "type": "father"
     },
     {
@@ -11367,7 +13907,7 @@
     },
     {
       "from": "karna-i",
-      "to_name": "भीमदेव 1",
+      "to_name": "भीमदेव प्रथम",
       "type": "predecessor"
     },
     {
@@ -11427,7 +13967,7 @@
     },
     {
       "from": "kumarapala",
-      "to_name": "त्रिभुवनपाल (भीमदेव 1 का वंशज, शाखा-परिवार)",
+      "to_name": "त्रिभुवनपाल (भीमदेव प्रथम का वंशज, शाखा-परिवार)",
       "type": "father"
     },
     {
@@ -11522,7 +14062,7 @@
     },
     {
       "from": "mularaja-ii",
-      "to_name": "भीमदेव 2 (छोटा भाई)",
+      "to_name": "भीमदेव द्वितीय (छोटा भाई)",
       "type": "successor"
     },
     {
@@ -11567,7 +14107,7 @@
     },
     {
       "from": "rama-vaghela",
-      "to_name": "कर्णदेव 2",
+      "to_name": "कर्णदेव द्वितीय",
       "type": "son"
     },
     {
@@ -11592,7 +14132,7 @@
     },
     {
       "from": "sarangadeva",
-      "to_name": "कर्णदेव 2",
+      "to_name": "कर्णदेव द्वितीय",
       "type": "successor"
     },
     {
@@ -11622,7 +14162,7 @@
     },
     {
       "from": "tribhuvanapala",
-      "to_name": "भीमदेव 2",
+      "to_name": "भीमदेव द्वितीय",
       "type": "predecessor"
     },
     {
@@ -12612,12 +15152,12 @@
     },
     {
       "from": "abu-bakr-shah",
-      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह 2",
+      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय",
       "type": "predecessor"
     },
     {
       "from": "abu-bakr-shah",
-      "to_name": "नासिरुद्दीन मुहम्मद शाह 3",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "type": "successor"
     },
     {
@@ -12642,7 +15182,7 @@
     },
     {
       "from": "firuz-shah-tughlaq",
-      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह 2 (तुग़लक़ खान)",
+      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय (तुग़लक़ खान)",
       "type": "successor"
     },
     {
@@ -12667,7 +15207,7 @@
     },
     {
       "from": "firuz-shah-tughlaq",
-      "to_name": "नासिरुद्दीन मुहम्मद शाह 3",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "type": "son"
     },
     {
@@ -12687,7 +15227,7 @@
     },
     {
       "from": "firuz-shah-zafar",
-      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह 2 (प्रस्तावित क्रम, सिद्ध नहीं)",
+      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय (प्रस्तावित क्रम, सिद्ध नहीं)",
       "type": "predecessor"
     },
     {
@@ -12812,7 +15352,7 @@
     },
     {
       "from": "mahmud-shah",
-      "to_name": "नासिरुद्दीन मुहम्मद शाह 3",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "type": "father"
     },
     {
@@ -12912,7 +15452,7 @@
     },
     {
       "from": "sikandar-shah",
-      "to_name": "नासिरुद्दीन मुहम्मद शाह 3",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "type": "father"
     },
     {
@@ -12922,7 +15462,7 @@
     },
     {
       "from": "sikandar-shah",
-      "to_name": "नासिरुद्दीन मुहम्मद शाह 3",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
       "type": "predecessor"
     },
     {

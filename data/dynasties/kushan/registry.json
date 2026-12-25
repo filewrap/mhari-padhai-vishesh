@@ -49,8 +49,8 @@
         },
         {
           "id": "kanishka-1",
-          "name_hi": "कनिष्क 1",
-          "name_en": "Kanishka 1",
+          "name_hi": "कनिष्क प्रथम",
+          "name_en": "Kanishka I",
           "reign_start": "127 CE",
           "reign_end": "c. 150 CE",
           "notable": true
@@ -65,16 +65,16 @@
         },
         {
           "id": "vasudeva-1",
-          "name_hi": "वासुदेव 1",
-          "name_en": "Vasudeva 1",
+          "name_hi": "वासुदेव प्रथम",
+          "name_en": "Vasudeva I",
           "reign_start": "c. 190 CE",
           "reign_end": "c. 230 CE",
           "notable": true
         },
         {
           "id": "kanishka-2",
-          "name_hi": "कनिष्क 2",
-          "name_en": "Kanishka 2",
+          "name_hi": "कनिष्क द्वितीय",
+          "name_en": "Kanishka II",
           "reign_start": "c. 230 CE",
           "reign_end": "c. 247 CE",
           "notable": false
@@ -99,16 +99,16 @@
       "persons": [
         {
           "id": "kanishka-3",
-          "name_hi": "कनिष्क 3",
-          "name_en": "Kanishka 3",
+          "name_hi": "कनिष्क तृतीय",
+          "name_en": "Kanishka III",
           "reign_start": "c. 267 CE",
           "reign_end": "c. 270 CE",
           "notable": false
         },
         {
           "id": "vasudeva-2",
-          "name_hi": "वासुदेव 2",
-          "name_en": "Vasudeva 2",
+          "name_hi": "वासुदेव द्वितीय",
+          "name_en": "Vasudeva II",
           "reign_start": "c. 270 CE",
           "reign_end": "c. 300 CE",
           "notable": false
@@ -141,16 +141,16 @@
     }
   ],
   "total_person_count": 14,
-  "count_scope_note_en": "14 including disputed Heraios; 13 certain dynastic kings Kujula to Kipunada excluding Heraios. 6 imperial kings to Vasudeva 1 (Kujula, Vima Takto, Vima Kadphises, Kanishka 1, Huvishka, Vasudeva 1); 'Great Kushans' heading in recent lists = 8 (adding Kanishka 2, Vashishka), then 5 Little Kushans. Kanishka era year 1 = c.127/128 CE (Falk), not 78 CE. All reign years circa.",
-  "golden_period": "Kanishka 1 (127-c.150 CE) zenith, within longer high phase c.127-230 CE through Huvishka and Vasudeva 1; capitals Purushapura and Mathura, summer capital Kapisa.",
+  "count_scope_note_en": "14 including disputed Heraios; 13 certain dynastic kings Kujula to Kipunada excluding Heraios. 6 imperial kings to Vasudeva I (Kujula, Vima Takto, Vima Kadphises, Kanishka I, Huvishka, Vasudeva I); 'Great Kushans' heading in recent lists = 8 (adding Kanishka II, Vashishka), then 5 Little Kushans. Kanishka era year 1 = c.127/128 CE (Falk), not 78 CE. All reign years circa.",
+  "golden_period": "Kanishka I (127-c.150 CE) zenith, within longer high phase c.127-230 CE through Huvishka and Vasudeva I; capitals Purushapura and Mathura, summer capital Kapisa.",
   "connections": [
-    "Buddhist patronage: tradition credits Kanishka 1 with Fourth Buddhist Council in Kashmir (later tradition, not contemporary proof); coinage pluralist - Greek, Iranian, Hindu, Buddhist deities",
+    "Buddhist patronage: tradition credits Kanishka I with Fourth Buddhist Council in Kashmir (later tradition, not contemporary proof); coinage pluralist - Greek, Iranian, Hindu, Buddhist deities",
     "Gandhara and Mathura art schools under Kushan patronage; earliest anthropomorphic Buddha images",
     "Silk Road junction of Han China, Parthia/Sasanian Persia, India, Roman world; gold dinars",
-    "Rajasthan: direct rule NOT proven for whole Rajasthan; no Kushan inscription/governor/mint found in present Rajasthan. Probable rule/close control Mathura-Deeg-Bharatpur fringe (Bahaj excavation, 34 Kushan copper coins); strong late-Kushan coin/material presence Ghaggar-Hanumangarh (Rang Mahal: Kanishka 1 3, Huvishka 4, Vasudeva 4, Kanishka 3 22 coins); Sambhar/Naliasar coin circulation (105 coins claim needs primary-report check); Noh coin claim disputed; Bairat Kushan presence not proven; Tonk hoard = coin survival only",
+    "Rajasthan: direct rule NOT proven for whole Rajasthan; no Kushan inscription/governor/mint found in present Rajasthan. Probable rule/close control Mathura-Deeg-Bharatpur fringe (Bahaj excavation, 34 Kushan copper coins); strong late-Kushan coin/material presence Ghaggar-Hanumangarh (Rang Mahal: Kanishka I 3, Huvishka 4, Vasudeva 4, Kanishka III 22 coins); Sambhar/Naliasar coin circulation (105 coins claim needs primary-report check); Noh coin claim disputed; Bairat Kushan presence not proven; Tonk hoard = coin survival only",
     "Yaudheya overlordship c.130-180 CE probable inference (Huvishka Mahasena coins, Rabatak claim), formal annexation disputed; Yaudheya resurgence c.180-200 CE",
     "Central/southern/western Rajasthan: Malava, Shivi, Arjunayana ganas and Western Satraps, not uniform Kushan province",
-    "Decline after Vasudeva 1 c.225/230: Sasanians/Kushano-Sasanians west, Yaudheya/local powers east, Samudragupta suzerainty mid-4th c., Kidarites c.360-375 final; Hephthalites later 5th c."
+    "Decline after Vasudeva I c.225/230: Sasanians/Kushano-Sasanians west, Yaudheya/local powers east, Samudragupta suzerainty mid-4th c., Kidarites c.360-375 final; Hephthalites later 5th c."
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Kushana",

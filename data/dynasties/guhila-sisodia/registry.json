@@ -33,8 +33,8 @@
         },
         {
           "id": "early-guhila-mahendra-i",
-          "name_hi": "महेन्द्र 1",
-          "name_en": "Mahendra 1",
+          "name_hi": "महेन्द्र प्रथम",
+          "name_en": "Mahendra I",
           "reign_start": 606,
           "reign_end": 626,
           "notable": false
@@ -65,8 +65,8 @@
         },
         {
           "id": "early-guhila-mahendra-ii",
-          "name_hi": "महेन्द्र 2",
-          "name_en": "Mahendra 2",
+          "name_hi": "महेन्द्र द्वितीय",
+          "name_en": "Mahendra II",
           "reign_start": 688,
           "reign_end": 716,
           "notable": false
@@ -81,8 +81,8 @@
         },
         {
           "id": "early-guhila-khummana-i",
-          "name_hi": "खुम्माण 1",
-          "name_en": "Khummana 1",
+          "name_hi": "खुम्माण प्रथम",
+          "name_en": "Khummana I",
           "reign_start": 753,
           "reign_end": 773,
           "notable": false
@@ -97,8 +97,8 @@
         },
         {
           "id": "early-guhila-bhartripatta-i",
-          "name_hi": "भर्तृपट्ट 1",
-          "name_en": "Bhartripatta 1",
+          "name_hi": "भर्तृपट्ट प्रथम",
+          "name_en": "Bhartripatta I",
           "reign_start": 793,
           "reign_end": 813,
           "notable": false
@@ -113,8 +113,8 @@
         },
         {
           "id": "early-guhila-khummana-ii",
-          "name_hi": "खुम्माण 2",
-          "name_en": "Khummana 2",
+          "name_hi": "खुम्माण द्वितीय",
+          "name_en": "Khummana II",
           "reign_start": 828,
           "reign_end": 853,
           "notable": false
@@ -129,16 +129,16 @@
         },
         {
           "id": "early-guhila-khummana-iii",
-          "name_hi": "खुम्माण 3",
-          "name_en": "Khummana 3",
+          "name_hi": "खुम्माण तृतीय",
+          "name_en": "Khummana III",
           "reign_start": 878,
           "reign_end": 926,
           "notable": false
         },
         {
           "id": "early-guhila-bhartripatta-ii",
-          "name_hi": "भर्तृपट्ट 2",
-          "name_en": "Bhartripatta 2",
+          "name_hi": "भर्तृपट्ट द्वितीय",
+          "name_en": "Bhartripatta II",
           "reign_start": 942,
           "reign_end": 951,
           "notable": true
@@ -249,8 +249,8 @@
         },
         {
           "id": "early-guhila-ari-singh-i",
-          "name_hi": "अरिसिंह 1",
-          "name_en": "Ari Singh 1",
+          "name_hi": "अरिसिंह प्रथम",
+          "name_en": "Ari Singh I",
           "reign_start": 1116,
           "reign_end": 1138,
           "notable": false
@@ -517,8 +517,8 @@
         },
         {
           "id": "mewar-main-udai-singh-i",
-          "name_hi": "उदय सिंह 1",
-          "name_en": "Udai Singh 1",
+          "name_hi": "उदय सिंह प्रथम",
+          "name_en": "Udai Singh I",
           "reign_start": 1468,
           "reign_end": 1473,
           "notable": false
@@ -541,8 +541,8 @@
         },
         {
           "id": "mewar-main-ratan-singh-ii",
-          "name_hi": "रतन सिंह 2",
-          "name_en": "Ratan Singh 2",
+          "name_hi": "रतन सिंह द्वितीय",
+          "name_en": "Ratan Singh II",
           "reign_start": 1528,
           "reign_end": 1531,
           "notable": false
@@ -565,8 +565,8 @@
         },
         {
           "id": "mewar-main-udai-singh-ii",
-          "name_hi": "उदय सिंह 2",
-          "name_en": "Udai Singh 2",
+          "name_hi": "उदय सिंह द्वितीय",
+          "name_en": "Udai Singh II",
           "reign_start": 1540,
           "reign_end": 1572,
           "notable": true
@@ -581,32 +581,32 @@
         },
         {
           "id": "mewar-main-amar-singh-i",
-          "name_hi": "अमर सिंह 1",
-          "name_en": "Amar Singh 1",
+          "name_hi": "अमर सिंह प्रथम",
+          "name_en": "Amar Singh I",
           "reign_start": 1597,
           "reign_end": 1620,
           "notable": true
         },
         {
           "id": "mewar-main-karan-singh-ii",
-          "name_hi": "कर्ण सिंह 2",
-          "name_en": "Karan Singh 2",
+          "name_hi": "कर्ण सिंह द्वितीय",
+          "name_en": "Karan Singh II",
           "reign_start": 1620,
           "reign_end": 1628,
           "notable": false
         },
         {
           "id": "mewar-main-jagat-singh-i",
-          "name_hi": "जगत सिंह 1",
-          "name_en": "Jagat Singh 1",
+          "name_hi": "जगत सिंह प्रथम",
+          "name_en": "Jagat Singh I",
           "reign_start": 1628,
           "reign_end": 1652,
           "notable": false
         },
         {
           "id": "mewar-main-raj-singh-i",
-          "name_hi": "राज सिंह 1",
-          "name_en": "Raj Singh 1",
+          "name_hi": "राज सिंह प्रथम",
+          "name_en": "Raj Singh I",
           "reign_start": 1652,
           "reign_end": 1680,
           "notable": true
@@ -621,56 +621,56 @@
         },
         {
           "id": "mewar-main-amar-singh-ii",
-          "name_hi": "अमर सिंह 2",
-          "name_en": "Amar Singh 2",
+          "name_hi": "अमर सिंह द्वितीय",
+          "name_en": "Amar Singh II",
           "reign_start": 1698,
           "reign_end": 1710,
           "notable": true
         },
         {
           "id": "mewar-main-sangram-singh-ii",
-          "name_hi": "संग्राम सिंह 2",
-          "name_en": "Sangram Singh 2",
+          "name_hi": "संग्राम सिंह द्वितीय",
+          "name_en": "Sangram Singh II",
           "reign_start": 1710,
           "reign_end": 1734,
           "notable": false
         },
         {
           "id": "mewar-main-jagat-singh-ii",
-          "name_hi": "जगत सिंह 2",
-          "name_en": "Jagat Singh 2",
+          "name_hi": "जगत सिंह द्वितीय",
+          "name_en": "Jagat Singh II",
           "reign_start": 1734,
           "reign_end": 1751,
           "notable": false
         },
         {
           "id": "mewar-main-pratap-singh-ii",
-          "name_hi": "प्रताप सिंह 2",
-          "name_en": "Pratap Singh 2",
+          "name_hi": "प्रताप सिंह द्वितीय",
+          "name_en": "Pratap Singh II",
           "reign_start": 1751,
           "reign_end": 1754,
           "notable": false
         },
         {
           "id": "mewar-main-raj-singh-ii",
-          "name_hi": "राज सिंह 2",
-          "name_en": "Raj Singh 2",
+          "name_hi": "राज सिंह द्वितीय",
+          "name_en": "Raj Singh II",
           "reign_start": 1754,
           "reign_end": 1762,
           "notable": false
         },
         {
           "id": "mewar-main-ari-singh-ii",
-          "name_hi": "अरि सिंह 2",
-          "name_en": "Ari Singh 2",
+          "name_hi": "अरि सिंह द्वितीय",
+          "name_en": "Ari Singh II",
           "reign_start": 1762,
           "reign_end": 1772,
           "notable": false
         },
         {
           "id": "mewar-main-hamir-singh-ii",
-          "name_hi": "हमीर सिंह 2",
-          "name_en": "Hamir Singh 2",
+          "name_hi": "हमीर सिंह द्वितीय",
+          "name_en": "Hamir Singh II",
           "reign_start": 1772,
           "reign_end": 1778,
           "notable": false
@@ -815,8 +815,8 @@
         },
         {
           "id": "dungarpur-karan-singh-i",
-          "name_hi": "करण सिंह 1",
-          "name_en": "Karan Singh 1",
+          "name_hi": "करण सिंह प्रथम",
+          "name_en": "Karan Singh I",
           "reign_start": 1361,
           "reign_end": 1384,
           "notable": false
@@ -831,8 +831,8 @@
         },
         {
           "id": "dungarpur-mahipal-singh-i-uncertain",
-          "name_hi": "महीपाल सिंह 1 (अनिश्चित)",
-          "name_en": "Mahipal Singh 1 (uncertain)",
+          "name_hi": "महीपाल सिंह प्रथम (अनिश्चित)",
+          "name_en": "Mahipal Singh I (uncertain)",
           "reign_start": 1386,
           "reign_end": 1398,
           "notable": false
@@ -879,8 +879,8 @@
         },
         {
           "id": "dungarpur-udai-singh-i",
-          "name_hi": "उदय सिंह 1",
-          "name_en": "Udai Singh 1",
+          "name_hi": "उदय सिंह प्रथम",
+          "name_en": "Udai Singh I",
           "reign_start": 1497,
           "reign_end": 1527,
           "notable": true
@@ -911,8 +911,8 @@
         },
         {
           "id": "dungarpur-karan-singh-ii",
-          "name_hi": "करण सिंह 2",
-          "name_en": "Karan Singh 2",
+          "name_hi": "करण सिंह द्वितीय",
+          "name_en": "Karan Singh II",
           "reign_start": 1604,
           "reign_end": 1609,
           "notable": false
@@ -935,8 +935,8 @@
         },
         {
           "id": "dungarpur-jaswant-singh-i",
-          "name_hi": "जसवंत सिंह 1",
-          "name_en": "Jaswant Singh 1",
+          "name_hi": "जसवंत सिंह प्रथम",
+          "name_en": "Jaswant Singh I",
           "reign_start": 1659,
           "reign_end": 1691,
           "notable": false
@@ -983,16 +983,16 @@
         },
         {
           "id": "dungarpur-jaswant-singh-ii",
-          "name_hi": "जसवंत सिंह 2",
-          "name_en": "Jaswant Singh 2",
+          "name_hi": "जसवंत सिंह द्वितीय",
+          "name_en": "Jaswant Singh II",
           "reign_start": 1808,
           "reign_end": 1825,
           "notable": true
         },
         {
           "id": "dungarpur-udai-singh-ii",
-          "name_hi": "उदय सिंह 2",
-          "name_en": "Udai Singh 2",
+          "name_hi": "उदय सिंह द्वितीय",
+          "name_en": "Udai Singh II",
           "reign_start": 1846,
           "reign_end": 1898,
           "notable": true
@@ -1089,8 +1089,8 @@
         },
         {
           "id": "banswara-udai-singh-i",
-          "name_hi": "उदय सिंह 1",
-          "name_en": "Udai Singh 1",
+          "name_hi": "उदय सिंह प्रथम",
+          "name_en": "Udai Singh I",
           "reign_start": 1614,
           "reign_end": 1615,
           "notable": false
@@ -1137,8 +1137,8 @@
         },
         {
           "id": "banswara-udai-singh-ii",
-          "name_hi": "उदय सिंह 2",
-          "name_en": "Udai Singh 2",
+          "name_hi": "उदय सिंह द्वितीय",
+          "name_en": "Udai Singh II",
           "reign_start": 1737,
           "reign_end": 1746,
           "notable": false
@@ -1201,8 +1201,8 @@
         },
         {
           "id": "banswara-prithvi-singh-ii",
-          "name_hi": "पृथ्वी सिंह 2",
-          "name_en": "Prithvi Singh 2",
+          "name_hi": "पृथ्वी सिंह द्वितीय",
+          "name_en": "Prithvi Singh II",
           "reign_start": 1913,
           "reign_end": 1944,
           "notable": false
@@ -1395,8 +1395,8 @@
         },
         {
           "id": "pratapgarh-ram-singh-ii",
-          "name_hi": "राम सिंह 2",
-          "name_en": "Ram Singh 2",
+          "name_hi": "राम सिंह द्वितीय",
+          "name_en": "Ram Singh II",
           "reign_start": 1929,
           "reign_end": 1948,
           "notable": true
@@ -1453,8 +1453,8 @@
         },
         {
           "id": "shahpura-umaid-singh-i",
-          "name_hi": "उमेद सिंह 1",
-          "name_en": "Umaid Singh 1",
+          "name_hi": "उमेद सिंह प्रथम",
+          "name_en": "Umaid Singh I",
           "reign_start": 1729,
           "reign_end": 1769,
           "notable": true
@@ -1517,8 +1517,8 @@
         },
         {
           "id": "shahpura-umaid-singh-ii",
-          "name_hi": "उमेद सिंह 2",
-          "name_en": "Umaid Singh 2",
+          "name_hi": "उमेद सिंह द्वितीय",
+          "name_en": "Umaid Singh II",
           "reign_start": 1932,
           "reign_end": 1947,
           "notable": false
@@ -1541,7 +1541,7 @@
     "hi": "मेवाड़ का शिखर राणा कुंभा (1433-1468) और राणा सांगा (1508-1527) के समय रहा।"
   },
   "connections": [
-    "Marriages: Lakha-Hansa Bai Rathore (Chunda renunciation, Mokal succession); Sanga-Karnavati Hada of Bundi; Raj Singh I-Charumati Kishangarh; Amar Singh 2 daughter Chandra Kanwar to Sawai Jai Singh 2 (1708 triple alliance Mewar-Marwar-Amber); early Guhila marriages to Rashtrakuta, Huna, Chahamana, Paramara houses.",
+    "Marriages: Lakha-Hansa Bai Rathore (Chunda renunciation, Mokal succession); Sanga-Karnavati Hada of Bundi; Raj Singh I-Charumati Kishangarh; Amar Singh II daughter Chandra Kanwar to Sawai Jai Singh II (1708 triple alliance Mewar-Marwar-Amber); early Guhila marriages to Rashtrakuta, Huna, Chahamana, Paramara houses.",
     "Mughal: Mewar never gave a daughter to Mughals; 1615 treaty restored Chittor (no refortification), no personal court attendance by Maharana, no matrimonial alliance, contingent 1000 vs 1500 horse disputed. Cadet branches used Mughal firmans/mansabs against Mewar overlordship (Banswara, Pratapgarh, Shahpura origin grant).",
     "British treaties: Mewar 13 Jan 1818 (23 Jan is secondary variant); Dungarpur 11 Dec 1818; Banswara 16 Sept 1818 and second treaty 25 Dec 1818; Pratapgarh 5 Oct 1818; Shahpura Phulia under British via Ajmer cession 1818, sanad 27 June 1848, dual allegiance with Mewar for Kachola.",
     "Integration: Dungarpur, Banswara, Pratapgarh, Shahpura merged in Rajasthan Union 25 Mar 1948; Mewar joined United State of Rajasthan 18 Apr 1948, Bhupal Singh Rajpramukh then Maharajpramukh for life in Greater Rajasthan 30 Mar 1949. Shahpura constitution/responsible government 14 Aug 1947, accession 15 Aug 1947."

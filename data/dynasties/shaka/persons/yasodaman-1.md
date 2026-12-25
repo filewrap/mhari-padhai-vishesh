@@ -1,7 +1,7 @@
 ---
 id: "yasodaman-1"
-name_hi: "यशोदामन 1"
-name_en: "Yasodaman 1"
+name_hi: "यशोदामन प्रथम"
+name_en: "Yasodaman I"
 childhood_name_hi: "अज्ञात"
 dynasty: "shaka"
 branch: "kardamaka-chashtana"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://coinindia.com/WK-Legends.pdf", "https://en.wikipedia.org/wiki/List_of_Indo-Scythian_dynasties_and_rulers", "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_27/032581/350", "https://www.whatisindia.com/inscriptions/earlyguptakings/politicalhistory53.html", "https://esnible.github.io/jons/ONS_203.html", "http://okgw.hmlibrary.ac.in:8080/jspui/bitstream/123456789/448/8/08_chapter%202.pdf"]
 ---
 
-# यशोदामन 1
+# यशोदामन प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
