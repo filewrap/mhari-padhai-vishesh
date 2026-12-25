@@ -1,6 +1,711 @@
 {
   "connections": [
     {
+      "from": "abbas-ibn-muhammad-bamiyan",
+      "to_name": "शम्सुद्दीन मुहम्मद",
+      "type": "father"
+    },
+    {
+      "from": "abbas-ibn-muhammad-bamiyan",
+      "to_name": "अज्ञात (तुर्क पत्नी, नाम प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "abbas-ibn-muhammad-bamiyan",
+      "to_name": "शम्सुद्दीन मुहम्मद",
+      "type": "predecessor"
+    },
+    {
+      "from": "abbas-ibn-muhammad-bamiyan",
+      "to_name": "बहाउद्दीन साम (बामियान)",
+      "type": "successor"
+    },
+    {
+      "from": "abbas-ibn-shith",
+      "to_name": "शीथ इब्न मुहम्मद",
+      "type": "father"
+    },
+    {
+      "from": "abbas-ibn-shith",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "abbas-ibn-shith",
+      "to_name": "अबू अली इब्न मुहम्मद (चाचा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "abbas-ibn-shith",
+      "to_name": "मुहम्मद इब्न अब्बास (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "abbas-ibn-shith",
+      "to_name": "मुहम्मद इब्न अब्बास — शासक बना (लगभग 1060–1080)",
+      "type": "son"
+    },
+    {
+      "from": "abu-ali-ibn-muhammad",
+      "to_name": "मुहम्मद इब्न सूरी",
+      "type": "father"
+    },
+    {
+      "from": "abu-ali-ibn-muhammad",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "abu-ali-ibn-muhammad",
+      "to_name": "मुहम्मद इब्न सूरी (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "abu-ali-ibn-muhammad",
+      "to_name": "अब्बास इब्न शीथ (भतीजा)",
+      "type": "successor"
+    },
+    {
+      "from": "ala-al-din-ali",
+      "to_name": "शुजाउद्दीन अली (कुछ विवरणों में शुजाउद्दीन मुहम्मद)",
+      "type": "father"
+    },
+    {
+      "from": "ala-al-din-ali",
+      "to_name": "मलेका-ए हाज्जी",
+      "type": "mother"
+    },
+    {
+      "from": "ala-al-din-ali",
+      "to_name": "अलाउद्दीन अत्सिज़",
+      "type": "predecessor"
+    },
+    {
+      "from": "ala-al-din-ali",
+      "to_name": "कोई नहीं, ख़्वारिज़्मी विजय",
+      "type": "successor"
+    },
+    {
+      "from": "ala-al-din-ali",
+      "to_name": "ग़ियासुद्दीन मुहम्मद की पुत्री माह मलिक",
+      "type": "spouse"
+    },
+    {
+      "from": "ala-al-din-ali",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "ala-al-din-ali",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ala-al-din-atsiz",
+      "to_name": "अलाउद्दीन हुसैन जहाँसोज़",
+      "type": "father"
+    },
+    {
+      "from": "ala-al-din-atsiz",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ala-al-din-atsiz",
+      "to_name": "बहाउद्दीन साम",
+      "type": "predecessor"
+    },
+    {
+      "from": "ala-al-din-atsiz",
+      "to_name": "अलाउद्दीन अली",
+      "type": "successor"
+    },
+    {
+      "from": "ala-al-din-atsiz",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ala-al-din-atsiz",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "ala-al-din-atsiz",
+      "to_name": "एक पुत्री, नाम अज्ञात, विवाह बामियान शाखा में",
+      "type": "daughter"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "इज़्ज़ुद्दीन हुसैन",
+      "type": "father"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "बहाउद्दीन साम प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "सैफ़ुद्दीन मुहम्मद",
+      "type": "successor"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "हुर मलिका (गर्चिस्तान के शार की पुत्री, जूज़जानी-परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "सैफ़ुद्दीन मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "अलाउद्दीन अत्सिज़",
+      "type": "son"
+    },
+    {
+      "from": "ala-al-din-husayn-jahansuz",
+      "to_name": "गौहर मलिक (विवाह ग़ियासुद्दीन मुहम्मद से, जूज़जानी-परंपरा)",
+      "type": "daughter"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "शम्सुद्दीन मुहम्मद",
+      "type": "father"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री, नाम के रूप में उपाधि ही मिलती है)",
+      "type": "mother"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "अब्बास इब्न मुहम्मद",
+      "type": "predecessor"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "जलालुद्दीन अली",
+      "type": "successor"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "अज्ञात (वख़्श के मलिकशाह की पुत्री बताई गई है)",
+      "type": "spouse"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "जलालुद्दीन अली",
+      "type": "son"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "अलाउद्दीन मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "baha-al-din-sam-bamiyan",
+      "to_name": "अज्ञात (अलाउद्दीन अत्सिज़ से विवाह बताया गया है)",
+      "type": "daughter"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "इज़्ज़ुद्दीन हुसैन",
+      "type": "father"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "अज्ञात (शंसबानी माता की संतान माने जाते हैं)",
+      "type": "mother"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "सैफ़ुद्दीन सूरी (भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "अलाउद्दीन हुसैन जहाँसोज़ (भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "नाम अज्ञात — ग़ियासुद्दीन और मुइज़्ज़ुद्दीन की माता; एक परंपरा में 'मलिकाह ऑफ़ किदान' कहा गया है, प्रमाण सीमित है",
+      "type": "spouse"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "ग़ियासुद्दीन मुहम्मद — शासक बना (1163–1203), फ़िरोज़कोह से वरिष्ठ सुल्तान",
+      "type": "son"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "मुइज़्ज़ुद्दीन मुहम्मद (मुहम्मद गोरी) — ग़ज़नी का शासक बना (1173–1203), फिर एकमात्र शासक (1203–1206); तराइन आदि युद्धों से उत्तर भारत में ग़ोरी राज्य फैलाया",
+      "type": "son"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "मलिकाह-ए-जहान",
+      "type": "daughter"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "हुर्रा-ए-जलाली — बामियान के शम्सुद्दीन मुहम्मद से विवाह; उनसे बहाउद्दीन साम (बामियान) हुआ, जो बामियान का शासक बना (1192–1206)",
+      "type": "daughter"
+    },
+    {
+      "from": "baha-al-din-sam-i",
+      "to_name": "मलिकाह-ए-खुरासान",
+      "type": "daughter"
+    },
+    {
+      "from": "baha-al-din-sam",
+      "to_name": "ग़ियासुद्दीन महमूद",
+      "type": "father"
+    },
+    {
+      "from": "baha-al-din-sam",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "baha-al-din-sam",
+      "to_name": "ग़ियासुद्दीन महमूद",
+      "type": "predecessor"
+    },
+    {
+      "from": "baha-al-din-sam",
+      "to_name": "अलाउद्दीन अत्सिज़",
+      "type": "successor"
+    },
+    {
+      "from": "baha-al-din-sam",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "baha-al-din-sam",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "baha-al-din-sam",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "fakhr-al-din-masud",
+      "to_name": "इज़्ज़ुद्दीन हुसैन",
+      "type": "father"
+    },
+    {
+      "from": "fakhr-al-din-masud",
+      "to_name": "अज्ञात (तुर्क दासी, नाम प्रमाण नहीं मिला)",
+      "type": "mother"
+    },
+    {
+      "from": "fakhr-al-din-masud",
+      "to_name": "अलाउद्दीन हुसैन जहाँसोज़ (बामियान देने वाला वरिष्ठ शासक; बामियान शाखा का प्रथम शासक यही)",
+      "type": "predecessor"
+    },
+    {
+      "from": "fakhr-al-din-masud",
+      "to_name": "शम्सुद्दीन मुहम्मद",
+      "type": "successor"
+    },
+    {
+      "from": "fakhr-al-din-masud",
+      "to_name": "शम्सुद्दीन मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "fakhr-al-din-masud",
+      "to_name": "ताजुद्दीन ज़ंगी",
+      "type": "son"
+    },
+    {
+      "from": "fakhr-al-din-masud",
+      "to_name": "हुसामुद्दीन अली",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-mahmud",
+      "to_name": "ग़ियासुद्दीन मुहम्मद",
+      "type": "father"
+    },
+    {
+      "from": "ghiyath-al-din-mahmud",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ghiyath-al-din-mahmud",
+      "to_name": "मुइज़्ज़ुद्दीन मुहम्मद गोरी",
+      "type": "predecessor"
+    },
+    {
+      "from": "ghiyath-al-din-mahmud",
+      "to_name": "बहाउद्दीन साम",
+      "type": "successor"
+    },
+    {
+      "from": "ghiyath-al-din-mahmud",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ghiyath-al-din-mahmud",
+      "to_name": "बहाउद्दीन साम",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-mahmud",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-muhammad",
+      "to_name": "बहाउद्दीन साम प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "ghiyath-al-din-muhammad",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ghiyath-al-din-muhammad",
+      "to_name": "सैफ़ुद्दीन मुहम्मद",
+      "type": "predecessor"
+    },
+    {
+      "from": "ghiyath-al-din-muhammad",
+      "to_name": "मुइज़्ज़ुद्दीन मुहम्मद गोरी",
+      "type": "successor"
+    },
+    {
+      "from": "ghiyath-al-din-muhammad",
+      "to_name": "गौहर मलिक (अलाउद्दीन हुसैन की पुत्री, जूज़जानी-परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ghiyath-al-din-muhammad",
+      "to_name": "ग़ियासुद्दीन महमूद",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-muhammad",
+      "to_name": "माह मलिक (विवाह अलाउद्दीन अली से)",
+      "type": "daughter"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "कुतुबुद्दीन हसन",
+      "type": "father"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "कुतुबुद्दीन हसन (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "सैफ़ुद्दीन सूरी (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "नाम अज्ञात — जूज़जानी के अनुसार पांच पुत्र एक ही शंसबानी माता से, फ़ख़रुद्दीन मसूद तुर्क दासी से और कुतुबुद्दीन मुहम्मद निम्न-कुल की स्त्री से थे",
+      "type": "spouse"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "सैफ़ुद्दीन सूरी — शासक बना (1146–1149), इस्तिया रखा",
+      "type": "son"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "कुतुबुद्दीन मुहम्मद — वारशाद/वारशार का मालिक, फ़िरोज़कोह का संस्थापक; ग़ज़नी में बह्राम शाह द्वारा विष से मारा गया",
+      "type": "son"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "बहाउद्दीन साम प्रथम — शासक बना (1149)",
+      "type": "son"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "अलाउद्दीन हुसैन जहाँसोज़ — शासक बना (1149–1161), स्वतंत्र सल्तनत का संस्थापक",
+      "type": "son"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "फ़ख़रुद्दीन मसूद — बामियान शाखा का संस्थापक शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "शुजाउद्दीन अली — जर्मास का भाग मिला (नाम-रूपों में भेद है)",
+      "type": "son"
+    },
+    {
+      "from": "izz-al-din-husayn",
+      "to_name": "शिहाबुद्दीन/नासिरुद्दीन मुहम्मद ख़र्नाक — मादिन का भाग मिला (नाम-रूपों में भेद है)",
+      "type": "son"
+    },
+    {
+      "from": "jalal-al-din-ali-bamiyan",
+      "to_name": "बहाउद्दीन साम (बामियान)",
+      "type": "father"
+    },
+    {
+      "from": "jalal-al-din-ali-bamiyan",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jalal-al-din-ali-bamiyan",
+      "to_name": "बहाउद्दीन साम (बामियान)",
+      "type": "predecessor"
+    },
+    {
+      "from": "jalal-al-din-ali-bamiyan",
+      "to_name": "कोई नहीं (ख़्वारिज़्मशाह का अधिकार)",
+      "type": "successor"
+    },
+    {
+      "from": "jalal-al-din-ali-bamiyan",
+      "to_name": "अज्ञात (अलाउद्दीन अत्सिज़ की पुत्री बताई गई है, विवादित)",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-ibn-abbas",
+      "to_name": "अब्बास इब्न शीथ",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-ibn-abbas",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-ibn-abbas",
+      "to_name": "अब्बास इब्न शीथ (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-ibn-abbas",
+      "to_name": "कुतुबुद्दीन हसन (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-ibn-abbas",
+      "to_name": "कुतुबुद्दीन हसन — शासक बना (लगभग 1080–1100)",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ibn-suri",
+      "to_name": "सूरी (अमीर सूरी से पहचान विवादित)",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-ibn-suri",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-ibn-suri",
+      "to_name": "अमीर सूरी (प्रमाण दुर्बल)",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-ibn-suri",
+      "to_name": "अबू अली इब्न मुहम्मद (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-ibn-suri",
+      "to_name": "अबू अली इब्न मुहम्मद — शासक बना (1011–लगभग 1035)",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-ibn-suri",
+      "to_name": "शीथ इब्न मुहम्मद — शासक नहीं बना; उसका पुत्र अब्बास इब्न शीथ बाद में शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "muizz-al-din-muhammad-ghori",
+      "to_name": "बहाउद्दीन साम प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "muizz-al-din-muhammad-ghori",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "muizz-al-din-muhammad-ghori",
+      "to_name": "ग़ियासुद्दीन मुहम्मद (वरिष्ठ सह-सुल्तान)",
+      "type": "predecessor"
+    },
+    {
+      "from": "muizz-al-din-muhammad-ghori",
+      "to_name": "ग़ियासुद्दीन महमूद (फ़िरोज़कोह); भारत में कुतुबुद्दीन ऐबक",
+      "type": "successor"
+    },
+    {
+      "from": "muizz-al-din-muhammad-ghori",
+      "to_name": "अज्ञात (भट्टी राजकुमारी से विवाह की कथा फ़िरिश्ता की है, विवादित)",
+      "type": "spouse"
+    },
+    {
+      "from": "muizz-al-din-muhammad-ghori",
+      "to_name": "कोई जीवित पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "muizz-al-din-muhammad-ghori",
+      "to_name": "एक पुत्री, नाम अज्ञात, उसके जीवन में ही मृत्यु",
+      "type": "daughter"
+    },
+    {
+      "from": "qutb-al-din-hasan",
+      "to_name": "मुहम्मद इब्न अब्बास",
+      "type": "father"
+    },
+    {
+      "from": "qutb-al-din-hasan",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "qutb-al-din-hasan",
+      "to_name": "मुहम्मद इब्न अब्बास (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "qutb-al-din-hasan",
+      "to_name": "इज़्ज़ुद्दीन हुसैन (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "qutb-al-din-hasan",
+      "to_name": "इज़्ज़ुद्दीन हुसैन — शासक बना (लगभग 1100–1146)",
+      "type": "son"
+    },
+    {
+      "from": "sayf-al-din-muhammad",
+      "to_name": "अलाउद्दीन हुसैन जहाँसोज़",
+      "type": "father"
+    },
+    {
+      "from": "sayf-al-din-muhammad",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sayf-al-din-muhammad",
+      "to_name": "अलाउद्दीन हुसैन जहाँसोज़",
+      "type": "predecessor"
+    },
+    {
+      "from": "sayf-al-din-muhammad",
+      "to_name": "ग़ियासुद्दीन मुहम्मद",
+      "type": "successor"
+    },
+    {
+      "from": "sayf-al-din-muhammad",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "sayf-al-din-muhammad",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "sayf-al-din-muhammad",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "sayf-al-din-suri",
+      "to_name": "इज़्ज़ुद्दीन हुसैन",
+      "type": "father"
+    },
+    {
+      "from": "sayf-al-din-suri",
+      "to_name": "अज्ञात (शंसबानी माता की संतान माने जाते हैं)",
+      "type": "mother"
+    },
+    {
+      "from": "sayf-al-din-suri",
+      "to_name": "इज़्ज़ुद्दीन हुसैन (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "sayf-al-din-suri",
+      "to_name": "बहाउद्दीन साम प्रथम (भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "फ़ख़रुद्दीन मसूद",
+      "type": "father"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "फ़ख़रुद्दीन मसूद",
+      "type": "predecessor"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "अब्बास इब्न मुहम्मद",
+      "type": "successor"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "अज्ञात तुर्क पत्नी (अब्बास की माता)",
+      "type": "spouse"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "अब्बास इब्न मुहम्मद",
+      "type": "son"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "अलाउद्दीन मसूद",
+      "type": "son"
+    },
+    {
+      "from": "shams-al-din-muhammad-masud",
+      "to_name": "बहाउद्दीन साम (बामियान)",
+      "type": "son"
+    },
+    {
       "from": "bhawani-singh",
       "to_name": "छत्रसाल सिंह",
       "type": "father"

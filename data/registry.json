@@ -210,9 +210,10 @@
       "id": "ghurid",
       "name_hi": "ग़ोरी",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 21
+      "person_count": 21,
+      "person_files": 21
     },
     {
       "id": "mamluk",

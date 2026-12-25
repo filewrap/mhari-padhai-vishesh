@@ -1,6 +1,523 @@
 {
   "persons": [
     {
+      "id": "abbas-ibn-muhammad-bamiyan",
+      "name_hi": "अब्बास इब्न मुहम्मद",
+      "name_en": "Abbas ibn Muhammad",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "bamiyan",
+      "reign_start": "1192",
+      "reign_end": "1192",
+      "capital_hi": "बामियान",
+      "father": "शम्सुद्दीन मुहम्मद",
+      "mother": "अज्ञात (तुर्क पत्नी, नाम प्रमाण नहीं मिला)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "शम्सुद्दीन मुहम्मद",
+      "successor": "बहाउद्दीन साम (बामियान)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/abbas-ibn-muhammad-bamiyan.md"
+    },
+    {
+      "id": "abbas-ibn-shith",
+      "name_hi": "अब्बास इब्न शीथ",
+      "name_en": "Abbas ibn Shith",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "c.1035",
+      "reign_end": "1060",
+      "capital_hi": "मंदेश, ग़ोर",
+      "father": "शीथ इब्न मुहम्मद",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "मुहम्मद इब्न अब्बास — शासक बना (लगभग 1060–1080)"
+      ],
+      "daughters": [],
+      "predecessor": "अबू अली इब्न मुहम्मद (चाचा)",
+      "successor": "मुहम्मद इब्न अब्बास (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/abbas-ibn-shith.md"
+    },
+    {
+      "id": "abu-ali-ibn-muhammad",
+      "name_hi": "अबू अली इब्न मुहम्मद",
+      "name_en": "Abu Ali ibn Muhammad",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "1011",
+      "reign_end": "c.1035",
+      "capital_hi": "मंदेश, ग़ोर",
+      "father": "मुहम्मद इब्न सूरी",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "मुहम्मद इब्न सूरी (पिता)",
+      "successor": "अब्बास इब्न शीथ (भतीजा)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/abu-ali-ibn-muhammad.md"
+    },
+    {
+      "id": "ala-al-din-ali",
+      "name_hi": "अलाउद्दीन अली",
+      "name_en": "Ala al-Din / Zia al-Din Ali",
+      "childhood_name_hi": "अज्ञात (प्रारंभिक उपाधि ज़ियाउद्दीन, 'ग़ोर का मोती')",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1214",
+      "reign_end": "1215",
+      "capital_hi": "फ़िरोज़कोह",
+      "father": "शुजाउद्दीन अली (कुछ विवरणों में शुजाउद्दीन मुहम्मद)",
+      "mother": "मलेका-ए हाज्जी",
+      "spouse": [
+        "ग़ियासुद्दीन मुहम्मद की पुत्री माह मलिक"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अलाउद्दीन अत्सिज़",
+      "successor": "कोई नहीं, ख़्वारिज़्मी विजय",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/ala-al-din-ali.md"
+    },
+    {
+      "id": "ala-al-din-atsiz",
+      "name_hi": "अलाउद्दीन अत्सिज़",
+      "name_en": "Ala al-Din Atsiz",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1213",
+      "reign_end": "1214",
+      "capital_hi": "फ़िरोज़कोह",
+      "father": "अलाउद्दीन हुसैन जहाँसोज़",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "एक पुत्री, नाम अज्ञात, विवाह बामियान शाखा में"
+      ],
+      "predecessor": "बहाउद्दीन साम",
+      "successor": "अलाउद्दीन अली",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/ala-al-din-atsiz.md"
+    },
+    {
+      "id": "ala-al-din-husayn-jahansuz",
+      "name_hi": "अलाउद्दीन हुसैन जहाँसोज़",
+      "name_en": "Ala al-Din Husayn Jahansuz",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1149",
+      "reign_end": "1161",
+      "capital_hi": "फ़िरोज़कोह",
+      "father": "इज़्ज़ुद्दीन हुसैन",
+      "mother": "अज्ञात",
+      "spouse": [
+        "हुर मलिका (गर्चिस्तान के शार की पुत्री, जूज़जानी-परंपरा)"
+      ],
+      "sons": [
+        "सैफ़ुद्दीन मुहम्मद",
+        "अलाउद्दीन अत्सिज़"
+      ],
+      "daughters": [
+        "गौहर मलिक (विवाह ग़ियासुद्दीन मुहम्मद से, जूज़जानी-परंपरा)"
+      ],
+      "predecessor": "बहाउद्दीन साम प्रथम",
+      "successor": "सैफ़ुद्दीन मुहम्मद",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/ala-al-din-husayn-jahansuz.md"
+    },
+    {
+      "id": "baha-al-din-sam-bamiyan",
+      "name_hi": "बहाउद्दीन साम (बामियान)",
+      "name_en": "Baha al-Din Sam of Bamiyan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "bamiyan",
+      "reign_start": "1192",
+      "reign_end": "1206",
+      "capital_hi": "बामियान",
+      "father": "शम्सुद्दीन मुहम्मद",
+      "mother": "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री, नाम के रूप में उपाधि ही मिलती है)",
+      "spouse": [
+        "अज्ञात (वख़्श के मलिकशाह की पुत्री बताई गई है)"
+      ],
+      "sons": [
+        "जलालुद्दीन अली",
+        "अलाउद्दीन मुहम्मद"
+      ],
+      "daughters": [
+        "अज्ञात (अलाउद्दीन अत्सिज़ से विवाह बताया गया है)"
+      ],
+      "predecessor": "अब्बास इब्न मुहम्मद",
+      "successor": "जलालुद्दीन अली",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/baha-al-din-sam-bamiyan.md"
+    },
+    {
+      "id": "baha-al-din-sam-i",
+      "name_hi": "बहाउद्दीन साम प्रथम",
+      "name_en": "Baha al-Din Sam I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "1149",
+      "reign_end": "1149",
+      "capital_hi": "फ़िरोज़कोह (पहले मंदेश/सांग के मालिक)",
+      "father": "इज़्ज़ुद्दीन हुसैन",
+      "mother": "अज्ञात (शंसबानी माता की संतान माने जाते हैं)",
+      "spouse": [
+        "नाम अज्ञात — ग़ियासुद्दीन और मुइज़्ज़ुद्दीन की माता; एक परंपरा में 'मलिकाह ऑफ़ किदान' कहा गया है, प्रमाण सीमित है"
+      ],
+      "sons": [
+        "ग़ियासुद्दीन मुहम्मद — शासक बना (1163–1203), फ़िरोज़कोह से वरिष्ठ सुल्तान",
+        "मुइज़्ज़ुद्दीन मुहम्मद (मुहम्मद गोरी) — ग़ज़नी का शासक बना (1173–1203), फिर एकमात्र शासक (1203–1206); तराइन आदि युद्धों से उत्तर भारत में ग़ोरी राज्य फैलाया"
+      ],
+      "daughters": [
+        "मलिकाह-ए-जहान",
+        "हुर्रा-ए-जलाली — बामियान के शम्सुद्दीन मुहम्मद से विवाह; उनसे बहाउद्दीन साम (बामियान) हुआ, जो बामियान का शासक बना (1192–1206)",
+        "मलिकाह-ए-खुरासान"
+      ],
+      "predecessor": "सैफ़ुद्दीन सूरी (भाई)",
+      "successor": "अलाउद्दीन हुसैन जहाँसोज़ (भाई)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/baha-al-din-sam-i.md"
+    },
+    {
+      "id": "baha-al-din-sam",
+      "name_hi": "बहाउद्दीन साम",
+      "name_en": "Baha al-Din Sam",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1212",
+      "reign_end": "1213",
+      "capital_hi": "फ़िरोज़कोह",
+      "father": "ग़ियासुद्दीन महमूद",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "ग़ियासुद्दीन महमूद",
+      "successor": "अलाउद्दीन अत्सिज़",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/baha-al-din-sam.md"
+    },
+    {
+      "id": "fakhr-al-din-masud",
+      "name_hi": "फ़ख़रुद्दीन मसूद",
+      "name_en": "Fakhr al-Din Masud",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "bamiyan",
+      "reign_start": "1145/1152",
+      "reign_end": "1163",
+      "capital_hi": "बामियान",
+      "father": "इज़्ज़ुद्दीन हुसैन",
+      "mother": "अज्ञात (तुर्क दासी, नाम प्रमाण नहीं मिला)",
+      "spouse": [],
+      "sons": [
+        "शम्सुद्दीन मुहम्मद",
+        "ताजुद्दीन ज़ंगी",
+        "हुसामुद्दीन अली"
+      ],
+      "daughters": [],
+      "predecessor": "अलाउद्दीन हुसैन जहाँसोज़ (बामियान देने वाला वरिष्ठ शासक; बामियान शाखा का प्रथम शासक यही)",
+      "successor": "शम्सुद्दीन मुहम्मद",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/fakhr-al-din-masud.md"
+    },
+    {
+      "id": "ghiyath-al-din-mahmud",
+      "name_hi": "ग़ियासुद्दीन महमूद",
+      "name_en": "Ghiyath al-Din Mahmud",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1206",
+      "reign_end": "1212",
+      "capital_hi": "फ़िरोज़कोह",
+      "father": "ग़ियासुद्दीन मुहम्मद",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "बहाउद्दीन साम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मुइज़्ज़ुद्दीन मुहम्मद गोरी",
+      "successor": "बहाउद्दीन साम",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/ghiyath-al-din-mahmud.md"
+    },
+    {
+      "id": "ghiyath-al-din-muhammad",
+      "name_hi": "ग़ियासुद्दीन मुहम्मद",
+      "name_en": "Ghiyath al-Din Muhammad",
+      "childhood_name_hi": "जन्म-नाम मुहम्मद (प्रारंभिक उपाधि शम्सुद्दीन)",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1163",
+      "reign_end": "1203",
+      "capital_hi": "फ़िरोज़कोह, बाद में हेरात भी",
+      "father": "बहाउद्दीन साम प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गौहर मलिक (अलाउद्दीन हुसैन की पुत्री, जूज़जानी-परंपरा)"
+      ],
+      "sons": [
+        "ग़ियासुद्दीन महमूद"
+      ],
+      "daughters": [
+        "माह मलिक (विवाह अलाउद्दीन अली से)"
+      ],
+      "predecessor": "सैफ़ुद्दीन मुहम्मद",
+      "successor": "मुइज़्ज़ुद्दीन मुहम्मद गोरी",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/ghiyath-al-din-muhammad.md"
+    },
+    {
+      "id": "izz-al-din-husayn",
+      "name_hi": "इज़्ज़ुद्दीन हुसैन",
+      "name_en": "Izz al-Din Husayn",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "c.1100",
+      "reign_end": "1146",
+      "capital_hi": "इस्तिया (एस्तिया), ग़ोर",
+      "father": "कुतुबुद्दीन हसन",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात — जूज़जानी के अनुसार पांच पुत्र एक ही शंसबानी माता से, फ़ख़रुद्दीन मसूद तुर्क दासी से और कुतुबुद्दीन मुहम्मद निम्न-कुल की स्त्री से थे"
+      ],
+      "sons": [
+        "सैफ़ुद्दीन सूरी — शासक बना (1146–1149), इस्तिया रखा",
+        "कुतुबुद्दीन मुहम्मद — वारशाद/वारशार का मालिक, फ़िरोज़कोह का संस्थापक; ग़ज़नी में बह्राम शाह द्वारा विष से मारा गया",
+        "बहाउद्दीन साम प्रथम — शासक बना (1149)",
+        "अलाउद्दीन हुसैन जहाँसोज़ — शासक बना (1149–1161), स्वतंत्र सल्तनत का संस्थापक",
+        "फ़ख़रुद्दीन मसूद — बामियान शाखा का संस्थापक शासक बना",
+        "शुजाउद्दीन अली — जर्मास का भाग मिला (नाम-रूपों में भेद है)",
+        "शिहाबुद्दीन/नासिरुद्दीन मुहम्मद ख़र्नाक — मादिन का भाग मिला (नाम-रूपों में भेद है)"
+      ],
+      "daughters": [],
+      "predecessor": "कुतुबुद्दीन हसन (पिता)",
+      "successor": "सैफ़ुद्दीन सूरी (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/izz-al-din-husayn.md"
+    },
+    {
+      "id": "jalal-al-din-ali-bamiyan",
+      "name_hi": "जलालुद्दीन अली",
+      "name_en": "Jalal al-Din Ali",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "bamiyan",
+      "reign_start": "1206",
+      "reign_end": "1215",
+      "capital_hi": "बामियान",
+      "father": "बहाउद्दीन साम (बामियान)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (अलाउद्दीन अत्सिज़ की पुत्री बताई गई है, विवादित)"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "बहाउद्दीन साम (बामियान)",
+      "successor": "कोई नहीं (ख़्वारिज़्मशाह का अधिकार)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/jalal-al-din-ali-bamiyan.md"
+    },
+    {
+      "id": "muhammad-ibn-abbas",
+      "name_hi": "मुहम्मद इब्न अब्बास",
+      "name_en": "Muhammad ibn Abbas",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "c.1060",
+      "reign_end": "c.1080",
+      "capital_hi": "मंदेश, ग़ोर",
+      "father": "अब्बास इब्न शीथ",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "कुतुबुद्दीन हसन — शासक बना (लगभग 1080–1100)"
+      ],
+      "daughters": [],
+      "predecessor": "अब्बास इब्न शीथ (पिता)",
+      "successor": "कुतुबुद्दीन हसन (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/muhammad-ibn-abbas.md"
+    },
+    {
+      "id": "muhammad-ibn-suri",
+      "name_hi": "मुहम्मद इब्न सूरी",
+      "name_en": "Muhammad ibn Suri",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "",
+      "reign_end": "1011",
+      "capital_hi": "मंदेश (आहंगरान के निकट, ऊपरी हरिरूद)",
+      "father": "सूरी (अमीर सूरी से पहचान विवादित)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "अबू अली इब्न मुहम्मद — शासक बना (1011–लगभग 1035)",
+        "शीथ इब्न मुहम्मद — शासक नहीं बना; उसका पुत्र अब्बास इब्न शीथ बाद में शासक बना"
+      ],
+      "daughters": [],
+      "predecessor": "अमीर सूरी (प्रमाण दुर्बल)",
+      "successor": "अबू अली इब्न मुहम्मद (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/muhammad-ibn-suri.md"
+    },
+    {
+      "id": "muizz-al-din-muhammad-ghori",
+      "name_hi": "मुइज़्ज़ुद्दीन मुहम्मद गोरी",
+      "name_en": "Mu'izz al-Din Muhammad Ghori",
+      "childhood_name_hi": "ज़ंगी (जन्म-नाम मुहम्मद, स्थानीय उच्चारण हमद)",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1173 (ग़ज़नी), एकमात्र सुल्तान 1203",
+      "reign_end": "1206",
+      "capital_hi": "ग़ज़नी, 1203 के बाद फ़िरोज़कोह भी",
+      "father": "बहाउद्दीन साम प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात (भट्टी राजकुमारी से विवाह की कथा फ़िरिश्ता की है, विवादित)"
+      ],
+      "sons": [
+        "कोई जीवित पुत्र नहीं"
+      ],
+      "daughters": [
+        "एक पुत्री, नाम अज्ञात, उसके जीवन में ही मृत्यु"
+      ],
+      "predecessor": "ग़ियासुद्दीन मुहम्मद (वरिष्ठ सह-सुल्तान)",
+      "successor": "ग़ियासुद्दीन महमूद (फ़िरोज़कोह); भारत में कुतुबुद्दीन ऐबक",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/muizz-al-din-muhammad-ghori.md"
+    },
+    {
+      "id": "qutb-al-din-hasan",
+      "name_hi": "कुतुबुद्दीन हसन",
+      "name_en": "Qutb al-Din Hasan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "c.1080",
+      "reign_end": "c.1100",
+      "capital_hi": "ग़ोर (मंदेश क्षेत्र)",
+      "father": "मुहम्मद इब्न अब्बास",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "इज़्ज़ुद्दीन हुसैन — शासक बना (लगभग 1100–1146)"
+      ],
+      "daughters": [],
+      "predecessor": "मुहम्मद इब्न अब्बास (पिता)",
+      "successor": "इज़्ज़ुद्दीन हुसैन (पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/qutb-al-din-hasan.md"
+    },
+    {
+      "id": "sayf-al-din-muhammad",
+      "name_hi": "सैफ़ुद्दीन मुहम्मद",
+      "name_en": "Sayf al-Din Muhammad",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "imperial-main",
+      "reign_start": "1161",
+      "reign_end": "1163",
+      "capital_hi": "फ़िरोज़कोह",
+      "father": "अलाउद्दीन हुसैन जहाँसोज़",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अलाउद्दीन हुसैन जहाँसोज़",
+      "successor": "ग़ियासुद्दीन मुहम्मद",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/sayf-al-din-muhammad.md"
+    },
+    {
+      "id": "sayf-al-din-suri",
+      "name_hi": "सैफ़ुद्दीन सूरी",
+      "name_en": "Sayf al-Din Suri",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "early-shansabani",
+      "reign_start": "1146",
+      "reign_end": "1149",
+      "capital_hi": "इस्तिया, ग़ोर (मलिक अल-जिबाल)",
+      "father": "इज़्ज़ुद्दीन हुसैन",
+      "mother": "अज्ञात (शंसबानी माता की संतान माने जाते हैं)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "इज़्ज़ुद्दीन हुसैन (पिता)",
+      "successor": "बहाउद्दीन साम प्रथम (भाई)",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/sayf-al-din-suri.md"
+    },
+    {
+      "id": "shams-al-din-muhammad-masud",
+      "name_hi": "शम्सुद्दीन मुहम्मद",
+      "name_en": "Shams al-Din Muhammad ibn Masud",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghurid",
+      "branch": "bamiyan",
+      "reign_start": "1163",
+      "reign_end": "1192",
+      "capital_hi": "बामियान",
+      "father": "फ़ख़रुद्दीन मसूद",
+      "mother": "अज्ञात",
+      "spouse": [
+        "हुर्रा-ए-जलाली (बहाउद्दीन साम प्रथम की पुत्री)",
+        "अज्ञात तुर्क पत्नी (अब्बास की माता)"
+      ],
+      "sons": [
+        "अब्बास इब्न मुहम्मद",
+        "अलाउद्दीन मसूद",
+        "बहाउद्दीन साम (बामियान)"
+      ],
+      "daughters": [],
+      "predecessor": "फ़ख़रुद्दीन मसूद",
+      "successor": "अब्बास इब्न मुहम्मद",
+      "verified": true,
+      "file": "data/dynasties/ghurid/persons/shams-al-din-muhammad-masud.md"
+    },
+    {
       "id": "bhawani-singh",
       "name_hi": "भवानी सिंह",
       "name_en": "Bhawani Singh",
