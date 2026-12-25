@@ -70,9 +70,9 @@
       "id": "bhati",
       "name_hi": "भाटी (जैसलमेर)",
       "group": "inside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 38
     },
     {
       "id": "jadaun",

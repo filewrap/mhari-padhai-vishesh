@@ -1,0 +1,352 @@
+{
+  "id": "bhati",
+  "name_hi": "भाटी (जैसलमेर)",
+  "name_en": "Bhati (Jaisalmer)",
+  "group": "inside",
+  "origin_summary_en": "Bhatis claim Yaduvanshi/Chandravanshi descent from Yadu/Krishna through Rao Bhati (3rd c., tradition, no contemporary inscription). Traditional seat sequence: Bhatner (modern Hanumangarh, claimed c.285/295 CE) -> Maroth -> Tanot -> Derawar -> Lodurva -> Jaisalmer. Firm core: a Bhati polity in Thar/Cholistan by 12th c., capital Lodurva then Jaisalmer founded by Rawal Jaisal traditionally 1156 CE (variants 1155, c.1178; disputed). Earliest cited royal inscription: Asnikot, Bhattika Samvat 541 = 1164-65 CE. NCERT/RBSE: no openly accessible textbook passage located; RBSE known only via secondary notes.",
+  "origin_disputed": true,
+  "founder": "Rawal Jaisal Singh (Jaisalmer); Rao Bhati is traditional clan ancestor",
+  "branches": [
+    {
+      "id": "jaisalmer-main",
+      "name_hi": "जैसलमेर मुख्य वंश",
+      "name_en": "Jaisalmer main line",
+      "area": "Jaisalmer, Thar desert",
+      "period": "1156-1949 (titular after 1949/1950)",
+      "person_count": 38,
+      "persons": [
+        {
+          "id": "jaisal",
+          "name_hi": "रावल जैसल सिंह",
+          "name_en": "Rawal Jaisal Singh",
+          "reign_start": "1153/1156",
+          "reign_end": "1168",
+          "notable": true
+        },
+        {
+          "id": "shalivahan-2",
+          "name_hi": "रावल शालिवाहन सिंह द्वितीय",
+          "name_en": "Rawal Shalivahan Singh II",
+          "reign_start": "1168",
+          "reign_end": "1200",
+          "notable": true
+        },
+        {
+          "id": "bijal",
+          "name_hi": "रावल बीजल सिंह",
+          "name_en": "Rawal Bijal Singh",
+          "reign_start": "1200",
+          "reign_end": "1200",
+          "notable": false
+        },
+        {
+          "id": "kailan",
+          "name_hi": "रावल कैलन सिंह",
+          "name_en": "Rawal Kailan Singh",
+          "reign_start": "1200",
+          "reign_end": "1219",
+          "notable": false
+        },
+        {
+          "id": "chachak-dev-1",
+          "name_hi": "रावल चाचक देव सिंह प्रथम",
+          "name_en": "Rawal Chachak Dev Singh I",
+          "reign_start": "1219",
+          "reign_end": "1241",
+          "notable": false
+        },
+        {
+          "id": "karan-1",
+          "name_hi": "रावल करण सिंह प्रथम",
+          "name_en": "Rawal Karan Singh I",
+          "reign_start": "1241",
+          "reign_end": "1271",
+          "notable": false
+        },
+        {
+          "id": "lakhan-sen",
+          "name_hi": "रावल लाखन सेन",
+          "name_en": "Rawal Lakhan Sen",
+          "reign_start": "1271",
+          "reign_end": "1275",
+          "notable": false
+        },
+        {
+          "id": "punpal",
+          "name_hi": "रावल पुणपाल सिंह",
+          "name_en": "Rawal Punpal Singh",
+          "reign_start": "1275",
+          "reign_end": "1276",
+          "notable": false
+        },
+        {
+          "id": "jait-1",
+          "name_hi": "रावल जैत सिंह प्रथम (जेठसी)",
+          "name_en": "Rawal Jait Singh I",
+          "reign_start": "1276",
+          "reign_end": "1294",
+          "notable": true
+        },
+        {
+          "id": "mulraj-1",
+          "name_hi": "रावल मूलराज सिंह प्रथम",
+          "name_en": "Rawal Mulraj Singh I",
+          "reign_start": "1294",
+          "reign_end": "1295",
+          "notable": true
+        },
+        {
+          "id": "durjan-sal",
+          "name_hi": "रावल दुर्जन साल (दूदा)",
+          "name_en": "Rawal Durjan Sal (Duda)",
+          "reign_start": "1295",
+          "reign_end": "1306",
+          "notable": true
+        },
+        {
+          "id": "gharsi",
+          "name_hi": "रावल घड़सी सिंह",
+          "name_en": "Rawal Gharsi Singh",
+          "reign_start": "1306",
+          "reign_end": "1335",
+          "notable": true
+        },
+        {
+          "id": "kehar-2",
+          "name_hi": "रावल केहर सिंह द्वितीय",
+          "name_en": "Rawal Kehar Singh II",
+          "reign_start": "1335",
+          "reign_end": "1402",
+          "notable": false
+        },
+        {
+          "id": "lachman",
+          "name_hi": "रावल लक्ष्मण सिंह",
+          "name_en": "Rawal Lachman Singh",
+          "reign_start": "1402",
+          "reign_end": "1436",
+          "notable": false
+        },
+        {
+          "id": "bersi",
+          "name_hi": "रावल बेरसी सिंह",
+          "name_en": "Rawal Bersi Singh",
+          "reign_start": "1436",
+          "reign_end": "1448",
+          "notable": false
+        },
+        {
+          "id": "chachak-dev-2",
+          "name_hi": "रावल चाचक देव सिंह द्वितीय",
+          "name_en": "Rawal Chachak Dev Singh II",
+          "reign_start": "1448",
+          "reign_end": "1457",
+          "notable": false
+        },
+        {
+          "id": "devidas",
+          "name_hi": "रावल देवीदास सिंह",
+          "name_en": "Rawal Devidas Singh",
+          "reign_start": "1457",
+          "reign_end": "1497",
+          "notable": false
+        },
+        {
+          "id": "jait-2",
+          "name_hi": "रावल जैत सिंह द्वितीय",
+          "name_en": "Rawal Jait Singh II",
+          "reign_start": "1497",
+          "reign_end": "1530",
+          "notable": false
+        },
+        {
+          "id": "karan-2",
+          "name_hi": "रावल करण सिंह द्वितीय",
+          "name_en": "Rawal Karan Singh II",
+          "reign_start": "1530",
+          "reign_end": "1530",
+          "notable": false
+        },
+        {
+          "id": "lunkaran",
+          "name_hi": "रावल लूणकरण सिंह",
+          "name_en": "Rawal Lunkaran Singh",
+          "reign_start": "1530",
+          "reign_end": "1551",
+          "notable": true
+        },
+        {
+          "id": "maldev-bhati",
+          "name_hi": "रावल मालदेव सिंह",
+          "name_en": "Rawal Maldev Singh",
+          "reign_start": "1551",
+          "reign_end": "1562",
+          "notable": false
+        },
+        {
+          "id": "harraj",
+          "name_hi": "रावल हरराज सिंह",
+          "name_en": "Rawal Harraj Singh",
+          "reign_start": "1562",
+          "reign_end": "1578",
+          "notable": true
+        },
+        {
+          "id": "bhim",
+          "name_hi": "रावल भीम सिंह",
+          "name_en": "Rawal Bhim Singh",
+          "reign_start": "1578",
+          "reign_end": "1624",
+          "notable": true
+        },
+        {
+          "id": "kalyan-das",
+          "name_hi": "रावल कल्याण दास",
+          "name_en": "Rawal Kalyan Das",
+          "reign_start": "1624",
+          "reign_end": "1634",
+          "notable": false
+        },
+        {
+          "id": "manohar-das",
+          "name_hi": "रावल मनोहर दास",
+          "name_en": "Rawal Manohar Das",
+          "reign_start": "1634",
+          "reign_end": "1648",
+          "notable": false
+        },
+        {
+          "id": "ramchandra",
+          "name_hi": "रावल रामचंद्र देव",
+          "name_en": "Rawal Ramchandra Dev",
+          "reign_start": "1648",
+          "reign_end": "1651",
+          "notable": false
+        },
+        {
+          "id": "sabal",
+          "name_hi": "रावल सबल सिंह",
+          "name_en": "Rawal Sabal Singh",
+          "reign_start": "1651",
+          "reign_end": "1661",
+          "notable": true
+        },
+        {
+          "id": "amar",
+          "name_hi": "महारावल अमर सिंह",
+          "name_en": "Maharawal Amar Singh",
+          "reign_start": "1661",
+          "reign_end": "1702",
+          "notable": true
+        },
+        {
+          "id": "jaswant",
+          "name_hi": "महारावल जसवंत सिंह",
+          "name_en": "Maharawal Jaswant Singh",
+          "reign_start": "1702",
+          "reign_end": "1708",
+          "notable": false
+        },
+        {
+          "id": "budh",
+          "name_hi": "महारावल बुध सिंह",
+          "name_en": "Maharawal Budh Singh",
+          "reign_start": "1708",
+          "reign_end": "1722",
+          "notable": false
+        },
+        {
+          "id": "akhai",
+          "name_hi": "महारावल अखै सिंह",
+          "name_en": "Maharawal Akhai Singh",
+          "reign_start": "1722",
+          "reign_end": "1762",
+          "notable": true
+        },
+        {
+          "id": "mulraj-2",
+          "name_hi": "महारावल मूलराज सिंह द्वितीय",
+          "name_en": "Maharawal Mulraj Singh II",
+          "reign_start": "1762",
+          "reign_end": "1820",
+          "notable": true
+        },
+        {
+          "id": "gaj",
+          "name_hi": "महारावल गज सिंह",
+          "name_en": "Maharawal Gaj Singh",
+          "reign_start": "1820",
+          "reign_end": "1846",
+          "notable": false
+        },
+        {
+          "id": "ranjit",
+          "name_hi": "महारावल रणजीत सिंह",
+          "name_en": "Maharawal Ranjit Singh",
+          "reign_start": "1846",
+          "reign_end": "1864",
+          "notable": false
+        },
+        {
+          "id": "bairi-sal",
+          "name_hi": "महारावल सर बैरी साल",
+          "name_en": "Maharawal Sir Bairi Sal",
+          "reign_start": "1864",
+          "reign_end": "1891",
+          "notable": false
+        },
+        {
+          "id": "shalivahan-3",
+          "name_hi": "महारावल सर शालिवाहन सिंह तृतीय",
+          "name_en": "Maharawal Sir Shalivahan Singh III",
+          "reign_start": "1891",
+          "reign_end": "1914",
+          "notable": false
+        },
+        {
+          "id": "jawahir",
+          "name_hi": "महारावल सर जवाहर सिंह",
+          "name_en": "Maharawal Sir Jawahir Singh",
+          "reign_start": "1914",
+          "reign_end": "1949",
+          "notable": true
+        },
+        {
+          "id": "girdhar",
+          "name_hi": "महारावल गिरधर सिंह",
+          "name_en": "Maharawal Girdhar Singh",
+          "reign_start": "1949",
+          "reign_end": "1950",
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 38,
+  "golden_period": "No single agreed golden age. Candidates: territorial peak Sabal Singh-Amar Singh c.1651-1702; stability/prosperity Akhai Singh 1722-1762 and 18th-early 19th c. caravan/merchant haveli phase; post-1570 Mughal-period stability.",
+  "connections": [
+    "Count dispute: standard list 38 rulers Jaisal-Girdhar (27 Rawals + 11 Maharawals); History Files list 43; royal house calling Chaitanya Raj Singh 44th Maharawal implies 41 to Girdhar. Extra/disputed names not in standard 38: Tej Rao, Ratan, Kanar, Somji, Kilkaran, Satal, Tej Singh (1721-22), Sawai Singh (1722). Medieval sequence/dates genealogical, not securely dated; firm anchor Chachak Dev II ruling 1448 (inscription).",
+    "Cadet line: Pugal (Rao Kelana, displaced heir, established Pugal 1414; later premier Bikaner thikana) - separate registry needed, not counted in 38. Other claimed offshoots (Kapurthala, Phulkian via Hem) are origin claims, not proven cadet lines.",
+    "Marriage to Mughals: Nathi Bai, daughter of Harraj, married Akbar 1570 (Nagaur darbar, suzerainty accepted); daughter Mahi Begum died 1577, no surviving son/succession consequence; political consequence: peaceful entry into Mughal orbit, Bhati imperial service, state survived. Second generation: Malika Jahan, daughter of Bhim Singh, married Salim/Jahangir 1587; no recorded children.",
+    "Umade Bhattiyani, daughter of Lunkaran, married Maldeo Rathore of Marwar after 1537 siege (year variants 1532/1536/1537); marriage failed personally (Roothi Rani), no children; secured Marwar western border, Bhati service to Maldeo.",
+    "Dheer Bai Bhattiyani, daughter of Lunkaran, married Maharana Udai Singh II of Mewar; son Jagmal was willed succession over Pratap, nobles enthroned Maharana Pratap 1572 - Bhati marriage consequence in Mewar succession.",
+    "Two and a half sakas: (1) Alauddin Khalji army siege/jauhar under Jait I-Mulraj I, date disputed 1286-1315 commonly c.1294/1299; (2) second saka under Duda/Tilaksi, attacker/date disputed (Firuz Shah Tughluq tradition vs Alauddin/Tughluq reconstructions; Tod dates for Duda conflict with Firuz Shah reign); (3) half-saka c.1550 vs Amir Ali of Kandahar under Lunkaran, fort held. Also Humayun clash 1541/42 inconclusive; Maldeo siege 1537 ended by marriage.",
+    "British treaty: Maharawal Mulraj II, 12 Dec 1818 (11 Dec variant), subsidiary alliance/perpetual friendship, internal rule retained, no tribute, 15-gun salute, Rajputana Agency protectorate.",
+    "Integration: accession to India 1947 under Jawahir Singh (not Girdhar); Jawahir died 17 Feb 1949; Girdhar succeeded; merged into Greater Rajasthan 30 Mar 1949; titular after 1950; privy purse/titles abolished 1971.",
+    "Jaisalmer Fort: UNESCO Hill Forts of Rajasthan inscribed 2013, living fort still inhabited."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jaisalmer_State",
+    "https://en.wikipedia.org/wiki/History_of_Jaisalmer",
+    "https://en.wikipedia.org/wiki/Bhati_(surname)",
+    "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm",
+    "https://www.edgepedia.org/bhati-clan-of-jaisalmer",
+    "https://rajputs.net/view/jaisalmer",
+    "https://en.wikipedia.org/wiki/Umade_Bhattiyani",
+    "https://en.wikipedia.org/wiki/Malika_Jahan",
+    "https://scroll.in/article/print/960434",
+    "https://whc.unesco.org/document/135029",
+    "https://rajras.in/ras/pre/rajasthan/history/jaisalmers-bhati-dynasty/"
+  ],
+  "verified": true
+}
