@@ -6456,6 +6456,1196 @@
       "type": "daughter"
     },
     {
+      "from": "ahilyabai-holkar",
+      "to_name": "मानकोजी शिंदे",
+      "type": "father"
+    },
+    {
+      "from": "ahilyabai-holkar",
+      "to_name": "सुशीला शिंदे",
+      "type": "mother"
+    },
+    {
+      "from": "ahilyabai-holkar",
+      "to_name": "माले राव होलकर",
+      "type": "predecessor"
+    },
+    {
+      "from": "ahilyabai-holkar",
+      "to_name": "तुकोजी राव होलकर प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "ahilyabai-holkar",
+      "to_name": "खंडे राव होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "ahilyabai-holkar",
+      "to_name": "माले राव होलकर",
+      "type": "son"
+    },
+    {
+      "from": "ahilyabai-holkar",
+      "to_name": "मुक्ताबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "आनंद राव सिंधिया (दत्तक पिता महादजी सिंधिया)",
+      "type": "father"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "मैनाबाई",
+      "type": "mother"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "महादजी सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "जानकोजी सिंधिया द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "दुर्गाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "रुक्माबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "बाईजाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "बालाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "माधोराव सिंधिया (अल्पायु में मृत्यु बताई जाती है)",
+      "type": "son"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "जानकोजी सिंधिया द्वितीय (विधवा बाईजाबाई द्वारा दत्तक)",
+      "type": "son"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "चिमनाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "भवानीबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "मैनाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "daulat-rao-scindia",
+      "to_name": "अज्ञात नाम वाली पुत्री",
+      "type": "daughter"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "विठोजी राव होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, विधवा गौतमाबाई द्वारा गोद)",
+      "type": "father"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "अज्ञात (जन्म-माता); गौतमाबाई होलकर (दत्तक-माता)",
+      "type": "mother"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "मार्तंड राव होलकर",
+      "type": "predecessor"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "खंडे राव होलकर द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "घैनाबाई होलकर (हीराबाई)",
+      "type": "spouse"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "हरिकाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "खंडे राव होलकर द्वितीय (दत्तक पुत्र, गोद 2 जुलाई 1841)",
+      "type": "son"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "सखाबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "hari-rao-holkar",
+      "to_name": "अज्ञात नाम की पुत्री",
+      "type": "daughter"
+    },
+    {
+      "from": "jankoji-scindia-1",
+      "to_name": "जयप्पा सिंधिया",
+      "type": "father"
+    },
+    {
+      "from": "jankoji-scindia-1",
+      "to_name": "सखुबाई",
+      "type": "mother"
+    },
+    {
+      "from": "jankoji-scindia-1",
+      "to_name": "जयप्पा सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "jankoji-scindia-1",
+      "to_name": "रिक्त काल (1761–1763), फिर कदरजी सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "jankoji-scindia-1",
+      "to_name": "काशीबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "पतलोजी राव सिंधिया (दत्तक पिता दौलत राव सिंधिया)",
+      "type": "father"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "अज्ञात (कृष्णाजी राव कदम 'मामा साहिब' की बहन)",
+      "type": "mother"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "दौलत राव सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "जयाजीराव सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "बेजाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "साराबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "ताराबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jankoji-scindia-2",
+      "to_name": "जयाजीराव सिंधिया (विधवा ताराबाई द्वारा दत्तक)",
+      "type": "son"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "हनवंत राव सिंधिया (दत्तक पिता जानकोजी सिंधिया द्वितीय)",
+      "type": "father"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "अज्ञात (दत्तक माता ताराबाई)",
+      "type": "mother"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "जानकोजी सिंधिया द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "माधो राव सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "चिमनाबाई कदम",
+      "type": "spouse"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "लक्ष्मीबाई गुर्जर",
+      "type": "spouse"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "बाबूईबाई सावंत",
+      "type": "spouse"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "सख्याबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "बलवंत राव",
+      "type": "son"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "गणपत राव",
+      "type": "son"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "माधो राव सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "ताराबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "गुणवंताबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "jayajirao-scindia",
+      "to_name": "मनुबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "राणोजी सिंधिया",
+      "type": "father"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "मैनाबाई (निम्बाबाई)",
+      "type": "mother"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "राणोजी सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "जानकोजी सिंधिया प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "सखुबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "जानकोजी सिंधिया प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "राजसाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "jayappa-scindia",
+      "to_name": "राधाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "माधो राव सिंधिया",
+      "type": "father"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "गजराबाई राणे",
+      "type": "mother"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "माधो राव सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "कोई महाराजा नहीं (भारत में विलय; पुत्र माधवराव नाममात्र उत्तराधिकारी)",
+      "type": "successor"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "विजया राजे सिंधिया (लेखा दिव्येश्वरी देवी)",
+      "type": "spouse"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "माधवराव सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "पद्मा राजे",
+      "type": "daughter"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "उषा राजे",
+      "type": "daughter"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "वसुंधरा राजे",
+      "type": "daughter"
+    },
+    {
+      "from": "jivajirao-scindia",
+      "to_name": "यशोधरा राजे",
+      "type": "daughter"
+    },
+    {
+      "from": "kadarji-scindia",
+      "to_name": "तुकोजी सिंधिया",
+      "type": "father"
+    },
+    {
+      "from": "kadarji-scindia",
+      "to_name": "लक्ष्मीबाई",
+      "type": "mother"
+    },
+    {
+      "from": "kadarji-scindia",
+      "to_name": "जानकोजी सिंधिया प्रथम (1761–1763 रिक्त काल के बाद)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kadarji-scindia",
+      "to_name": "मानाजी सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "kadarji-scindia",
+      "to_name": "आनंदीबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "kadarji-scindia",
+      "to_name": "सखुबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "kashi-rao-holkar",
+      "to_name": "तुकोजी राव होलकर प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kashi-rao-holkar",
+      "to_name": "अज्ञात, प्रथम पत्नी",
+      "type": "mother"
+    },
+    {
+      "from": "kashi-rao-holkar",
+      "to_name": "तुकोजी राव होलकर प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kashi-rao-holkar",
+      "to_name": "खंडे राव होलकर (शिशु)",
+      "type": "successor"
+    },
+    {
+      "from": "khande-rao-holkar-1",
+      "to_name": "मल्हार राव होलकर द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "khande-rao-holkar-1",
+      "to_name": "जीजाबाई होलकर",
+      "type": "mother"
+    },
+    {
+      "from": "khande-rao-holkar-1",
+      "to_name": "काशी राव होलकर",
+      "type": "predecessor"
+    },
+    {
+      "from": "khande-rao-holkar-1",
+      "to_name": "यशवंत राव होलकर प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "khande-rao-holkar-2",
+      "to_name": "बापूजी राव होलकर (जन्म-पिता); हरि राव होलकर (दत्तक-पिता, गोद 2 जुलाई 1841)",
+      "type": "father"
+    },
+    {
+      "from": "khande-rao-holkar-2",
+      "to_name": "अज्ञात (जन्म-माता); घैनाबाई होलकर (दत्तक-माता)",
+      "type": "mother"
+    },
+    {
+      "from": "khande-rao-holkar-2",
+      "to_name": "हरि राव होलकर",
+      "type": "predecessor"
+    },
+    {
+      "from": "khande-rao-holkar-2",
+      "to_name": "तुकोजी राव होलकर द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "जयाजीराव सिंधिया",
+      "type": "father"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "सख्याबाई",
+      "type": "mother"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "जयाजीराव सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "जीवाजीराव सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "चिंकुबाई मोहिते",
+      "type": "spouse"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "गजराबाई राणे",
+      "type": "spouse"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "जीवाजीराव सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "madho-rao-scindia",
+      "to_name": "कमला राजा सिंधिया (मैरी कमाबाई)",
+      "type": "daughter"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "राणोजी सिंधिया",
+      "type": "father"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "चिमाबाई",
+      "type": "mother"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "मानाजी सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "दौलत राव सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "अन्नपूर्णाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "भवानीबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "पार्वतीबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "गंगाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "राधाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "भागीरथीबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "यमुनाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "लक्ष्मीबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "दौलत राव सिंधिया (दत्तक/पड़भतीजा)",
+      "type": "son"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "बालाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "चिमनाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "mahadji-scindia",
+      "to_name": "अज्ञात नाम वाली पुत्री",
+      "type": "daughter"
+    },
+    {
+      "from": "male-rao-holkar",
+      "to_name": "खंडे राव होलकर",
+      "type": "father"
+    },
+    {
+      "from": "male-rao-holkar",
+      "to_name": "अहिल्याबाई होलकर",
+      "type": "mother"
+    },
+    {
+      "from": "male-rao-holkar",
+      "to_name": "मल्हार राव होलकर प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "male-rao-holkar",
+      "to_name": "अहिल्याबाई होलकर",
+      "type": "successor"
+    },
+    {
+      "from": "male-rao-holkar",
+      "to_name": "मैनाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "male-rao-holkar",
+      "to_name": "पीरताबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "खंडूजी होलकर",
+      "type": "father"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "जीवाजी बाई होलकर",
+      "type": "mother"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "कोई नहीं, संस्थापक",
+      "type": "predecessor"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "माले राव होलकर",
+      "type": "successor"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "गौतमा बाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "बाना बाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "द्वारका बाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "हरकू बाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "खंडे राव होलकर",
+      "type": "son"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "उदाबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "malhar-rao-holkar-1",
+      "to_name": "संतुबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "malhar-rao-holkar-3",
+      "to_name": "यशवंत राव होलकर प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "malhar-rao-holkar-3",
+      "to_name": "कृष्णा बाई होलकर",
+      "type": "mother"
+    },
+    {
+      "from": "malhar-rao-holkar-3",
+      "to_name": "यशवंत राव होलकर प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "malhar-rao-holkar-3",
+      "to_name": "मार्तंड राव होलकर",
+      "type": "successor"
+    },
+    {
+      "from": "malhar-rao-holkar-3",
+      "to_name": "गौतमा बाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "manaji-scindia",
+      "to_name": "सबाजी सिंधिया (शम्भुराजे)",
+      "type": "father"
+    },
+    {
+      "from": "manaji-scindia",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "manaji-scindia",
+      "to_name": "कदरजी सिंधिया",
+      "type": "predecessor"
+    },
+    {
+      "from": "manaji-scindia",
+      "to_name": "महादजी सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "manaji-scindia",
+      "to_name": "आनंद राव सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "martand-rao-holkar",
+      "to_name": "बापू साहेब होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, उनकी विधवा गौतमाबाई द्वारा गोद)",
+      "type": "father"
+    },
+    {
+      "from": "martand-rao-holkar",
+      "to_name": "अज्ञात (जन्म-माता); गौतमाबाई होलकर (दत्तक-माता)",
+      "type": "mother"
+    },
+    {
+      "from": "martand-rao-holkar",
+      "to_name": "मल्हार राव होलकर तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "martand-rao-holkar",
+      "to_name": "हरि राव होलकर",
+      "type": "successor"
+    },
+    {
+      "from": "martand-rao-holkar",
+      "to_name": "अज्ञात नाम की पत्नी",
+      "type": "spouse"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "जानकोजी सिंधिया (कान्हेरखेड़ के पाटील)",
+      "type": "father"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "कोई नहीं (वंश-संस्थापक)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "जयप्पा सिंधिया",
+      "type": "successor"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "मैनाबाई (निम्बाबाई)",
+      "type": "spouse"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "चिमाबाई",
+      "type": "spouse"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "जयप्पा सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "दत्ताजी सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "ज्योतिबा सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "तुकोजी सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "महादजी सिंधिया",
+      "type": "son"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "जानकाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "जोगूबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "येसूबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "मैनाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "सगुणाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "कुशाबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "ranoji-scindia",
+      "to_name": "आनंदीबाई",
+      "type": "daughter"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "तुकोजी राव होलकर द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "भागीरथीबाई होलकर (वंशावली स्रोत); पार्वतीबाई का उल्लेख अन्य स्रोत में विवादित",
+      "type": "mother"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "तुकोजी राव होलकर द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "तुकोजी राव होलकर तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "गिरजाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "वाराणसीबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "चंद्रभागाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "सीताबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "तुकोजी राव होलकर तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "अज्ञात नाम का द्वितीय पुत्र",
+      "type": "son"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "सावित्रीबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "भीमाबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "लीलाबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "ठाकूबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "shivaji-rao-holkar",
+      "to_name": "अज्ञात नाम की दो पुत्रियां",
+      "type": "daughter"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "तानूजी होलकर, गोद पिता मल्हार राव होलकर प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "अहिल्याबाई होलकर",
+      "type": "predecessor"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "काशी राव होलकर",
+      "type": "successor"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "रखमाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "राधाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "काशी राव होलकर",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "मल्हार राव होलकर द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "विठोजी राव होलकर",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-1",
+      "to_name": "यशवंत राव होलकर प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "गंधरेराव होलकर / संतोजी राव होलकर (विवादित, जन्म-पिता); कृष्णाबाई द्वारा गोद",
+      "type": "father"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "अज्ञात (जन्म-माता); कृष्णाबाई माजी साहिबा (दत्तक-माता)",
+      "type": "mother"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "खंडे राव होलकर द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "शिवाजी राव होलकर",
+      "type": "successor"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "रुख्माबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "भागीरथीबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "राधाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "म्हालसाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "पार्वतीबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "अज्ञात नाम का पुत्र (1853-1854)",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "जनराव होलकर",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "शिवाजी राव होलकर",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "यशवंत राव होलकर (भाऊ साहेब)",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "यादवराव होलकर (स्वीकृत प्राकृतिक पुत्र)",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "केशरीबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "tukoji-rao-holkar-2",
+      "to_name": "सीताबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "शिवाजी राव होलकर",
+      "type": "father"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "सीताबाई होलकर",
+      "type": "mother"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "शिवाजी राव होलकर",
+      "type": "predecessor"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "यशवंत राव होलकर द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "चंद्रावती गावड़े होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "इंदिरा तालचेरकर होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "शर्मिष्ठा देवी होलकर (नैन्सी ऐन मिलर, विवाह त्याग के बाद 1928)",
+      "type": "spouse"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "यशवंत राव होलकर द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "मनोरमा राजे होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "सीता राजे घाटगे",
+      "type": "daughter"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "सुमित्रा राजे होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "tukoji-rao-holkar-3",
+      "to_name": "अज्ञात नाम की तीन पुत्रियां",
+      "type": "daughter"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "तुकोजी राव होलकर प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "यमुनाबाई होलकर",
+      "type": "mother"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "खंडे राव होलकर (शिशु)",
+      "type": "predecessor"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "मल्हार राव होलकर तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "लाडाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "कृष्णा बाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "तुलसाबाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "मल्हार राव होलकर तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "yashwant-rao-holkar-1",
+      "to_name": "भीमाबाई होलकर",
+      "type": "daughter"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "तुकोजी राव होलकर तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "चंद्रावती गावड़े होलकर",
+      "type": "mother"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "तुकोजी राव होलकर तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "उषा देवी होलकर (नाममात्र उत्तराधिकारिणी, 1961 से)",
+      "type": "successor"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "संयोगिता बाई होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "मार्गरेट लॉॉलर होलकर",
+      "type": "spouse"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "यूफेमिया वाट होलकर (फे होलकर)",
+      "type": "spouse"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "शिवाजी राव होलकर (रिचर्ड होलकर)",
+      "type": "son"
+    },
+    {
+      "from": "yashwant-rao-holkar-2",
+      "to_name": "उषा राजे होलकर",
+      "type": "daughter"
+    },
+    {
       "from": "ashoka",
       "to_name": "बिंदुसार",
       "type": "father"

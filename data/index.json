@@ -4222,6 +4222,715 @@
       "file": "data/dynasties/mamluk/persons/shams-ud-din-kayumars.md"
     },
     {
+      "id": "ahilyabai-holkar",
+      "name_hi": "अहिल्याबाई होलकर",
+      "name_en": "Ahilyabai Holkar",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1767",
+      "reign_end": "1795",
+      "capital_hi": "महेश्वर",
+      "father": "मानकोजी शिंदे",
+      "mother": "सुशीला शिंदे",
+      "spouse": [
+        "खंडे राव होलकर"
+      ],
+      "sons": [
+        "माले राव होलकर"
+      ],
+      "daughters": [
+        "मुक्ताबाई होलकर"
+      ],
+      "predecessor": "माले राव होलकर",
+      "successor": "तुकोजी राव होलकर प्रथम",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/ahilyabai-holkar.md"
+    },
+    {
+      "id": "daulat-rao-scindia",
+      "name_hi": "दौलत राव सिंधिया",
+      "name_en": "Daulat Rao Scindia",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1794",
+      "reign_end": "1827",
+      "capital_hi": "उज्जैन, फिर लश्कर (ग्वालियर)",
+      "father": "आनंद राव सिंधिया (दत्तक पिता महादजी सिंधिया)",
+      "mother": "मैनाबाई",
+      "spouse": [
+        "दुर्गाबाई",
+        "रुक्माबाई",
+        "बाईजाबाई",
+        "बालाबाई"
+      ],
+      "sons": [
+        "माधोराव सिंधिया (अल्पायु में मृत्यु बताई जाती है)",
+        "जानकोजी सिंधिया द्वितीय (विधवा बाईजाबाई द्वारा दत्तक)"
+      ],
+      "daughters": [
+        "चिमनाबाई",
+        "भवानीबाई",
+        "मैनाबाई",
+        "अज्ञात नाम वाली पुत्री"
+      ],
+      "predecessor": "महादजी सिंधिया",
+      "successor": "जानकोजी सिंधिया द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/daulat-rao-scindia.md"
+    },
+    {
+      "id": "hari-rao-holkar",
+      "name_hi": "हरि राव होलकर",
+      "name_en": "Hari Rao Holkar",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1834",
+      "reign_end": "1843",
+      "capital_hi": "इंदौर",
+      "father": "विठोजी राव होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, विधवा गौतमाबाई द्वारा गोद)",
+      "mother": "अज्ञात (जन्म-माता); गौतमाबाई होलकर (दत्तक-माता)",
+      "spouse": [
+        "घैनाबाई होलकर (हीराबाई)",
+        "हरिकाबाई होलकर"
+      ],
+      "sons": [
+        "खंडे राव होलकर द्वितीय (दत्तक पुत्र, गोद 2 जुलाई 1841)"
+      ],
+      "daughters": [
+        "सखाबाई होलकर",
+        "अज्ञात नाम की पुत्री"
+      ],
+      "predecessor": "मार्तंड राव होलकर",
+      "successor": "खंडे राव होलकर द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/hari-rao-holkar.md"
+    },
+    {
+      "id": "jankoji-scindia-1",
+      "name_hi": "जानकोजी सिंधिया प्रथम",
+      "name_en": "Jankoji Rao Scindia 1",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1755",
+      "reign_end": "1761",
+      "capital_hi": "उज्जैन",
+      "father": "जयप्पा सिंधिया",
+      "mother": "सखुबाई",
+      "spouse": [
+        "काशीबाई"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "जयप्पा सिंधिया",
+      "successor": "रिक्त काल (1761–1763), फिर कदरजी सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/jankoji-scindia-1.md"
+    },
+    {
+      "id": "jankoji-scindia-2",
+      "name_hi": "जानकोजी सिंधिया द्वितीय",
+      "name_en": "Jankoji Rao Scindia 2",
+      "childhood_name_hi": "मुकुट राव (मुगट राव)",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1827",
+      "reign_end": "1843",
+      "capital_hi": "लश्कर (ग्वालियर)",
+      "father": "पतलोजी राव सिंधिया (दत्तक पिता दौलत राव सिंधिया)",
+      "mother": "अज्ञात (कृष्णाजी राव कदम 'मामा साहिब' की बहन)",
+      "spouse": [
+        "बेजाबाई",
+        "साराबाई",
+        "ताराबाई"
+      ],
+      "sons": [
+        "जयाजीराव सिंधिया (विधवा ताराबाई द्वारा दत्तक)"
+      ],
+      "daughters": [],
+      "predecessor": "दौलत राव सिंधिया",
+      "successor": "जयाजीराव सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/jankoji-scindia-2.md"
+    },
+    {
+      "id": "jayajirao-scindia",
+      "name_hi": "जयाजीराव सिंधिया",
+      "name_en": "Jayajirao Scindia",
+      "childhood_name_hi": "भगिरथ राव",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1843",
+      "reign_end": "1886",
+      "capital_hi": "लश्कर (ग्वालियर)",
+      "father": "हनवंत राव सिंधिया (दत्तक पिता जानकोजी सिंधिया द्वितीय)",
+      "mother": "अज्ञात (दत्तक माता ताराबाई)",
+      "spouse": [
+        "चिमनाबाई कदम",
+        "लक्ष्मीबाई गुर्जर",
+        "बाबूईबाई सावंत",
+        "सख्याबाई"
+      ],
+      "sons": [
+        "बलवंत राव",
+        "गणपत राव",
+        "माधो राव सिंधिया"
+      ],
+      "daughters": [
+        "ताराबाई",
+        "गुणवंताबाई",
+        "मनुबाई"
+      ],
+      "predecessor": "जानकोजी सिंधिया द्वितीय",
+      "successor": "माधो राव सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/jayajirao-scindia.md"
+    },
+    {
+      "id": "jayappa-scindia",
+      "name_hi": "जयप्पा सिंधिया",
+      "name_en": "Jayappa Scindia",
+      "childhood_name_hi": "अज्ञात (जयाजी/जयप्पाजी नाम भी मिलता है)",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1745",
+      "reign_end": "1755",
+      "capital_hi": "उज्जैन",
+      "father": "राणोजी सिंधिया",
+      "mother": "मैनाबाई (निम्बाबाई)",
+      "spouse": [
+        "सखुबाई"
+      ],
+      "sons": [
+        "जानकोजी सिंधिया प्रथम"
+      ],
+      "daughters": [
+        "राजसाबाई",
+        "राधाबाई"
+      ],
+      "predecessor": "राणोजी सिंधिया",
+      "successor": "जानकोजी सिंधिया प्रथम",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/jayappa-scindia.md"
+    },
+    {
+      "id": "jivajirao-scindia",
+      "name_hi": "जीवाजीराव सिंधिया",
+      "name_en": "Jivajirao Scindia",
+      "childhood_name_hi": "अज्ञात (जॉर्ज जीवाजीराव नाम भी मिलता है)",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1925",
+      "reign_end": "1947",
+      "capital_hi": "लश्कर (ग्वालियर)",
+      "father": "माधो राव सिंधिया",
+      "mother": "गजराबाई राणे",
+      "spouse": [
+        "विजया राजे सिंधिया (लेखा दिव्येश्वरी देवी)"
+      ],
+      "sons": [
+        "माधवराव सिंधिया"
+      ],
+      "daughters": [
+        "पद्मा राजे",
+        "उषा राजे",
+        "वसुंधरा राजे",
+        "यशोधरा राजे"
+      ],
+      "predecessor": "माधो राव सिंधिया",
+      "successor": "कोई महाराजा नहीं (भारत में विलय; पुत्र माधवराव नाममात्र उत्तराधिकारी)",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/jivajirao-scindia.md"
+    },
+    {
+      "id": "kadarji-scindia",
+      "name_hi": "कदरजी सिंधिया",
+      "name_en": "Kadarji Rao Scindia",
+      "childhood_name_hi": "अज्ञात (केदारजी नाम भी मिलता है)",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1763",
+      "reign_end": "1764",
+      "capital_hi": "उज्जैन",
+      "father": "तुकोजी सिंधिया",
+      "mother": "लक्ष्मीबाई",
+      "spouse": [
+        "आनंदीबाई",
+        "सखुबाई"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "जानकोजी सिंधिया प्रथम (1761–1763 रिक्त काल के बाद)",
+      "successor": "मानाजी सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/kadarji-scindia.md"
+    },
+    {
+      "id": "kashi-rao-holkar",
+      "name_hi": "काशी राव होलकर",
+      "name_en": "Kashi Rao Holkar",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1797",
+      "reign_end": "1799",
+      "capital_hi": "इंदौर",
+      "father": "तुकोजी राव होलकर प्रथम",
+      "mother": "अज्ञात, प्रथम पत्नी",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "तुकोजी राव होलकर प्रथम",
+      "successor": "खंडे राव होलकर (शिशु)",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/kashi-rao-holkar.md"
+    },
+    {
+      "id": "khande-rao-holkar-1",
+      "name_hi": "खंडे राव होलकर (शिशु)",
+      "name_en": "Khande Rao Holkar (infant)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1799",
+      "reign_end": "1806/07",
+      "capital_hi": "इंदौर, संरक्षक का शिविर",
+      "father": "मल्हार राव होलकर द्वितीय",
+      "mother": "जीजाबाई होलकर",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "काशी राव होलकर",
+      "successor": "यशवंत राव होलकर प्रथम",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/khande-rao-holkar-1.md"
+    },
+    {
+      "id": "khande-rao-holkar-2",
+      "name_hi": "खंडे राव होलकर द्वितीय",
+      "name_en": "Khande Rao Holkar 2",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1843",
+      "reign_end": "1844",
+      "capital_hi": "इंदौर",
+      "father": "बापूजी राव होलकर (जन्म-पिता); हरि राव होलकर (दत्तक-पिता, गोद 2 जुलाई 1841)",
+      "mother": "अज्ञात (जन्म-माता); घैनाबाई होलकर (दत्तक-माता)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "हरि राव होलकर",
+      "successor": "तुकोजी राव होलकर द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/khande-rao-holkar-2.md"
+    },
+    {
+      "id": "madho-rao-scindia",
+      "name_hi": "माधो राव सिंधिया",
+      "name_en": "Madho Rao Scindia",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1886",
+      "reign_end": "1925",
+      "capital_hi": "लश्कर (ग्वालियर); शिवपुरी ग्रीष्म-केंद्र",
+      "father": "जयाजीराव सिंधिया",
+      "mother": "सख्याबाई",
+      "spouse": [
+        "चिंकुबाई मोहिते",
+        "गजराबाई राणे"
+      ],
+      "sons": [
+        "जीवाजीराव सिंधिया"
+      ],
+      "daughters": [
+        "कमला राजा सिंधिया (मैरी कमाबाई)"
+      ],
+      "predecessor": "जयाजीराव सिंधिया",
+      "successor": "जीवाजीराव सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/madho-rao-scindia.md"
+    },
+    {
+      "id": "mahadji-scindia",
+      "name_hi": "महादजी सिंधिया",
+      "name_en": "Mahadji Scindia",
+      "childhood_name_hi": "अज्ञात (माधोजी/माधवराव नाम भी मिलता है)",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1768",
+      "reign_end": "1794",
+      "capital_hi": "उज्जैन (ग्वालियर महत्वपूर्ण केंद्र)",
+      "father": "राणोजी सिंधिया",
+      "mother": "चिमाबाई",
+      "spouse": [
+        "अन्नपूर्णाबाई",
+        "भवानीबाई",
+        "पार्वतीबाई",
+        "गंगाबाई",
+        "राधाबाई",
+        "भागीरथीबाई",
+        "यमुनाबाई",
+        "लक्ष्मीबाई"
+      ],
+      "sons": [
+        "दौलत राव सिंधिया (दत्तक/पड़भतीजा)"
+      ],
+      "daughters": [
+        "बालाबाई",
+        "चिमनाबाई",
+        "अज्ञात नाम वाली पुत्री"
+      ],
+      "predecessor": "मानाजी सिंधिया",
+      "successor": "दौलत राव सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/mahadji-scindia.md"
+    },
+    {
+      "id": "male-rao-holkar",
+      "name_hi": "माले राव होलकर",
+      "name_en": "Male Rao Holkar",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1766",
+      "reign_end": "1767",
+      "capital_hi": "इंदौर",
+      "father": "खंडे राव होलकर",
+      "mother": "अहिल्याबाई होलकर",
+      "spouse": [
+        "मैनाबाई होलकर",
+        "पीरताबाई होलकर"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "मल्हार राव होलकर प्रथम",
+      "successor": "अहिल्याबाई होलकर",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/male-rao-holkar.md"
+    },
+    {
+      "id": "malhar-rao-holkar-1",
+      "name_hi": "मल्हार राव होलकर प्रथम",
+      "name_en": "Malhar Rao Holkar 1",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1731/32",
+      "reign_end": "1766",
+      "capital_hi": "इंदौर, महेश्वर भी प्रमुख केंद्र",
+      "father": "खंडूजी होलकर",
+      "mother": "जीवाजी बाई होलकर",
+      "spouse": [
+        "गौतमा बाई होलकर",
+        "बाना बाई होलकर",
+        "द्वारका बाई होलकर",
+        "हरकू बाई होलकर"
+      ],
+      "sons": [
+        "खंडे राव होलकर"
+      ],
+      "daughters": [
+        "उदाबाई होलकर",
+        "संतुबाई होलकर"
+      ],
+      "predecessor": "कोई नहीं, संस्थापक",
+      "successor": "माले राव होलकर",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/malhar-rao-holkar-1.md"
+    },
+    {
+      "id": "malhar-rao-holkar-3",
+      "name_hi": "मल्हार राव होलकर तृतीय",
+      "name_en": "Malhar Rao Holkar 3",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1811",
+      "reign_end": "1833",
+      "capital_hi": "भानपुरा, फिर इंदौर",
+      "father": "यशवंत राव होलकर प्रथम",
+      "mother": "कृष्णा बाई होलकर",
+      "spouse": [
+        "गौतमा बाई होलकर"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "यशवंत राव होलकर प्रथम",
+      "successor": "मार्तंड राव होलकर",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/malhar-rao-holkar-3.md"
+    },
+    {
+      "id": "manaji-scindia",
+      "name_hi": "मानाजी सिंधिया",
+      "name_en": "Manaji Rao Scindia",
+      "childhood_name_hi": "अज्ञात (मानाजी फाकड़े उपनाम)",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1764",
+      "reign_end": "1768",
+      "capital_hi": "उज्जैन",
+      "father": "सबाजी सिंधिया (शम्भुराजे)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "आनंद राव सिंधिया"
+      ],
+      "daughters": [],
+      "predecessor": "कदरजी सिंधिया",
+      "successor": "महादजी सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/manaji-scindia.md"
+    },
+    {
+      "id": "martand-rao-holkar",
+      "name_hi": "मार्तंड राव होलकर",
+      "name_en": "Martand Rao Holkar",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1833",
+      "reign_end": "1834",
+      "capital_hi": "इंदौर",
+      "father": "बापू साहेब होलकर (जन्म-पिता); मल्हार राव होलकर तृतीय (दत्तक-पिता, उनकी विधवा गौतमाबाई द्वारा गोद)",
+      "mother": "अज्ञात (जन्म-माता); गौतमाबाई होलकर (दत्तक-माता)",
+      "spouse": [
+        "अज्ञात नाम की पत्नी"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "मल्हार राव होलकर तृतीय",
+      "successor": "हरि राव होलकर",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/martand-rao-holkar.md"
+    },
+    {
+      "id": "ranoji-scindia",
+      "name_hi": "राणोजी सिंधिया",
+      "name_en": "Ranoji Scindia",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "scindia-gwalior",
+      "reign_start": "1731",
+      "reign_end": "1745",
+      "capital_hi": "उज्जैन",
+      "father": "जानकोजी सिंधिया (कान्हेरखेड़ के पाटील)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मैनाबाई (निम्बाबाई)",
+        "चिमाबाई"
+      ],
+      "sons": [
+        "जयप्पा सिंधिया",
+        "दत्ताजी सिंधिया",
+        "ज्योतिबा सिंधिया",
+        "तुकोजी सिंधिया",
+        "महादजी सिंधिया"
+      ],
+      "daughters": [
+        "जानकाबाई",
+        "जोगूबाई",
+        "येसूबाई",
+        "मैनाबाई",
+        "सगुणाबाई",
+        "कुशाबाई",
+        "आनंदीबाई"
+      ],
+      "predecessor": "कोई नहीं (वंश-संस्थापक)",
+      "successor": "जयप्पा सिंधिया",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/ranoji-scindia.md"
+    },
+    {
+      "id": "shivaji-rao-holkar",
+      "name_hi": "शिवाजी राव होलकर",
+      "name_en": "Shivaji Rao Holkar",
+      "childhood_name_hi": "बाला साहेब",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1886",
+      "reign_end": "1903",
+      "capital_hi": "इंदौर",
+      "father": "तुकोजी राव होलकर द्वितीय",
+      "mother": "भागीरथीबाई होलकर (वंशावली स्रोत); पार्वतीबाई का उल्लेख अन्य स्रोत में विवादित",
+      "spouse": [
+        "गिरजाबाई होलकर",
+        "वाराणसीबाई होलकर",
+        "चंद्रभागाबाई होलकर",
+        "सीताबाई होलकर"
+      ],
+      "sons": [
+        "तुकोजी राव होलकर तृतीय",
+        "अज्ञात नाम का द्वितीय पुत्र"
+      ],
+      "daughters": [
+        "सावित्रीबाई होलकर",
+        "भीमाबाई होलकर",
+        "लीलाबाई होलकर",
+        "ठाकूबाई होलकर",
+        "अज्ञात नाम की दो पुत्रियां"
+      ],
+      "predecessor": "तुकोजी राव होलकर द्वितीय",
+      "successor": "तुकोजी राव होलकर तृतीय",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/shivaji-rao-holkar.md"
+    },
+    {
+      "id": "tukoji-rao-holkar-1",
+      "name_hi": "तुकोजी राव होलकर प्रथम",
+      "name_en": "Tukoji Rao Holkar 1",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1795",
+      "reign_end": "1797",
+      "capital_hi": "इंदौर",
+      "father": "तानूजी होलकर, गोद पिता मल्हार राव होलकर प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रखमाबाई होलकर",
+        "राधाबाई होलकर"
+      ],
+      "sons": [
+        "काशी राव होलकर",
+        "मल्हार राव होलकर द्वितीय",
+        "विठोजी राव होलकर",
+        "यशवंत राव होलकर प्रथम"
+      ],
+      "daughters": [],
+      "predecessor": "अहिल्याबाई होलकर",
+      "successor": "काशी राव होलकर",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/tukoji-rao-holkar-1.md"
+    },
+    {
+      "id": "tukoji-rao-holkar-2",
+      "name_hi": "तुकोजी राव होलकर द्वितीय",
+      "name_en": "Tukoji Rao Holkar 2",
+      "childhood_name_hi": "मुल्हाजी राव / जशवंत होलकर (विवादित)",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1844",
+      "reign_end": "1886",
+      "capital_hi": "इंदौर",
+      "father": "गंधरेराव होलकर / संतोजी राव होलकर (विवादित, जन्म-पिता); कृष्णाबाई द्वारा गोद",
+      "mother": "अज्ञात (जन्म-माता); कृष्णाबाई माजी साहिबा (दत्तक-माता)",
+      "spouse": [
+        "रुख्माबाई होलकर",
+        "भागीरथीबाई होलकर",
+        "राधाबाई होलकर",
+        "म्हालसाबाई होलकर",
+        "पार्वतीबाई होलकर"
+      ],
+      "sons": [
+        "अज्ञात नाम का पुत्र (1853-1854)",
+        "जनराव होलकर",
+        "शिवाजी राव होलकर",
+        "यशवंत राव होलकर (भाऊ साहेब)",
+        "यादवराव होलकर (स्वीकृत प्राकृतिक पुत्र)"
+      ],
+      "daughters": [
+        "केशरीबाई होलकर",
+        "सीताबाई होलकर"
+      ],
+      "predecessor": "खंडे राव होलकर द्वितीय",
+      "successor": "शिवाजी राव होलकर",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/tukoji-rao-holkar-2.md"
+    },
+    {
+      "id": "tukoji-rao-holkar-3",
+      "name_hi": "तुकोजी राव होलकर तृतीय",
+      "name_en": "Tukoji Rao Holkar 3",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1903",
+      "reign_end": "1926",
+      "capital_hi": "इंदौर",
+      "father": "शिवाजी राव होलकर",
+      "mother": "सीताबाई होलकर",
+      "spouse": [
+        "चंद्रावती गावड़े होलकर",
+        "इंदिरा तालचेरकर होलकर",
+        "शर्मिष्ठा देवी होलकर (नैन्सी ऐन मिलर, विवाह त्याग के बाद 1928)"
+      ],
+      "sons": [
+        "यशवंत राव होलकर द्वितीय"
+      ],
+      "daughters": [
+        "मनोरमा राजे होलकर",
+        "सीता राजे घाटगे",
+        "सुमित्रा राजे होलकर",
+        "अज्ञात नाम की तीन पुत्रियां"
+      ],
+      "predecessor": "शिवाजी राव होलकर",
+      "successor": "यशवंत राव होलकर द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/tukoji-rao-holkar-3.md"
+    },
+    {
+      "id": "yashwant-rao-holkar-1",
+      "name_hi": "यशवंत राव होलकर प्रथम",
+      "name_en": "Yashwant Rao Holkar 1",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1806",
+      "reign_end": "1811",
+      "capital_hi": "इंदौर, भानपुरा भी केंद्र",
+      "father": "तुकोजी राव होलकर प्रथम",
+      "mother": "यमुनाबाई होलकर",
+      "spouse": [
+        "लाडाबाई होलकर",
+        "कृष्णा बाई होलकर",
+        "तुलसाबाई होलकर"
+      ],
+      "sons": [
+        "मल्हार राव होलकर तृतीय"
+      ],
+      "daughters": [
+        "भीमाबाई होलकर"
+      ],
+      "predecessor": "खंडे राव होलकर (शिशु)",
+      "successor": "मल्हार राव होलकर तृतीय",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/yashwant-rao-holkar-1.md"
+    },
+    {
+      "id": "yashwant-rao-holkar-2",
+      "name_hi": "यशवंत राव होलकर द्वितीय",
+      "name_en": "Yashwant Rao Holkar 2",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "maratha",
+      "branch": "holkar-indore",
+      "reign_start": "1926",
+      "reign_end": "1947",
+      "capital_hi": "इंदौर",
+      "father": "तुकोजी राव होलकर तृतीय",
+      "mother": "चंद्रावती गावड़े होलकर",
+      "spouse": [
+        "संयोगिता बाई होलकर",
+        "मार्गरेट लॉॉलर होलकर",
+        "यूफेमिया वाट होलकर (फे होलकर)"
+      ],
+      "sons": [
+        "शिवाजी राव होलकर (रिचर्ड होलकर)"
+      ],
+      "daughters": [
+        "उषा राजे होलकर"
+      ],
+      "predecessor": "तुकोजी राव होलकर तृतीय",
+      "successor": "उषा देवी होलकर (नाममात्र उत्तराधिकारिणी, 1961 से)",
+      "verified": true,
+      "file": "data/dynasties/maratha/persons/yashwant-rao-holkar-2.md"
+    },
+    {
       "id": "ashoka",
       "name_hi": "अशोक",
       "name_en": "Ashoka",
