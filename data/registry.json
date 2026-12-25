@@ -278,9 +278,9 @@
       "id": "integration",
       "name_hi": "रियासतें व चीफशिप एकीकरण",
       "group": "frame",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 24
     }
   ]
 }
