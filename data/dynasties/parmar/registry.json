@@ -3,7 +3,7 @@
   "name_hi": "परमार (मालवा)",
   "name_en": "Parmar / Paramara (Malwa)",
   "group": "india",
-  "origin_summary_en": "Agnikula fire-origin at Abu is legend: earliest in Padmagupta's Nava-sahasanka-charita (court of Sindhuraja, c.997-1010), absent from earlier inscriptions (Harsola plates of Siyaka II, 949 CE); four-clan version is a later Prithviraj Raso recension, possibly 16th c. Historical founder Upendra/Krishnaraja, early 9th c., no contemporary record; early Paramaras were Rashtrakuta feudatories in Malwa, Siyaka II made them sovereign by sacking Manyakheta c.972 (conventional start 948 is his accession). Abu branch: collateral house, exact genealogical junction with Malwa unproven; Kiradu inscription makes Utpalaraja son of Sindhuraja of Marumandala. NCERT Class 7 text accessed only via mirror; RBSE textbook not accessed first-hand, only secondary notes.",
+  "origin_summary_en": "Agnikula fire-origin at Abu is legend: earliest in Padmagupta's Nava-sahasanka-charita (court of Sindhuraja, c.997-1010), absent from earlier inscriptions (Harsola plates of Siyaka 2, 949 CE); four-clan version is a later Prithviraj Raso recension, possibly 16th c. Historical founder Upendra/Krishnaraja, early 9th c., no contemporary record; early Paramaras were Rashtrakuta feudatories in Malwa, Siyaka 2 made them sovereign by sacking Manyakheta c.972 (conventional start 948 is his accession). Abu branch: collateral house, exact genealogical junction with Malwa unproven; Kiradu inscription makes Utpalaraja son of Sindhuraja of Marumandala. NCERT Class 7 text accessed only via mirror; RBSE textbook not accessed first-hand, only secondary notes.",
   "origin_disputed": true,
   "founder": "Upendra (Krishnaraja), early 9th c. (Malwa); Utpalaraja c.910 (Abu branch)",
   "branches": [
@@ -26,7 +26,7 @@
         {
           "id": "vairisimha-1",
           "name_hi": "वैरिसिंह प्रथम",
-          "name_en": "Vairisimha I",
+          "name_en": "Vairisimha 1",
           "reign_start": "early 9th c.",
           "reign_end": "",
           "notable": false
@@ -34,7 +34,7 @@
         {
           "id": "siyaka-1",
           "name_hi": "सीयक प्रथम",
-          "name_en": "Siyaka I",
+          "name_en": "Siyaka 1",
           "reign_start": "mid-9th c.",
           "reign_end": "",
           "notable": false
@@ -42,7 +42,7 @@
         {
           "id": "vakpatiraja-1",
           "name_hi": "वाक्पतिराज प्रथम",
-          "name_en": "Vakpatiraja I",
+          "name_en": "Vakpatiraja 1",
           "reign_start": "late 9th c.",
           "reign_end": "early 10th c.",
           "notable": false
@@ -50,7 +50,7 @@
         {
           "id": "vairisimha-2",
           "name_hi": "वैरिसिंह द्वितीय",
-          "name_en": "Vairisimha II",
+          "name_en": "Vairisimha 2",
           "reign_start": "mid-10th c.",
           "reign_end": "",
           "notable": false
@@ -58,7 +58,7 @@
         {
           "id": "siyaka-2",
           "name_hi": "सीयक द्वितीय (हर्ष)",
-          "name_en": "Siyaka II (Harsha)",
+          "name_en": "Siyaka 2 (Harsha)",
           "reign_start": "c.948",
           "reign_end": "972",
           "notable": true
@@ -66,7 +66,7 @@
         {
           "id": "munja",
           "name_hi": "वाक्पतिराज द्वितीय (मुञ्ज)",
-          "name_en": "Vakpatiraja II (Munja)",
+          "name_en": "Vakpatiraja 2 (Munja)",
           "reign_start": "c.972",
           "reign_end": "c.994-998",
           "notable": true
@@ -90,7 +90,7 @@
         {
           "id": "jayasimha-1",
           "name_hi": "जयसिंह प्रथम",
-          "name_en": "Jayasimha I",
+          "name_en": "Jayasimha 1",
           "reign_start": "c.1055",
           "reign_end": "c.1070",
           "notable": false
@@ -130,7 +130,7 @@
         {
           "id": "jayavarman-1",
           "name_hi": "जयवर्मन प्रथम",
-          "name_en": "Jayavarman I",
+          "name_en": "Jayavarman 1",
           "reign_start": "c.1142",
           "reign_end": "c.1143",
           "notable": false
@@ -154,7 +154,7 @@
         {
           "id": "arjunavarman-1",
           "name_hi": "अर्जुनवर्मन प्रथम",
-          "name_en": "Arjunavarman I",
+          "name_en": "Arjunavarman 1",
           "reign_start": "c.1210",
           "reign_end": "c.1215",
           "notable": false
@@ -178,7 +178,7 @@
         {
           "id": "jayavarman-2",
           "name_hi": "जयवर्मन द्वितीय",
-          "name_en": "Jayavarman II",
+          "name_en": "Jayavarman 2",
           "reign_start": "c.1255",
           "reign_end": "c.1274",
           "notable": false
@@ -186,7 +186,7 @@
         {
           "id": "arjunavarman-2",
           "name_hi": "अर्जुनवर्मन द्वितीय",
-          "name_en": "Arjunavarman II",
+          "name_en": "Arjunavarman 2",
           "reign_start": "c.1274",
           "reign_end": "c.1285",
           "notable": false
@@ -194,7 +194,7 @@
         {
           "id": "bhoja-2",
           "name_hi": "भोज द्वितीय",
-          "name_en": "Bhoja II",
+          "name_en": "Bhoja 2",
           "reign_start": "c.1285",
           "reign_end": "c.1301",
           "notable": false
@@ -236,7 +236,7 @@
         {
           "id": "krishnaraja-abu",
           "name_hi": "कृष्णराज",
-          "name_en": "Krishnaraja I",
+          "name_en": "Krishnaraja 1",
           "reign_start": "c.950",
           "reign_end": "c.979",
           "notable": false
@@ -292,7 +292,7 @@
         {
           "id": "krishnadeva-abu",
           "name_hi": "कृष्णदेव",
-          "name_en": "Krishnadeva II",
+          "name_en": "Krishnadeva 2",
           "reign_start": "c.1060",
           "reign_end": "c.1090",
           "notable": false
@@ -308,7 +308,7 @@
         {
           "id": "vikramasimha-1",
           "name_hi": "विक्रमसिंह प्रथम",
-          "name_en": "Vikramasimha I",
+          "name_en": "Vikramasimha 1",
           "reign_start": "c.1115",
           "reign_end": "c.1145",
           "notable": false
@@ -348,7 +348,7 @@
         {
           "id": "krishnadeva-3",
           "name_hi": "कृष्णदेव तृतीय",
-          "name_en": "Krishnadeva III",
+          "name_en": "Krishnadeva 3",
           "reign_start": "mid-13th c.",
           "reign_end": "",
           "notable": false
@@ -364,7 +364,7 @@
         {
           "id": "vikramasimha-2",
           "name_hi": "विक्रमसिंह द्वितीय",
-          "name_en": "Vikramasimha II",
+          "name_en": "Vikramasimha 2",
           "reign_start": "",
           "reign_end": "1299 (attested)",
           "notable": false
@@ -595,19 +595,19 @@
     },
     {
       "type": "overlord",
-      "detail": "Abu/Jalore/Bhinmal-Kiradu: Chaulukya feudatories with repeated rebellions (Dhandhuka vs Bhima I, Vikramasimha I vs Kumarapala); Vagad: Malwa feudatories, then independent, Guhila Samantasimha established c.1179 after ~70-year gap from last known Vijayaraja (1108/09)."
+      "detail": "Abu/Jalore/Bhinmal-Kiradu: Chaulukya feudatories with repeated rebellions (Dhandhuka vs Bhima 1, Vikramasimha 1 vs Kumarapala); Vagad: Malwa feudatories, then independent, Guhila Samantasimha established c.1179 after ~70-year gap from last known Vijayaraja (1108/09)."
     },
     {
       "type": "war",
-      "detail": "Kasahrada 1178: joint Chaulukya victory under Mularaja II regency, feudatories Dharavarsha, Kelhana, Kirtipala defeated Muhammad of Ghor; Naikidevi battlefield command is later tradition. Second Kasahrada 1197 lost to Aibak."
+      "detail": "Kasahrada 1178: joint Chaulukya victory under Mularaja 2 regency, feudatories Dharavarsha, Kelhana, Kirtipala defeated Muhammad of Ghor; Naikidevi battlefield command is later tradition. Second Kasahrada 1197 lost to Aibak."
     },
     {
       "type": "war",
-      "detail": "Siyaka II sacked Manyakheta 972; Munja captured/killed by Tailapa II 994-998; Bhoja died 1055 amid Bhima I + Karna attack, not proven killed; Bhoja killing Viryarama is literary (Prithviraja Vijaya) only."
+      "detail": "Siyaka 2 sacked Manyakheta 972; Munja captured/killed by Tailapa 2 994-998; Bhoja died 1055 amid Bhima 1 + Karna attack, not proven killed; Bhoja killing Viryarama is literary (Prithviraja Vijaya) only."
     },
     {
       "type": "transfer",
-      "detail": "Abu/Chandravati to Deora Chauhan Lumbha c.1311 by tradition, epigraphically between 1299 (Vikramasimha II) and 1315; Jalore to Chahamana Kirtipala c.1160-1182 (1181 date not inscriptional); Dilwara temples not Paramara-built (Vimal Shah 1031, Vastupala-Tejapala 1230)."
+      "detail": "Abu/Chandravati to Deora Chauhan Lumbha c.1311 by tradition, epigraphically between 1299 (Vikramasimha 2) and 1315; Jalore to Chahamana Kirtipala c.1160-1182 (1181 date not inscriptional); Dilwara temples not Paramara-built (Vimal Shah 1031, Vastupala-Tejapala 1230)."
     }
   ],
   "sources": [
@@ -625,9 +625,9 @@
     "https://rajras.in/ras/pre/rajasthan/history/medieval/parmar-dynasty/"
   ],
   "verified": true,
-  "count_convention": "65 named persons: Malwa 24 historical (legendary eponym Paramara excluded; warm-up 25 corrected - 25 only if legendary counted, sovereign Siyaka II onward 19), Abu 19 incl. Ranasimha regent/usurper (18 sovereigns; Trivedi list to Dharavarsha is 15, +Somasimha, Krishnadeva III, Pratapasimha, Vikramasimha II after him), Jalore 8 (7 inscriptional genealogy + Vijayaraja 1103-1109), Bhinmal-Kiradu 4 distinct segment (fuller genealogy overlaps Abu ancestors, names lost in damaged Kiradu inscription), Vagad 10 epigraphic genealogy. Dhumraja, Yogaraja, Ramadeva, Prahladana (yuvaraja) named dynasts not counted as reigning kings.",
+  "count_convention": "65 named persons: Malwa 24 historical (legendary eponym Paramara excluded; warm-up 25 corrected - 25 only if legendary counted, sovereign Siyaka 2 onward 19), Abu 19 incl. Ranasimha regent/usurper (18 sovereigns; Trivedi list to Dharavarsha is 15, +Somasimha, Krishnadeva 3, Pratapasimha, Vikramasimha 2 after him), Jalore 8 (7 inscriptional genealogy + Vijayaraja 1103-1109), Bhinmal-Kiradu 4 distinct segment (fuller genealogy overlaps Abu ancestors, names lost in damaged Kiradu inscription), Vagad 10 epigraphic genealogy. Dhumraja, Yogaraja, Ramadeva, Prahladana (yuvaraja) named dynasts not counted as reigning kings.",
   "uncertain": [
-    "All pre-Siyaka II Malwa dates; early 5 rulers scanty, possibly duplicated names",
+    "All pre-Siyaka 2 Malwa dates; early 5 rulers scanty, possibly duplicated names",
     "Munja reign end/death year (972-990 in lists vs death 994-998)",
     "Abu-Malwa genealogical junction; Abu dates before Dharavarsha schematic, overlaps",
     "Ranasimha status; Prahladana succession; Pratapasimha-Jaitrasimha chronology tension",

@@ -25,7 +25,7 @@ Claim: 35 dynasties/powers, 84 branches, 1145 branch-person entries
   person_counts = sum of persons-array lengths) total **1160**. The 15
   difference is two dynasties whose totals already dedupe within-dynasty
   overlaps: British 72 branch entries → 58 unique persons (14 dual-office
-  holders), Jhala 14 branch entries → 13 distinct persons (Madan Singh II in
+  holders), Jhala 14 branch entries → 13 distinct persons (Madan Singh 2 in
   both lists). Both files state this in their count_scope; it is not an error.
 - **Group totals 622 / 215 / 284 / 24: CORRECT** under the master registry's
   group assignment (inside 11 dynasties/32 branches, india 8/19, outside
@@ -89,7 +89,7 @@ Confirmed duplicates (same person, counted more than once in the 1160 entries):
    Ajmer-Merwara simultaneously): Keatinge, Pelly, Bradford, Walter, Trevor,
    Crosthwaite, Martindale, Colvin, Manners Smith, Holland, Patterson,
    Reynolds, Ogilvie, Lothian. Already deduped in British total 58.
-2. **Jhala — 1**: Madan Singh II (Kota dewan + first Jhalawar ruler).
+2. **Jhala — 1**: Madan Singh 2 (Kota dewan + first Jhalawar ruler).
    Already deduped in Jhala total 13.
 3. **Guhila-Sisodia — 1, NOT deduped**: Samanta Singh (early-guhila,
    1172–1179) = Samant Singh (dungarpur, 1179–1192), same person per the
@@ -100,10 +100,10 @@ Confirmed duplicates (same person, counted more than once in the 1160 entries):
    (Bharatpur/Jat), Udai Bhan Singh (Dholpur/Jat), Ganesh Pal Deo
    (Karauli/Jadaun), Chandraveer Singh (Banswara/Sisodia), Bahadur Singh
    (Bundi/Hada), Laxman/Lakshman Singh (Dungarpur/Sisodia), Harish Chandra
-   Singh (Jhalawar/Jhala), Sumer Singh (Kishangarh/Rathore), Bhim Singh II
-   (Kota/Hada), Ram Singh II (Pratapgarh/Sisodia), Sudarshan Dev Singh
+   Singh (Jhalawar/Jhala), Sumer Singh (Kishangarh/Rathore), Bhim Singh 2
+   (Kota/Hada), Ram Singh 2 (Pratapgarh/Sisodia), Sudarshan Dev Singh
    (Shahpura/Sisodia), Faruq Ali Khan + Ismail Ali Khan (Tonk), Bhupal Singh
-   (Mewar/Sisodia), Man Singh II (Jaipur/Kachhwaha), Hanwant Singh
+   (Mewar/Sisodia), Man Singh 2 (Jaipur/Kachhwaha), Hanwant Singh
    (Jodhpur/Rathore), Sadul Singh (Bikaner/Rathore), Jawahir Singh +
    Girdhar Singh (Jaisalmer/Bhati), Tej Ram Singh (Sirohi/Deora).
    Only 3 integration entries are unique to the frame: Rajendra Singh
@@ -112,10 +112,10 @@ Confirmed duplicates (same person, counted more than once in the 1160 entries):
 
 All other repeated names (122 title-stripped name groups) are different
 people in different houses/centuries — checked individually against reign
-dates (e.g. seven Pratap Singhs, five Bhim Singhs, Vakpatiraja I Chauhan vs
+dates (e.g. seven Pratap Singhs, five Bhim Singhs, Vakpatiraja 1 Chauhan vs
 Parmar, Rao Suja Rathore vs Shekhawat, Neemrana Rajendra Singh ≠ Jhala
 Rajendra Singh). Cadet-house founders were checked and are not double-listed
-in parent houses (Kirtipala, Rao Deva, Shekha, Govindaraja IV each appear
+in parent houses (Kirtipala, Rao Deva, Shekha, Govindaraja 4 each appear
 once; Chauhan link branches are empty by design).
 
 Possible-but-unproven duplicates (not subtracted): Parmar Vijayaraja of
@@ -132,7 +132,7 @@ Equivalently: 1145 dynasty-total sum − 1 Sisodia − 21 integration = 1123.
 ## History span
 
 - Earliest dated reign start: **Chandragupta Maurya, c.322 BCE**
-  (mauryan). Next earliest Demetrius I c.200 BCE (indo-greek).
+  (mauryan). Next earliest Demetrius 1 c.200 BCE (indo-greek).
 - Latest ruling reign end: **1950** (Girdhar Singh of Jaisalmer, bhati;
   Tej Ram Singh of Sirohi, integration).
 - Latest entries overall are titular heads, open-ended to the present:
@@ -153,7 +153,7 @@ What the fields support:
 - Name itself carries disputed/probable/uncertain/unverified: 13 entries —
   Kalabhoja/Bappa Rawal (identity), Banswara Man Singh, Thakur Man Singh
   Chauhan (unverified usurper), Khanadeo + Kalyan Singh (disputed
-  non-rulers), Pahar Singh, Jaykrishna, Mahipal Singh I, Ranasimha,
+  non-rulers), Pahar Singh, Jaykrishna, Mahipal Singh 1, Ranasimha,
   Samantasimha of Nadol (probable), Yazid ibn Irar, Firuz Shah Zafar,
   Lawa head (unverified name). Plus Prithvipala variant entry.
 - Whole disputed branch: gupta/disputed-collateral = 5 (Kacha, Ramagupta,

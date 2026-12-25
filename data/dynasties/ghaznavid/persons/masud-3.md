@@ -1,7 +1,7 @@
 ---
 id: "masud-3"
 name_hi: "मसऊद तृतीय"
-name_en: "Masud III"
+name_en: "Masud 3"
 childhood_name_hi: "अज्ञात"
 dynasty: "ghaznavid"
 branch: "ghazni-lahore"

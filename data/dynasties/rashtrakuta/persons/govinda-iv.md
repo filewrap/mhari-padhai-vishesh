@@ -1,7 +1,7 @@
 ---
 id: "govinda-iv"
 name_hi: "गोविंद चतुर्थ"
-name_en: "Govinda IV"
+name_en: "Govinda 4"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

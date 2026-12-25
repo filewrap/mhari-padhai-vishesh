@@ -1,7 +1,7 @@
 ---
 id: "masud-1"
 name_hi: "मसऊद प्रथम"
-name_en: "Masud I"
+name_en: "Masud 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "ghaznavid"
 branch: "ghazni-lahore"

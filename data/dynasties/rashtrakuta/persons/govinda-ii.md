@@ -1,7 +1,7 @@
 ---
 id: "govinda-ii"
 name_hi: "गोविंद द्वितीय"
-name_en: "Govinda II"
+name_en: "Govinda 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

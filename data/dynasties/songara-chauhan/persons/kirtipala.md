@@ -82,7 +82,7 @@ sources: ["http://indike.org/pramana/ins.general.sharma-1959.c30", "https://en.w
 - NCERT/राजस्थान बोर्ड का आधिकारिक पाठ इस चरण में प्राप्त नहीं हुआ; कोई दावा उस पर आधारित नहीं है।
 
 ## स्रोत
-- Dasharatha Sharma, Early Chauhan Dynasties (1959), अध्याय XVI: http://indike.org/pramana/ins.general.sharma-1959.c30
+- Dasharatha Sharma, Early Chauhan Dynasties (1959), अध्याय 16: http://indike.org/pramana/ins.general.sharma-1959.c30
 - https://en.wikipedia.org/wiki/Kirtipala
 - https://en.wikipedia.org/wiki/Chahamanas_of_Jalor
 - https://en.wikipedia.org/wiki/Battle_of_Kasahrada

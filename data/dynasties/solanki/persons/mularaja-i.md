@@ -1,7 +1,7 @@
 ---
 id: "mularaja-i"
 name_hi: "मूलराज प्रथम"
-name_en: "Mularaja I"
+name_en: "Mularaja 1"
 childhood_name_hi: "अज्ञात — अलग बचपन का नाम प्रमाण नहीं मिला; 'मूल' नक्षत्र में जन्म की कथा से मूलराज नाम जुड़ा"
 dynasty: "solanki"
 branch: "chaulukya-main"

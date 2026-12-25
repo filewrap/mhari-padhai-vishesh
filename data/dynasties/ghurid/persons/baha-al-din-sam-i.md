@@ -1,7 +1,7 @@
 ---
 id: "baha-al-din-sam-i"
 name_hi: "बहाउद्दीन साम प्रथम"
-name_en: "Baha al-Din Sam I"
+name_en: "Baha al-Din Sam 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "ghurid"
 branch: "early-shansabani"

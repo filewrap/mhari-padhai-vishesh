@@ -3,7 +3,7 @@
   "name_hi": "राष्ट्रकूट",
   "name_en": "Rashtrakuta",
   "group": "india",
-  "origin_summary_en": "Imperial line from Achalpur/Elichpur clan, feudatories of Badami Chalukyas; Dantidurga defeated Kirtivarman II in 753 (Samangadh plate). Early capital uncertain (Achalapura/Ellora/Mayurakhandi); Amoghavarsha I made Manyakheta (Malkhed) capital. Link of 6th-7th c. early Rashtrakuta families to imperial line unproven; ethnic origin and Surya/Chandra/Yadava genealogy claims disputed. No direct imperial rule over Rajasthan; impact via defeats of Gurjara-Pratiharas plus Hastikundi branch in Marwar, whose link to Manyakheta is unproven. Rathore descent: name-link supported, direct genealogy disputed/unproven.",
+  "origin_summary_en": "Imperial line from Achalpur/Elichpur clan, feudatories of Badami Chalukyas; Dantidurga defeated Kirtivarman 2 in 753 (Samangadh plate). Early capital uncertain (Achalapura/Ellora/Mayurakhandi); Amoghavarsha 1 made Manyakheta (Malkhed) capital. Link of 6th-7th c. early Rashtrakuta families to imperial line unproven; ethnic origin and Surya/Chandra/Yadava genealogy claims disputed. No direct imperial rule over Rajasthan; impact via defeats of Gurjara-Pratiharas plus Hastikundi branch in Marwar, whose link to Manyakheta is unproven. Rathore descent: name-link supported, direct genealogy disputed/unproven.",
   "origin_disputed": true,
   "founder": "Dantidurga",
   "branches": [
@@ -12,7 +12,7 @@
       "name_hi": "साम्राज्यवादी राष्ट्रकूट (मान्यखेट)",
       "name_en": "Imperial Rashtrakuta (Manyakheta)",
       "area": "Deccan; northern campaigns to Kannauj, no direct Rajasthan rule",
-      "period": "753-c.973 (claimant Indra IV died 982); all dates circa, 1-3 year variants exist",
+      "period": "753-c.973 (claimant Indra 4 died 982); all dates circa, 1-3 year variants exist",
       "person_count": 15,
       "persons": [
         {
@@ -26,7 +26,7 @@
         {
           "id": "krishna-i",
           "name_hi": "कृष्ण प्रथम",
-          "name_en": "Krishna I",
+          "name_en": "Krishna 1",
           "reign_start": "756",
           "reign_end": "774",
           "notable": true
@@ -34,7 +34,7 @@
         {
           "id": "govinda-ii",
           "name_hi": "गोविंद द्वितीय",
-          "name_en": "Govinda II",
+          "name_en": "Govinda 2",
           "reign_start": "774",
           "reign_end": "780",
           "notable": false
@@ -50,7 +50,7 @@
         {
           "id": "govinda-iii",
           "name_hi": "गोविंद तृतीय",
-          "name_en": "Govinda III",
+          "name_en": "Govinda 3",
           "reign_start": "793",
           "reign_end": "814",
           "notable": true
@@ -58,7 +58,7 @@
         {
           "id": "amoghavarsha-i",
           "name_hi": "अमोघवर्ष प्रथम",
-          "name_en": "Amoghavarsha I",
+          "name_en": "Amoghavarsha 1",
           "reign_start": "814",
           "reign_end": "878",
           "notable": true
@@ -66,7 +66,7 @@
         {
           "id": "krishna-ii",
           "name_hi": "कृष्ण द्वितीय",
-          "name_en": "Krishna II",
+          "name_en": "Krishna 2",
           "reign_start": "878",
           "reign_end": "914",
           "notable": false
@@ -74,7 +74,7 @@
         {
           "id": "indra-iii",
           "name_hi": "इंद्र तृतीय",
-          "name_en": "Indra III",
+          "name_en": "Indra 3",
           "reign_start": "914",
           "reign_end": "929",
           "notable": true
@@ -82,7 +82,7 @@
         {
           "id": "amoghavarsha-ii",
           "name_hi": "अमोघवर्ष द्वितीय",
-          "name_en": "Amoghavarsha II",
+          "name_en": "Amoghavarsha 2",
           "reign_start": "929",
           "reign_end": "930",
           "notable": false
@@ -90,7 +90,7 @@
         {
           "id": "govinda-iv",
           "name_hi": "गोविंद चतुर्थ",
-          "name_en": "Govinda IV",
+          "name_en": "Govinda 4",
           "reign_start": "930",
           "reign_end": "936",
           "notable": false
@@ -98,7 +98,7 @@
         {
           "id": "amoghavarsha-iii",
           "name_hi": "अमोघवर्ष तृतीय",
-          "name_en": "Amoghavarsha III",
+          "name_en": "Amoghavarsha 3",
           "reign_start": "936",
           "reign_end": "939",
           "notable": false
@@ -106,7 +106,7 @@
         {
           "id": "krishna-iii",
           "name_hi": "कृष्ण तृतीय",
-          "name_en": "Krishna III",
+          "name_en": "Krishna 3",
           "reign_start": "939",
           "reign_end": "967",
           "notable": true
@@ -122,7 +122,7 @@
         {
           "id": "karka-ii",
           "name_hi": "कर्क द्वितीय",
-          "name_en": "Karka II",
+          "name_en": "Karka 2",
           "reign_start": "972",
           "reign_end": "973",
           "notable": false
@@ -130,7 +130,7 @@
         {
           "id": "indra-iv",
           "name_hi": "इंद्र चतुर्थ (दावेदार)",
-          "name_en": "Indra IV (claimant)",
+          "name_en": "Indra 4 (claimant)",
           "reign_start": "973",
           "reign_end": "982",
           "notable": false
@@ -189,19 +189,19 @@
     }
   ],
   "total_person_count": 20,
-  "golden_period": "c.780-878 (Dhruva to Amoghavarsha I): Govinda III military peak, Amoghavarsha I cultural peak; Krishna III later revival. Closing date is registry inference, not source-fixed.",
+  "golden_period": "c.780-878 (Dhruva to Amoghavarsha 1): Govinda 3 military peak, Amoghavarsha 1 cultural peak; Krishna 3 later revival. Closing date is registry inference, not source-fixed.",
   "connections": [
     "Dhruva defeated Pratihara Vatsaraja c.786-790; Vatsaraja fled to Maru (Marwar) desert",
-    "Govinda III defeated Nagabhata II c.798-800; Nagabhata retired toward Rajputana, retook Kannauj 816",
-    "Indra III sacked Kannauj c.915-917 vs Mahipala I; Pratiharas then lost Rajasthan to feudatories (Chahamana, Guhila etc. independent)",
-    "Krishna III northern expedition c.963-965 via feudatory Marasimha II; target Pratihara vs Paramara Siyaka disputed",
-    "Chitrakuta in Govinda III/Krishna III records = Chittorgarh identification DISPUTED, do not merge the two references",
+    "Govinda 3 defeated Nagabhata 2 c.798-800; Nagabhata retired toward Rajputana, retook Kannauj 816",
+    "Indra 3 sacked Kannauj c.915-917 vs Mahipala 1; Pratiharas then lost Rajasthan to feudatories (Chahamana, Guhila etc. independent)",
+    "Krishna 3 northern expedition c.963-965 via feudatory Marasimha 2; target Pratihara vs Paramara Siyaka disputed",
+    "Chitrakuta in Govinda III/Krishna 3 records = Chittorgarh identification DISPUTED, do not merge the two references",
     "Tripartite struggle for Kannauj vs Pratihara and Pala; Rashtrakuta wins brought plunder/prestige, no lasting northern territory",
-    "Marriages: Dantidurga daughter to Pallava Nandivarman II; Dhruva-Silamahadevi (Eastern Chalukya); Amoghavarsha I two daughters to Western Gangas, daughter Shankha to Pallava Nandivarman III; repeated Kalachuri/Chedi marriages (Krishna II, Jagattunga, Indra III, Amoghavarsha III, Krishna III)",
-    "Guhila Bhartripatta II married Mahalakshmi of Rashtrakuta family (inscriptional); her Hastikundi origin is conjecture/unproven",
+    "Marriages: Dantidurga daughter to Pallava Nandivarman 2; Dhruva-Silamahadevi (Eastern Chalukya); Amoghavarsha 1 two daughters to Western Gangas, daughter Shankha to Pallava Nandivarman 3; repeated Kalachuri/Chedi marriages (Krishna 2, Jagattunga, Indra 3, Amoghavarsha 3, Krishna 3)",
+    "Guhila Bhartripatta 2 married Mahalakshmi of Rashtrakuta family (inscriptional); her Hastikundi origin is conjecture/unproven",
     "Hastikundi Dhavala sheltered defeated Guhila ruler and Gurjara forces after Paramara Munja destroyed Aghata/Ahar (Bijapur inscription)",
     "No Rashtrakuta-Pratihara marriage found in sources checked (negative not provable)",
-    "Fall: Paramara Siyaka sacked Manyakheta 972; Tailapa II overthrew Karka II 973, founded Western Chalukya; Indra IV claim failed, died 982",
+    "Fall: Paramara Siyaka sacked Manyakheta 972; Tailapa 2 overthrew Karka 2 973, founded Western Chalukya; Indra 4 claim failed, died 982",
     "Rathore-origin hypothesis: name Rashtrakuta->Rathore and Marwar Rathaura inscriptions support name-link; direct descent from Manyakheta or unbroken Hastikundi-to-Siha line unproven/disputed"
   ],
   "sources": [
@@ -217,5 +217,5 @@
     "https://archive.org/stream/ncert-gess1/gess102_djvu.txt"
   ],
   "verified": true,
-  "notes": "Verifier corrections folded: Govinda III campaign c.798-800; Hastikundi five rulers correct, common four-name list omits Dhavala; Mahalakshmi Hastikundi origin and no-Pratihara-marriage downgraded to unproven; NCERT direct text not accessed, archive copy of Our Pasts-II seen only."
+  "notes": "Verifier corrections folded: Govinda 3 campaign c.798-800; Hastikundi five rulers correct, common four-name list omits Dhavala; Mahalakshmi Hastikundi origin and no-Pratihara-marriage downgraded to unproven; NCERT direct text not accessed, archive copy of Our Pasts-II seen only."
 }

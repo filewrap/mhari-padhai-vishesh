@@ -1,7 +1,7 @@
 ---
 id: "muawiya-ii"
 name_hi: "मुआविया द्वितीय"
-name_en: "Mu'awiya II"
+name_en: "Mu'awiya 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

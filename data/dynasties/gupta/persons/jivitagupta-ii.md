@@ -1,7 +1,7 @@
 ---
 id: "jivitagupta-ii"
 name_hi: "जीवितगुप्त द्वितीय"
-name_en: "Jivitagupta II"
+name_en: "Jivitagupta 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "gupta"
 branch: "later-gupta"

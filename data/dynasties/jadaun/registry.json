@@ -3,7 +3,7 @@
   "name_hi": "जादौन (करौली)",
   "name_en": "Jadaun (Karauli)",
   "group": "inside",
-  "origin_summary_en": "Jadaun Rajputs claiming Yaduvanshi/Chandravanshi descent from Yadu/Krishna, title Yadakul Chandra Bhal; ancestral seat claimed Mathura/Braj then Bayana. Generation counts (77th/88th/181st) are mutually inconsistent tradition, not evidence. Bijai/Vijay Pal from Mathura c.995 in Aitchison/Gazetteer tradition; Bayana fort c.1040 and 1043 CE inscription exist, but identification of that Vijaypala as Jadaun is disputed (Kielhorn: Kacchapaghata). Early numbered list 1st-23rd is not recoverable; Vritta-vilas/Hooja-derived names exceed the official 24-count before Chhatra Pal, so some are collateral/duplicated. Karauli town founded by Arjun Pal, 1348 tradition, no contemporary inscription found. Official genealogy: Chhatra Pal 24th (1643-55, Bahadurpur), Dharam Pal II 25th (1655-74, first ruling at Karauli) to Ganesh Pal Deo 42nd; 42-25+1=18 Karauli-capital rulers. Present head Krishna Chandra Pal 43rd since 1984. NCERT/Rajasthan board text not found openly accessible.",
+  "origin_summary_en": "Jadaun Rajputs claiming Yaduvanshi/Chandravanshi descent from Yadu/Krishna, title Yadakul Chandra Bhal; ancestral seat claimed Mathura/Braj then Bayana. Generation counts (77th/88th/181st) are mutually inconsistent tradition, not evidence. Bijai/Vijay Pal from Mathura c.995 in Aitchison/Gazetteer tradition; Bayana fort c.1040 and 1043 CE inscription exist, but identification of that Vijaypala as Jadaun is disputed (Kielhorn: Kacchapaghata). Early numbered list 1st-23rd is not recoverable; Vritta-vilas/Hooja-derived names exceed the official 24-count before Chhatra Pal, so some are collateral/duplicated. Karauli town founded by Arjun Pal, 1348 tradition, no contemporary inscription found. Official genealogy: Chhatra Pal 24th (1643-55, Bahadurpur), Dharam Pal 2 25th (1655-74, first ruling at Karauli) to Ganesh Pal Deo 42nd; 42-25+1=18 Karauli-capital rulers. Present head Krishna Chandra Pal 43rd since 1984. NCERT/Rajasthan board text not found openly accessible.",
   "origin_disputed": true,
   "founder": "Arjun Pal (Karauli town, 1348 tradition); Bijai/Vijay Pal claimed founder at Bayana",
   "branches": [
@@ -170,7 +170,7 @@
         {
           "id": "prithvipal-2",
           "name_hi": "पृथ्वीपाल (द्वितीय)",
-          "name_en": "Prithvipal II",
+          "name_en": "Prithvipal 2",
           "reign_start": "",
           "reign_end": "",
           "notable": false
@@ -252,7 +252,7 @@
         {
           "id": "dharam-pal-ii",
           "name_hi": "धर्म पाल द्वितीय",
-          "name_en": "Dharam Pal II",
+          "name_en": "Dharam Pal 2",
           "reign_start": "1655",
           "reign_end": "1674",
           "notable": true
@@ -268,7 +268,7 @@
         {
           "id": "kunwar-pal-ii",
           "name_hi": "कुंवर पाल द्वितीय",
-          "name_en": "Kunwar Pal II",
+          "name_en": "Kunwar Pal 2",
           "reign_start": "1688",
           "reign_end": "1724",
           "notable": false
@@ -364,7 +364,7 @@
         {
           "id": "arjun-pal-ii",
           "name_hi": "अर्जुन पाल द्वितीय",
-          "name_en": "Arjun Pal II",
+          "name_en": "Arjun Pal 2",
           "reign_start": "1876",
           "reign_end": "1886",
           "notable": false
@@ -401,8 +401,8 @@
   "connections": [
     "Cadet/heir lines: Hadoti (Rao Kirti Pal, recognised next-heir line, supplied adopted rulers), Ramathra (Bhoj Pal), Inayati (Bhup Pal), Padampura (Sujan Pal line), Jawahargarh (Jawahar Pal); no second sovereign Jadaun princely state in Rajputana; Sabalgarh/Jadonwati was a tract/refuge in Gwalior territory",
     "Marriages Bundi: Anand Kanwarji-Chatar Sal, Shyam Kanwarji-Anirudh Singh, Amrit Kanwarji-Bishan Singh (1785 in older mirror)",
-    "Marriages Jaipur: Indra Kanwarji-Sawai Jai Singh II (probable duplicate listing in genealogy), Indra Kanwarji d/o Manik Pal-Sawai Pratap Singh; years not found",
-    "Marriages Kota: d/o Manik Pal-Kishor Singh II, d/o Pratap Pal-Shatrusal Singh II; years not found",
+    "Marriages Jaipur: Indra Kanwarji-Sawai Jai Singh 2 (probable duplicate listing in genealogy), Indra Kanwarji d/o Manik Pal-Sawai Pratap Singh; years not found",
+    "Marriages Kota: d/o Manik Pal-Kishor Singh 2, d/o Pratap Pal-Shatrusal Singh 2; years not found",
     "Marriage Sirohi: Madan Pal-Phool Kunwar 1867, no issue, succession passed to Hadoti line",
     "Mughal: Gopal Das mansabdar of 2000 under Akbar, Deccan/Daulatabad service; Agra Fort foundation by his hand is tradition ('said to have')",
     "Maratha: Rs 25,000 annual tribute, Masalpur/Machalpur made over to Peshwa in lieu, ceded to British by Treaty of Poona 1817",
@@ -430,7 +430,7 @@
     "Jadaun identity of 1043 Bayana Vijaypala disputed (Kacchapaghata identification)",
     "Timan Pal reign/extent, Arjun Pal 1348 founding (variants 1318/1346), capital-in-1650 claim",
     "Gopal Singh accession 1724/1725/1734 and Mahi Maratib donor/year",
-    "Most marriage years; Jai Singh II marriage probable duplicate in genealogy",
+    "Most marriage years; Jai Singh 2 marriage probable duplicate in genealogy",
     "NCERT/Rajasthan board text not found openly accessible"
   ]
 }

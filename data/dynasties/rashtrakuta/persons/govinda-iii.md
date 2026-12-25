@@ -1,7 +1,7 @@
 ---
 id: "govinda-iii"
 name_hi: "गोविंद तृतीय"
-name_en: "Govinda III"
+name_en: "Govinda 3"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

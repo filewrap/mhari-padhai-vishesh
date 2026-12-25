@@ -1,7 +1,7 @@
 ---
 id: "marwan-i"
 name_hi: "मरवान प्रथम"
-name_en: "Marwan I"
+name_en: "Marwan 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

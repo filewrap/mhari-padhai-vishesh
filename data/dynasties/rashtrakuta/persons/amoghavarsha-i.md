@@ -1,7 +1,7 @@
 ---
 id: "amoghavarsha-i"
 name_hi: "अमोघवर्ष प्रथम"
-name_en: "Amoghavarsha I"
+name_en: "Amoghavarsha 1"
 childhood_name_hi: "शर्व (श्रवण पाठांतर)"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

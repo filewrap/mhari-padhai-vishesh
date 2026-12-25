@@ -1,7 +1,7 @@
 ---
 id: "karna-ii"
 name_hi: "कर्णदेव द्वितीय"
-name_en: "Karna II"
+name_en: "Karna 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "solanki"
 branch: "vaghela-successor"

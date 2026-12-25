@@ -1,7 +1,7 @@
 ---
 id: "toramana-ii"
 name_hi: "तोरमाण द्वितीय"
-name_en: "Toramana II"
+name_en: "Toramana 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "huna"
 branch: "kashmir-descendant"

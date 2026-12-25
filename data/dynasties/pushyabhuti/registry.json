@@ -36,7 +36,7 @@
         {
           "id": "rajyavardhana-i",
           "name_hi": "राज्यवर्धन प्रथम",
-          "name_en": "Rajyavardhana I",
+          "name_en": "Rajyavardhana 1",
           "reign_start": 545,
           "reign_end": 565,
           "notable": false,
@@ -63,7 +63,7 @@
         {
           "id": "rajyavardhana-ii",
           "name_hi": "राज्यवर्धन द्वितीय",
-          "name_en": "Rajyavardhana II",
+          "name_en": "Rajyavardhana 2",
           "reign_start": 605,
           "reign_end": 606,
           "notable": true,
@@ -84,10 +84,10 @@
   "total_person_count": 7,
   "golden_period": "Harsha's reign 606-c.647: unification of Thanesar and Kannauj, Kannauj assembly and Prayag Mahamoksha Parishad 643, Nalanda patronage, Banabhatta at court, three Sanskrit plays ascribed to Harsha (authorship disputed since antiquity).",
   "connections": [
-    "Rajyashri (Prabhakaravardhana's daughter) married Grahavarman, Maukhari king of Kannauj; Grahavarman killed by Devagupta of Malwa (Shashanka his ally, not direct killer); Rajyavardhana II defeated Malwa army then killed by Shashanka; Harsha inherited Kannauj through Rajyashri/Maukhari link",
+    "Rajyashri (Prabhakaravardhana's daughter) married Grahavarman, Maukhari king of Kannauj; Grahavarman killed by Devagupta of Malwa (Shashanka his ally, not direct killer); Rajyavardhana 2 defeated Malwa army then killed by Shashanka; Harsha inherited Kannauj through Rajyashri/Maukhari link",
     "Alliance with Bhaskaravarman of Kamarupa against Shashanka; Bengal divided only after Shashanka's death c.636/637",
-    "Harsha checked by Pulakeshin II on the Narmada before 634-635 (Aihole inscription date, not battle date; year disputed)",
-    "Dhruvasena II of Valabhi defeated, sheltered by Gurjara Dadda II of Broach, reinstated and married to Harsha's daughter; suzerainty disputed",
+    "Harsha checked by Pulakeshin 2 on the Narmada before 634-635 (Aihole inscription date, not battle date; year disputed)",
+    "Dhruvasena 2 of Valabhi defeated, sheltered by Gurjara Dadda 2 of Broach, reinstated and married to Harsha's daughter; suzerainty disputed",
     "Xuanzang in India c.630-643/44, studied at Nalanda, attended Kannauj/Prayag assemblies 643",
     "Bhinmal/Gurjaradesa separate kingdom in Xuanzang; Prabhakaravardhana's claimed Gurjara victory (Bana) was not annexation",
     "Succession: Harsha died c.647 with no male heir; minister Arunasva usurped Kannauj, attacked Wang Xuance's Tang embassy 648, defeated/captured by Nepalese-Tibetan force 648/649; dynasty extinct, no princely-state link"

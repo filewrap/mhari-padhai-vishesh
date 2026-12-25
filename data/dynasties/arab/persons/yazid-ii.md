@@ -1,7 +1,7 @@
 ---
 id: "yazid-ii"
 name_hi: "यज़ीद द्वितीय"
-name_en: "Yazid II"
+name_en: "Yazid 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

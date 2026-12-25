@@ -1,7 +1,7 @@
 ---
 id: "yazid-i"
 name_hi: "यज़ीद प्रथम"
-name_en: "Yazid I"
+name_en: "Yazid 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

@@ -1,7 +1,7 @@
 ---
 id: "al-walid-i"
 name_hi: "अल-वलीद प्रथम"
-name_en: "al-Walid I"
+name_en: "al-Walid 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

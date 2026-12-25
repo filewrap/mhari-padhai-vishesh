@@ -1,7 +1,7 @@
 ---
 id: "krishna-ii"
 name_hi: "कृष्ण द्वितीय"
-name_en: "Krishna II"
+name_en: "Krishna 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

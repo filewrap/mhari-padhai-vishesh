@@ -50,7 +50,7 @@
         {
           "id": "minto-1",
           "name_hi": "लॉर्ड मिंटो प्रथम",
-          "name_en": "Lord Minto I",
+          "name_en": "Lord Minto 1",
           "reign_start": 1807,
           "reign_end": 1813,
           "notable": ""
@@ -98,7 +98,7 @@
         {
           "id": "hardinge-1",
           "name_hi": "लॉर्ड हार्डिंग प्रथम",
-          "name_en": "Lord Hardinge I",
+          "name_en": "Lord Hardinge 1",
           "reign_start": 1844,
           "reign_end": 1848,
           "notable": "शिशु-हत्या रोक दबाव"
@@ -122,7 +122,7 @@
         {
           "id": "elgin-1",
           "name_hi": "लॉर्ड एल्गिन प्रथम",
-          "name_en": "Lord Elgin I",
+          "name_en": "Lord Elgin 1",
           "reign_start": 1862,
           "reign_end": 1863,
           "notable": "पद पर मृत्यु"
@@ -186,7 +186,7 @@
         {
           "id": "elgin-2",
           "name_hi": "लॉर्ड एल्गिन द्वितीय",
-          "name_en": "Lord Elgin II",
+          "name_en": "Lord Elgin 2",
           "reign_start": 1894,
           "reign_end": 1899,
           "notable": "अकाल 1896-97"
@@ -202,7 +202,7 @@
         {
           "id": "minto-2",
           "name_hi": "लॉर्ड मिंटो द्वितीय",
-          "name_en": "Lord Minto II",
+          "name_en": "Lord Minto 2",
           "reign_start": 1905,
           "reign_end": 1910,
           "notable": ""
@@ -210,7 +210,7 @@
         {
           "id": "hardinge-2",
           "name_hi": "लॉर्ड हार्डिंग द्वितीय",
-          "name_en": "Lord Hardinge II",
+          "name_en": "Lord Hardinge 2",
           "reign_start": 1910,
           "reign_end": 1916,
           "notable": "दिल्ली दरबार 1911"
@@ -626,7 +626,7 @@
   ],
   "sources": [
     "Aitchison, Collection of Treaties Engagements and Sanads, Rajputana volumes (archive.org)",
-    "Imperial Gazetteer of India Vol XXI (archive.org)",
+    "Imperial Gazetteer of India Vol 21 (archive.org)",
     "Vashishtha, Rajputana Agency 1832-1858 (archive.org)",
     "Indian Independence Act 1947 s.7 (legislation.gov.uk)",
     "Mayo College official site",

@@ -1,7 +1,7 @@
 ---
 id: "kanishka-1"
 name_hi: "कनिष्क प्रथम"
-name_en: "Kanishka I"
+name_en: "Kanishka 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "kushan"
 branch: "great-kushans"

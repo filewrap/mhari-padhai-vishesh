@@ -3,7 +3,7 @@
   "name_hi": "मराठा (होलकर + सिंधिया)",
   "name_en": "Maratha (Holkar + Scindia)",
   "group": "india",
-  "origin_summary_en": "Holkar: Malhar Rao, Dhangar Virkar family of Hol village near Jejuri, entered Peshwa Bajirao I service (1721/1724 disputed), Indore/Malwa grant 1731/32/33 disputed. Scindia: Ranoji, hereditary patil family of Kanherkhed, Satara; Kunbi vs Kshatriya Sendrak origin and slipper-bearer story both disputed; Peshwa service, Ujjain seat 1731, Gwalior capital only 19th century.",
+  "origin_summary_en": "Holkar: Malhar Rao, Dhangar Virkar family of Hol village near Jejuri, entered Peshwa Bajirao 1 service (1721/1724 disputed), Indore/Malwa grant 1731/32/33 disputed. Scindia: Ranoji, hereditary patil family of Kanherkhed, Satara; Kunbi vs Kshatriya Sendrak origin and slipper-bearer story both disputed; Peshwa service, Ujjain seat 1731, Gwalior capital only 19th century.",
   "origin_disputed": true,
   "founder": "Malhar Rao Holkar (Indore) and Ranoji Scindia (Ujjain/Gwalior)",
   "branches": [
@@ -18,7 +18,7 @@
         {
           "id": "malhar-rao-holkar-1",
           "name_hi": "मल्हार राव होलकर प्रथम",
-          "name_en": "Malhar Rao Holkar I",
+          "name_en": "Malhar Rao Holkar 1",
           "reign_start": "1731/32",
           "reign_end": "1766",
           "notable": true
@@ -42,7 +42,7 @@
         {
           "id": "tukoji-rao-holkar-1",
           "name_hi": "तुकोजी राव होलकर प्रथम",
-          "name_en": "Tukoji Rao Holkar I",
+          "name_en": "Tukoji Rao Holkar 1",
           "reign_start": "1795",
           "reign_end": "1797",
           "notable": true
@@ -66,7 +66,7 @@
         {
           "id": "yashwant-rao-holkar-1",
           "name_hi": "यशवंत राव होलकर प्रथम",
-          "name_en": "Yashwant Rao Holkar I",
+          "name_en": "Yashwant Rao Holkar 1",
           "reign_start": "1806",
           "reign_end": "1811",
           "notable": true
@@ -74,7 +74,7 @@
         {
           "id": "malhar-rao-holkar-3",
           "name_hi": "मल्हार राव होलकर तृतीय",
-          "name_en": "Malhar Rao Holkar III",
+          "name_en": "Malhar Rao Holkar 3",
           "reign_start": "1811",
           "reign_end": "1833",
           "notable": true
@@ -98,7 +98,7 @@
         {
           "id": "khande-rao-holkar-2",
           "name_hi": "खंडे राव होलकर द्वितीय",
-          "name_en": "Khande Rao Holkar II",
+          "name_en": "Khande Rao Holkar 2",
           "reign_start": "1843",
           "reign_end": "1844",
           "notable": false
@@ -106,7 +106,7 @@
         {
           "id": "tukoji-rao-holkar-2",
           "name_hi": "तुकोजी राव होलकर द्वितीय",
-          "name_en": "Tukoji Rao Holkar II",
+          "name_en": "Tukoji Rao Holkar 2",
           "reign_start": "1844",
           "reign_end": "1886",
           "notable": false
@@ -122,7 +122,7 @@
         {
           "id": "tukoji-rao-holkar-3",
           "name_hi": "तुकोजी राव होलकर तृतीय",
-          "name_en": "Tukoji Rao Holkar III",
+          "name_en": "Tukoji Rao Holkar 3",
           "reign_start": "1903",
           "reign_end": "1926",
           "notable": false
@@ -130,7 +130,7 @@
         {
           "id": "yashwant-rao-holkar-2",
           "name_hi": "यशवंत राव होलकर द्वितीय",
-          "name_en": "Yashwant Rao Holkar II",
+          "name_en": "Yashwant Rao Holkar 2",
           "reign_start": "1926",
           "reign_end": "1947",
           "notable": true
@@ -164,7 +164,7 @@
         {
           "id": "jankoji-scindia-1",
           "name_hi": "जानकोजी सिंधिया प्रथम",
-          "name_en": "Jankoji Rao Scindia I",
+          "name_en": "Jankoji Rao Scindia 1",
           "reign_start": "1755",
           "reign_end": "1761",
           "notable": true
@@ -204,7 +204,7 @@
         {
           "id": "jankoji-scindia-2",
           "name_hi": "जानकोजी सिंधिया द्वितीय",
-          "name_en": "Jankoji Rao Scindia II",
+          "name_en": "Jankoji Rao Scindia 2",
           "reign_start": "1827",
           "reign_end": "1843",
           "notable": false
@@ -242,12 +242,12 @@
     "Chauth/tribute overlordship over Rajput states, not annexation; succession interventions in Bundi, Jaipur, Marwar",
     "Jayappa Scindia assassinated at Nagaur 25 July 1755; Ajmer with Scindia 1756-1787, recovered by Marwar after Lalsot 1787, retaken 1791 after Patan (20 June 1790) and Merta (10 Sept 1790) under de Boigne, ceded to British 1818",
     "Lakheri 1 June 1793: Scindia defeated Holkar in Rajasthan",
-    "Yashwant Rao Holkar I granted Tonk and Pirawa to Amir Khan in 1806, origin of Tonk princely state",
+    "Yashwant Rao Holkar 1 granted Tonk and Pirawa to Amir Khan in 1806, origin of Tonk princely state",
     "Laswari 1 Nov 1803: British destroyed Daulat Rao Scindia's brigades near Alwar",
     "Treaty of Rajghat 24 Dec 1805: Yashwant Rao renounced claims north of Chambal/Bundi hills (verifier correction, not dominion over Jaipur/Udaipur/Kota/Bundi)",
     "Treaty of Gwalior 5 Nov 1817 freed British to engage Rajput states; Mahidpur 21 Dec 1817; Treaty of Mandsaur 6 Jan 1818 Holkar renounced Rajput tribute claims",
     "No dynastic marriage with Rajput houses attested",
-    "Both acceded 1947; Madhya Bharat covenant 22 Apr 1948, inaugurated 28 May 1948, Jivajirao Rajpramukh, Yashwant Rao II senior Up-Rajpramukh"
+    "Both acceded 1947; Madhya Bharat covenant 22 Apr 1948, inaugurated 28 May 1948, Jivajirao Rajpramukh, Yashwant Rao 2 senior Up-Rajpramukh"
   ],
   "sources": [
     "https://centipedia.org/articles/indore-state",

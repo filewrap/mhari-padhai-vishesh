@@ -1,7 +1,7 @@
 ---
 id: "masud-2"
 name_hi: "मसऊद द्वितीय"
-name_en: "Masud II"
+name_en: "Masud 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "ghaznavid"
 branch: "ghazni-lahore"

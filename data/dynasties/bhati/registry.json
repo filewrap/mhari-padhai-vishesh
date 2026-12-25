@@ -26,7 +26,7 @@
         {
           "id": "shalivahan-2",
           "name_hi": "रावल शालिवाहन सिंह द्वितीय",
-          "name_en": "Rawal Shalivahan Singh II",
+          "name_en": "Rawal Shalivahan Singh 2",
           "reign_start": "1168",
           "reign_end": "1200",
           "notable": true
@@ -50,7 +50,7 @@
         {
           "id": "chachak-dev-1",
           "name_hi": "रावल चाचक देव सिंह प्रथम",
-          "name_en": "Rawal Chachak Dev Singh I",
+          "name_en": "Rawal Chachak Dev Singh 1",
           "reign_start": "1219",
           "reign_end": "1241",
           "notable": false
@@ -58,7 +58,7 @@
         {
           "id": "karan-1",
           "name_hi": "रावल करण सिंह प्रथम",
-          "name_en": "Rawal Karan Singh I",
+          "name_en": "Rawal Karan Singh 1",
           "reign_start": "1241",
           "reign_end": "1271",
           "notable": false
@@ -82,7 +82,7 @@
         {
           "id": "jait-1",
           "name_hi": "रावल जैत सिंह प्रथम (जेठसी)",
-          "name_en": "Rawal Jait Singh I",
+          "name_en": "Rawal Jait Singh 1",
           "reign_start": "1276",
           "reign_end": "1294",
           "notable": true
@@ -90,7 +90,7 @@
         {
           "id": "mulraj-1",
           "name_hi": "रावल मूलराज सिंह प्रथम",
-          "name_en": "Rawal Mulraj Singh I",
+          "name_en": "Rawal Mulraj Singh 1",
           "reign_start": "1294",
           "reign_end": "1295",
           "notable": true
@@ -114,7 +114,7 @@
         {
           "id": "kehar-2",
           "name_hi": "रावल केहर सिंह द्वितीय",
-          "name_en": "Rawal Kehar Singh II",
+          "name_en": "Rawal Kehar Singh 2",
           "reign_start": "1335",
           "reign_end": "1402",
           "notable": false
@@ -138,7 +138,7 @@
         {
           "id": "chachak-dev-2",
           "name_hi": "रावल चाचक देव सिंह द्वितीय",
-          "name_en": "Rawal Chachak Dev Singh II",
+          "name_en": "Rawal Chachak Dev Singh 2",
           "reign_start": "1448",
           "reign_end": "1457",
           "notable": false
@@ -154,7 +154,7 @@
         {
           "id": "jait-2",
           "name_hi": "रावल जैत सिंह द्वितीय",
-          "name_en": "Rawal Jait Singh II",
+          "name_en": "Rawal Jait Singh 2",
           "reign_start": "1497",
           "reign_end": "1530",
           "notable": false
@@ -162,7 +162,7 @@
         {
           "id": "karan-2",
           "name_hi": "रावल करण सिंह द्वितीय",
-          "name_en": "Rawal Karan Singh II",
+          "name_en": "Rawal Karan Singh 2",
           "reign_start": "1530",
           "reign_end": "1530",
           "notable": false
@@ -266,7 +266,7 @@
         {
           "id": "mulraj-2",
           "name_hi": "महारावल मूलराज सिंह द्वितीय",
-          "name_en": "Maharawal Mulraj Singh II",
+          "name_en": "Maharawal Mulraj Singh 2",
           "reign_start": "1762",
           "reign_end": "1820",
           "notable": true
@@ -298,7 +298,7 @@
         {
           "id": "shalivahan-3",
           "name_hi": "महारावल सर शालिवाहन सिंह तृतीय",
-          "name_en": "Maharawal Sir Shalivahan Singh III",
+          "name_en": "Maharawal Sir Shalivahan Singh 3",
           "reign_start": "1891",
           "reign_end": "1914",
           "notable": false
@@ -325,13 +325,13 @@
   "total_person_count": 38,
   "golden_period": "No single agreed golden age. Candidates: territorial peak Sabal Singh-Amar Singh c.1651-1702; stability/prosperity Akhai Singh 1722-1762 and 18th-early 19th c. caravan/merchant haveli phase; post-1570 Mughal-period stability.",
   "connections": [
-    "Count dispute: standard list 38 rulers Jaisal-Girdhar (27 Rawals + 11 Maharawals); History Files list 43; royal house calling Chaitanya Raj Singh 44th Maharawal implies 41 to Girdhar. Extra/disputed names not in standard 38: Tej Rao, Ratan, Kanar, Somji, Kilkaran, Satal, Tej Singh (1721-22), Sawai Singh (1722). Medieval sequence/dates genealogical, not securely dated; firm anchor Chachak Dev II ruling 1448 (inscription).",
+    "Count dispute: standard list 38 rulers Jaisal-Girdhar (27 Rawals + 11 Maharawals); History Files list 43; royal house calling Chaitanya Raj Singh 44th Maharawal implies 41 to Girdhar. Extra/disputed names not in standard 38: Tej Rao, Ratan, Kanar, Somji, Kilkaran, Satal, Tej Singh (1721-22), Sawai Singh (1722). Medieval sequence/dates genealogical, not securely dated; firm anchor Chachak Dev 2 ruling 1448 (inscription).",
     "Cadet line: Pugal (Rao Kelana, displaced heir, established Pugal 1414; later premier Bikaner thikana) - separate registry needed, not counted in 38. Other claimed offshoots (Kapurthala, Phulkian via Hem) are origin claims, not proven cadet lines.",
     "Marriage to Mughals: Nathi Bai, daughter of Harraj, married Akbar 1570 (Nagaur darbar, suzerainty accepted); daughter Mahi Begum died 1577, no surviving son/succession consequence; political consequence: peaceful entry into Mughal orbit, Bhati imperial service, state survived. Second generation: Malika Jahan, daughter of Bhim Singh, married Salim/Jahangir 1587; no recorded children.",
     "Umade Bhattiyani, daughter of Lunkaran, married Maldeo Rathore of Marwar after 1537 siege (year variants 1532/1536/1537); marriage failed personally (Roothi Rani), no children; secured Marwar western border, Bhati service to Maldeo.",
-    "Dheer Bai Bhattiyani, daughter of Lunkaran, married Maharana Udai Singh II of Mewar; son Jagmal was willed succession over Pratap, nobles enthroned Maharana Pratap 1572 - Bhati marriage consequence in Mewar succession.",
-    "Two and a half sakas: (1) Alauddin Khalji army siege/jauhar under Jait I-Mulraj I, date disputed 1286-1315 commonly c.1294/1299; (2) second saka under Duda/Tilaksi, attacker/date disputed (Firuz Shah Tughluq tradition vs Alauddin/Tughluq reconstructions; Tod dates for Duda conflict with Firuz Shah reign); (3) half-saka c.1550 vs Amir Ali of Kandahar under Lunkaran, fort held. Also Humayun clash 1541/42 inconclusive; Maldeo siege 1537 ended by marriage.",
-    "British treaty: Maharawal Mulraj II, 12 Dec 1818 (11 Dec variant), subsidiary alliance/perpetual friendship, internal rule retained, no tribute, 15-gun salute, Rajputana Agency protectorate.",
+    "Dheer Bai Bhattiyani, daughter of Lunkaran, married Maharana Udai Singh 2 of Mewar; son Jagmal was willed succession over Pratap, nobles enthroned Maharana Pratap 1572 - Bhati marriage consequence in Mewar succession.",
+    "Two and a half sakas: (1) Alauddin Khalji army siege/jauhar under Jait I-Mulraj 1, date disputed 1286-1315 commonly c.1294/1299; (2) second saka under Duda/Tilaksi, attacker/date disputed (Firuz Shah Tughluq tradition vs Alauddin/Tughluq reconstructions; Tod dates for Duda conflict with Firuz Shah reign); (3) half-saka c.1550 vs Amir Ali of Kandahar under Lunkaran, fort held. Also Humayun clash 1541/42 inconclusive; Maldeo siege 1537 ended by marriage.",
+    "British treaty: Maharawal Mulraj 2, 12 Dec 1818 (11 Dec variant), subsidiary alliance/perpetual friendship, internal rule retained, no tribute, 15-gun salute, Rajputana Agency protectorate.",
     "Integration: accession to India 1947 under Jawahir Singh (not Girdhar); Jawahir died 17 Feb 1949; Girdhar succeeded; merged into Greater Rajasthan 30 Mar 1949; titular after 1950; privy purse/titles abolished 1971.",
     "Jaisalmer Fort: UNESCO Hill Forts of Rajasthan inscribed 2013, living fort still inhabited."
   ],

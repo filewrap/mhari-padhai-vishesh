@@ -1,7 +1,7 @@
 ---
 id: "umar-ii"
 name_hi: "उमर द्वितीय"
-name_en: "Umar II"
+name_en: "Umar 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

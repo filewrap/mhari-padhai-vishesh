@@ -1,7 +1,7 @@
 ---
 id: "amoghavarsha-iii"
 name_hi: "अमोघवर्ष तृतीय"
-name_en: "Amoghavarsha III"
+name_en: "Amoghavarsha 3"
 childhood_name_hi: "बद्दिग (वद्दिग/बद्देग)"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

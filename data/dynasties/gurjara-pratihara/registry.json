@@ -3,9 +3,9 @@
   "name_hi": "गुर्जर-प्रतिहार",
   "name_en": "Gurjara-Pratihara",
   "group": "inside-rajasthan",
-  "origin_summary_en": "No consensus whether Gurjara was a territory (Gurjaradesa, southern Rajasthan/north Gujarat) or a tribe with Pratihara as its clan; rulers called themselves Pratihara, neighbours/Arabs called them Gurjara. Lakshmana descent is the proven dynastic claim (837 Jodhpur and Gwalior inscriptions), not proven genealogy. Agnikula fire origin is later legend. Foreign/Huna origin unproven. Imperial founder Nagabhata I c.730; first seat Avanti/Ujjain vs Jalore/Bhinmal disputed. Mandore line appears related and later feudatory, exact genealogy unproven.",
+  "origin_summary_en": "No consensus whether Gurjara was a territory (Gurjaradesa, southern Rajasthan/north Gujarat) or a tribe with Pratihara as its clan; rulers called themselves Pratihara, neighbours/Arabs called them Gurjara. Lakshmana descent is the proven dynastic claim (837 Jodhpur and Gwalior inscriptions), not proven genealogy. Agnikula fire origin is later legend. Foreign/Huna origin unproven. Imperial founder Nagabhata 1 c.730; first seat Avanti/Ujjain vs Jalore/Bhinmal disputed. Mandore line appears related and later feudatory, exact genealogy unproven.",
   "origin_disputed": true,
-  "founder": "Nagabhata I (imperial line); Harichandra (Mandore line)",
+  "founder": "Nagabhata 1 (imperial line); Harichandra (Mandore line)",
   "branches": [
     {
       "id": "imperial-kannauj",
@@ -18,7 +18,7 @@
         {
           "id": "nagabhata-1",
           "name_hi": "नागभट्ट प्रथम",
-          "name_en": "Nagabhata I",
+          "name_en": "Nagabhata 1",
           "reign_start": 730,
           "reign_end": 760,
           "notable": true
@@ -50,7 +50,7 @@
         {
           "id": "nagabhata-2",
           "name_hi": "नागभट्ट द्वितीय",
-          "name_en": "Nagabhata II",
+          "name_en": "Nagabhata 2",
           "reign_start": 800,
           "reign_end": 833,
           "notable": true
@@ -66,7 +66,7 @@
         {
           "id": "mihira-bhoja",
           "name_hi": "मिहिर भोज (भोज प्रथम)",
-          "name_en": "Mihira Bhoja (Bhoja I)",
+          "name_en": "Mihira Bhoja (Bhoja 1)",
           "reign_start": 836,
           "reign_end": 885,
           "notable": true
@@ -74,7 +74,7 @@
         {
           "id": "mahendrapala-1",
           "name_hi": "महेंद्रपाल प्रथम",
-          "name_en": "Mahendrapala I",
+          "name_en": "Mahendrapala 1",
           "reign_start": 885,
           "reign_end": 910,
           "notable": true
@@ -82,7 +82,7 @@
         {
           "id": "bhoja-2",
           "name_hi": "भोज द्वितीय",
-          "name_en": "Bhoja II",
+          "name_en": "Bhoja 2",
           "reign_start": 910,
           "reign_end": 913,
           "notable": false
@@ -90,7 +90,7 @@
         {
           "id": "mahipala-1",
           "name_hi": "महिपाल प्रथम",
-          "name_en": "Mahipala I",
+          "name_en": "Mahipala 1",
           "reign_start": 913,
           "reign_end": 944,
           "notable": true
@@ -98,7 +98,7 @@
         {
           "id": "mahendrapala-2",
           "name_hi": "महेंद्रपाल द्वितीय",
-          "name_en": "Mahendrapala II",
+          "name_en": "Mahendrapala 2",
           "reign_start": 944,
           "reign_end": 948,
           "notable": false
@@ -114,7 +114,7 @@
         {
           "id": "vinayakapala-2",
           "name_hi": "विनायकपाल द्वितीय",
-          "name_en": "Vinayakapala II",
+          "name_en": "Vinayakapala 2",
           "reign_start": 954,
           "reign_end": 955,
           "notable": false
@@ -122,7 +122,7 @@
         {
           "id": "mahipala-2",
           "name_hi": "महिपाल द्वितीय",
-          "name_en": "Mahipala II",
+          "name_en": "Mahipala 2",
           "reign_start": 955,
           "reign_end": 956,
           "notable": false
@@ -130,7 +130,7 @@
         {
           "id": "vijayapala-2",
           "name_hi": "विजयपाल द्वितीय",
-          "name_en": "Vijayapala II",
+          "name_en": "Vijayapala 2",
           "reign_start": 956,
           "reign_end": 960,
           "notable": false
@@ -335,12 +335,12 @@
     }
   ],
   "total_person_count": 37,
-  "golden_period": "Mihira Bhoja I (c.836-885) and Mahendrapala I (c.885-910): peak power/prosperity, Sindh border to Bengal frontier claimed (Magadha/north Bengal claim now debunked), Himalayas to past Narmada, mostly loose feudatory suzerainty; Rajashekhara patronised by Mahendrapala I/Mahipala I.",
+  "golden_period": "Mihira Bhoja 1 (c.836-885) and Mahendrapala 1 (c.885-910): peak power/prosperity, Sindh border to Bengal frontier claimed (Magadha/north Bengal claim now debunked), Himalayas to past Narmada, mostly loose feudatory suzerainty; Rajashekhara patronised by Mahendrapala I/Mahipala I.",
   "connections": [
     "Shakambhari Chauhans vassals at least c.784-948, independence gradual (Simharaja c.944-971)",
-    "Kalavati, sister of Chauhan Govindaraja II, married emperor of Kannauj identified as Bhoja I (Prithviraja Vijaya tradition, generation disputed in retellings)",
-    "Tripartite struggle with Palas and Rashtrakutas for Kannauj; Nagabhata II took Kannauj c.816; Indra III sacked Kannauj c.916",
-    "Arabs checked: Nagabhata I c.738 conventional; Bhoja pushed Arabs from Kutch/Sindan",
+    "Kalavati, sister of Chauhan Govindaraja 2, married emperor of Kannauj identified as Bhoja 1 (Prithviraja Vijaya tradition, generation disputed in retellings)",
+    "Tripartite struggle with Palas and Rashtrakutas for Kannauj; Nagabhata 2 took Kannauj c.816; Indra 3 sacked Kannauj c.916",
+    "Arabs checked: Nagabhata 1 c.738 conventional; Bhoja pushed Arabs from Kutch/Sindan",
     "End: Mahmud took Kannauj 1018/19, Rajyapala fled and was killed by Chandela Vidyadhara, Trilochanapala proxy, Yasahpala last attested 1036",
     "Mandore Inda Pratihara princess married Rathore Rao Chunda c.1395, Mandore given in dowry; continuity from Kakkuka (861) to Indas undocumented",
     "No Pratihara princely state (unverified negative; Mandore absorbed into Rathore Marwar/Jodhpur)",

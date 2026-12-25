@@ -1,7 +1,7 @@
 ---
 id: "mularaja-ii"
 name_hi: "मूलराज द्वितीय"
-name_en: "Mularaja II"
+name_en: "Mularaja 2"
 childhood_name_hi: "बाल मूलराज (उपाधि/संबोधन)"
 dynasty: "solanki"
 branch: "chaulukya-main"

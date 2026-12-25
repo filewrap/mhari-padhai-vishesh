@@ -1,7 +1,7 @@
 ---
 id: "bhima-ii"
 name_hi: "भीमदेव द्वितीय"
-name_en: "Bhima II"
+name_en: "Bhima 2"
 childhood_name_hi: "भोला भीम (उपनाम)"
 dynasty: "solanki"
 branch: "chaulukya-main"

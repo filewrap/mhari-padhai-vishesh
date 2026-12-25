@@ -1,7 +1,7 @@
 ---
 id: "yazid-iii"
 name_hi: "यज़ीद तृतीय"
-name_en: "Yazid III"
+name_en: "Yazid 3"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

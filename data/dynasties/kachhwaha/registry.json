@@ -146,7 +146,7 @@
         {
           "id": "prithviraj-singh-1",
           "name_hi": "पृथ्वीराज सिंह प्रथम",
-          "name_en": "Prithviraj Singh I",
+          "name_en": "Prithviraj Singh 1",
           "reign_start": 1503,
           "reign_end": 1527,
           "notable": true
@@ -202,7 +202,7 @@
         {
           "id": "man-singh-1",
           "name_hi": "मान सिंह प्रथम",
-          "name_en": "Man Singh I",
+          "name_en": "Man Singh 1",
           "reign_start": 1589,
           "reign_end": 1614,
           "notable": true
@@ -218,7 +218,7 @@
         {
           "id": "jai-singh-1",
           "name_hi": "मिर्ज़ा राजा जय सिंह प्रथम",
-          "name_en": "Mirza Raja Jai Singh I",
+          "name_en": "Mirza Raja Jai Singh 1",
           "reign_start": 1621,
           "reign_end": 1667,
           "notable": true
@@ -226,7 +226,7 @@
         {
           "id": "ram-singh-1",
           "name_hi": "राम सिंह प्रथम",
-          "name_en": "Ram Singh I",
+          "name_en": "Ram Singh 1",
           "reign_start": 1667,
           "reign_end": 1688,
           "notable": false
@@ -242,7 +242,7 @@
         {
           "id": "sawai-jai-singh-2",
           "name_hi": "सवाई जय सिंह द्वितीय",
-          "name_en": "Sawai Jai Singh II",
+          "name_en": "Sawai Jai Singh 2",
           "reign_start": 1699,
           "reign_end": 1743,
           "notable": true
@@ -258,7 +258,7 @@
         {
           "id": "madho-singh-1",
           "name_hi": "माधो सिंह प्रथम",
-          "name_en": "Madho Singh I",
+          "name_en": "Madho Singh 1",
           "reign_start": 1750,
           "reign_end": 1768,
           "notable": true
@@ -266,7 +266,7 @@
         {
           "id": "prithvi-singh-2",
           "name_hi": "पृथ्वी सिंह द्वितीय",
-          "name_en": "Prithvi Singh II",
+          "name_en": "Prithvi Singh 2",
           "reign_start": 1768,
           "reign_end": 1778,
           "notable": false
@@ -282,7 +282,7 @@
         {
           "id": "jagat-singh-2",
           "name_hi": "जगत सिंह द्वितीय",
-          "name_en": "Jagat Singh II",
+          "name_en": "Jagat Singh 2",
           "reign_start": 1803,
           "reign_end": 1818,
           "notable": true
@@ -290,7 +290,7 @@
         {
           "id": "jai-singh-3",
           "name_hi": "जय सिंह तृतीय",
-          "name_en": "Jai Singh III",
+          "name_en": "Jai Singh 3",
           "reign_start": 1819,
           "reign_end": 1835,
           "notable": false
@@ -298,7 +298,7 @@
         {
           "id": "ram-singh-2",
           "name_hi": "राम सिंह द्वितीय",
-          "name_en": "Ram Singh II",
+          "name_en": "Ram Singh 2",
           "reign_start": 1835,
           "reign_end": 1880,
           "notable": true
@@ -306,7 +306,7 @@
         {
           "id": "madho-singh-2",
           "name_hi": "माधो सिंह द्वितीय",
-          "name_en": "Madho Singh II",
+          "name_en": "Madho Singh 2",
           "reign_start": 1880,
           "reign_end": 1922,
           "notable": false
@@ -314,7 +314,7 @@
         {
           "id": "man-singh-2",
           "name_hi": "मान सिंह द्वितीय",
-          "name_en": "Man Singh II",
+          "name_en": "Man Singh 2",
           "reign_start": 1922,
           "reign_end": 1949,
           "notable": true
@@ -673,16 +673,16 @@
     }
   ],
   "total_person_count": 79,
-  "golden_period": "Jaipur long high period 1562-1743, peaks 1589-1667 (Man Singh I, Jai Singh I) and 1699-1743 (Sawai Jai Singh II, Jaipur founded 1727). Shekhawati political height c.1730-1795, merchant-haveli age c.1830-1930. Alwar cultural peak Vinay Singh 1815-1857.",
+  "golden_period": "Jaipur long high period 1562-1743, peaks 1589-1667 (Man Singh 1, Jai Singh 1) and 1699-1743 (Sawai Jai Singh 2, Jaipur founded 1727). Shekhawati political height c.1730-1795, merchant-haveli age c.1830-1930. Alwar cultural peak Vinay Singh 1815-1857.",
   "connections": [
     "Bharmal's daughter married Akbar at Sambhar 6 Feb 1562, later Mariam-uz-Zamani, mother of Jahangir; 'Jodha Bai' is a later misnomer",
     "Bhagwant Das's daughter Manbhavati Bai married Prince Salim (Jahangir)",
-    "Man Singh I commanded Mughal army at Haldighati 1576; Jai Singh I Treaty of Purandar 1665",
+    "Man Singh 1 commanded Mughal army at Haldighati 1576; Jai Singh 1 Treaty of Purandar 1665",
     "Maratha chauth/raids after 1743; Tunga 1787, Patan 1790, Malpura 1800",
     "Jaipur subsidiary alliance 2 Apr 1818, tribute graduated nil to 8 lakh khiraj",
     "Alwar offensive/defensive treaty with British 14 Nov 1803, no tribute, first Rajputana state in permanent treaty",
     "Shekhawat thikanas under Jaipur overlordship, British paramountcy indirectly via Jaipur 1818",
-    "Alwar into Matsya Union 18 Mar 1948; Jaipur into Greater Rajasthan 30 Mar 1949, Man Singh II Rajpramukh; jagirs resumed 1952, privy purses abolished 1971"
+    "Alwar into Matsya Union 18 Mar 1948; Jaipur into Greater Rajasthan 30 Mar 1949, Man Singh 2 Rajpramukh; jagirs resumed 1952, privy purses abolished 1971"
   ],
   "sources": [
     "https://en.wikipedia.org/wiki/Kachhwaha",
@@ -702,7 +702,7 @@
   "verified": true,
   "uncertain": [
     "Dulha Rai dates and Amber capture (Kakil vs Maidul Rao vs Raj Dev)",
-    "Early Jaipur genealogy before Man Singh I questioned by Refaqat Ali Khan; Askaran 16/17 days 1548; Mohan Singh proclaimed ruler/regent 1818-19 unnumbered",
+    "Early Jaipur genealogy before Man Singh 1 questioned by Refaqat Ali Khan; Askaran 16/17 days 1548; Mohan Singh proclaimed ruler/regent 1818-19 unnumbered",
     "Rao Suja and Rao Tirmal exact reigns not securely given; Shekhawat early genealogy variants (Lunkaran place)",
     "Balwant Singh of Alwar joint rule end 1824 vs 1826; Alwar foundation 1770 Rajgarh vs 1775 state vs 1778 independence",
     "Kalyan Singh Sikar and Sardar Singh Khetri ruling ends 1949, titular to death 1967/1987"

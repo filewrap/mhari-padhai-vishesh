@@ -50,7 +50,7 @@
         {
           "id": "masud-1",
           "name_hi": "मसऊद प्रथम",
-          "name_en": "Masud I",
+          "name_en": "Masud 1",
           "reign_start": 1030,
           "reign_end": 1041,
           "notable": true
@@ -66,7 +66,7 @@
         {
           "id": "masud-2",
           "name_hi": "मसऊद द्वितीय",
-          "name_en": "Masud II",
+          "name_en": "Masud 2",
           "reign_start": 1048,
           "reign_end": 1048,
           "notable": false
@@ -114,7 +114,7 @@
         {
           "id": "masud-3",
           "name_hi": "मसऊद तृतीय",
-          "name_en": "Masud III",
+          "name_en": "Masud 3",
           "reign_start": 1099,
           "reign_end": 1115,
           "notable": false
@@ -167,13 +167,13 @@
   "golden_period": "Mahmud 998-1030 imperial/cultural zenith; Ibrahim 1059-1099 secondary recovery of reduced state",
   "connections": [
     "Sabuktigin married Alp Tigin's daughter",
-    "Mahmud married Farighunid and Karakhanid princesses; sister Hurra Kalji married Khwarazmshah Ma'mun II",
-    "Masud III married Seljuk Gawhar Khatun; Bahram Shah's daughter married Ghurid Qutb al-Din Muhammad, whose killing provoked Ghurid sack of Ghazni 1150-51",
+    "Mahmud married Farighunid and Karakhanid princesses; sister Hurra Kalji married Khwarazmshah Ma'mun 2",
+    "Masud 3 married Seljuk Gawhar Khatun; Bahram Shah's daughter married Ghurid Qutb al-Din Muhammad, whose killing provoked Ghurid sack of Ghazni 1150-51",
     "No verified Rajput marriage alliance found in consulted sources",
     "Somnath campaign Oct 1025-Jan 1026 crossed Thar via Lodhruva near Jaisalmer and Mallani (Barmer region); raid corridor through Rajasthan, not rule",
     "Ajmer sack 1024 disputed: Firishta says Mahmud reached abandoned Ajmer and gave up besieging fort; contemporary sources do not support sack",
     "Bahlim at Nagaur: episode attested under Bahram Shah, after 1121, temporary frontier hold/fief; 1112 conquest date impossible, duration and status disputed",
-    "Chauhan frontier wars: Ajayaraja II and Arnoraja vs Bahram Shah's generals; Vigraharaja IV took Hansi/Delhi, Khusrau Shah battle identification disputed; no proven Khusrau Malik-Chauhan war",
+    "Chauhan frontier wars: Ajayaraja 2 and Arnoraja vs Bahram Shah's generals; Vigraharaja 4 took Hansi/Delhi, Khusrau Shah battle identification disputed; no proven Khusrau Malik-Chauhan war",
     "Durable Indian rule only Punjab/Lahore (annexed c.1021); Lahore final capital until Ghurid conquest 1186, Khusrau Malik executed c.1191-92"
   ],
   "sources": [

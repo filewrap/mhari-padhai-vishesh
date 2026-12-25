@@ -1,7 +1,7 @@
 ---
 id: "devagupta-ii"
 name_hi: "देवगुप्त द्वितीय"
-name_en: "Devagupta II"
+name_en: "Devagupta 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "gupta"
 branch: "later-gupta"

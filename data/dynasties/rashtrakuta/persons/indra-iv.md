@@ -1,7 +1,7 @@
 ---
 id: "indra-iv"
 name_hi: "इंद्र चतुर्थ (दावेदार)"
-name_en: "Indra IV (claimant)"
+name_en: "Indra 4 (claimant)"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

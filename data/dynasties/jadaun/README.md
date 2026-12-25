@@ -34,7 +34,7 @@
 - अर्जुन पाल (Arjun Pal / Arjun Dev) — 1327–1361
 - विक्रमादित्य (Vikramaditya)
 - अभयचंद (Abhaychand)
-- पृथ्वीपाल (द्वितीय) (Prithvipal II)
+- पृथ्वीपाल (द्वितीय) (Prithvipal 2)
 - उदयपाल (Udaipal)
 - रुद्र प्रताप (Rudra Pratap)
 - चंद्रपाल (Chandrapal) — –1454
@@ -45,9 +45,9 @@
 - छत्र पाल (Chhatra Pal) — 1643–1655
 
 ### करौली राजधानी चरण (18 शासक, 25वें से 42वें)
-- धर्म पाल द्वितीय (Dharam Pal II) — 1655–1674
+- धर्म पाल द्वितीय (Dharam Pal 2) — 1655–1674
 - रतन पाल (Ratan Pal) — 1674–1688
-- कुंवर पाल द्वितीय (Kunwar Pal II) — 1688–1724
+- कुंवर पाल द्वितीय (Kunwar Pal 2) — 1688–1724
 - गोपाल सिंह (Gopal Singh) — 1724/1725/1734 (disputed)–1757
 - तुरसम पाल (Tursam Pal) — 1757–1772
 - माणिक पाल (Manik Pal) — 1772–1804
@@ -59,7 +59,7 @@
 - मदन पाल (Madan Pal) — 1854–1869
 - लक्ष्मण पाल (Lakshman Pal) — 1869–1869 (died before installation)
 - जयसिंह पाल (Jaisingh Pal) — 1871–1875
-- अर्जुन पाल द्वितीय (Arjun Pal II) — 1876–1886
+- अर्जुन पाल द्वितीय (Arjun Pal 2) — 1876–1886
 - भंवर पाल देव (Bhanwar Pal Deo) — 1886–1927
 - भोम पाल देव (Bhom Pal Deo) — 1927–1947
 - गणेश पाल देव (Ganesh Pal Deo) — 1947–1949 (ruling; titular to 1984)

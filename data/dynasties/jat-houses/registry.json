@@ -5,7 +5,7 @@
   "group": "india",
   "origin_summary_en": "Bharatpur: Sinsinwar Jats named from Sinsini village; Yadav/Balchand descent is unproven court legend. State formed 1722 under Badan Singh after Jat revolts against Mughals. Dholpur: Bamraulia Jats, Bamrauli origin tradition, Gohad grant c.1505 tradition not documented; Dholpur state created 1805/06 by exchange of Gohad (ceded to Scindia) as British buffer state.",
   "origin_disputed": true,
-  "founder": "Bharatpur: Badan Singh (1722); Dholpur: Kirat Singh (1805/06), Gohad line traditionally Singhandev II (1505)",
+  "founder": "Bharatpur: Badan Singh (1722); Dholpur: Kirat Singh (1805/06), Gohad line traditionally Singhandev 2 (1505)",
   "branches": [
     {
       "id": "bharatpur",
@@ -190,7 +190,7 @@
         {
           "id": "singhandev-i",
           "name_hi": "सिंहनदेव प्रथम",
-          "name_en": "Singhandev I",
+          "name_en": "Singhandev 1",
           "reign_start": "",
           "reign_end": "",
           "notable": false
@@ -198,7 +198,7 @@
         {
           "id": "singhandev-ii",
           "name_hi": "सिंहनदेव द्वितीय",
-          "name_en": "Singhandev II / Sujan Deo",
+          "name_en": "Singhandev 2 / Sujan Deo",
           "reign_start": "1505",
           "reign_end": "1524",
           "notable": true
@@ -369,7 +369,7 @@
   "total_person_count": 42,
   "golden_period": "Interpretation: Bharatpur under Suraj Mal 1755/56-1763 (NCERT: Jat power zenith, Agra Fort 1761). Dholpur State under Nihal Singh 1873-1901 (modern administration/infrastructure); house military peak earlier at Gohad under Bhim Singh (Gwalior Fort 1740-56) and Chhatar Singh (1761-67, 1780-83).",
   "connections": [
-    "Bharatpur-Jaipur: Jai Singh II besieged Thun 1716-18 (failed) and 1722 with Badan Singh; Suraj Mal aided Jaipur at Bagru 1748; Jawahar Singh defeated by Jaipur at Kama 29 Feb 1768",
+    "Bharatpur-Jaipur: Jai Singh 2 besieged Thun 1716-18 (failed) and 1722 with Badan Singh; Suraj Mal aided Jaipur at Bagru 1748; Jawahar Singh defeated by Jaipur at Kama 29 Feb 1768",
     "Bharatpur-Mughal: revolts of Gokula/Raja Ram, Agra Fort taken 12 June 1761, Jawahar took Delhi 9 Jan 1765",
     "Bharatpur-Maratha: Kumher siege repelled 1754, Panipat survivors sheltered 1761, later Scindia chauth pressure",
     "Bharatpur-British: treaty 29 Sept 1803, Laswari 1 Nov 1803, Siege of Bharatpur 1805 four assaults repulsed, treaty 17 Apr 1805 indemnity 20 lakh (7 remitted), Combermere stormed Lohagarh 18 Jan 1826",

@@ -5,7 +5,7 @@
   "group": "outside",
   "origin_summary_en": "Umayyad Caliphate (Damascus, 661-750), Banu Umayya of Quraysh; Sufyanid then Marwanid lines. Sindh campaigns ordered by al-Hajjaj ibn Yusuf, viceroy of Iraq/east, under Caliph al-Walid I. Durable rule only in Sindh/Multan; Rajasthan saw tribute claims (712-715), Junayd's brief claimed annexation of Bhinmal/Gurjaradesa and campaigns 723-726, collapse under Tamim, al-Hakam's second offensive 731-740, and loss of all Rajasthan/Gujarat gains by c.743. No durable Arab administration in Rajasthan; tax agents imply attempted fiscal control only. Place identifications (Mermad=Maru-Mada, al-Baylaman=Bhinmal, Jurz=Gurjaradesa, al-Mandal=Mandore/Okha) are modern reconstructions of varying certainty. NCERT/RBSE textbooks not directly accessed; secondary summaries only.",
   "origin_disputed": false,
-  "founder": "Mu'awiya I (caliphate); Muhammad ibn al-Qasim (Sindh province)",
+  "founder": "Mu'awiya 1 (caliphate); Muhammad ibn al-Qasim (Sindh province)",
   "branches": [
     {
       "id": "caliphs",
@@ -18,7 +18,7 @@
         {
           "id": "muawiya-i",
           "name_hi": "मुआविया प्रथम",
-          "name_en": "Mu'awiya I",
+          "name_en": "Mu'awiya 1",
           "reign_start": 661,
           "reign_end": 680,
           "notable": true
@@ -26,7 +26,7 @@
         {
           "id": "yazid-i",
           "name_hi": "यज़ीद प्रथम",
-          "name_en": "Yazid I",
+          "name_en": "Yazid 1",
           "reign_start": 680,
           "reign_end": 683,
           "notable": false
@@ -34,7 +34,7 @@
         {
           "id": "muawiya-ii",
           "name_hi": "मुआविया द्वितीय",
-          "name_en": "Mu'awiya II",
+          "name_en": "Mu'awiya 2",
           "reign_start": 683,
           "reign_end": 684,
           "notable": false
@@ -42,7 +42,7 @@
         {
           "id": "marwan-i",
           "name_hi": "मरवान प्रथम",
-          "name_en": "Marwan I",
+          "name_en": "Marwan 1",
           "reign_start": 684,
           "reign_end": 685,
           "notable": false
@@ -58,7 +58,7 @@
         {
           "id": "al-walid-i",
           "name_hi": "अल-वलीद प्रथम",
-          "name_en": "al-Walid I",
+          "name_en": "al-Walid 1",
           "reign_start": 705,
           "reign_end": 715,
           "notable": true
@@ -74,7 +74,7 @@
         {
           "id": "umar-ii",
           "name_hi": "उमर द्वितीय",
-          "name_en": "Umar II",
+          "name_en": "Umar 2",
           "reign_start": 717,
           "reign_end": 720,
           "notable": false
@@ -82,7 +82,7 @@
         {
           "id": "yazid-ii",
           "name_hi": "यज़ीद द्वितीय",
-          "name_en": "Yazid II",
+          "name_en": "Yazid 2",
           "reign_start": 720,
           "reign_end": 724,
           "notable": false
@@ -98,7 +98,7 @@
         {
           "id": "al-walid-ii",
           "name_hi": "अल-वलीद द्वितीय",
-          "name_en": "al-Walid II",
+          "name_en": "al-Walid 2",
           "reign_start": 743,
           "reign_end": 744,
           "notable": false
@@ -106,7 +106,7 @@
         {
           "id": "yazid-iii",
           "name_hi": "यज़ीद तृतीय",
-          "name_en": "Yazid III",
+          "name_en": "Yazid 3",
           "reign_start": 744,
           "reign_end": 744,
           "notable": false
@@ -122,7 +122,7 @@
         {
           "id": "marwan-ii",
           "name_hi": "मरवान द्वितीय",
-          "name_en": "Marwan II",
+          "name_en": "Marwan 2",
           "reign_start": 744,
           "reign_end": 750,
           "notable": false
@@ -273,7 +273,7 @@
   "connections": [
     "Dahir of Aror (Chach dynasty) defeated/killed June 712 (accession year disputed)",
     "Bhinmal/Gurjaradesa tribute claim 712-715, brief annexation claim 723-726 and 731-740, never durable",
-    "Resistance combined: Nagabhata I (Gwalior inscription, 9th c. retrospective), Jayabhata IV 736, Avanijanashraya Pulakeshin at Navsari 738-739 (contemporary plate), Maitraka/Med forces; Bappa Rawal tradition disputed",
+    "Resistance combined: Nagabhata 1 (Gwalior inscription, 9th c. retrospective), Jayabhata 4 736, Avanijanashraya Pulakeshin at Navsari 738-739 (contemporary plate), Maitraka/Med forces; Bappa Rawal tradition disputed",
     "No verified marriage alliance with any Indian royal house; Rani Ladi and Dahir's daughters stories Chachnama-only, disputed",
     "Sindh administration: kharaj/jizya claims, dhimmi status claim for Hindus/Buddhists disputed in scope, dirham coinage at Debal/al-Hind, Mansura foundation disputed (Amr ibn Muhammad c.730s vs Mansur ibn Jumhur late 740s)"
   ],

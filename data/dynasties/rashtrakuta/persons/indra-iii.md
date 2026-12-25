@@ -1,7 +1,7 @@
 ---
 id: "indra-iii"
 name_hi: "इंद्र तृतीय"
-name_en: "Indra III"
+name_en: "Indra 3"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

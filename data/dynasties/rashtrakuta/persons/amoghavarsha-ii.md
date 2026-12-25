@@ -1,7 +1,7 @@
 ---
 id: "amoghavarsha-ii"
 name_hi: "अमोघवर्ष द्वितीय"
-name_en: "Amoghavarsha II"
+name_en: "Amoghavarsha 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

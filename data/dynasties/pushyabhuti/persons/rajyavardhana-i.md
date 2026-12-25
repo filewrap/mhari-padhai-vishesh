@@ -1,7 +1,7 @@
 ---
 id: "rajyavardhana-i"
 name_hi: "राज्यवर्धन प्रथम"
-name_en: "Rajyavardhana I"
+name_en: "Rajyavardhana 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "pushyabhuti"
 branch: "thaneshwar-kannauj"

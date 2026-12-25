@@ -1,7 +1,7 @@
 ---
 id: "karna-i"
 name_hi: "कर्ण प्रथम"
-name_en: "Karna I"
+name_en: "Karna 1"
 childhood_name_hi: "अज्ञात — प्रमाण नहीं मिला; कर्णदेव नाम भी मिलता है"
 dynasty: "solanki"
 branch: "chaulukya-main"

@@ -1,7 +1,7 @@
 ---
 id: "krishna-iii"
 name_hi: "कृष्ण तृतीय"
-name_en: "Krishna III"
+name_en: "Krishna 3"
 childhood_name_hi: "कन्नरदेव (कन्नर)"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

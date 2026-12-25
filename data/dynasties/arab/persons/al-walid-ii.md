@@ -1,7 +1,7 @@
 ---
 id: "al-walid-ii"
 name_hi: "अल-वलीद द्वितीय"
-name_en: "al-Walid II"
+name_en: "al-Walid 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "arab"
 branch: "caliphs"

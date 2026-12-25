@@ -3,9 +3,9 @@
   "name_hi": "झाला (झालावाड़)",
   "name_en": "Jhala (Jhalawar)",
   "group": "inside",
-  "origin_summary_en": "Jhala is a Rajput clan of Kathiawar, Gujarat. Tradition derives it from Makwana Rajputs of Sindh: Harpaldev came to Gujarat c.1090-1093, served the Solanki ruler of Anhilwad Patan and received Jhalavad; capitals moved Patdi, Santalpur/Mandal, Kuva-Kanakavati, Halvad (1488), then Dhrangadhra (founded 1735, capital/fort 1741-42, permanent shift 1783); cadet Jhala states included Wadhwan, Wankaner, Limbdi, Lakhtar, Sayla, Chuda. The Kota line came from the Halvad-Wadhwan side: Bhav Singh's son Madho Singh entered Kota service (c.1696 per Shastri/Kota documents, c.1709 per Tod/Britannica - disputed), became first Jhala Faujdar of Kota under Maharao Bhim Singh I, held Nanta jagir, and his sister married Bhim Singh's heir Arjun Singh. Origin details before c.1700 are tradition, not proven; Chandravanshi vs Suryavanshi affiliation is disputed.",
+  "origin_summary_en": "Jhala is a Rajput clan of Kathiawar, Gujarat. Tradition derives it from Makwana Rajputs of Sindh: Harpaldev came to Gujarat c.1090-1093, served the Solanki ruler of Anhilwad Patan and received Jhalavad; capitals moved Patdi, Santalpur/Mandal, Kuva-Kanakavati, Halvad (1488), then Dhrangadhra (founded 1735, capital/fort 1741-42, permanent shift 1783); cadet Jhala states included Wadhwan, Wankaner, Limbdi, Lakhtar, Sayla, Chuda. The Kota line came from the Halvad-Wadhwan side: Bhav Singh's son Madho Singh entered Kota service (c.1696 per Shastri/Kota documents, c.1709 per Tod/Britannica - disputed), became first Jhala Faujdar of Kota under Maharao Bhim Singh 1, held Nanta jagir, and his sister married Bhim Singh's heir Arjun Singh. Origin details before c.1700 are tradition, not proven; Chandravanshi vs Suryavanshi affiliation is disputed.",
   "origin_disputed": true,
-  "founder": "Madho Singh I (first Jhala Faujdar of Kota); Madan Singh II (first Maharaj Rana of Jhalawar state, 1838)",
+  "founder": "Madho Singh 1 (first Jhala Faujdar of Kota); Madan Singh 2 (first Maharaj Rana of Jhalawar state, 1838)",
   "branches": [
     {
       "id": "kota-dewans",
@@ -18,7 +18,7 @@
         {
           "id": "madho-singh-i",
           "name_hi": "माधो सिंह प्रथम",
-          "name_en": "Madho Singh I",
+          "name_en": "Madho Singh 1",
           "reign_start": "c.1696 (service); Faujdar after 1707",
           "reign_end": "c.1740",
           "notable": true
@@ -26,7 +26,7 @@
         {
           "id": "madan-singh-i",
           "name_hi": "मदन सिंह प्रथम",
-          "name_en": "Madan Singh I",
+          "name_en": "Madan Singh 1",
           "reign_start": "c.1740",
           "reign_end": "c.1753",
           "notable": true
@@ -42,7 +42,7 @@
         {
           "id": "zalim-singh-i",
           "name_hi": "ज़ालिम सिंह प्रथम",
-          "name_en": "Zalim Singh I",
+          "name_en": "Zalim Singh 1",
           "reign_start": "1758 (Faujdar); regent/de facto ruler 17 Jan 1771",
           "reign_end": "1824 (15 June; 1823 in Shastri - disputed)",
           "notable": true
@@ -50,7 +50,7 @@
         {
           "id": "madho-singh-ii",
           "name_hi": "माधो सिंह द्वितीय",
-          "name_en": "Madho Singh II",
+          "name_en": "Madho Singh 2",
           "reign_start": "1820 acting; 1824 formal",
           "reign_end": "1834",
           "notable": true
@@ -58,7 +58,7 @@
         {
           "id": "madan-singh-ii",
           "name_hi": "मदन सिंह द्वितीय",
-          "name_en": "Madan Singh II",
+          "name_en": "Madan Singh 2",
           "reign_start": "26 Feb 1834 (Musahib-i-Ala, Kota)",
           "reign_end": "27 Apr 1838 (Kota office); then Jhalawar ruler",
           "notable": true
@@ -76,7 +76,7 @@
         {
           "id": "madan-singh-ii",
           "name_hi": "मदन सिंह द्वितीय",
-          "name_en": "Madan Singh II",
+          "name_en": "Madan Singh 2",
           "reign_start": "8 Apr 1838",
           "reign_end": "1845",
           "notable": true
@@ -92,7 +92,7 @@
         {
           "id": "zalim-singh-ii",
           "name_hi": "ज़ालिम सिंह द्वितीय",
-          "name_en": "Zalim Singh II",
+          "name_en": "Zalim Singh 2",
           "reign_start": "1875 (installed 24 June 1876; regency to 21 Feb 1884)",
           "reign_end": "22 Mar 1896 (deposed)",
           "notable": true
@@ -151,15 +151,15 @@
     }
   ],
   "total_person_count": 13,
-  "person_count_scope": "6 Kota dewans + 6 ruling Maharaj Ranas = 11 distinct persons (Madan Singh II is in both lists, counted once); +2 titular heads after 1948 = 13 distinct named persons. Branch person_count values sum to 14 only because of that one overlap. Ancestors Bhav Singh and the uncorroborated Madhansinhji (claimed regent 1683) are not counted; add as ancestors if scope widens. Interregnum 22 Mar 1896-1 Jan 1899 had no ruler.",
-  "golden_period": "Maharaj Rana Sir Bhawani Singh, 1899-1929 (interpretive label; no canonical 'golden period' term in sources) - famine relief 1899-1900, free education including girls' schools, Government Museum 1915, Bhawani Natyashala 1921; called builder of modern Jhalawar. Pre-state parallel: Zalim Singh I's Kota administration 1771-1824 brought Kota to prosperity, but that was Kota, not Jhalawar state.",
+  "person_count_scope": "6 Kota dewans + 6 ruling Maharaj Ranas = 11 distinct persons (Madan Singh 2 is in both lists, counted once); +2 titular heads after 1948 = 13 distinct named persons. Branch person_count values sum to 14 only because of that one overlap. Ancestors Bhav Singh and the uncorroborated Madhansinhji (claimed regent 1683) are not counted; add as ancestors if scope widens. Interregnum 22 Mar 1896-1 Jan 1899 had no ruler.",
+  "golden_period": "Maharaj Rana Sir Bhawani Singh, 1899-1929 (interpretive label; no canonical 'golden period' term in sources) - famine relief 1899-1900, free education including girls' schools, Government Museum 1915, Bhawani Natyashala 1921; called builder of modern Jhalawar. Pre-state parallel: Zalim Singh 1's Kota administration 1771-1824 brought Kota to prosperity, but that was Kota, not Jhalawar state.",
   "connections": [
-    "Kota bond: Madho Singh I's sister married Arjun Singh of Kota; Zalim Singh I was brother-in-law of Maharao Guman Singh; hereditary Jhala administration of Kota vested by Supplementary Article 20 Feb 1818 (ratified 7 Mar 1818) while sovereignty stayed with Hada Maharaos.",
-    "Mangrol 1 Oct 1821: Zalim Singh I defeated Maharao Kishore Singh II with Company troops; Nathdwara engagement 22 Nov 1821 recognised perpetual Jhala administration.",
+    "Kota bond: Madho Singh 1's sister married Arjun Singh of Kota; Zalim Singh 1 was brother-in-law of Maharao Guman Singh; hereditary Jhala administration of Kota vested by Supplementary Article 20 Feb 1818 (ratified 7 Mar 1818) while sovereignty stayed with Hada Maharaos.",
+    "Mangrol 1 Oct 1821: Zalim Singh 1 defeated Maharao Kishore Singh 2 with Company troops; Nathdwara engagement 22 Nov 1821 recognised perpetual Jhala administration.",
     "British creation: treaty with Madan Singh 8 Apr 1838, 17 parganas from Kota, tribute Rs 80,000/yr, title Maharaj Rana, 15-gun salute; Kota cession treaty 10 Apr 1838; installed at Jhalrapatan 1 Aug 1838.",
     "1857: Prithviraj Singh sheltered Europeans and tribute was remitted; Tatya Tope's force seized guns/money at Jhalrapatan (sum disputed Rs 5,00,000 vs Rs 15,00,000).",
-    "Marriages: Zalim Singh I's daughter to Bundi; Prithviraj's daughter to Alwar (1861); Zalim Singh II to Kishangarh princess (1886); Bhawani Singh to Kherli, Kota (1894); Harish Chandra to Jubbal (1940).",
-    "1899 break-up: after Zalim Singh II's deposition (22 Mar 1896) and interregnum, 15 of 17 parganas restored to Kota 1 Jan 1899; smaller Jhalawar created same day for Bhawani Singh (composition wording discrepant: Shahabad+Chaumahla vs Chaumahala, Patan and southern Suket tahsils).",
+    "Marriages: Zalim Singh 1's daughter to Bundi; Prithviraj's daughter to Alwar (1861); Zalim Singh 2 to Kishangarh princess (1886); Bhawani Singh to Kherli, Kota (1894); Harish Chandra to Jubbal (1940).",
+    "1899 break-up: after Zalim Singh 2's deposition (22 Mar 1896) and interregnum, 15 of 17 parganas restored to Kota 1 Jan 1899; smaller Jhalawar created same day for Bhawani Singh (composition wording discrepant: Shahabad+Chaumahla vs Chaumahala, Patan and southern Suket tahsils).",
     "Integration: Instrument of Accession signed 1947 (exact date not found); Rajasthan Union merger covenant 25 Mar 1948; privy purse Rs 1,36,000/yr, abolished 1971. Shahabad tehsil, a discontinuous part of Jhalawar, was absorbed into Kota district (Baran subdivision 31 Mar 1949); Kishanganj transfer from Jhalawar not verified."
   ],
   "sources": [
@@ -180,9 +180,9 @@
   "verified": true,
   "uncertain": [
     "Clan origin before c.1090, Shakti Devi legend, Jhalavad grant size, Chandravanshi vs Suryavanshi - tradition/disputed.",
-    "Madho Singh I arrival at Kota c.1696 vs c.1709; Bhav Singh exact lineage; Nanta first grant vs confirmation.",
-    "Himmat Singh kinship: Madan Singh I's brother (Shastri) vs son (RoyalArk).",
-    "Zalim Singh I death 15 June 1824 (majority) vs 1823 (Shastri); birth 1739 vs 1740.",
+    "Madho Singh 1 arrival at Kota c.1696 vs c.1709; Bhav Singh exact lineage; Nanta first grant vs confirmation.",
+    "Himmat Singh kinship: Madan Singh 1's brother (Shastri) vs son (RoyalArk).",
+    "Zalim Singh 1 death 15 June 1824 (majority) vs 1823 (Shastri); birth 1739 vs 1740.",
     "1899 smaller Jhalawar composition wording discrepant in sources.",
     "1857 money extracted by Tatya Tope: Rs 5,00,000 vs Rs 15,00,000.",
     "Exact Instrument of Accession date 1947 not found; Kishanganj transfer not verified.",

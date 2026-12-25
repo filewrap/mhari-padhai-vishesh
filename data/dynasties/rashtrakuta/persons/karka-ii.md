@@ -1,7 +1,7 @@
 ---
 id: "karka-ii"
 name_hi: "कर्क द्वितीय"
-name_en: "Karka II"
+name_en: "Karka 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "rashtrakuta"
 branch: "imperial-manyakheta"

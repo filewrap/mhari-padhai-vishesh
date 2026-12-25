@@ -1,7 +1,7 @@
 ---
 id: "vasudeva-1"
 name_hi: "वासुदेव प्रथम"
-name_en: "Vasudeva I"
+name_en: "Vasudeva 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "kushan"
 branch: "great-kushans"

@@ -1,7 +1,7 @@
 ---
 id: "bhima-i"
 name_hi: "भीमदेव प्रथम"
-name_en: "Bhima I"
+name_en: "Bhima 1"
 childhood_name_hi: "अज्ञात — प्रमाण नहीं मिला; भीमदेव नाम भी मिलता है"
 dynasty: "solanki"
 branch: "chaulukya-main"
