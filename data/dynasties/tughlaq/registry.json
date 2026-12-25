@@ -1,0 +1,135 @@
+{
+  "id": "tughlaq",
+  "name_hi": "तुग़लक़ वंश (दिल्ली सल्तनत)",
+  "name_en": "Tughlaq dynasty (Delhi Sultanate)",
+  "group": "outside",
+  "origin_summary_en": "Founder Ghazi Malik, a frontier commander under the Khaljis (warden of Dipalpur/Multan, Mongol-frontier service), seized Delhi in 1320 after defeating/killing usurper Khusro Khan and reigned as Ghiyath al-Din Tughluq. 'Tughlaq' was his personal name, not a tribal surname. Ibn Battuta reports Qarauna Turk origin (Turkic/Mongol group between Turkestan and Sindh); ancestry remains debated. Firishta's claim (father a Turco-Mongol slave of Balban, mother a Punjabi Jat) is late tradition without contemporary confirmation. NCERT Class 7 lists the dynasty 1320-1414 with 3 named rulers.",
+  "origin_disputed": true,
+  "founder": "Ghazi Malik / Ghiyath al-Din Tughluq (ग़ाज़ी मलिक / ग़ियासुद्दीन तुग़लक़), 1320",
+  "branches": [
+    {
+      "id": "delhi-main-line",
+      "name_hi": "दिल्ली मुख्य वंशावली",
+      "name_en": "Delhi main line",
+      "area": "Delhi Sultanate; in Rajasthan a corridor of garrison towns (Ajmer, Nagaur, Jalore, Didwana, Ladnun, Khatu, Sambhar) plus Mewat grant; Mewar, Sirohi, Jaisalmer effectively independent, Marwar rising after 1394/95",
+      "period": "1320-1413 (NCERT: 1320-1414)",
+      "person_count": 11,
+      "persons": [
+        {
+          "id": "ghiyath-al-din-tughluq",
+          "name_hi": "ग़ियासुद्दीन तुग़लक़",
+          "name_en": "Ghiyath al-Din Tughluq",
+          "reign_start": 1320,
+          "reign_end": 1325,
+          "notable": true
+        },
+        {
+          "id": "muhammad-bin-tughluq",
+          "name_hi": "मुहम्मद बिन तुग़लक़",
+          "name_en": "Muhammad bin Tughluq",
+          "reign_start": 1325,
+          "reign_end": 1351,
+          "notable": true
+        },
+        {
+          "id": "mahmud-ibn-muhammad",
+          "name_hi": "महमूद इब्न मुहम्मद",
+          "name_en": "Mahmud ibn Muhammad (1351 interlude, claimant)",
+          "reign_start": 1351,
+          "reign_end": 1351,
+          "notable": false
+        },
+        {
+          "id": "firuz-shah-tughlaq",
+          "name_hi": "फ़िरोज़ शाह तुग़लक़",
+          "name_en": "Firuz Shah Tughlaq",
+          "reign_start": 1351,
+          "reign_end": 1388,
+          "notable": true
+        },
+        {
+          "id": "tughluq-shah-ii",
+          "name_hi": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय",
+          "name_en": "Ghiyath al-Din Tughluq Shah II",
+          "reign_start": 1388,
+          "reign_end": 1389,
+          "notable": false
+        },
+        {
+          "id": "firuz-shah-zafar",
+          "name_hi": "फ़िरोज़ शाह ज़फ़र",
+          "name_en": "Firuz Shah Zafar (coin-attested claimant, disputed)",
+          "reign_start": 1389,
+          "reign_end": 1389,
+          "notable": false
+        },
+        {
+          "id": "abu-bakr-shah",
+          "name_hi": "अबू बक्र शाह",
+          "name_en": "Abu Bakr Shah",
+          "reign_start": 1389,
+          "reign_end": 1390,
+          "notable": false
+        },
+        {
+          "id": "muhammad-shah-iii",
+          "name_hi": "नासिरुद्दीन मुहम्मद शाह तृतीय",
+          "name_en": "Nasir al-Din Muhammad Shah III",
+          "reign_start": 1390,
+          "reign_end": 1394,
+          "notable": false
+        },
+        {
+          "id": "sikandar-shah",
+          "name_hi": "अलाउद्दीन सिकंदर शाह",
+          "name_en": "Ala al-Din Sikandar Shah",
+          "reign_start": 1394,
+          "reign_end": 1394,
+          "notable": false
+        },
+        {
+          "id": "mahmud-shah",
+          "name_hi": "नासिरुद्दीन महमूद शाह",
+          "name_en": "Nasir al-Din Mahmud Shah",
+          "reign_start": 1394,
+          "reign_end": 1413,
+          "notable": true
+        },
+        {
+          "id": "nusrat-shah",
+          "name_hi": "नासिरुद्दीन नुसरत शाह",
+          "name_en": "Nasir al-Din Nusrat Shah (rival at Firozabad, end date disputed)",
+          "reign_start": 1394,
+          "reign_end": 1398,
+          "notable": false
+        }
+      ],
+      "count_scope": "11 = standard 8 sequential sultans + 3 claimants/interludes (Mahmud ibn Muhammad 1351, coin-attested Firuz Shah Zafar 1389 disputed, rival Nusrat Shah 1394-1398 end disputed). Expanded 11 is a constructed count, not consensus. Daulat Khan Lodi 1413-1414 held Delhi but was not Tughlaq, not counted."
+    }
+  ],
+  "total_person_count": 11,
+  "golden_period": "No agreed single golden period: Muhammad bin Tughluq = territorial zenith c.1330-1335 then fragmentation; Firuz Shah = stability, canals, towns, welfare, with hereditary concessions weakening the centre; Ghiyath al-Din = founder-restorer.",
+  "connections": [
+    "Marriage: Firuz Shah's mother Bibi Naila, daughter of Rana Mall Bhatti of Abohar/Dipalpur (Afif, Tarikh-i-Firuz Shahi); Rajput/Jat label needs care, marriage predates 1320. No verified Tughlaq marriage into Mewar/Marwar ruling houses found (none found, not proof of none).",
+    "Rajasthan: Hammir recovered Chittor c.1321-1326 from Songara Chauhan Delhi vassals (Maldev and/or son Jaiza), exact year/holder disputed; Singoli capture/ransom of Muhammad bin Tughluq unproven (Persian chronicles silent; 1438 inscription attests defeat of a Muslim army only) — do not record Ajmer/Ranthambore/Nagaur cession of 1336 as fact.",
+    "Direct Delhi hold evidenced by inscriptions: Jalore mosque (Ghiyath al-Din), Ladnun 1371, Didwana 1377; Ajmer governor appointed by Ghiyath al-Din. Nagaur 1391 correction: Zafar Khan appointed to Gujarat, brother Shams Khan then governor of Nagaur; autonomous Nagaur principality 1405-07.",
+    "Mewat: Firuz Shah granted lordship to Nahar Khan 1372; Khanzada descendants ruled till Hasan Khan Mewati died at Khanwa 1527.",
+    "Marwar: Rao Chunda received/took Mandore 1394/95 (dowry vs capture traditions), repelled Tughlaq/Gujarat force 1396, took Ajmer-Nagaur corridor thereafter.",
+    "Mongols: founder's career made on Mongol frontier; Tarmashirin invasion c.1327-1329 under Muhammad, bribe-vs-repulse disputed.",
+    "Timur: Bhatner (Hanumangarh) stormed Nov 1398; battle outside Delhi 17 Dec 1398, sack over following days; Mahmud fled, dynasty never recovered.",
+    "End: Mahmud Shah died 1412/13; Daulat Khan Lodi held Delhi 1413-1414 (not Tughlaq); Khizr Khan took Delhi 1414, Sayyid dynasty, as Timurid deputy (Rayat-i-Ala)."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tughlaq",
+    "https://www.britannica.com/place/India/The-Tughluqs",
+    "https://www.metmuseum.org/toah/hd/ssar/hd_ssar.htm",
+    "https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/",
+    "https://en.wikipedia.org/wiki/Hammir_Singh",
+    "https://en.wikipedia.org/wiki/Battle_of_Singoli",
+    "https://en.wikipedia.org/wiki/Nahar_Khan",
+    "https://en.wikipedia.org/wiki/Khanzadas_of_Mewat",
+    "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
+    "http://shokoohy.com/books_4.html"
+  ],
+  "verified": true
+}

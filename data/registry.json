@@ -230,9 +230,9 @@
       "id": "tughlaq",
       "name_hi": "तुग़लक़",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 11
     },
     {
       "id": "sayyid",
