@@ -1,6 +1,347 @@
 {
   "persons": [
     {
+      "id": "bhawani-singh",
+      "name_hi": "भवानी सिंह",
+      "name_en": "Bhawani Singh",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "jhalawar-rulers",
+      "reign_start": "१ जनवरी १८९९",
+      "reign_end": "१३ अप्रैल १९२९",
+      "capital_hi": "बृजनगर (झालावाड़)",
+      "father": "छत्रसाल सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "बृजराज कँवर"
+      ],
+      "sons": [
+        "राजेंद्र सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "अंतराल (ज़ालिम सिंह द्वितीय पदच्युत १८९६)",
+      "successor": "राजेंद्र सिंह",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/bhawani-singh.md"
+    },
+    {
+      "id": "chandrajit-singh",
+      "name_hi": "चंद्रजीत सिंह",
+      "name_en": "Chandrajit Singh",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "jhalawar-titular",
+      "reign_start": "२४ अप्रैल २००४ (स्थापना ९ मई २००४)",
+      "reign_end": "वर्तमान (जीवित)",
+      "capital_hi": "झालावाड़ (पृथ्वी विलास)",
+      "father": "इंद्रजीत सिंह",
+      "mother": "स्वरूपा कुमारी",
+      "spouse": [
+        "इरा कुमारी"
+      ],
+      "sons": [
+        "दिव्योदय सिंह"
+      ],
+      "daughters": [
+        "भव्या कुमारी"
+      ],
+      "predecessor": "इंद्रजीत सिंह",
+      "successor": "कोई नहीं अभी (जीवित)",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/chandrajit-singh.md"
+    },
+    {
+      "id": "harish-chandra-singh",
+      "name_hi": "हरीश चंद्र सिंह",
+      "name_en": "Harish Chandra Singh",
+      "childhood_name_hi": "वीरेंद्र सिंह",
+      "dynasty": "झाला",
+      "branch": "jhalawar-rulers",
+      "reign_start": "२ सितंबर १९४३",
+      "reign_end": "२५ मार्च १९४८ (विलय-समझौता; शासन-सूचियाँ प्रायः १५ अगस्त १९४७ पर समाप्त)",
+      "capital_hi": "झालावाड़ (बृजनगर)",
+      "father": "राजेंद्र सिंह",
+      "mother": "महेंद्र कुमारी (हीरा कँवर)",
+      "spouse": [
+        "इला देवी"
+      ],
+      "sons": [
+        "इंद्रजीत सिंह",
+        "महिजीत सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "राजेंद्र सिंह",
+      "successor": "शासक के रूप में कोई नहीं (राज्य विलीन); घराने के प्रमुख इंद्रजीत सिंह (१९६७)",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/harish-chandra-singh.md"
+    },
+    {
+      "id": "himmat-singh",
+      "name_hi": "हिम्मत सिंह",
+      "name_en": "Himmat Singh",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "kota-dewans",
+      "reign_start": "लगभग १७५३",
+      "reign_end": "१७५८",
+      "capital_hi": "कोटा (नांता)",
+      "father": "विवादित — मदन सिंह प्रथम अथवा माधो सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "भीम सिंह",
+        "ज़ालिम सिंह प्रथम (दत्तक)"
+      ],
+      "daughters": [
+        "गंगा बाई (विवादित आरोपण)"
+      ],
+      "predecessor": "मदन सिंह प्रथम",
+      "successor": "ज़ालिम सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/himmat-singh.md"
+    },
+    {
+      "id": "indrajit-singh",
+      "name_hi": "इंद्रजीत सिंह",
+      "name_en": "Indrajit Singh",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "jhalawar-titular",
+      "reign_start": "१७ मार्च १९६७",
+      "reign_end": "२४ अप्रैल २००४",
+      "capital_hi": "झालावाड़ (पृथ्वी विलास)",
+      "father": "हरीश चंद्र सिंह",
+      "mother": "इला देवी",
+      "spouse": [
+        "स्वरूपा कुमारी"
+      ],
+      "sons": [
+        "चंद्रजीत सिंह",
+        "अपराजित सिंह"
+      ],
+      "daughters": [
+        "राजिविनी"
+      ],
+      "predecessor": "हरीश चंद्र सिंह",
+      "successor": "चंद्रजीत सिंह",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/indrajit-singh.md"
+    },
+    {
+      "id": "madan-singh-i",
+      "name_hi": "मदन सिंह प्रथम",
+      "name_en": "Madan Singh I",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "kota-dewans",
+      "reign_start": "लगभग १७४०",
+      "reign_end": "लगभग १७५३",
+      "capital_hi": "कोटा (नांता)",
+      "father": "माधो सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "हिम्मत सिंह (विवादित — पुत्र अथवा भाई)",
+        "पृथ्वी सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "माधो सिंह प्रथम",
+      "successor": "हिम्मत सिंह",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/madan-singh-i.md"
+    },
+    {
+      "id": "madan-singh-ii",
+      "name_hi": "मदन सिंह द्वितीय",
+      "name_en": "Madan Singh II",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "jhalawar-rulers",
+      "reign_start": "८ अप्रैल १८३८ (झालावाड़); इससे पूर्व २६ फरवरी १८३४ से कोटा के मुसाहिब-ए-आला",
+      "reign_end": "१८४५",
+      "capital_hi": "झालरापाटन / झालावाड़",
+      "father": "माधो सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सूरज कुमारी (पत्नी-सूची विवादित)",
+        "जैसलमेर की भाटी रानी",
+        "अमृतखेड़ी के ठाकुर की बहन",
+        "फतेह कँवर",
+        "बामोरी की कछवाहा रानी"
+      ],
+      "sons": [
+        "पृथ्वीराज सिंह",
+        "फतेह लाल"
+      ],
+      "daughters": [
+        "उदय कँवर बाई"
+      ],
+      "predecessor": "कोई नहीं (झालावाड़ पद स्थापित); कोटा पद में माधो सिंह द्वितीय",
+      "successor": "पृथ्वीराज सिंह",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/madan-singh-ii.md"
+    },
+    {
+      "id": "madho-singh-i",
+      "name_hi": "माधो सिंह प्रथम",
+      "name_en": "Madho Singh I",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "kota-dewans",
+      "reign_start": "सेवा लगभग १६९६ अथवा १७०९ (विवादित); फौजदार १७०७ के बाद",
+      "reign_end": "लगभग १७४०",
+      "capital_hi": "कोटा (नांता जागीर)",
+      "father": "भव सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "मदन सिंह प्रथम",
+        "गोपाल सिंह"
+      ],
+      "daughters": [],
+      "predecessor": "कोई नहीं (प्रथम झाला फौजदार)",
+      "successor": "मदन सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/madho-singh-i.md"
+    },
+    {
+      "id": "madho-singh-ii",
+      "name_hi": "माधो सिंह द्वितीय",
+      "name_en": "Madho Singh II",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "kota-dewans",
+      "reign_start": "१८२० (कार्यवाहक); १८२४ (औपचारिक)",
+      "reign_end": "१८३४",
+      "capital_hi": "कोटा",
+      "father": "ज़ालिम सिंह प्रथम",
+      "mother": "रणावत सरदार की पुत्री (नाम अज्ञात)",
+      "spouse": [
+        "चैन कँवरजी",
+        "दीप कँवरजी"
+      ],
+      "sons": [
+        "मदन सिंह द्वितीय"
+      ],
+      "daughters": [],
+      "predecessor": "ज़ालिम सिंह प्रथम",
+      "successor": "मदन सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/madho-singh-ii.md"
+    },
+    {
+      "id": "prithviraj-singh",
+      "name_hi": "पृथ्वीराज सिंह",
+      "name_en": "Prithviraj Singh",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "jhalawar-rulers",
+      "reign_start": "१८४५",
+      "reign_end": "२९ अगस्त १८७५",
+      "capital_hi": "झालरापाटन / झालावाड़ दुर्ग",
+      "father": "मदन सिंह द्वितीय",
+      "mother": "जैसलमेर की भाटी रानी",
+      "spouse": [
+        "जड़ाव कँवर",
+        "गोराइच की भाटी रानी",
+        "लुणावाड़ा की सोलंकी रानी"
+      ],
+      "sons": [
+        "ज़ालिम सिंह द्वितीय (दत्तक)"
+      ],
+      "daughters": [
+        "अज्ञात नाम वाली पुत्री"
+      ],
+      "predecessor": "मदन सिंह द्वितीय",
+      "successor": "ज़ालिम सिंह द्वितीय (दत्तक पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/prithviraj-singh.md"
+    },
+    {
+      "id": "rajendra-singh",
+      "name_hi": "राजेंद्र सिंह",
+      "name_en": "Rajendra Singh",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "jhalawar-rulers",
+      "reign_start": "१३ अप्रैल १९२९",
+      "reign_end": "२ सितंबर १९४३",
+      "capital_hi": "बृजनगर (झालावाड़)",
+      "father": "भवानी सिंह",
+      "mother": "बृजराज कँवर",
+      "spouse": [
+        "हीरा कँवर (महेंद्र कुमारी)"
+      ],
+      "sons": [
+        "वीरेंद्र सिंह (हरीश चंद्र सिंह)"
+      ],
+      "daughters": [],
+      "predecessor": "भवानी सिंह",
+      "successor": "हरीश चंद्र सिंह",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/rajendra-singh.md"
+    },
+    {
+      "id": "zalim-singh-i",
+      "name_hi": "ज़ालिम सिंह प्रथम",
+      "name_en": "Zalim Singh I",
+      "childhood_name_hi": "",
+      "dynasty": "झाला",
+      "branch": "kota-dewans",
+      "reign_start": "१७५८ (फौजदार); १७ जनवरी १७७१ (प्रतिनिधि/वास्तविक शासक)",
+      "reign_end": "१५ जून १८२४ (विवादित — १८२३ भी दर्ज)",
+      "capital_hi": "कोटा",
+      "father": "पृथ्वी सिंह (दत्तक पिता: हिम्मत सिंह)",
+      "mother": "शक्तावत कन्या (नाम अज्ञात)",
+      "spouse": [
+        "अज्ञात (प्रथम पत्नी)",
+        "मन्नी बाई"
+      ],
+      "sons": [
+        "माधो सिंह द्वितीय",
+        "मदन सिंह",
+        "पृथ्वीराज सिंह",
+        "गोवर्धन दास",
+        "पूरन मल"
+      ],
+      "daughters": [
+        "अजब कँवर बाई"
+      ],
+      "predecessor": "हिम्मत सिंह",
+      "successor": "माधो सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/zalim-singh-i.md"
+    },
+    {
+      "id": "zalim-singh-ii",
+      "name_hi": "ज़ालिम सिंह द्वितीय",
+      "name_en": "Zalim Singh II",
+      "childhood_name_hi": "वखत सिंह (बख्त सिंह)",
+      "dynasty": "झाला",
+      "branch": "jhalawar-rulers",
+      "reign_start": "१८७५ (स्थापना २४ जून १८७६)",
+      "reign_end": "२२ मार्च १८९६ (पदच्युत)",
+      "capital_hi": "झालरापाटन / झालावाड़ दुर्ग",
+      "father": "केशर सिंह झाला (जैविक); पृथ्वीराज सिंह (दत्तक)",
+      "mother": "मोरवी की राजकुमारी (नाम अज्ञात)",
+      "spouse": [
+        "किशनगढ़ की राठौड़ रानी",
+        "लीमड़ी की गोहिल रानी"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "पृथ्वीराज सिंह",
+      "successor": "कोई नहीं तत्काल — अंतराल १८९६–१८९९, फिर भवानी सिंह",
+      "verified": true,
+      "file": "data/dynasties/jhala/persons/zalim-singh-ii.md"
+    },
+    {
       "id": "bahlul-lodi",
       "name_hi": "बहलोल लोदी",
       "name_en": "Bahlul Lodi",

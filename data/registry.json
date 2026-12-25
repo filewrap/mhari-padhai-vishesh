@@ -87,9 +87,10 @@
       "id": "jhala",
       "name_hi": "झाला (झालावाड़)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 13
+      "person_count": 13,
+      "person_files": 13
     },
     {
       "id": "mauryan",

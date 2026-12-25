@@ -1,6 +1,516 @@
 {
   "connections": [
     {
+      "from": "bhawani-singh",
+      "to_name": "छत्रसाल सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bhawani-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhawani-singh",
+      "to_name": "अंतराल (ज़ालिम सिंह द्वितीय पदच्युत १८९६)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhawani-singh",
+      "to_name": "राजेंद्र सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bhawani-singh",
+      "to_name": "बृजराज कँवर",
+      "type": "spouse"
+    },
+    {
+      "from": "bhawani-singh",
+      "to_name": "राजेंद्र सिंह",
+      "type": "son"
+    },
+    {
+      "from": "chandrajit-singh",
+      "to_name": "इंद्रजीत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "chandrajit-singh",
+      "to_name": "स्वरूपा कुमारी",
+      "type": "mother"
+    },
+    {
+      "from": "chandrajit-singh",
+      "to_name": "इंद्रजीत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandrajit-singh",
+      "to_name": "कोई नहीं अभी (जीवित)",
+      "type": "successor"
+    },
+    {
+      "from": "chandrajit-singh",
+      "to_name": "इरा कुमारी",
+      "type": "spouse"
+    },
+    {
+      "from": "chandrajit-singh",
+      "to_name": "दिव्योदय सिंह",
+      "type": "son"
+    },
+    {
+      "from": "chandrajit-singh",
+      "to_name": "भव्या कुमारी",
+      "type": "daughter"
+    },
+    {
+      "from": "harish-chandra-singh",
+      "to_name": "राजेंद्र सिंह",
+      "type": "father"
+    },
+    {
+      "from": "harish-chandra-singh",
+      "to_name": "महेंद्र कुमारी (हीरा कँवर)",
+      "type": "mother"
+    },
+    {
+      "from": "harish-chandra-singh",
+      "to_name": "राजेंद्र सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "harish-chandra-singh",
+      "to_name": "शासक के रूप में कोई नहीं (राज्य विलीन); घराने के प्रमुख इंद्रजीत सिंह (१९६७)",
+      "type": "successor"
+    },
+    {
+      "from": "harish-chandra-singh",
+      "to_name": "इला देवी",
+      "type": "spouse"
+    },
+    {
+      "from": "harish-chandra-singh",
+      "to_name": "इंद्रजीत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "harish-chandra-singh",
+      "to_name": "महिजीत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "विवादित — मदन सिंह प्रथम अथवा माधो सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "मदन सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "ज़ालिम सिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "भीम सिंह",
+      "type": "son"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "ज़ालिम सिंह प्रथम (दत्तक)",
+      "type": "son"
+    },
+    {
+      "from": "himmat-singh",
+      "to_name": "गंगा बाई (विवादित आरोपण)",
+      "type": "daughter"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "हरीश चंद्र सिंह",
+      "type": "father"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "इला देवी",
+      "type": "mother"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "हरीश चंद्र सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "चंद्रजीत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "स्वरूपा कुमारी",
+      "type": "spouse"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "चंद्रजीत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "अपराजित सिंह",
+      "type": "son"
+    },
+    {
+      "from": "indrajit-singh",
+      "to_name": "राजिविनी",
+      "type": "daughter"
+    },
+    {
+      "from": "madan-singh-i",
+      "to_name": "माधो सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "madan-singh-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "madan-singh-i",
+      "to_name": "माधो सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "madan-singh-i",
+      "to_name": "हिम्मत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "madan-singh-i",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "madan-singh-i",
+      "to_name": "हिम्मत सिंह (विवादित — पुत्र अथवा भाई)",
+      "type": "son"
+    },
+    {
+      "from": "madan-singh-i",
+      "to_name": "पृथ्वी सिंह",
+      "type": "son"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "माधो सिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "कोई नहीं (झालावाड़ पद स्थापित); कोटा पद में माधो सिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "पृथ्वीराज सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "सूरज कुमारी (पत्नी-सूची विवादित)",
+      "type": "spouse"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "जैसलमेर की भाटी रानी",
+      "type": "spouse"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "अमृतखेड़ी के ठाकुर की बहन",
+      "type": "spouse"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "फतेह कँवर",
+      "type": "spouse"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "बामोरी की कछवाहा रानी",
+      "type": "spouse"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "पृथ्वीराज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "फतेह लाल",
+      "type": "son"
+    },
+    {
+      "from": "madan-singh-ii",
+      "to_name": "उदय कँवर बाई",
+      "type": "daughter"
+    },
+    {
+      "from": "madho-singh-i",
+      "to_name": "भव सिंह",
+      "type": "father"
+    },
+    {
+      "from": "madho-singh-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "madho-singh-i",
+      "to_name": "कोई नहीं (प्रथम झाला फौजदार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "madho-singh-i",
+      "to_name": "मदन सिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "madho-singh-i",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "madho-singh-i",
+      "to_name": "मदन सिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "madho-singh-i",
+      "to_name": "गोपाल सिंह",
+      "type": "son"
+    },
+    {
+      "from": "madho-singh-ii",
+      "to_name": "ज़ालिम सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "madho-singh-ii",
+      "to_name": "रणावत सरदार की पुत्री (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "madho-singh-ii",
+      "to_name": "ज़ालिम सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "madho-singh-ii",
+      "to_name": "मदन सिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "madho-singh-ii",
+      "to_name": "चैन कँवरजी",
+      "type": "spouse"
+    },
+    {
+      "from": "madho-singh-ii",
+      "to_name": "दीप कँवरजी",
+      "type": "spouse"
+    },
+    {
+      "from": "madho-singh-ii",
+      "to_name": "मदन सिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "मदन सिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "जैसलमेर की भाटी रानी",
+      "type": "mother"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "मदन सिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "ज़ालिम सिंह द्वितीय (दत्तक पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "जड़ाव कँवर",
+      "type": "spouse"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "गोराइच की भाटी रानी",
+      "type": "spouse"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "लुणावाड़ा की सोलंकी रानी",
+      "type": "spouse"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "ज़ालिम सिंह द्वितीय (दत्तक)",
+      "type": "son"
+    },
+    {
+      "from": "prithviraj-singh",
+      "to_name": "अज्ञात नाम वाली पुत्री",
+      "type": "daughter"
+    },
+    {
+      "from": "rajendra-singh",
+      "to_name": "भवानी सिंह",
+      "type": "father"
+    },
+    {
+      "from": "rajendra-singh",
+      "to_name": "बृजराज कँवर",
+      "type": "mother"
+    },
+    {
+      "from": "rajendra-singh",
+      "to_name": "भवानी सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "rajendra-singh",
+      "to_name": "हरीश चंद्र सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "rajendra-singh",
+      "to_name": "हीरा कँवर (महेंद्र कुमारी)",
+      "type": "spouse"
+    },
+    {
+      "from": "rajendra-singh",
+      "to_name": "वीरेंद्र सिंह (हरीश चंद्र सिंह)",
+      "type": "son"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "पृथ्वी सिंह (दत्तक पिता: हिम्मत सिंह)",
+      "type": "father"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "शक्तावत कन्या (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "हिम्मत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "माधो सिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "अज्ञात (प्रथम पत्नी)",
+      "type": "spouse"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "मन्नी बाई",
+      "type": "spouse"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "माधो सिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "मदन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "पृथ्वीराज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "गोवर्धन दास",
+      "type": "son"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "पूरन मल",
+      "type": "son"
+    },
+    {
+      "from": "zalim-singh-i",
+      "to_name": "अजब कँवर बाई",
+      "type": "daughter"
+    },
+    {
+      "from": "zalim-singh-ii",
+      "to_name": "केशर सिंह झाला (जैविक); पृथ्वीराज सिंह (दत्तक)",
+      "type": "father"
+    },
+    {
+      "from": "zalim-singh-ii",
+      "to_name": "मोरवी की राजकुमारी (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "zalim-singh-ii",
+      "to_name": "पृथ्वीराज सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "zalim-singh-ii",
+      "to_name": "कोई नहीं तत्काल — अंतराल १८९६–१८९९, फिर भवानी सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "zalim-singh-ii",
+      "to_name": "किशनगढ़ की राठौड़ रानी",
+      "type": "spouse"
+    },
+    {
+      "from": "zalim-singh-ii",
+      "to_name": "लीमड़ी की गोहिल रानी",
+      "type": "spouse"
+    },
+    {
       "from": "bahlul-lodi",
       "to_name": "मलिक काला ख़ान लोदी",
       "type": "father"
