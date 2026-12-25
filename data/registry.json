@@ -32,9 +32,10 @@
       "id": "hada-chauhan",
       "name_hi": "हाड़ा चौहान (बूंदी-कोटा)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 43
+      "person_count": 43,
+      "person_files": 43
     },
     {
       "id": "deora-chauhan",

@@ -8501,6 +8501,1771 @@
       "type": "son"
     },
     {
+      "from": "bundi-maharao-raja-ajit-singh",
+      "to_name": "महाराव राजा उम्मेद सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-ajit-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-ajit-singh",
+      "to_name": "महाराव राजा उम्मेद सिंह (पिता, पहली बार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-ajit-singh",
+      "to_name": "महाराव राजा उम्मेद सिंह (पिता, दूसरी बार)",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-ajit-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-ajit-singh",
+      "to_name": "महाराव राजा बिशन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ajit-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-maharao-raja-bahadur-singh",
+      "to_name": "महाराज धनुर्धर सिंह (कापरेन के, जन्मदाता); महाराव राजा ईश्वरी सिंह (दत्तक पिता)",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-bahadur-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-bahadur-singh",
+      "to_name": "महाराव राजा ईश्वरी सिंह (दत्तक पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-bahadur-singh",
+      "to_name": "कोई शासक उत्तराधिकारी नहीं (एकीकरण); नाममात्र रंजीत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-bahadur-singh",
+      "to_name": "रतलाम के महाराजा सज्जन सिंह की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-bahadur-singh",
+      "to_name": "रंजीत सिंह (नाममात्र उत्तराधिकारी)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-bahadur-singh",
+      "to_name": "महेन्द्र कुमारी",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "महाराव राजा अजीत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "महाराव राजा उम्मेद सिंह (दादा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "महाराव राजा रामसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "किशनगढ़ की राजकुमारी (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "अज्ञात नाम की अन्य रानियाँ",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "महाराव राजा रामसिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "महाराज गोपाल सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-bishan-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "राव राजा अनिरुद्ध सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "रानी लाड कँवर (सोलंकिनी/नाथावती)",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "राव राजा अनिरुद्ध सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "राव राजा दलेलसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "रानी अमर कँवर (आमेर की)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "रानी फूल कँवर (बेगूँ की चूंडावत)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "महाराव राजा उम्मेद सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "महाराज दीप सिंह (कापरेन के)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "राजकुमार पदम सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "राजकुमार भवानी सिंह (पितृत्व विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-budh-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "महाराज रघुराज सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "रानी सूरज कँवर",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "महाराव राजा रघुबीर सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "महाराव राजा बहादुर सिंह (दत्तक पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "महाराव राजा बहादुर सिंह (दत्तक पुत्र)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "महाराज केसरी सिंह (दत्तक पुत्र)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ishwari-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "महाराव राजा रामसिंह (दत्तक पिता बताए जाते हैं)",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "महाराव राजा रामसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "महाराव राजा ईश्वरी सिंह (भतीजा-वंश से)",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "जोधपुर की राजकुमारी (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "अज्ञात नाम की अन्य महारानियाँ",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "महाराजकुमार रघु इंदर सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-raghubir-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराव राजा बिशन सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "किशनगढ़ की रानी (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराव राजा बिशन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराव राजा रघुबीर सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महारानी गुलाब कँवर",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महारानी चंद्रभान कँवरी (नागोद की)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "नागोद की एक अन्य महारानी",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराव राजा रघुबीर सिंह (दत्तक/उत्तराधिकारी बताए जाते हैं)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराज रंगराज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराज रघुराज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराज अर्जुन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराज गोरधन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "महाराज जगन्नाथ सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-ram-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "महाराव राजा बुध सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "रानी फूल कँवर (बेगूँ की चूंडावत)",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "राव राजा दलेलसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "महाराव राजा अजीत सिंह (पहली बार), फिर पुनः स्वयं, अंत में महाराव राजा बिशन सिंह (पोता)",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "महाराव राजा अजीत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "अज्ञात नाम का एक अन्य पुत्र",
+      "type": "son"
+    },
+    {
+      "from": "bundi-maharao-raja-umaid-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "राव बीरू",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "राव बीरू",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "राव नारायणदास",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "राव नारायणदास",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "राव निर्बुध (नरबद सिंह)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-bandu",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "राव हामूजी",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "राव हामूजी",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "राव बीरू",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "राव बीरू",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "राव नीमा",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "राव जुब्दू",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-birsingh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव वीरसिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव वीरसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव बांडू",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव बांडू",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव सांदा",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव आका",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव ऊदोह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव चांदा",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव समर",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "राव अमर",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-biru",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "राव बंगा (बंबावदा के, एक परंपरा के अनुसार)",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "कोई पूर्ववर्ती बूँदी शासक नहीं (संस्थापक)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "राव नापूजी",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "राव नापूजी",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "राव हरपाल",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "राव जैतसी",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-deva",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "राव नापूजी",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "राव नापूजी",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "राव वीरसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "राव वीरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "राव लल्ला",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-hamuji",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-napuji",
+      "to_name": "राव देवा",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-napuji",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-napuji",
+      "to_name": "राव देवा",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-napuji",
+      "to_name": "राव हामूजी",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-napuji",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-napuji",
+      "to_name": "राव हामूजी",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-napuji",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-narayan-das",
+      "to_name": "राव बांडू",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-narayan-das",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-narayan-das",
+      "to_name": "राव बांडू",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-narayan-das",
+      "to_name": "राव सूरजमल",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-narayan-das",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-narayan-das",
+      "to_name": "राव सूरजमल",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-narayan-das",
+      "to_name": "महारानी सुजा बाई",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "कुंवर किशन सिंह (गुगोर के)",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "राव राजा भावसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "महाराव राजा बुध सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "रानी नाथावती (छोटी रानी)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "महाराव राजा बुध सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "कुंवर जोग सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-anirudh-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-bhao-singh",
+      "to_name": "राव राजा छत्रसाल",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-raja-bhao-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-raja-bhao-singh",
+      "to_name": "राव राजा छत्रसाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-raja-bhao-singh",
+      "to_name": "राव राजा अनिरुद्ध सिंह (भतीजा-वंश से)",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-raja-bhao-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-bhao-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-bhao-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "राव राजा सुर्जन सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "राव राजा सुर्जन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "राव राजा रतनसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "राव राजा रतनसिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "राव नारायण सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "राव केशोदास",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-bhoj-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "कुंवर गोपीनाथ सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "राव राजा रतनसिंह (दादा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "राव राजा भावसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "राव राजा भावसिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "कुंवर भीम सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "कुंवर भगवंत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "कुंवर भरत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "महारानी गंगा कँवर",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-chhatar-sal",
+      "to_name": "रानी लक्ष्मण कँवर",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "महाराज सलीम सिंह (करवर के)",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "महाराव राजा बुध सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "महाराव राजा उम्मेद सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "रानी कृष्णा कँवर (जयपुर के सवाई जयसिंह द्वितीय की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "रानी श्रृंगार कँवर (ऊनियारा की)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-dalel-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "राव राजा भोज सिंह",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "राव राजा भोज सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "राव राजा छत्रसाल (पोता)",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "कुंवर गोपीनाथ सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "राव माधो सिंह (कोटा के संस्थापक)",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "कुंवर हरि सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "कुंवर जगन्नाथ सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-ratan-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "राव निर्बुध (नरबद सिंह)",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "राव सुरतान सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "राव राजा भोज सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "राव राजा भोज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "राव दूदा",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "राव रायमल",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-raja-surjan-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-suraj-mal",
+      "to_name": "राव नारायणदास",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-suraj-mal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-suraj-mal",
+      "to_name": "राव नारायणदास",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-suraj-mal",
+      "to_name": "राव सुरतान सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-suraj-mal",
+      "to_name": "महाराणा संग्राम सिंह की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-suraj-mal",
+      "to_name": "राव सुरतान सिंह",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-suraj-mal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bundi-rao-surtan-singh",
+      "to_name": "राव सूरजमल",
+      "type": "father"
+    },
+    {
+      "from": "bundi-rao-surtan-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bundi-rao-surtan-singh",
+      "to_name": "राव सूरजमल",
+      "type": "predecessor"
+    },
+    {
+      "from": "bundi-rao-surtan-singh",
+      "to_name": "राव राजा सुर्जन सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bundi-rao-surtan-singh",
+      "to_name": "रानी सिसोदणी (कुंवर शक्त सिंह की पुत्री बताई जाती हैं)",
+      "type": "spouse"
+    },
+    {
+      "from": "bundi-rao-surtan-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "bundi-rao-surtan-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "पृथ्वी सिंह (आंता)",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "महाराव दुर्जन साल",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "महाराव छत्रसाल सिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "महाराव छत्रसाल सिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "महाराव गुमान सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-ajit-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-arjun-singh",
+      "to_name": "महाराव भीम सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-arjun-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-arjun-singh",
+      "to_name": "महाराव भीम सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-arjun-singh",
+      "to_name": "महाराव दुर्जन साल",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-arjun-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-arjun-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-arjun-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "राव राम सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "राव राम सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "महाराव अर्जुन सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "महाराव अर्जुन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "श्याम सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "महाराव दुर्जन साल",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-1",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-2",
+      "to_name": "महाराव उम्मेद सिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-2",
+      "to_name": "महाराव उम्मेद सिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-2",
+      "to_name": "कोई नहीं (शासन का अंत; बाद में नाम मात्र के महाराव बृजराज सिंह)",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-2",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-2",
+      "to_name": "बृजराज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-bhim-singh-2",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-1",
+      "to_name": "महाराव अजीत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-1",
+      "to_name": "महाराव अजीत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-1",
+      "to_name": "महाराव गुमान सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-1",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-1",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-1",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-2",
+      "to_name": "महाराव राम सिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-2",
+      "to_name": "महाराव राम सिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-2",
+      "to_name": "महाराव उम्मेद सिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-2",
+      "to_name": "करौली की राजकुमारी (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-2",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-chhatar-sal-2",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-durjan-sal",
+      "to_name": "महाराव भीम सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-durjan-sal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-durjan-sal",
+      "to_name": "महाराव अर्जुन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-durjan-sal",
+      "to_name": "महाराव अजीत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-durjan-sal",
+      "to_name": "ब्रज कँवर (उदयपुर की राजकुमारी)",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-durjan-sal",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-durjan-sal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-guman-singh",
+      "to_name": "महाराव अजीत सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-guman-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-guman-singh",
+      "to_name": "महाराव छत्रसाल सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-guman-singh",
+      "to_name": "महाराव उम्मेद सिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-guman-singh",
+      "to_name": "झाला ज़ालिमसिंह की बहन (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-guman-singh",
+      "to_name": "महाराव उम्मेद सिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-guman-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-kishor-singh-2",
+      "to_name": "महाराव उम्मेद सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-kishor-singh-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-kishor-singh-2",
+      "to_name": "महाराव उम्मेद सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-kishor-singh-2",
+      "to_name": "महाराव राम सिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-kishor-singh-2",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-kishor-singh-2",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-kishor-singh-2",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-ram-singh-2",
+      "to_name": "महाराज पृथ्वी सिंह (महाराव उम्मेद सिंह प्रथम के पुत्र और महाराव किशोर सिंह द्वितीय के छोटे भाई; कुछ पुराने विवरण इन्हें किशोर सिंह द्वितीय का पुत्र भी कहते हैं)",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-ram-singh-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-ram-singh-2",
+      "to_name": "महाराव किशोर सिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-ram-singh-2",
+      "to_name": "महाराव छत्रसाल सिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-ram-singh-2",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-ram-singh-2",
+      "to_name": "महाराव छत्रसाल सिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-ram-singh-2",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "महाराव गुमान सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "महाराव गुमान सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "महाराव किशोर सिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "महाराव किशोर सिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "महाराज पृथ्वी सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-umed-singh-1",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-maharao-umed-singh-2",
+      "to_name": "छगन सिंह (कोटड़ा)",
+      "type": "father"
+    },
+    {
+      "from": "kota-maharao-umed-singh-2",
+      "to_name": "चमन कँवर",
+      "type": "mother"
+    },
+    {
+      "from": "kota-maharao-umed-singh-2",
+      "to_name": "महाराव छत्रसाल सिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-maharao-umed-singh-2",
+      "to_name": "महाराव भीम सिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "kota-maharao-umed-singh-2",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-maharao-umed-singh-2",
+      "to_name": "महाराव भीम सिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "kota-maharao-umed-singh-2",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-rao-bishan-singh",
+      "to_name": "राव किशोर सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kota-rao-bishan-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-rao-bishan-singh",
+      "to_name": "राव किशोर सिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-rao-bishan-singh",
+      "to_name": "राव राम सिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "kota-rao-bishan-singh",
+      "to_name": "रानी रणावतजी",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-rao-bishan-singh",
+      "to_name": "पृथ्वी सिंह (आंता)",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-bishan-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-rao-jagat-singh",
+      "to_name": "राव मुकुंद सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kota-rao-jagat-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-rao-jagat-singh",
+      "to_name": "राव मुकुंद सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-rao-jagat-singh",
+      "to_name": "राव प्रेम सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kota-rao-jagat-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-rao-jagat-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-jagat-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "राव माधो सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "राव प्रेम सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "राव बिशन सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "राव बिशन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "हरनाथ सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "राव राम सिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "अर्जुन सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-kishor-singh-1",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "राव राजा रतनसिंह (बूँदी)",
+      "type": "father"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "कोई नहीं (कोटा के संस्थापक; पहले बूँदी के अधीन प्रांतीय शासन था)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "राव मुकुंद सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "राव मुकुंद सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "मोहन सिंह (पलायथा)",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "कन्ही राम (कोयला)",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "झुंझार सिंह (कोटरा)",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "राव किशोर सिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-madho-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-rao-mukund-singh",
+      "to_name": "राव माधो सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kota-rao-mukund-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-rao-mukund-singh",
+      "to_name": "राव माधो सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-rao-mukund-singh",
+      "to_name": "राव जगत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kota-rao-mukund-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-rao-mukund-singh",
+      "to_name": "राव जगत सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-mukund-singh",
+      "to_name": "हाड़ीजी रानी साहिबा (आमेर के राजा राम सिंह प्रथम से विवाह)",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-rao-prem-singh",
+      "to_name": "कन्ही राम (कोयला)",
+      "type": "father"
+    },
+    {
+      "from": "kota-rao-prem-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-rao-prem-singh",
+      "to_name": "राव जगत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-rao-prem-singh",
+      "to_name": "राव किशोर सिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "kota-rao-prem-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-rao-prem-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-prem-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kota-rao-ram-singh-1",
+      "to_name": "राव किशोर सिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kota-rao-ram-singh-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kota-rao-ram-singh-1",
+      "to_name": "राव बिशन सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kota-rao-ram-singh-1",
+      "to_name": "महाराव भीम सिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "kota-rao-ram-singh-1",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kota-rao-ram-singh-1",
+      "to_name": "महाराव भीम सिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "kota-rao-ram-singh-1",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
       "from": "aduman",
       "to_name": "अज्ञात",
       "type": "father"

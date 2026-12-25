@@ -77,7 +77,7 @@ sources: ["https://www.iranicaonline.org/articles/ala-al-din-ali/", "https://en.
 
 ## विवादित बातें और किंवदंतियां
 - पिता का नाम शुजाउद्दीन [अली](../../ghaznavid/persons/ali.md) या शुजाउद्दीन [मुहम्मद](../../ghaznavid/persons/muhammad.md), विवादित है।
-- नाम अलाउद्दीन [अली](../../ghaznavid/persons/ali.md) और ज़ियाउद्दीन अली दोनों मिलते हैं; ये एक ही व्यक्ति की दो उपाधियां हैं।
+- नाम अलाउद्दीन [अली](../../ghaznavid/persons/ali.md) और ज़ियाउद्दीन [अली](../../ghaznavid/persons/ali.md) दोनों मिलते हैं; ये एक ही व्यक्ति की दो उपाधियां हैं।
 
 ## स्रोत
 - https://www.iranicaonline.org/articles/ala-al-din-ali/

@@ -34,7 +34,7 @@ sources:
 - पुत्र: [मिहिर [भोज](../../parmar/persons/bhoja.md) ([भोज](../../parmar/persons/bhoja.md) 1)](mihira-bhoja.md)
 - पुत्री: अज्ञात/प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [नागभट्ट द्वितीय](nagabhata-2.md)
-- उत्तराधिकारी: [मिहिर भोज (भोज 1)](mihira-bhoja.md)
+- उत्तराधिकारी: [मिहिर [भोज](../../parmar/persons/bhoja.md) (भोज 1)](mihira-bhoja.md)
 
 ## शासनकाल
 - कब से कब तक: लगभग 833–836 ई.

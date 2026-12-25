@@ -5812,6 +5812,1176 @@
       "file": "data/dynasties/gurjara-pratihara/persons/yashovardhana.md"
     },
     {
+      "id": "bundi-maharao-raja-ajit-singh",
+      "name_hi": "महाराव राजा अजीत सिंह",
+      "name_en": "Maharao Raja Ajit Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1770",
+      "reign_end": "1773",
+      "capital_hi": "बूँदी",
+      "father": "महाराव राजा उम्मेद सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव राजा बिशन सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव राजा उम्मेद सिंह (पिता, पहली बार)",
+      "successor": "महाराव राजा उम्मेद सिंह (पिता, दूसरी बार)",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-ajit-singh.md"
+    },
+    {
+      "id": "bundi-maharao-raja-bahadur-singh",
+      "name_hi": "महाराव राजा बहादुर सिंह",
+      "name_en": "Maharao Raja Bahadur Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1945",
+      "reign_end": "1948",
+      "capital_hi": "बूँदी",
+      "father": "महाराज धनुर्धर सिंह (कापरेन के, जन्मदाता); महाराव राजा ईश्वरी सिंह (दत्तक पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रतलाम के महाराजा सज्जन सिंह की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "रंजीत सिंह (नाममात्र उत्तराधिकारी)"
+      ],
+      "daughters": [
+        "महेन्द्र कुमारी"
+      ],
+      "predecessor": "महाराव राजा ईश्वरी सिंह (दत्तक पिता)",
+      "successor": "कोई शासक उत्तराधिकारी नहीं (एकीकरण); नाममात्र रंजीत सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-bahadur-singh.md"
+    },
+    {
+      "id": "bundi-maharao-raja-bishan-singh",
+      "name_hi": "महाराव राजा बिशन सिंह",
+      "name_en": "Maharao Raja Bishan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1804",
+      "reign_end": "1821",
+      "capital_hi": "बूँदी",
+      "father": "महाराव राजा अजीत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "किशनगढ़ की राजकुमारी (नाम अज्ञात)",
+        "अज्ञात नाम की अन्य रानियाँ"
+      ],
+      "sons": [
+        "महाराव राजा रामसिंह",
+        "महाराज गोपाल सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव राजा उम्मेद सिंह (दादा)",
+      "successor": "महाराव राजा रामसिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-bishan-singh.md"
+    },
+    {
+      "id": "bundi-maharao-raja-budh-singh",
+      "name_hi": "महाराव राजा बुध सिंह",
+      "name_en": "Maharao Raja Budh Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1696",
+      "reign_end": "1730",
+      "capital_hi": "बूँदी",
+      "father": "राव राजा अनिरुद्ध सिंह",
+      "mother": "रानी लाड कँवर (सोलंकिनी/नाथावती)",
+      "spouse": [
+        "रानी अमर कँवर (आमेर की)",
+        "रानी फूल कँवर (बेगूँ की चूंडावत)"
+      ],
+      "sons": [
+        "महाराव राजा उम्मेद सिंह",
+        "महाराज दीप सिंह (कापरेन के)",
+        "राजकुमार पदम सिंह",
+        "राजकुमार भवानी सिंह (पितृत्व विवादित)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव राजा अनिरुद्ध सिंह",
+      "successor": "राव राजा दलेलसिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-budh-singh.md"
+    },
+    {
+      "id": "bundi-maharao-raja-ishwari-singh",
+      "name_hi": "महाराव राजा ईश्वरी सिंह",
+      "name_en": "Maharao Raja Ishwari Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1927",
+      "reign_end": "1945",
+      "capital_hi": "बूँदी",
+      "father": "महाराज रघुराज सिंह",
+      "mother": "रानी सूरज कँवर",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव राजा बहादुर सिंह (दत्तक पुत्र)",
+        "महाराज केसरी सिंह (दत्तक पुत्र)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव राजा रघुबीर सिंह",
+      "successor": "महाराव राजा बहादुर सिंह (दत्तक पुत्र)",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-ishwari-singh.md"
+    },
+    {
+      "id": "bundi-maharao-raja-raghubir-singh",
+      "name_hi": "महाराव राजा रघुबीर सिंह",
+      "name_en": "Maharao Raja Raghubir Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1889",
+      "reign_end": "1927",
+      "capital_hi": "बूँदी",
+      "father": "महाराव राजा रामसिंह (दत्तक पिता बताए जाते हैं)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जोधपुर की राजकुमारी (नाम अज्ञात)",
+        "अज्ञात नाम की अन्य महारानियाँ"
+      ],
+      "sons": [
+        "महाराजकुमार रघु इंदर सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव राजा रामसिंह",
+      "successor": "महाराव राजा ईश्वरी सिंह (भतीजा-वंश से)",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-raghubir-singh.md"
+    },
+    {
+      "id": "bundi-maharao-raja-ram-singh",
+      "name_hi": "महाराव राजा रामसिंह",
+      "name_en": "Maharao Raja Ram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1821",
+      "reign_end": "1889",
+      "capital_hi": "बूँदी",
+      "father": "महाराव राजा बिशन सिंह",
+      "mother": "किशनगढ़ की रानी (नाम अज्ञात)",
+      "spouse": [
+        "महारानी गुलाब कँवर",
+        "महारानी चंद्रभान कँवरी (नागोद की)",
+        "नागोद की एक अन्य महारानी"
+      ],
+      "sons": [
+        "महाराव राजा रघुबीर सिंह (दत्तक/उत्तराधिकारी बताए जाते हैं)",
+        "महाराज रंगराज सिंह",
+        "महाराज रघुराज सिंह",
+        "महाराज अर्जुन सिंह",
+        "महाराज गोरधन सिंह",
+        "महाराज जगन्नाथ सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव राजा बिशन सिंह",
+      "successor": "महाराव राजा रघुबीर सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-ram-singh.md"
+    },
+    {
+      "id": "bundi-maharao-raja-umaid-singh",
+      "name_hi": "महाराव राजा उम्मेद सिंह",
+      "name_en": "Maharao Raja Umaid Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1749",
+      "reign_end": "1804",
+      "capital_hi": "बूँदी",
+      "father": "महाराव राजा बुध सिंह",
+      "mother": "रानी फूल कँवर (बेगूँ की चूंडावत)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव राजा अजीत सिंह",
+        "अज्ञात नाम का एक अन्य पुत्र"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव राजा दलेलसिंह",
+      "successor": "महाराव राजा अजीत सिंह (पहली बार), फिर पुनः स्वयं, अंत में महाराव राजा बिशन सिंह (पोता)",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-maharao-raja-umaid-singh.md"
+    },
+    {
+      "id": "bundi-rao-bandu",
+      "name_hi": "राव बांडू",
+      "name_en": "Rao Bandu",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1470",
+      "reign_end": "1491",
+      "capital_hi": "बूँदी",
+      "father": "राव बीरू",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव नारायणदास",
+        "राव निर्बुध (नरबद सिंह)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव बीरू",
+      "successor": "राव नारायणदास",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-bandu.md"
+    },
+    {
+      "id": "bundi-rao-birsingh",
+      "name_hi": "राव वीरसिंह",
+      "name_en": "Rao Birsingh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1400",
+      "reign_end": "1415",
+      "capital_hi": "बूँदी",
+      "father": "राव हामूजी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव बीरू",
+        "राव नीमा",
+        "राव जुब्दू"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव हामूजी",
+      "successor": "राव बीरू",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-birsingh.md"
+    },
+    {
+      "id": "bundi-rao-biru",
+      "name_hi": "राव बीरू",
+      "name_en": "Rao Biru",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1415",
+      "reign_end": "1470",
+      "capital_hi": "बूँदी",
+      "father": "राव वीरसिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव बांडू",
+        "राव सांदा",
+        "राव आका",
+        "राव ऊदोह",
+        "राव चांदा",
+        "राव समर",
+        "राव अमर"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव वीरसिंह",
+      "successor": "राव बांडू",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-biru.md"
+    },
+    {
+      "id": "bundi-rao-deva",
+      "name_hi": "राव देवा",
+      "name_en": "Rao Deva",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1342",
+      "reign_end": "1343",
+      "capital_hi": "बूँदी",
+      "father": "राव बंगा (बंबावदा के, एक परंपरा के अनुसार)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव नापूजी",
+        "राव हरपाल",
+        "राव जैतसी"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई पूर्ववर्ती बूँदी शासक नहीं (संस्थापक)",
+      "successor": "राव नापूजी",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-deva.md"
+    },
+    {
+      "id": "bundi-rao-hamuji",
+      "name_hi": "राव हामूजी",
+      "name_en": "Rao Hamuji",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1384",
+      "reign_end": "1400",
+      "capital_hi": "बूँदी",
+      "father": "राव नापूजी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव वीरसिंह",
+        "राव लल्ला"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव नापूजी",
+      "successor": "राव वीरसिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-hamuji.md"
+    },
+    {
+      "id": "bundi-rao-napuji",
+      "name_hi": "राव नापूजी",
+      "name_en": "Rao Napuji",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1343",
+      "reign_end": "1384",
+      "capital_hi": "बूँदी",
+      "father": "राव देवा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव हामूजी"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव देवा",
+      "successor": "राव हामूजी",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-napuji.md"
+    },
+    {
+      "id": "bundi-rao-narayan-das",
+      "name_hi": "राव नारायणदास",
+      "name_en": "Rao Narayan Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1491",
+      "reign_end": "1527",
+      "capital_hi": "बूँदी",
+      "father": "राव बांडू",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव सूरजमल"
+      ],
+      "daughters": [
+        "महारानी सुजा बाई"
+      ],
+      "predecessor": "राव बांडू",
+      "successor": "राव सूरजमल",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-narayan-das.md"
+    },
+    {
+      "id": "bundi-rao-raja-anirudh-singh",
+      "name_hi": "राव राजा अनिरुद्ध सिंह",
+      "name_en": "Rao Raja Anirudh Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1682",
+      "reign_end": "1696",
+      "capital_hi": "बूँदी",
+      "father": "कुंवर किशन सिंह (गुगोर के)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी नाथावती (छोटी रानी)"
+      ],
+      "sons": [
+        "महाराव राजा बुध सिंह",
+        "कुंवर जोग सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव राजा भावसिंह",
+      "successor": "महाराव राजा बुध सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-raja-anirudh-singh.md"
+    },
+    {
+      "id": "bundi-rao-raja-bhao-singh",
+      "name_hi": "राव राजा भावसिंह",
+      "name_en": "Rao Raja Bhao Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1658",
+      "reign_end": "1682",
+      "capital_hi": "बूँदी",
+      "father": "राव राजा छत्रसाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव राजा छत्रसाल",
+      "successor": "राव राजा अनिरुद्ध सिंह (भतीजा-वंश से)",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-raja-bhao-singh.md"
+    },
+    {
+      "id": "bundi-rao-raja-bhoj-singh",
+      "name_hi": "राव राजा भोज सिंह",
+      "name_en": "Rao Raja Bhoj Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1585",
+      "reign_end": "1608",
+      "capital_hi": "बूँदी",
+      "father": "राव राजा सुर्जन सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव राजा रतनसिंह",
+        "राव नारायण सिंह",
+        "राव केशोदास"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव राजा सुर्जन सिंह",
+      "successor": "राव राजा रतनसिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-raja-bhoj-singh.md"
+    },
+    {
+      "id": "bundi-rao-raja-chhatar-sal",
+      "name_hi": "राव राजा छत्रसाल",
+      "name_en": "Rao Raja Chhatar Sal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1632",
+      "reign_end": "1658",
+      "capital_hi": "बूँदी",
+      "father": "कुंवर गोपीनाथ सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव राजा भावसिंह",
+        "कुंवर भीम सिंह",
+        "कुंवर भगवंत सिंह",
+        "कुंवर भरत सिंह"
+      ],
+      "daughters": [
+        "महारानी गंगा कँवर",
+        "रानी लक्ष्मण कँवर"
+      ],
+      "predecessor": "राव राजा रतनसिंह (दादा)",
+      "successor": "राव राजा भावसिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-raja-chhatar-sal.md"
+    },
+    {
+      "id": "bundi-rao-raja-dalel-singh",
+      "name_hi": "राव राजा दलेलसिंह",
+      "name_en": "Rao Raja Dalel Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1730",
+      "reign_end": "1749",
+      "capital_hi": "बूँदी",
+      "father": "महाराज सलीम सिंह (करवर के)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी कृष्णा कँवर (जयपुर के सवाई जयसिंह द्वितीय की पुत्री)",
+        "रानी श्रृंगार कँवर (ऊनियारा की)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव राजा बुध सिंह",
+      "successor": "महाराव राजा उम्मेद सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-raja-dalel-singh.md"
+    },
+    {
+      "id": "bundi-rao-raja-ratan-singh",
+      "name_hi": "राव राजा रतनसिंह",
+      "name_en": "Rao Raja Ratan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1608",
+      "reign_end": "1632",
+      "capital_hi": "बूँदी",
+      "father": "राव राजा भोज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कुंवर गोपीनाथ सिंह",
+        "राव माधो सिंह (कोटा के संस्थापक)",
+        "कुंवर हरि सिंह",
+        "कुंवर जगन्नाथ सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव राजा भोज सिंह",
+      "successor": "राव राजा छत्रसाल (पोता)",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-raja-ratan-singh.md"
+    },
+    {
+      "id": "bundi-rao-raja-surjan-singh",
+      "name_hi": "राव राजा सुर्जन सिंह",
+      "name_en": "Rao Raja Surjan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1554",
+      "reign_end": "1585",
+      "capital_hi": "बूँदी",
+      "father": "राव निर्बुध (नरबद सिंह)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव राजा भोज सिंह",
+        "राव दूदा",
+        "राव रायमल"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव सुरतान सिंह",
+      "successor": "राव राजा भोज सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-raja-surjan-singh.md"
+    },
+    {
+      "id": "bundi-rao-suraj-mal",
+      "name_hi": "राव सूरजमल",
+      "name_en": "Rao Suraj Mal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1527",
+      "reign_end": "1531",
+      "capital_hi": "बूँदी",
+      "father": "राव नारायणदास",
+      "mother": "अज्ञात",
+      "spouse": [
+        "महाराणा संग्राम सिंह की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "राव सुरतान सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव नारायणदास",
+      "successor": "राव सुरतान सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-suraj-mal.md"
+    },
+    {
+      "id": "bundi-rao-surtan-singh",
+      "name_hi": "राव सुरतान सिंह",
+      "name_en": "Rao Surtan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "bundi",
+      "reign_start": "1531",
+      "reign_end": "1554",
+      "capital_hi": "बूँदी",
+      "father": "राव सूरजमल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी सिसोदणी (कुंवर शक्त सिंह की पुत्री बताई जाती हैं)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव सूरजमल",
+      "successor": "राव राजा सुर्जन सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/bundi-rao-surtan-singh.md"
+    },
+    {
+      "id": "kota-maharao-ajit-singh",
+      "name_hi": "महाराव अजीत सिंह",
+      "name_en": "Maharao Ajit Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1756",
+      "reign_end": "1757",
+      "capital_hi": "कोटा",
+      "father": "पृथ्वी सिंह (आंता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव छत्रसाल सिंह प्रथम",
+        "महाराव गुमान सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव दुर्जन साल",
+      "successor": "महाराव छत्रसाल सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-ajit-singh.md"
+    },
+    {
+      "id": "kota-maharao-arjun-singh",
+      "name_hi": "महाराव अर्जुन सिंह",
+      "name_en": "Maharao Arjun Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1720",
+      "reign_end": "1723",
+      "capital_hi": "कोटा",
+      "father": "महाराव भीम सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव भीम सिंह प्रथम",
+      "successor": "महाराव दुर्जन साल",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-arjun-singh.md"
+    },
+    {
+      "id": "kota-maharao-bhim-singh-1",
+      "name_hi": "महाराव भीम सिंह प्रथम",
+      "name_en": "Maharao Bhim Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1707",
+      "reign_end": "1720",
+      "capital_hi": "कोटा",
+      "father": "राव राम सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव अर्जुन सिंह",
+        "श्याम सिंह",
+        "महाराव दुर्जन साल"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव राम सिंह प्रथम",
+      "successor": "महाराव अर्जुन सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-bhim-singh-1.md"
+    },
+    {
+      "id": "kota-maharao-bhim-singh-2",
+      "name_hi": "महाराव भीम सिंह द्वितीय",
+      "name_en": "Maharao Bhim Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1940",
+      "reign_end": "1948",
+      "capital_hi": "कोटा",
+      "father": "महाराव उम्मेद सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "बृजराज सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव उम्मेद सिंह द्वितीय",
+      "successor": "कोई नहीं (शासन का अंत; बाद में नाम मात्र के महाराव बृजराज सिंह)",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-bhim-singh-2.md"
+    },
+    {
+      "id": "kota-maharao-chhatar-sal-1",
+      "name_hi": "महाराव छत्रसाल सिंह प्रथम",
+      "name_en": "Maharao Chhatar Sal Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1757",
+      "reign_end": "1764",
+      "capital_hi": "कोटा",
+      "father": "महाराव अजीत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव अजीत सिंह",
+      "successor": "महाराव गुमान सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-chhatar-sal-1.md"
+    },
+    {
+      "id": "kota-maharao-chhatar-sal-2",
+      "name_hi": "महाराव छत्रसाल सिंह द्वितीय",
+      "name_en": "Maharao Chhatar Sal Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1866",
+      "reign_end": "1889",
+      "capital_hi": "कोटा",
+      "father": "महाराव राम सिंह द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "करौली की राजकुमारी (नाम अज्ञात)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव राम सिंह द्वितीय",
+      "successor": "महाराव उम्मेद सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-chhatar-sal-2.md"
+    },
+    {
+      "id": "kota-maharao-durjan-sal",
+      "name_hi": "महाराव दुर्जन साल",
+      "name_en": "Maharao Durjan Sal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1723",
+      "reign_end": "1756",
+      "capital_hi": "कोटा",
+      "father": "महाराव भीम सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ब्रज कँवर (उदयपुर की राजकुमारी)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव अर्जुन सिंह",
+      "successor": "महाराव अजीत सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-durjan-sal.md"
+    },
+    {
+      "id": "kota-maharao-guman-singh",
+      "name_hi": "महाराव गुमान सिंह",
+      "name_en": "Maharao Guman Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1764",
+      "reign_end": "1771",
+      "capital_hi": "कोटा",
+      "father": "महाराव अजीत सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "झाला ज़ालिमसिंह की बहन (नाम अज्ञात)"
+      ],
+      "sons": [
+        "महाराव उम्मेद सिंह प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव छत्रसाल सिंह प्रथम",
+      "successor": "महाराव उम्मेद सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-guman-singh.md"
+    },
+    {
+      "id": "kota-maharao-kishor-singh-2",
+      "name_hi": "महाराव किशोर सिंह द्वितीय",
+      "name_en": "Maharao Kishor Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1819",
+      "reign_end": "1828",
+      "capital_hi": "कोटा",
+      "father": "महाराव उम्मेद सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव उम्मेद सिंह प्रथम",
+      "successor": "महाराव राम सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-kishor-singh-2.md"
+    },
+    {
+      "id": "kota-maharao-ram-singh-2",
+      "name_hi": "महाराव राम सिंह द्वितीय",
+      "name_en": "Maharao Ram Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1828",
+      "reign_end": "1866",
+      "capital_hi": "कोटा",
+      "father": "महाराज पृथ्वी सिंह (महाराव उम्मेद सिंह प्रथम के पुत्र और महाराव किशोर सिंह द्वितीय के छोटे भाई; कुछ पुराने विवरण इन्हें किशोर सिंह द्वितीय का पुत्र भी कहते हैं)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव छत्रसाल सिंह द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव किशोर सिंह द्वितीय",
+      "successor": "महाराव छत्रसाल सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-ram-singh-2.md"
+    },
+    {
+      "id": "kota-maharao-umed-singh-1",
+      "name_hi": "महाराव उम्मेद सिंह प्रथम",
+      "name_en": "Maharao Umed Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1771",
+      "reign_end": "1819",
+      "capital_hi": "कोटा",
+      "father": "महाराव गुमान सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव किशोर सिंह द्वितीय",
+        "महाराज पृथ्वी सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव गुमान सिंह",
+      "successor": "महाराव किशोर सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-umed-singh-1.md"
+    },
+    {
+      "id": "kota-maharao-umed-singh-2",
+      "name_hi": "महाराव उम्मेद सिंह द्वितीय",
+      "name_en": "Maharao Umed Singh II",
+      "childhood_name_hi": "उदय सिंह",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1889",
+      "reign_end": "1940",
+      "capital_hi": "कोटा",
+      "father": "छगन सिंह (कोटड़ा)",
+      "mother": "चमन कँवर",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव भीम सिंह द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महाराव छत्रसाल सिंह द्वितीय",
+      "successor": "महाराव भीम सिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-maharao-umed-singh-2.md"
+    },
+    {
+      "id": "kota-rao-bishan-singh",
+      "name_hi": "राव बिशन सिंह",
+      "name_en": "Rao Bishan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1696",
+      "reign_end": "1697",
+      "capital_hi": "कोटा",
+      "father": "राव किशोर सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रानी रणावतजी"
+      ],
+      "sons": [
+        "पृथ्वी सिंह (आंता)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव किशोर सिंह प्रथम",
+      "successor": "राव राम सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-rao-bishan-singh.md"
+    },
+    {
+      "id": "kota-rao-jagat-singh",
+      "name_hi": "राव जगत सिंह",
+      "name_en": "Rao Jagat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1658",
+      "reign_end": "1683",
+      "capital_hi": "कोटा",
+      "father": "राव मुकुंद सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव मुकुंद सिंह",
+      "successor": "राव प्रेम सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-rao-jagat-singh.md"
+    },
+    {
+      "id": "kota-rao-kishor-singh-1",
+      "name_hi": "राव किशोर सिंह प्रथम",
+      "name_en": "Rao Kishor Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1684",
+      "reign_end": "1696",
+      "capital_hi": "कोटा",
+      "father": "राव माधो सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव बिशन सिंह",
+        "हरनाथ सिंह",
+        "राव राम सिंह प्रथम",
+        "अर्जुन सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव प्रेम सिंह",
+      "successor": "राव बिशन सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-rao-kishor-singh-1.md"
+    },
+    {
+      "id": "kota-rao-madho-singh",
+      "name_hi": "राव माधो सिंह",
+      "name_en": "Rao Madho Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1631",
+      "reign_end": "1648",
+      "capital_hi": "कोटा",
+      "father": "राव राजा रतनसिंह (बूँदी)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव मुकुंद सिंह",
+        "मोहन सिंह (पलायथा)",
+        "कन्ही राम (कोयला)",
+        "झुंझार सिंह (कोटरा)",
+        "राव किशोर सिंह प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई नहीं (कोटा के संस्थापक; पहले बूँदी के अधीन प्रांतीय शासन था)",
+      "successor": "राव मुकुंद सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-rao-madho-singh.md"
+    },
+    {
+      "id": "kota-rao-mukund-singh",
+      "name_hi": "राव मुकुंद सिंह",
+      "name_en": "Rao Mukund Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1648",
+      "reign_end": "1658",
+      "capital_hi": "कोटा",
+      "father": "राव माधो सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव जगत सिंह"
+      ],
+      "daughters": [
+        "हाड़ीजी रानी साहिबा (आमेर के राजा राम सिंह प्रथम से विवाह)"
+      ],
+      "predecessor": "राव माधो सिंह",
+      "successor": "राव जगत सिंह",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-rao-mukund-singh.md"
+    },
+    {
+      "id": "kota-rao-prem-singh",
+      "name_hi": "राव प्रेम सिंह",
+      "name_en": "Rao Prem Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1683",
+      "reign_end": "1684",
+      "capital_hi": "कोटा",
+      "father": "कन्ही राम (कोयला)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव जगत सिंह",
+      "successor": "राव किशोर सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-rao-prem-singh.md"
+    },
+    {
+      "id": "kota-rao-ram-singh-1",
+      "name_hi": "राव राम सिंह प्रथम",
+      "name_en": "Rao Ram Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "hada-chauhan",
+      "branch": "kota",
+      "reign_start": "1697",
+      "reign_end": "1707",
+      "capital_hi": "कोटा",
+      "father": "राव किशोर सिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महाराव भीम सिंह प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव बिशन सिंह",
+      "successor": "महाराव भीम सिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/hada-chauhan/persons/kota-rao-ram-singh-1.md"
+    },
+    {
       "id": "aduman",
       "name_hi": "अदुमन",
       "name_en": "Aduman",

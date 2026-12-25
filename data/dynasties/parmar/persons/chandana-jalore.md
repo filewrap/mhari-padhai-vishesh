@@ -33,7 +33,7 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninsc
 - उत्तराधिकारी: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
 
 ## शासनकाल
-- कब से कब तक: अज्ञात; वाक्पतिराज के बाद और देवराज से पहले, संभवतः 10वीं–11वीं शताब्दी
+- कब से कब तक: अज्ञात; वाक्पतिराज के बाद और [देवराज](../../gurjara-pratihara/persons/devaraja.md) से पहले, संभवतः 10वीं–11वीं शताब्दी
 - कुल कितने वर्ष: अज्ञात
 - राजधानी: जालोर
 - राज्याभिषेक: अज्ञात; अभिलेख में तिथि नहीं मिली
