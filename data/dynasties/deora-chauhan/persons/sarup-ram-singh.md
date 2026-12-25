@@ -82,6 +82,6 @@ sources: ["https://www.royalark.net/India/sirohi7.htm", "https://en.wikipedia.or
 
 ## स्रोत
 - रॉयल आर्क, सिरोही देवड़ा वंशावली, भाग 7 — https://www.royalark.net/India/sirohi7.htm
-- स्वरूप रामसिंह, विकिपीडिया — https://en.wikipedia.org/wiki/Sarup_Ram_Singh
+- स्वरूप [राम](../../solanki/persons/rama-vaghela.md)सिंह, विकिपीडिया — https://en.wikipedia.org/wiki/Sarup_Ram_Singh
 - राजपूत प्रांत, सिरोही रियासत पृष्ठ — https://rajputs.net/view/sirohi
 - एनसीईआरटी या राजस्थान बोर्ड का देवड़ा वंश पर खुला पाठ उपलब्ध नहीं हुआ; बोर्ड सामग्री में केवल सिरोही विलय का उल्लेख मिला।

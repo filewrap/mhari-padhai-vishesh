@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [महाराव राजा अजीत सिंह](bundi-maharao-raja-ajit-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: किशनगढ़ की राजकुमारी (नाम अज्ञात), अज्ञात नाम की अन्य रानियाँ
-- पुत्र: [महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)सिंह](bundi-maharao-raja-ram-singh.md), महाराज गोपाल सिंह
+- पुत्र: [महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)सिंह](bundi-maharao-raja-ram-singh.md), महाराज [गोपाल सिंह](../../jadaun/persons/gopal-singh-karauli.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [महाराव राजा उम्मेद सिंह](bundi-maharao-raja-umaid-singh.md) (दादा)
 - उत्तराधिकारी: महाराव राजा [राम](../../solanki/persons/rama-vaghela.md)सिंह

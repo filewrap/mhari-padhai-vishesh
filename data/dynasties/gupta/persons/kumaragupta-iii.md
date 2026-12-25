@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Kumaragupta_III", "https://www.scribd.c
 - पिता: [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त।
 - माता: मित्रदेवी, जिन्हें श्रीमित्रदेवी भी कहा गया है, भितरी मुद्रा से।
 - पत्नी/पति: अज्ञात।
-- पुत्र: [विष्णुगुप्त](vishnugupta.md)। [विष्णुगुप्त](vishnugupta.md) की नालंदा मुद्रा के अनुसार वे कुमारगुप्त के पुत्र और [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त के पौत्र थे। मुद्रा कड़ी [पुरुगुप्त](purugupta.md), नरसिंहगुप्त, कुमारगुप्त, [विष्णुगुप्त](vishnugupta.md) है।
+- पुत्र: [विष्णुगुप्त](vishnugupta.md)। [विष्णुगुप्त](vishnugupta.md) की नालंदा मुद्रा के अनुसार वे कुमारगुप्त के पुत्र और [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त के पौत्र थे। मुद्रा कड़ी [पुरुगुप्त](purugupta.md), [नरसिंह](../../kachhwaha/persons/narsingh.md)गुप्त, कुमारगुप्त, [विष्णुगुप्त](vishnugupta.md) है।
 - पुत्री: अज्ञात।
 - पूर्ववर्ती शासक: नरसिंहगुप्त।
 - उत्तराधिकारी: [विष्णुगुप्त](vishnugupta.md)।

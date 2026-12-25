@@ -10789,6 +10789,1102 @@
       "file": "data/dynasties/indo-greek/persons/zoilos-ii.md"
     },
     {
+      "id": "aasal-dev",
+      "name_hi": "आसल देव",
+      "name_en": "Aasal Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "बापल देव (वंश-क्रम अनुसार)",
+      "successor": "सहस देव (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/aasal-dev.md"
+    },
+    {
+      "id": "abhaychand",
+      "name_hi": "अभयचंद",
+      "name_en": "Abhaychand",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "करौली (वंशावली-क्रम के अनुसार)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "विक्रमादित्य",
+      "successor": "पृथ्वीपाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/abhaychand.md"
+    },
+    {
+      "id": "ajaypal",
+      "name_hi": "अजयपाल",
+      "name_en": "Ajaypal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "कुमारपाल (वंश-क्रम अनुसार)",
+      "successor": "हरिपाल (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/ajaypal.md"
+    },
+    {
+      "id": "amolak-pal",
+      "name_hi": "अमोलक पाल",
+      "name_en": "Amolak Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1804",
+      "reign_end": "1805",
+      "capital_hi": "करौली",
+      "father": "माणिक पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जावली के राजा बहादुर सिंह की बड़ी पुत्री"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "माणिक पाल",
+      "successor": "हरबख्श पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/amolak-pal.md"
+    },
+    {
+      "id": "anangapal",
+      "name_hi": "अनंगपाल",
+      "name_en": "Anangapal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "सहनपाल (वंश-क्रम अनुसार)",
+      "successor": "पृथ्वीपाल (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/anangapal.md"
+    },
+    {
+      "id": "arjun-pal-ii",
+      "name_hi": "अर्जुन पाल द्वितीय",
+      "name_en": "Arjun Pal II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1876",
+      "reign_end": "1886",
+      "capital_hi": "करौली",
+      "father": "मंगल पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सूरज कंवरजी (नरवर की कछवाही/राजावतजी)"
+      ],
+      "sons": [
+        "भंवर पाल देव (गोद-पुत्र; जैविक पिता दुर्जन पाल)"
+      ],
+      "daughters": [],
+      "predecessor": "जयसिंह पाल",
+      "successor": "भंवर पाल देव",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/arjun-pal-ii.md"
+    },
+    {
+      "id": "arjun-pal",
+      "name_hi": "अर्जुन पाल",
+      "name_en": "Arjun Pal / Arjun Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "1327",
+      "reign_end": "1361",
+      "capital_hi": "करौली (कल्याणपुरी); इससे पहले मंडरायल, तहनगढ़ और उतगीर से जुड़ाव बताया जाता है",
+      "father": "गुघल देव (गोकुल देव)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "गुघल देव",
+      "successor": "विक्रमादित्य",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/arjun-pal.md"
+    },
+    {
+      "id": "bapal-dev",
+      "name_hi": "बापल देव",
+      "name_en": "Bapal Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "त्रिलोकपाल (वंश-क्रम अनुसार)",
+      "successor": "आसल देव (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/bapal-dev.md"
+    },
+    {
+      "id": "bhanwar-pal",
+      "name_hi": "भंवर पाल देव",
+      "name_en": "Bhanwar Pal Deo",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1886",
+      "reign_end": "1927",
+      "capital_hi": "करौली",
+      "father": "दुर्जन पाल (पदमपुरा के राव; गोद-पिता अर्जुन पाल द्वितीय)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "हाड़िजी (कोयला के अपजी अजीत सिंह की पुत्री, 1878)",
+        "शेखावतजी/चांद कंवरजी (खंडेला-वरिष्ठ के राजा कुशल सिंह की पुत्री, 1880)",
+        "शेखावतजी/छत्र कंवरजी (मंडावा-वरिष्ठ के ठाकुर अजीत सिंह की पुत्री, 1889)",
+        "सज्जन कुमारी (बनेरा के राजा अक्षय सिंह की पुत्री)",
+        "गौड़जी/गोविंद कंवरजी (श्योपुर के राजा की पुत्री, 1900)",
+        "सेंगरजी (जगमनपुर के राजा रूप शाह की पुत्री)"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "अर्जुन पाल द्वितीय",
+      "successor": "भोम पाल देव",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/bhanwar-pal.md"
+    },
+    {
+      "id": "bharat-pal",
+      "name_hi": "भरत पाल",
+      "name_en": "Bharat Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1852",
+      "reign_end": "1854",
+      "capital_hi": "करौली",
+      "father": "अज्ञात (गोद-पिता नरसिंह पाल)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "नरसिंह पाल",
+      "successor": "मदन पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/bharat-pal.md"
+    },
+    {
+      "id": "bhom-pal",
+      "name_hi": "भोम पाल देव",
+      "name_en": "Bhom Pal Deo",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1927",
+      "reign_end": "1947",
+      "capital_hi": "करौली",
+      "father": "सुजान पाल (पदमपुरा के ठाकुर; एक विवरण में सुगन पाल)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "भगवान सिंह की पुत्री (नाम अज्ञात)",
+        "भगवान सिंह की बहन (नाम अज्ञात)",
+        "चिमन सिंह तंवर (मुंडिया, अलवर) की पुत्री"
+      ],
+      "sons": [
+        "गणेश पाल देव"
+      ],
+      "daughters": [
+        "ज्येष्ठ पुत्री (नाम अज्ञात, पिता से पहले मृत्यु)",
+        "अनूप कंवरजी"
+      ],
+      "predecessor": "भंवर पाल देव",
+      "successor": "गणेश पाल देव",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/bhom-pal.md"
+    },
+    {
+      "id": "brahmapala",
+      "name_hi": "ब्रह्मपाल",
+      "name_en": "Brahmapala / Ichhapal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "लगभग 900",
+      "reign_end": "",
+      "capital_hi": "मथुरा (परंपरा अनुसार)",
+      "father": "अज्ञात (कुछ परंपराओं में इच्छापाल)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "अज्ञात",
+      "successor": "जयेंद्रपाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/brahmapala.md"
+    },
+    {
+      "id": "chandrapal",
+      "name_hi": "चंद्रपाल",
+      "name_en": "Chandrapal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "1449",
+      "reign_end": "1454",
+      "capital_hi": "करौली; पराजय के बाद ऊंटगढ़",
+      "father": "रुद्र प्रताप",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रुद्र प्रताप",
+      "successor": "गोपाल दास",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/chandrapal.md"
+    },
+    {
+      "id": "chhatra-pal",
+      "name_hi": "छत्र पाल",
+      "name_en": "Chhatra Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "1643",
+      "reign_end": "1655",
+      "capital_hi": "बहादुरपुर",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "धर्म पाल द्वितीय (शासक बने)",
+        "राव भूप पाल (इनायती के राव बने)"
+      ],
+      "daughters": [
+        "आनंद कंवरजी (विवाह बूंदी के राव राजा छत्र साल से)"
+      ],
+      "predecessor": "जगमन",
+      "successor": "धर्म पाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/chhatra-pal.md"
+    },
+    {
+      "id": "dharam-pal-ii",
+      "name_hi": "धर्म पाल द्वितीय",
+      "name_en": "Dharam Pal II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1655",
+      "reign_end": "1674",
+      "capital_hi": "करौली",
+      "father": "छत्र पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "रतन पाल",
+        "कीर्ति पाल",
+        "भोज पाल",
+        "आनंद पाल"
+      ],
+      "daughters": [],
+      "predecessor": "छत्र पाल",
+      "successor": "रतन पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/dharam-pal-ii.md"
+    },
+    {
+      "id": "dwarka-das",
+      "name_hi": "द्वारका दास",
+      "name_en": "Dwarka Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "गोपाल दास",
+      "successor": "मुकुंद दास",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/dwarka-das.md"
+    },
+    {
+      "id": "ganesh-pal-deo",
+      "name_hi": "गणेश पाल देव",
+      "name_en": "Ganesh Pal Deo",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1947",
+      "reign_end": "1949",
+      "capital_hi": "करौली",
+      "father": "भोम पाल देव",
+      "mother": "तंवरजी (चिमन सिंह तंवर की पुत्री)",
+      "spouse": [
+        "चौहानजी (ओएल व कैमहरा के राजा कृष्ण दत्त सिंह की पुत्री)",
+        "जस कंवर (खंडेला-वरिष्ठ के राजा हमीर सिंह की पुत्री)"
+      ],
+      "sons": [
+        "ब्रिजेंद्र पाल देव",
+        "सुरेंद्र पाल देव"
+      ],
+      "daughters": [
+        "ब्रिजराजनंदिनी देवी"
+      ],
+      "predecessor": "भोम पाल देव",
+      "successor": "कृष्ण चंद्र पाल देव (पौत्र, नाममात्र प्रमुख)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/ganesh-pal-deo.md"
+    },
+    {
+      "id": "gopal-das",
+      "name_hi": "गोपाल दास",
+      "name_en": "Gopal Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "अज्ञात (16वीं शताब्दी)",
+      "reign_end": "अज्ञात",
+      "capital_hi": "बहादुरपुर और करौली (क्रम विवादित)",
+      "father": "अज्ञात; चंद्रपाल के पुत्र या पौत्र बताए जाते हैं",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "चंद्रपाल",
+      "successor": "द्वारका दास",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/gopal-das.md"
+    },
+    {
+      "id": "gopal-singh-karauli",
+      "name_hi": "गोपाल सिंह",
+      "name_en": "Gopal Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1724/1725/1734",
+      "reign_end": "1757",
+      "capital_hi": "करौली",
+      "father": "कुंवर पाल द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "कुंवर पाल द्वितीय",
+      "successor": "तुरसम पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/gopal-singh-karauli.md"
+    },
+    {
+      "id": "gughal-dev",
+      "name_hi": "गुघल देव (गोकुल देव)",
+      "name_en": "Gughal Dev / Gokul Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अर्जुन पाल (शासक बने)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सहस देव",
+      "successor": "अर्जुन पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/gughal-dev.md"
+    },
+    {
+      "id": "harbaksh-pal",
+      "name_hi": "हरबख्श पाल",
+      "name_en": "Harbaksh Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1805",
+      "reign_end": "1837/1838",
+      "capital_hi": "करौली",
+      "father": "माणिक पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "किशन कंवरजी",
+        "कुशल कंवरजी",
+        "ईसरदा के राजा अभय सिंह की पुत्री"
+      ],
+      "sons": [
+        "प्रताप पाल (गोद लिए)"
+      ],
+      "daughters": [],
+      "predecessor": "अमोलक पाल",
+      "successor": "प्रताप पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/harbaksh-pal.md"
+    },
+    {
+      "id": "haripal",
+      "name_hi": "हरिपाल",
+      "name_en": "Haripal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "अजयपाल (वंश-क्रम अनुसार)",
+      "successor": "सहनपाल (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/haripal.md"
+    },
+    {
+      "id": "jagman",
+      "name_hi": "जगमन (जगमणि)",
+      "name_en": "Jagman / Jagmani",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मुकुंद दास",
+      "successor": "छत्र पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/jagman.md"
+    },
+    {
+      "id": "jaisingh-pal",
+      "name_hi": "जयसिंह पाल",
+      "name_en": "Jaisingh Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1871",
+      "reign_end": "1875",
+      "capital_hi": "करौली",
+      "father": "नारायण पाल (हाड़ोती)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "लक्ष्मण पाल",
+      "successor": "अर्जुन पाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/jaisingh-pal.md"
+    },
+    {
+      "id": "jayendrapala",
+      "name_hi": "जयेंद्रपाल",
+      "name_en": "Jayendrapala / Jaitapal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात (मथुरा क्षेत्र की परंपरा)",
+      "father": "अज्ञात (कुछ परंपराओं में ब्रह्मपाल, कुछ में विनायकपाल)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "विजयपाल (परंपरा अनुसार)"
+      ],
+      "daughters": [],
+      "predecessor": "ब्रह्मपाल",
+      "successor": "विजयपाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/jayendrapala.md"
+    },
+    {
+      "id": "kumarpala",
+      "name_hi": "कुमारपाल (कुंवरपाल)",
+      "name_en": "Kumarpala / Kunwarpal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "1195/1196",
+      "capital_hi": "बयाना और तहनगढ़/तिमनगढ़",
+      "father": "अज्ञात (कुछ परंपराओं में धर्मपाल)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "तहनपाल (वंश-क्रम अनुसार)",
+      "successor": "अजयपाल (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/kumarpala.md"
+    },
+    {
+      "id": "kunwar-pal-ii",
+      "name_hi": "कुंवर पाल द्वितीय",
+      "name_en": "Kunwar Pal II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1688",
+      "reign_end": "1724",
+      "capital_hi": "करौली",
+      "father": "रतन पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "गोपाल सिंह",
+        "सोम पाल"
+      ],
+      "daughters": [
+        "इंद्र कंवरजी"
+      ],
+      "predecessor": "रतन पाल",
+      "successor": "गोपाल सिंह",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/kunwar-pal-ii.md"
+    },
+    {
+      "id": "lakshman-pal",
+      "name_hi": "लक्ष्मण पाल",
+      "name_en": "Lakshman Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1869",
+      "reign_end": "1869",
+      "capital_hi": "करौली",
+      "father": "बिशन पाल (हाड़ोती; मदन पाल के सगे भाई)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "मदन पाल",
+      "successor": "जयसिंह पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/lakshman-pal.md"
+    },
+    {
+      "id": "madan-pal",
+      "name_hi": "मदन पाल",
+      "name_en": "Madan Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1854",
+      "reign_end": "1869",
+      "capital_hi": "करौली",
+      "father": "सुंदर पाल (हाड़ोती)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "वृषभान सिंह तंवर की पुत्री (नाम अज्ञात)",
+        "फूल कुंवर (सिरोही के महाराव शिव सिंह की छठी पुत्री)"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "भरत पाल",
+      "successor": "लक्ष्मण पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/madan-pal.md"
+    },
+    {
+      "id": "manik-pal",
+      "name_hi": "माणिक पाल",
+      "name_en": "Manik Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1772",
+      "reign_end": "1804",
+      "capital_hi": "करौली",
+      "father": "तुरसम पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "फतेह कंवरजी",
+        "हरि कंवरजी"
+      ],
+      "sons": [
+        "अमोलक पाल",
+        "हरबख्श पाल"
+      ],
+      "daughters": [
+        "इंद्र कंवरजी",
+        "अमृत कंवरजी",
+        "अज्ञात नाम"
+      ],
+      "predecessor": "तुरसम पाल",
+      "successor": "अमोलक पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/manik-pal.md"
+    },
+    {
+      "id": "mukund-das",
+      "name_hi": "मुकुंद दास",
+      "name_en": "Mukund Das",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "द्वारका दास",
+      "successor": "जगमन",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/mukund-das.md"
+    },
+    {
+      "id": "narsingh-pal",
+      "name_hi": "नरसिंह पाल",
+      "name_en": "Narsingh Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1849/1850",
+      "reign_end": "1852",
+      "capital_hi": "करौली",
+      "father": "अज्ञात (हाड़ोती शाखा से गोद; गोद-पिता प्रताप पाल)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "भरत पाल (गोद-पुत्र, दूर का संबंधी)"
+      ],
+      "daughters": [],
+      "predecessor": "प्रताप पाल",
+      "successor": "भरत पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/narsingh-pal.md"
+    },
+    {
+      "id": "pratap-pal",
+      "name_hi": "प्रताप पाल",
+      "name_en": "Pratap Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1837/1838",
+      "reign_end": "1848/1849",
+      "capital_hi": "करौली",
+      "father": "अमीर पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "तखत कुमारी",
+        "नवल कंवरजी"
+      ],
+      "sons": [
+        "नरसिंह पाल (गोद लिए)"
+      ],
+      "daughters": [
+        "जादौनजी"
+      ],
+      "predecessor": "हरबख्श पाल",
+      "successor": "नरसिंह पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/pratap-pal.md"
+    },
+    {
+      "id": "prithvipal-1",
+      "name_hi": "पृथ्वीपाल",
+      "name_en": "Prithvipal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "अनंगपाल (वंश-क्रम अनुसार)",
+      "successor": "राजापाल (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/prithvipal-1.md"
+    },
+    {
+      "id": "prithvipal-2",
+      "name_hi": "पृथ्वीपाल (द्वितीय)",
+      "name_en": "Prithvipal II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "करौली (वंशावली-क्रम के अनुसार)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अभयचंद",
+      "successor": "उदयपाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/prithvipal-2.md"
+    },
+    {
+      "id": "rajapal",
+      "name_hi": "राजापाल",
+      "name_en": "Rajapal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "पृथ्वीपाल (वंश-क्रम अनुसार)",
+      "successor": "त्रिलोकपाल (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/rajapal.md"
+    },
+    {
+      "id": "ratan-pal",
+      "name_hi": "रतन पाल",
+      "name_en": "Ratan Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1674",
+      "reign_end": "1688",
+      "capital_hi": "करौली",
+      "father": "धर्म पाल द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कुंवर पाल द्वितीय"
+      ],
+      "daughters": [
+        "श्याम कंवरजी"
+      ],
+      "predecessor": "धर्म पाल द्वितीय",
+      "successor": "कुंवर पाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/ratan-pal.md"
+    },
+    {
+      "id": "rudra-pratap",
+      "name_hi": "रुद्र प्रताप",
+      "name_en": "Rudra Pratap",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "1449",
+      "capital_hi": "करौली (वंशावली-क्रम के अनुसार)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "चंद्रपाल (शासक बने)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "उदयपाल",
+      "successor": "चंद्रपाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/rudra-pratap.md"
+    },
+    {
+      "id": "sahanpal",
+      "name_hi": "सहनपाल",
+      "name_en": "Sahanpal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "हरिपाल (वंश-क्रम अनुसार)",
+      "successor": "अनंगपाल (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/sahanpal.md"
+    },
+    {
+      "id": "sahas-dev",
+      "name_hi": "सहस देव",
+      "name_en": "Sahas Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "आसल देव",
+      "successor": "गुघल देव",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/sahas-dev.md"
+    },
+    {
+      "id": "tahanpala",
+      "name_hi": "तहनपाल (टीमन पाल)",
+      "name_en": "Tahanpala / Timan Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "लगभग 1058/1093",
+      "reign_end": "1140/1159",
+      "capital_hi": "तहनगढ़/तिमनगढ़ (त्रिभुवनगिरि)",
+      "father": "विजयपाल (परंपरा अनुसार)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "धर्मपाल (कुछ परंपराओं में; पंजी में अलग व्यक्ति नहीं)"
+      ],
+      "daughters": [],
+      "predecessor": "विजयपाल",
+      "successor": "कुमारपाल (वंश-क्रम अनुसार; कुछ परंपराओं में पौत्र)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/tahanpala.md"
+    },
+    {
+      "id": "trilokpal",
+      "name_hi": "त्रिलोकपाल",
+      "name_en": "Trilokpal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "राजापाल (वंश-क्रम अनुसार)",
+      "successor": "बापल देव (वंश-क्रम अनुसार)",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/trilokpal.md"
+    },
+    {
+      "id": "tursam-pal",
+      "name_hi": "तुरसम पाल",
+      "name_en": "Tursam Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "karauli-capital",
+      "reign_start": "1757",
+      "reign_end": "1772",
+      "capital_hi": "करौली",
+      "father": "सोम पाल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "माणिक पाल",
+        "जवाहर पाल"
+      ],
+      "daughters": [],
+      "predecessor": "गोपाल सिंह",
+      "successor": "माणिक पाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/tursam-pal.md"
+    },
+    {
+      "id": "udaipal",
+      "name_hi": "उदयपाल",
+      "name_en": "Udaipal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "करौली (वंशावली-क्रम के अनुसार)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "पृथ्वीपाल द्वितीय",
+      "successor": "रुद्र प्रताप",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/udaipal.md"
+    },
+    {
+      "id": "vijaypala-bayana",
+      "name_hi": "विजयपाल (बिजय पाल)",
+      "name_en": "Vijaypala / Bijai Pal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "लगभग 995/1040",
+      "reign_end": "",
+      "capital_hi": "बयाना (श्रीपथ/विजयमंदिरगढ़)",
+      "father": "जयेंद्रपाल (परंपरा अनुसार)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "तहनपाल (ज्येष्ठ पुत्र, परंपरा अनुसार)"
+      ],
+      "daughters": [],
+      "predecessor": "जयेंद्रपाल",
+      "successor": "तहनपाल",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/vijaypala-bayana.md"
+    },
+    {
+      "id": "vikramaditya-jadaun",
+      "name_hi": "विक्रमादित्य",
+      "name_en": "Vikramaditya",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "jadaun",
+      "branch": "bayana-early",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "करौली (वंशावली-क्रम के अनुसार)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अर्जुन पाल",
+      "successor": "अभयचंद",
+      "verified": true,
+      "file": "data/dynasties/jadaun/persons/vikramaditya-jadaun.md"
+    },
+    {
       "id": "abhay-chander",
       "name_hi": "अभय चंद्र",
       "name_en": "Abhay Chander",

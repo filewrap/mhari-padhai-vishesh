@@ -86,9 +86,10 @@
       "id": "jadaun",
       "name_hi": "जादौन (करौली)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 46
+      "person_count": 46,
+      "person_files": 46
     },
     {
       "id": "jhala",

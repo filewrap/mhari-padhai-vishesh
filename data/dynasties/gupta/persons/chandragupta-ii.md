@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.globalsecurity.org/military/world/india/history-gupta.htm", "https://iaspoint.com/chandragupta-ii-vikramaditya/", "https://www.livehistoryindia.com/story/eras/the-bayana-hoard-of-gupta-coins", "https://www.csirs.org.in/uploads/paper_pdf/prabhavati-gupta-the-regent-queen-of-vakataka-dynasty.pdf", "https://indike.org/pramana/ins.general.jayaswal-1933.c15", "https://archive.org/stream/ncert-lehs1/lehs102_djvu.txt"]
 ---
 
-# चंद्रगुप्त द्वितीय विक्रमादित्य
+# चंद्रगुप्त द्वितीय [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला। अन्य नाम और उपाधियां विक्रमादित्य, शकारि परंपरा में, [देवराज](../../gurjara-pratihara/persons/devaraja.md) अथवा देवगुप्त कुछ अभिलेखों में, नरेंद्रचंद्र और परमभागवत हैं।

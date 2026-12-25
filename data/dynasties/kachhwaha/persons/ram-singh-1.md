@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.or
 ## क्या किया
 - पिता के बाद राजा बने, परंतु शिवाजी के भागने के आरोप से औरंगजेब ने जागीर छीनी।
 - क्षमा के बाद असम अभियान पर भेजे गए।
-- पुत्र [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md) शासक नहीं बने; पौत्र बिशन सिंह शासक बने।
+- पुत्र [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md) शासक नहीं बने; पौत्र [बिशन सिंह](bishan-singh.md) शासक बने।
 
 ## निर्माण कार्य
 - महल: निश्चित निर्माण प्रमाण नहीं मिला

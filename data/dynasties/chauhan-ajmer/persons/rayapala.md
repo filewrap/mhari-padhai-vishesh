@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पिता: [रत्नपाल](ratnapala.md)
 - माता: अज्ञात
 - पत्नी/पति: पद्मलादेवी, मनलादेवी
-- पुत्र: सहजपाल, सहनपाल, रुद्रपाल, अमृतपाल
+- पुत्र: सहजपाल, [सहनपाल](../../jadaun/persons/sahanpal.md), रुद्रपाल, अमृतपाल
 - पुत्री: प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [रत्नपाल](ratnapala.md)
 - उत्तराधिकारी: [कटुकराज](katukaraja.md)

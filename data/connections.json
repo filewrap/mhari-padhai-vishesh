@@ -15841,6 +15841,1426 @@
       "type": "daughter"
     },
     {
+      "from": "aasal-dev",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "aasal-dev",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "aasal-dev",
+      "to_name": "बापल देव (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "aasal-dev",
+      "to_name": "सहस देव (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "abhaychand",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "abhaychand",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "abhaychand",
+      "to_name": "विक्रमादित्य",
+      "type": "predecessor"
+    },
+    {
+      "from": "abhaychand",
+      "to_name": "पृथ्वीपाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "abhaychand",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "abhaychand",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "abhaychand",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ajaypal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "ajaypal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ajaypal",
+      "to_name": "कुमारपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ajaypal",
+      "to_name": "हरिपाल (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "amolak-pal",
+      "to_name": "माणिक पाल",
+      "type": "father"
+    },
+    {
+      "from": "amolak-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "amolak-pal",
+      "to_name": "माणिक पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "amolak-pal",
+      "to_name": "हरबख्श पाल",
+      "type": "successor"
+    },
+    {
+      "from": "amolak-pal",
+      "to_name": "जावली के राजा बहादुर सिंह की बड़ी पुत्री",
+      "type": "spouse"
+    },
+    {
+      "from": "anangapal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "anangapal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "anangapal",
+      "to_name": "सहनपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "anangapal",
+      "to_name": "पृथ्वीपाल (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "arjun-pal-ii",
+      "to_name": "मंगल पाल",
+      "type": "father"
+    },
+    {
+      "from": "arjun-pal-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "arjun-pal-ii",
+      "to_name": "जयसिंह पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "arjun-pal-ii",
+      "to_name": "भंवर पाल देव",
+      "type": "successor"
+    },
+    {
+      "from": "arjun-pal-ii",
+      "to_name": "सूरज कंवरजी (नरवर की कछवाही/राजावतजी)",
+      "type": "spouse"
+    },
+    {
+      "from": "arjun-pal-ii",
+      "to_name": "भंवर पाल देव (गोद-पुत्र; जैविक पिता दुर्जन पाल)",
+      "type": "son"
+    },
+    {
+      "from": "arjun-pal",
+      "to_name": "गुघल देव (गोकुल देव)",
+      "type": "father"
+    },
+    {
+      "from": "arjun-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "arjun-pal",
+      "to_name": "गुघल देव",
+      "type": "predecessor"
+    },
+    {
+      "from": "arjun-pal",
+      "to_name": "विक्रमादित्य",
+      "type": "successor"
+    },
+    {
+      "from": "arjun-pal",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "arjun-pal",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "arjun-pal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "bapal-dev",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "bapal-dev",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bapal-dev",
+      "to_name": "त्रिलोकपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bapal-dev",
+      "to_name": "आसल देव (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "दुर्जन पाल (पदमपुरा के राव; गोद-पिता अर्जुन पाल द्वितीय)",
+      "type": "father"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "अर्जुन पाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "भोम पाल देव",
+      "type": "successor"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "हाड़िजी (कोयला के अपजी अजीत सिंह की पुत्री, 1878)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "शेखावतजी/चांद कंवरजी (खंडेला-वरिष्ठ के राजा कुशल सिंह की पुत्री, 1880)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "शेखावतजी/छत्र कंवरजी (मंडावा-वरिष्ठ के ठाकुर अजीत सिंह की पुत्री, 1889)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "सज्जन कुमारी (बनेरा के राजा अक्षय सिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "गौड़जी/गोविंद कंवरजी (श्योपुर के राजा की पुत्री, 1900)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhanwar-pal",
+      "to_name": "सेंगरजी (जगमनपुर के राजा रूप शाह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "bharat-pal",
+      "to_name": "अज्ञात (गोद-पिता नरसिंह पाल)",
+      "type": "father"
+    },
+    {
+      "from": "bharat-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bharat-pal",
+      "to_name": "नरसिंह पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "bharat-pal",
+      "to_name": "मदन पाल",
+      "type": "successor"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "सुजान पाल (पदमपुरा के ठाकुर; एक विवरण में सुगन पाल)",
+      "type": "father"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "भंवर पाल देव",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "गणेश पाल देव",
+      "type": "successor"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "भगवान सिंह की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "भगवान सिंह की बहन (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "चिमन सिंह तंवर (मुंडिया, अलवर) की पुत्री",
+      "type": "spouse"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "गणेश पाल देव",
+      "type": "son"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "ज्येष्ठ पुत्री (नाम अज्ञात, पिता से पहले मृत्यु)",
+      "type": "daughter"
+    },
+    {
+      "from": "bhom-pal",
+      "to_name": "अनूप कंवरजी",
+      "type": "daughter"
+    },
+    {
+      "from": "brahmapala",
+      "to_name": "अज्ञात (कुछ परंपराओं में इच्छापाल)",
+      "type": "father"
+    },
+    {
+      "from": "brahmapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "brahmapala",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "brahmapala",
+      "to_name": "जयेंद्रपाल",
+      "type": "successor"
+    },
+    {
+      "from": "chandrapal",
+      "to_name": "रुद्र प्रताप",
+      "type": "father"
+    },
+    {
+      "from": "chandrapal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandrapal",
+      "to_name": "रुद्र प्रताप",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandrapal",
+      "to_name": "गोपाल दास",
+      "type": "successor"
+    },
+    {
+      "from": "chandrapal",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "chandrapal",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "chandrapal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "जगमन",
+      "type": "predecessor"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "धर्म पाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "धर्म पाल द्वितीय (शासक बने)",
+      "type": "son"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "राव भूप पाल (इनायती के राव बने)",
+      "type": "son"
+    },
+    {
+      "from": "chhatra-pal",
+      "to_name": "आनंद कंवरजी (विवाह बूंदी के राव राजा छत्र साल से)",
+      "type": "daughter"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "छत्र पाल",
+      "type": "father"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "छत्र पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "रतन पाल",
+      "type": "successor"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "रतन पाल",
+      "type": "son"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "कीर्ति पाल",
+      "type": "son"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "भोज पाल",
+      "type": "son"
+    },
+    {
+      "from": "dharam-pal-ii",
+      "to_name": "आनंद पाल",
+      "type": "son"
+    },
+    {
+      "from": "dwarka-das",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "dwarka-das",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dwarka-das",
+      "to_name": "गोपाल दास",
+      "type": "predecessor"
+    },
+    {
+      "from": "dwarka-das",
+      "to_name": "मुकुंद दास",
+      "type": "successor"
+    },
+    {
+      "from": "dwarka-das",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "dwarka-das",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "dwarka-das",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "भोम पाल देव",
+      "type": "father"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "तंवरजी (चिमन सिंह तंवर की पुत्री)",
+      "type": "mother"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "भोम पाल देव",
+      "type": "predecessor"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "कृष्ण चंद्र पाल देव (पौत्र, नाममात्र प्रमुख)",
+      "type": "successor"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "चौहानजी (ओएल व कैमहरा के राजा कृष्ण दत्त सिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "जस कंवर (खंडेला-वरिष्ठ के राजा हमीर सिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "ब्रिजेंद्र पाल देव",
+      "type": "son"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "सुरेंद्र पाल देव",
+      "type": "son"
+    },
+    {
+      "from": "ganesh-pal-deo",
+      "to_name": "ब्रिजराजनंदिनी देवी",
+      "type": "daughter"
+    },
+    {
+      "from": "gopal-das",
+      "to_name": "अज्ञात; चंद्रपाल के पुत्र या पौत्र बताए जाते हैं",
+      "type": "father"
+    },
+    {
+      "from": "gopal-das",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "gopal-das",
+      "to_name": "चंद्रपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "gopal-das",
+      "to_name": "द्वारका दास",
+      "type": "successor"
+    },
+    {
+      "from": "gopal-das",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "gopal-das",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "gopal-das",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "gopal-singh-karauli",
+      "to_name": "कुंवर पाल द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "gopal-singh-karauli",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "gopal-singh-karauli",
+      "to_name": "कुंवर पाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "gopal-singh-karauli",
+      "to_name": "तुरसम पाल",
+      "type": "successor"
+    },
+    {
+      "from": "gopal-singh-karauli",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "gughal-dev",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "gughal-dev",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "gughal-dev",
+      "to_name": "सहस देव",
+      "type": "predecessor"
+    },
+    {
+      "from": "gughal-dev",
+      "to_name": "अर्जुन पाल",
+      "type": "successor"
+    },
+    {
+      "from": "gughal-dev",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "gughal-dev",
+      "to_name": "अर्जुन पाल (शासक बने)",
+      "type": "son"
+    },
+    {
+      "from": "gughal-dev",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "माणिक पाल",
+      "type": "father"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "अमोलक पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "प्रताप पाल",
+      "type": "successor"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "किशन कंवरजी",
+      "type": "spouse"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "कुशल कंवरजी",
+      "type": "spouse"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "ईसरदा के राजा अभय सिंह की पुत्री",
+      "type": "spouse"
+    },
+    {
+      "from": "harbaksh-pal",
+      "to_name": "प्रताप पाल (गोद लिए)",
+      "type": "son"
+    },
+    {
+      "from": "haripal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "haripal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "haripal",
+      "to_name": "अजयपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "haripal",
+      "to_name": "सहनपाल (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "jagman",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "jagman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jagman",
+      "to_name": "मुकुंद दास",
+      "type": "predecessor"
+    },
+    {
+      "from": "jagman",
+      "to_name": "छत्र पाल",
+      "type": "successor"
+    },
+    {
+      "from": "jagman",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "jagman",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "jagman",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "jaisingh-pal",
+      "to_name": "नारायण पाल (हाड़ोती)",
+      "type": "father"
+    },
+    {
+      "from": "jaisingh-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jaisingh-pal",
+      "to_name": "लक्ष्मण पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "jaisingh-pal",
+      "to_name": "अर्जुन पाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "jayendrapala",
+      "to_name": "अज्ञात (कुछ परंपराओं में ब्रह्मपाल, कुछ में विनायकपाल)",
+      "type": "father"
+    },
+    {
+      "from": "jayendrapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jayendrapala",
+      "to_name": "ब्रह्मपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayendrapala",
+      "to_name": "विजयपाल",
+      "type": "successor"
+    },
+    {
+      "from": "jayendrapala",
+      "to_name": "विजयपाल (परंपरा अनुसार)",
+      "type": "son"
+    },
+    {
+      "from": "kumarpala",
+      "to_name": "अज्ञात (कुछ परंपराओं में धर्मपाल)",
+      "type": "father"
+    },
+    {
+      "from": "kumarpala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kumarpala",
+      "to_name": "तहनपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kumarpala",
+      "to_name": "अजयपाल (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "रतन पाल",
+      "type": "father"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "रतन पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "गोपाल सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "गोपाल सिंह",
+      "type": "son"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "सोम पाल",
+      "type": "son"
+    },
+    {
+      "from": "kunwar-pal-ii",
+      "to_name": "इंद्र कंवरजी",
+      "type": "daughter"
+    },
+    {
+      "from": "lakshman-pal",
+      "to_name": "बिशन पाल (हाड़ोती; मदन पाल के सगे भाई)",
+      "type": "father"
+    },
+    {
+      "from": "lakshman-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "lakshman-pal",
+      "to_name": "मदन पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "lakshman-pal",
+      "to_name": "जयसिंह पाल",
+      "type": "successor"
+    },
+    {
+      "from": "madan-pal",
+      "to_name": "सुंदर पाल (हाड़ोती)",
+      "type": "father"
+    },
+    {
+      "from": "madan-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "madan-pal",
+      "to_name": "भरत पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "madan-pal",
+      "to_name": "लक्ष्मण पाल",
+      "type": "successor"
+    },
+    {
+      "from": "madan-pal",
+      "to_name": "वृषभान सिंह तंवर की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "madan-pal",
+      "to_name": "फूल कुंवर (सिरोही के महाराव शिव सिंह की छठी पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "तुरसम पाल",
+      "type": "father"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "तुरसम पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "अमोलक पाल",
+      "type": "successor"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "फतेह कंवरजी",
+      "type": "spouse"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "हरि कंवरजी",
+      "type": "spouse"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "अमोलक पाल",
+      "type": "son"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "हरबख्श पाल",
+      "type": "son"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "इंद्र कंवरजी",
+      "type": "daughter"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "अमृत कंवरजी",
+      "type": "daughter"
+    },
+    {
+      "from": "manik-pal",
+      "to_name": "अज्ञात नाम",
+      "type": "daughter"
+    },
+    {
+      "from": "mukund-das",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "mukund-das",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mukund-das",
+      "to_name": "द्वारका दास",
+      "type": "predecessor"
+    },
+    {
+      "from": "mukund-das",
+      "to_name": "जगमन",
+      "type": "successor"
+    },
+    {
+      "from": "mukund-das",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "mukund-das",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "mukund-das",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "narsingh-pal",
+      "to_name": "अज्ञात (हाड़ोती शाखा से गोद; गोद-पिता प्रताप पाल)",
+      "type": "father"
+    },
+    {
+      "from": "narsingh-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "narsingh-pal",
+      "to_name": "प्रताप पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "narsingh-pal",
+      "to_name": "भरत पाल",
+      "type": "successor"
+    },
+    {
+      "from": "narsingh-pal",
+      "to_name": "भरत पाल (गोद-पुत्र, दूर का संबंधी)",
+      "type": "son"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "अमीर पाल",
+      "type": "father"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "हरबख्श पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "नरसिंह पाल",
+      "type": "successor"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "तखत कुमारी",
+      "type": "spouse"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "नवल कंवरजी",
+      "type": "spouse"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "नरसिंह पाल (गोद लिए)",
+      "type": "son"
+    },
+    {
+      "from": "pratap-pal",
+      "to_name": "जादौनजी",
+      "type": "daughter"
+    },
+    {
+      "from": "prithvipal-1",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "prithvipal-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "prithvipal-1",
+      "to_name": "अनंगपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithvipal-1",
+      "to_name": "राजापाल (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "prithvipal-2",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "prithvipal-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "prithvipal-2",
+      "to_name": "अभयचंद",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithvipal-2",
+      "to_name": "उदयपाल",
+      "type": "successor"
+    },
+    {
+      "from": "prithvipal-2",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "prithvipal-2",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "prithvipal-2",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "rajapal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "rajapal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rajapal",
+      "to_name": "पृथ्वीपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "rajapal",
+      "to_name": "त्रिलोकपाल (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "ratan-pal",
+      "to_name": "धर्म पाल द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "ratan-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ratan-pal",
+      "to_name": "धर्म पाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "ratan-pal",
+      "to_name": "कुंवर पाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "ratan-pal",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ratan-pal",
+      "to_name": "कुंवर पाल द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "ratan-pal",
+      "to_name": "श्याम कंवरजी",
+      "type": "daughter"
+    },
+    {
+      "from": "rudra-pratap",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "rudra-pratap",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudra-pratap",
+      "to_name": "उदयपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudra-pratap",
+      "to_name": "चंद्रपाल",
+      "type": "successor"
+    },
+    {
+      "from": "rudra-pratap",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "rudra-pratap",
+      "to_name": "चंद्रपाल (शासक बने)",
+      "type": "son"
+    },
+    {
+      "from": "rudra-pratap",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "sahanpal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "sahanpal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sahanpal",
+      "to_name": "हरिपाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "sahanpal",
+      "to_name": "अनंगपाल (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "sahas-dev",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "sahas-dev",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sahas-dev",
+      "to_name": "आसल देव",
+      "type": "predecessor"
+    },
+    {
+      "from": "sahas-dev",
+      "to_name": "गुघल देव",
+      "type": "successor"
+    },
+    {
+      "from": "sahas-dev",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "sahas-dev",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "sahas-dev",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "tahanpala",
+      "to_name": "विजयपाल (परंपरा अनुसार)",
+      "type": "father"
+    },
+    {
+      "from": "tahanpala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "tahanpala",
+      "to_name": "विजयपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "tahanpala",
+      "to_name": "कुमारपाल (वंश-क्रम अनुसार; कुछ परंपराओं में पौत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "tahanpala",
+      "to_name": "धर्मपाल (कुछ परंपराओं में; पंजी में अलग व्यक्ति नहीं)",
+      "type": "son"
+    },
+    {
+      "from": "trilokpal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "trilokpal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "trilokpal",
+      "to_name": "राजापाल (वंश-क्रम अनुसार)",
+      "type": "predecessor"
+    },
+    {
+      "from": "trilokpal",
+      "to_name": "बापल देव (वंश-क्रम अनुसार)",
+      "type": "successor"
+    },
+    {
+      "from": "tursam-pal",
+      "to_name": "सोम पाल",
+      "type": "father"
+    },
+    {
+      "from": "tursam-pal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "tursam-pal",
+      "to_name": "गोपाल सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "tursam-pal",
+      "to_name": "माणिक पाल",
+      "type": "successor"
+    },
+    {
+      "from": "tursam-pal",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "tursam-pal",
+      "to_name": "माणिक पाल",
+      "type": "son"
+    },
+    {
+      "from": "tursam-pal",
+      "to_name": "जवाहर पाल",
+      "type": "son"
+    },
+    {
+      "from": "udaipal",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "udaipal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "udaipal",
+      "to_name": "पृथ्वीपाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "udaipal",
+      "to_name": "रुद्र प्रताप",
+      "type": "successor"
+    },
+    {
+      "from": "udaipal",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "udaipal",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "udaipal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "vijaypala-bayana",
+      "to_name": "जयेंद्रपाल (परंपरा अनुसार)",
+      "type": "father"
+    },
+    {
+      "from": "vijaypala-bayana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vijaypala-bayana",
+      "to_name": "जयेंद्रपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "vijaypala-bayana",
+      "to_name": "तहनपाल",
+      "type": "successor"
+    },
+    {
+      "from": "vijaypala-bayana",
+      "to_name": "तहनपाल (ज्येष्ठ पुत्र, परंपरा अनुसार)",
+      "type": "son"
+    },
+    {
+      "from": "vikramaditya-jadaun",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vikramaditya-jadaun",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vikramaditya-jadaun",
+      "to_name": "अर्जुन पाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "vikramaditya-jadaun",
+      "to_name": "अभयचंद",
+      "type": "successor"
+    },
+    {
+      "from": "vikramaditya-jadaun",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vikramaditya-jadaun",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "vikramaditya-jadaun",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
       "from": "abhay-chander",
       "to_name": "अज्ञात (प्रमाण नहीं मिला)",
       "type": "father"

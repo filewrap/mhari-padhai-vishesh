@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Dowlat_Singh", "https://rajputs.net/vie
 
 ## क्या किया
 - सीकर ठिकाने के संस्थापक बने; वीरभान का बास का नाम पूर्वज शेखा की स्मृति में सीकर रखा कहा जाता है।
-- खंडेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) ने पिता जसवंत सिंह की हत्या के प्रायश्चित या शत्रुता मिटाने के लिए यह गांव दिया कहा जाता है।
+- खंडेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) ने पिता [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) की हत्या के प्रायश्चित या शत्रुता मिटाने के लिए यह गांव दिया कहा जाता है।
 - दुजोद के फतेह सिंह और कांसली के दीप सिंह का समर्थन मिला कहा जाता है।
 
 ## निर्माण कार्य
