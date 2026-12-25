@@ -1,0 +1,311 @@
+{
+  "id": "gupta",
+  "name_hi": "गुप्त",
+  "name_en": "Gupta",
+  "group": "india",
+  "origin_summary_en": "Dynasty founded by Gupta (conventionally Sri Gupta, 'Sri' being an honorific), followed by his son Ghatotkacha; both held only the title Maharaja and are known from later genealogies, with no securely surviving inscription or coin of their own. Chandragupta I (c.319) first took Maharajadhiraja and married Lichchhavi princess Kumaradevi (proven by genealogy and Chandragupta-Kumaradevi coins); the Gupta era begins c.319-320. Homeland (Magadha vs northern Bengal vs lower Ganga-Yamuna Doab), caste, and what the Lichchhavi marriage brought in territory are disputed; 'dowry of Magadha' is inference, not fact. Rajasthan link: Samudragupta's Allahabad prashasti places Malava, Arjunayana and Yaudheya ganas covering parts of eastern/south-eastern/northern present Rajasthan in the tributary frontier category (tribute, obedience, court attendance), not annexed; closer feudatory sphere in eastern Rajasthan-Malwa under Chandragupta II-Kumaragupta I (Bayana hoard of 1,821 recovered Gupta gold coins, Aulikara Gangdhar inscription in Jhalawar 423-424). Direct imperial administration over Rajasthan as a whole, especially the western desert, is not proven; influence weakened after c.467 and was largely gone from the west by c.500.",
+  "origin_disputed": true,
+  "founder": "Gupta (Sri Gupta) for the dynasty; Chandragupta I for the empire",
+  "branches": [
+    {
+      "id": "pre-imperial",
+      "name_hi": "साम्राज्य-पूर्व गुप्त",
+      "name_en": "Pre-imperial Guptas",
+      "area": "Magadha region (disputed homeland)",
+      "period": "late 3rd century-c.319 CE",
+      "person_count": 2,
+      "persons": [
+        {
+          "id": "sri-gupta",
+          "name_hi": "श्रीगुप्त (गुप्त)",
+          "name_en": "Sri Gupta",
+          "reign_start": "c.240/260",
+          "reign_end": "c.280/300",
+          "notable": false
+        },
+        {
+          "id": "ghatotkacha",
+          "name_hi": "घटोत्कच",
+          "name_en": "Ghatotkacha",
+          "reign_start": "c.280",
+          "reign_end": "c.319",
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "imperial-main",
+      "name_hi": "साम्राज्यिक गुप्त (मुख्य वंश)",
+      "name_en": "Imperial Guptas (main line)",
+      "area": "North India; Rajasthan in tributary/feudatory sphere in parts",
+      "period": "c.319-c.550 CE",
+      "person_count": 11,
+      "persons": [
+        {
+          "id": "chandragupta-i",
+          "name_hi": "चंद्रगुप्त प्रथम",
+          "name_en": "Chandragupta I",
+          "reign_start": "c.319",
+          "reign_end": "c.335",
+          "notable": true
+        },
+        {
+          "id": "samudragupta",
+          "name_hi": "समुद्रगुप्त",
+          "name_en": "Samudragupta",
+          "reign_start": "c.335",
+          "reign_end": "c.375",
+          "notable": true
+        },
+        {
+          "id": "chandragupta-ii",
+          "name_hi": "चंद्रगुप्त द्वितीय विक्रमादित्य",
+          "name_en": "Chandragupta II Vikramaditya",
+          "reign_start": "c.375",
+          "reign_end": "c.415",
+          "notable": true
+        },
+        {
+          "id": "kumaragupta-i",
+          "name_hi": "कुमारगुप्त प्रथम",
+          "name_en": "Kumaragupta I",
+          "reign_start": "c.415",
+          "reign_end": "c.455",
+          "notable": true
+        },
+        {
+          "id": "skandagupta",
+          "name_hi": "स्कंदगुप्त",
+          "name_en": "Skandagupta",
+          "reign_start": "c.455",
+          "reign_end": "c.467",
+          "notable": true
+        },
+        {
+          "id": "purugupta",
+          "name_hi": "पुरुगुप्त",
+          "name_en": "Purugupta",
+          "reign_start": "c.467",
+          "reign_end": "c.473",
+          "notable": false
+        },
+        {
+          "id": "kumaragupta-ii",
+          "name_hi": "कुमारगुप्त द्वितीय",
+          "name_en": "Kumaragupta II",
+          "reign_start": "c.473",
+          "reign_end": "c.476",
+          "notable": false
+        },
+        {
+          "id": "budhagupta",
+          "name_hi": "बुधगुप्त",
+          "name_en": "Budhagupta",
+          "reign_start": "c.476",
+          "reign_end": "c.495",
+          "notable": true
+        },
+        {
+          "id": "narasimhagupta",
+          "name_hi": "नरसिंहगुप्त बालादित्य",
+          "name_en": "Narasimhagupta Baladitya",
+          "reign_start": "c.495",
+          "reign_end": "c.530",
+          "notable": false
+        },
+        {
+          "id": "kumaragupta-iii",
+          "name_hi": "कुमारगुप्त तृतीय",
+          "name_en": "Kumaragupta III",
+          "reign_start": "c.530",
+          "reign_end": "c.540",
+          "notable": false
+        },
+        {
+          "id": "vishnugupta",
+          "name_hi": "विष्णुगुप्त",
+          "name_en": "Vishnugupta",
+          "reign_start": "c.540",
+          "reign_end": "c.550",
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "disputed-collateral",
+      "name_hi": "विवादित/सहवर्ती नाम (11 में नहीं गिने)",
+      "name_en": "Disputed/collateral names (not counted in the 11)",
+      "area": "Imperial-period, various",
+      "period": "c.335-c.511 CE",
+      "person_count": 5,
+      "persons": [
+        {
+          "id": "kacha",
+          "name_hi": "काच",
+          "name_en": "Kacha",
+          "reign_start": "c.335",
+          "reign_end": "c.350",
+          "notable": false
+        },
+        {
+          "id": "ramagupta",
+          "name_hi": "रामगुप्त",
+          "name_en": "Ramagupta",
+          "reign_start": "c.370",
+          "reign_end": "c.381",
+          "notable": false
+        },
+        {
+          "id": "ghatotkachagupta",
+          "name_hi": "घटोत्कचगुप्त",
+          "name_en": "Ghatotkachagupta",
+          "reign_start": "c.435",
+          "reign_end": "c.435",
+          "notable": false
+        },
+        {
+          "id": "vainyagupta",
+          "name_hi": "वैन्यगुप्त",
+          "name_en": "Vainyagupta",
+          "reign_start": "c.507",
+          "reign_end": "c.508",
+          "notable": false
+        },
+        {
+          "id": "bhanugupta",
+          "name_hi": "भानुगुप्त",
+          "name_en": "Bhanugupta",
+          "reign_start": "c.510",
+          "reign_end": "c.511",
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "later-gupta",
+      "name_hi": "परवर्ती गुप्त (मगध) — पृथक वंश",
+      "name_en": "Later Guptas of Magadha (separate line)",
+      "area": "Magadha, at times Malwa",
+      "period": "6th-8th century CE",
+      "person_count": 11,
+      "persons": [
+        {
+          "id": "krishnagupta",
+          "name_hi": "कृष्णगुप्त",
+          "name_en": "Krishnagupta",
+          "reign_start": "c.490/510",
+          "reign_end": "c.505/525",
+          "notable": false
+        },
+        {
+          "id": "harshagupta",
+          "name_hi": "हर्षगुप्त",
+          "name_en": "Harshagupta",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "jivitagupta-i",
+          "name_hi": "जीवितगुप्त प्रथम",
+          "name_en": "Jivitagupta I",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "kumaragupta-later",
+          "name_hi": "कुमारगुप्त (परवर्ती)",
+          "name_en": "Kumaragupta (Later Gupta)",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": true
+        },
+        {
+          "id": "damodaragupta",
+          "name_hi": "दामोदरगुप्त",
+          "name_en": "Damodaragupta",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "mahasenagupta",
+          "name_hi": "महासेनगुप्त",
+          "name_en": "Mahasenagupta",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "madhavagupta",
+          "name_hi": "माधवगुप्त",
+          "name_en": "Madhavagupta",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "adityasena",
+          "name_hi": "आदित्यसेन",
+          "name_en": "Adityasena",
+          "reign_start": "c.650/655",
+          "reign_end": "c.675/680",
+          "notable": true
+        },
+        {
+          "id": "devagupta-ii",
+          "name_hi": "देवगुप्त द्वितीय",
+          "name_en": "Devagupta II",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "vishnugupta-later",
+          "name_hi": "विष्णुगुप्त (परवर्ती)",
+          "name_en": "Vishnugupta (Later Gupta)",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "jivitagupta-ii",
+          "name_hi": "जीवितगुप्त द्वितीय",
+          "name_en": "Jivitagupta II",
+          "reign_start": "",
+          "reign_end": "c.750",
+          "notable": false
+        }
+      ]
+    }
+  ],
+  "total_person_count": 29,
+  "golden_period": "Peak Samudragupta to Skandagupta (c.335-467), cultural zenith usually Chandragupta II-Kumaragupta I (c.375-455): political unity, gold coinage, Sanskrit literature, mathematics/astronomy, temple art, Nalanda's rise. 'Golden age' label is debated as elite-centred; caste rigidity, untouchability and land-grant feudalisation belong to the same period.",
+  "connections": [
+    "Lichchhavi marriage: Chandragupta I + Kumaradevi, founding alliance; Samudragupta called Lichchhavi-dauhitra",
+    "Naga marriage: Chandragupta II + Kuberanaga, mother of Prabhavatigupta",
+    "Vakataka marriage: Prabhavatigupta + Rudrasena II; she was regent c.390 for about 20 years, Gupta influence without annexation",
+    "Kadamba marriage: Kakusthavarman's daughters married into Gupta and other houses (Talagunda inscription); exact Gupta groom not securely named",
+    "Rajasthan ganas Malava/Arjunayana/Yaudheya tributary to Samudragupta per Allahabad prashasti, not annexed; Madrakas were Punjab, not Rajasthan",
+    "Chandragupta II defeated Western Kshatrapas (Rudrasimha III), annexed Malwa-Gujarat-Saurashtra; fresh silver drachms imitating Kshatrapa coinage with Garuda reverse, physical overstrike not proven",
+    "Skandagupta defeated Pushyamitras and repelled Hunas (Bhitari inscription); later Toramana/Mihirakula broke through late 5th-early 6th century",
+    "Bayana hoard: 1,821 recovered Gupta gold coins near Bharatpur, Chandragupta II most numerous, none after Skandagupta; proves monetary presence, not a mint or direct administration",
+    "Decline: Huna invasions, succession disputes, feudatories turning independent (Maitraka, Maukhari, Later Gupta), land grants, fiscal strain; empire dissolved c.550",
+    "Later Guptas of Magadha: no evidence of direct descent from Imperial Guptas; separate line, rivalry with Maukharis, Madhavagupta under Harsha, Adityasena independent after Harsha"
+  ],
+  "sources": [
+    "https://www.britannica.com/topic/Gupta-dynasty",
+    "https://en.wikipedia.org/wiki/List_of_Gupta_emperors",
+    "https://siddham.network/inscription/in00001/?section=translation",
+    "https://zenodo.org/records/996893/files/IN00001%20Allahabad%20Pillar%20Inscription%20of%20Samudragupta.pdf",
+    "https://indike.org/pramana/ins.general.majumdar-altekar-1946.c11",
+    "https://www.livehistoryindia.com/story/eras/the-bayana-hoard-of-gupta-coins",
+    "https://coinindia.com/galleries-chandragupta2.html",
+    "https://en.wikipedia.org/wiki/Gangadhar_Stone_Inscription_of_Vi%C5%9Bvavarman",
+    "https://en.wikipedia.org/wiki/Later_Guptas",
+    "https://egyankosh.ac.in/bitstream/123456789/67713/1/Unit-7.pdf"
+  ],
+  "verified": true,
+  "notes_en": "Counting scope: 2 pre-imperial + 11 main-line imperial + 5 disputed/collateral (listed, not in the 11) + 11 Later Guptas (separate line) = 29 registry persons. All reign dates approximate; early dates vary 5-15 years by scholar; succession after Skandagupta is the biggest break (Purugupta's place disputed). NCERT/RBSE textbook PDFs were not directly opened in this pass; NCERT-related material came from secondary summaries and is not cited as checked primary source. Rajasthan coin-find lists beyond Bayana and Bhimchauri Huna inscription are reported in coaching-note sources, flagged unverified."
+}
