@@ -19,7 +19,7 @@ successor: "विशाल"
 verified: true
 sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninscriptionoftheparamarasofjalor2.html"]
 ---
-# धारावर्ष (जालोर)
+# [धारावर्ष](dharavarsha.md) (जालोर)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

@@ -24,7 +24,7 @@ sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/in
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: कृष्णराज
+- पिता: [कृष्णराज](krishnaraja-abu.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: उदयराज

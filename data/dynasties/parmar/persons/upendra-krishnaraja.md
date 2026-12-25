@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Paramara_dynasty", "https://egyankosh.ac.in/bitstream/123456789/116353/3/Unit-2.pdf"]
 ---
 
-# उपेन्द्र (कृष्णराज)
+# उपेन्द्र ([कृष्णराज](krishnaraja-abu.md))
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,7 +28,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramara_dynasty", "https://egyankosh.a
 - पिता: अज्ञात
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: वैरिसिंह प्रथम
+- पुत्र: [वैरिसिंह प्रथम](vairisimha-1.md)
 - पुत्री: अज्ञात अथवा कोई प्रमाणित पुत्री नहीं
 - पूर्ववर्ती शासक: कोई नहीं, वंश-संस्थापक माने जाते हैं
 - उत्तराधिकारी: वैरिसिंह प्रथम

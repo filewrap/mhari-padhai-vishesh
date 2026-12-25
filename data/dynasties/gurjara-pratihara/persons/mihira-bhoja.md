@@ -25,7 +25,7 @@ sources:
   - https://en.wikipedia.org/wiki/Origin_of_the_Gurjara-Pratiharas
 ---
 
-# मिहिर भोज (भोज 1)
+# मिहिर [भोज](../../parmar/persons/bhoja.md) (भोज 1)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (मिहिर/प्रभास नाम भी मिलते हैं)

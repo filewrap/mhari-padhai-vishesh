@@ -19,15 +19,15 @@ successor: "विक्रमसिंह प्रथम"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://indike.org/pramana/inp.epigraphy.central.paramara.fragmentary-grant-of-paramaras-of-abu"]
 ---
-# कक्कलदेव
+# [कक्क](../../gurjara-pratihara/persons/kakka.md)लदेव
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: कृष्णदेव
+- पिता: [कृष्णदेव](krishnadeva-abu.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: विक्रमसिंह प्रथम
+- पुत्र: [विक्रमसिंह प्रथम](vikramasimha-1.md)
 - पुत्री: अज्ञात (विवाह का प्रमाण नहीं मिला)
 - पूर्ववर्ती शासक: कृष्णदेव
 - उत्तराधिकारी: विक्रमसिंह प्रथम

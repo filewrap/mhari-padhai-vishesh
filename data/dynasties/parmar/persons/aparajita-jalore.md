@@ -24,7 +24,7 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninsc
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: देवराज
+- पिता: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: विज्जल

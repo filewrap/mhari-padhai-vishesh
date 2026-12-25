@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Alchon_Hun", "https://coinindia.com/galleries-khingila.html", "https://esnible.github.io/jons/ONS_245.html", "https://www.iranicaonline.org/articles/hunnic-coinage/", "https://sage.cnpereading.com/storage/sage/journal/article/SIP/2021/SIP_2021_8_2/unzip/10.1177_23484489211041133.pdf"]
 ---
 
-# लखान उदयादित्य
+# लखान [उदयादित्य](../../parmar/persons/udayaditya.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात। कहीं बचपन का अलग नाम नहीं मिला, प्रमाण नहीं मिला।

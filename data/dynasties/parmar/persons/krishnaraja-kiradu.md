@@ -19,12 +19,12 @@ successor: "सोच्छराज"
 verified: true
 sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/inscriptionsoftheparamarasofbhinmal4.html", "https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/inscriptionsoftheparamarasofbhinmal10.html", "https://www.jatland.com/home/Sundha_Hill_prashasti_inscription"]
 ---
-# कृष्णराज (भीनमाल-किरीडू)
+# [कृष्णराज](krishnaraja-abu.md) (भीनमाल-किरीडू)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: धंधुक
+- पिता: [धंधुक](dhandhuka.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: सोच्छराज
@@ -39,9 +39,9 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/inscri
 - राज्याभिषेक: अज्ञात; अभिलेख में तिथि नहीं मिली
 
 ## क्या किया
-- धंधुक के पुत्र और देवराज के पौत्र; संपादक के अनुसार पिता द्वारा भीनमाल के शासक नियुक्त होकर यही भीनमाल शाखा के वास्तविक संस्थापक बने — नियुक्ति की बात संपादकीय व्याख्या है।
+- धंधुक के पुत्र और [देवराज](../../gurjara-pratihara/persons/devaraja.md) के पौत्र; संपादक के अनुसार पिता द्वारा भीनमाल के शासक नियुक्त होकर यही भीनमाल शाखा के वास्तविक संस्थापक बने — नियुक्ति की बात संपादकीय व्याख्या है।
 - पुत्र सोच्छराज शासक बना।
-- सुन्धा प्रशस्ति के अनुसार नाडोल के बालप्रसाद ने भीम प्रथम को कृष्णदेव को कैद से छोड़ने पर विवश किया; संपादक ने इस कृष्णदेव को संभवतः यही कृष्णराज माना है — पहचान संभाव्य है, निश्चित नहीं।
+- सुन्धा प्रशस्ति के अनुसार नाडोल के [बालप्रसाद](../../chauhan-ajmer/persons/balaprasada.md) ने भीम प्रथम को [कृष्णदेव](krishnadeva-abu.md) को कैद से छोड़ने पर विवश किया; संपादक ने इस कृष्णदेव को संभवतः यही कृष्णराज माना है — पहचान संभाव्य है, निश्चित नहीं।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

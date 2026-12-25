@@ -19,7 +19,7 @@ successor: "अपराजित"
 verified: true
 sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninscriptionoftheparamarasofjalor2.html"]
 ---
-# देवराज (जालोर)
+# [देवराज](../../gurjara-pratihara/persons/devaraja.md) (जालोर)
 
 ## परिचय
 - बचपन का नाम: अज्ञात

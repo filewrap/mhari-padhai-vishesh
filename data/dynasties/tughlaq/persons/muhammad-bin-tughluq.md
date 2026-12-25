@@ -104,7 +104,7 @@ sources: ["https://www.britannica.com/biography/Muhammad-ibn-Tughluq", "https://
 
 ## स्रोत
 - एनसीईआरटी, कक्षा 7, अवर पास्ट्स-2, अध्याय 3 (आधिकारिक एनसीईआरटी साइट नहीं; आईआईटी कानपुर की दर्पण प्रति से पढ़ा गया): https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/
-- मुहम्मद बिन तुग़लक़: https://www.britannica.com/biography/Muhammad-ibn-Tughluq
+- [मुहम्मद](../../ghaznavid/persons/muhammad.md) बिन तुग़लक़: https://www.britannica.com/biography/Muhammad-ibn-Tughluq
 - मुहम्मद बिन तुग़लक़: https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq
 - सिंगोली का युद्ध: https://en.wikipedia.org/wiki/Battle_of_Singoli
 - हम्मीर सिंह: https://en.wikipedia.org/wiki/Hammir_Singh
