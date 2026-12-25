@@ -29,7 +29,7 @@ sources: ["https://www.scribd.com/document/715581566/Khandela-Raj-FINAL-pdf", "h
 - पत्नी/पति: अज्ञात; रायसल की माता रतन कंवर राठौड़जी, जोधपुर के राव सूजा की पौत्री, कही जाती हैं
 - पुत्र: लूणकरण, रायसल, गोपालदास, चांदा, भैरों और [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव रायमल
+- पूर्ववर्ती शासक: [राव रायमल](rao-raimal.md)
 - उत्तराधिकारी: [राव लूणकरण](../../rathore/persons/rathore-bikaner-rao-lunkaran.md) (अमरसर)
 
 ## शासनकाल

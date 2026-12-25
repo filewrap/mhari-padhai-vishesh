@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Mangal_Singh_Prabhakar", "https://www.r
 - पुत्र: [जय सिंह](jai-singh-alwar.md), जो किशन कंवर से हुए और अलवर के शासक बने।
 - पुत्री: अज्ञात, प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [शिवदान सिंह](shivdan-singh-alwar.md)।
-- उत्तराधिकारी: पुत्र जय सिंह।
+- उत्तराधिकारी: पुत्र [जय सिंह](jai-singh-alwar.md)।
 
 ## शासनकाल
 - कब से कब तक: 1874 से 1892 तक।

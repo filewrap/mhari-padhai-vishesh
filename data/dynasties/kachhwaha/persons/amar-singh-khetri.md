@@ -30,7 +30,7 @@ sources: ["https://rajputs.net/view/khetri", "https://api.sci.gov.in/supremecour
 - पुत्र: [सरदार सिंह](../../rathore/persons/rathore-kishangarh-sardar-singh.md), जो शासक बने; उनकी माता कौन सी रानी थीं, प्रमाण नहीं मिला।
 - पुत्री: अज्ञात, प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [राजा [जय सिंह](jai-singh-alwar.md) बहादुर](jai-singh-khetri.md)।
-- उत्तराधिकारी: पुत्र [राजा सरदार सिंह बहादुर](sardar-singh-khetri.md)।
+- उत्तराधिकारी: पुत्र [राजा [सरदार सिंह](../../rathore/persons/rathore-kishangarh-sardar-singh.md) बहादुर](sardar-singh-khetri.md)।
 
 ## शासनकाल
 - कब से कब तक: 1911 से 1927 तक, खेतड़ी के दसवें राजा।

@@ -78,7 +78,7 @@ sources: ["https://en.wikipedia.org/wiki/Jaswant_Singh_of_Marwar", "https://agri
 
 ## विवादित बातें और किंवदंतियां
 - हाड़ी रानी ने घायल लौटने पर द्वार बंद कर दिए, यह प्रसिद्ध कथा है; शब्दशः पत्र का प्रमाण सीमित है।
-- पुत्र [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) को विषैली पोशाक से मारने और जसवंत सिंह को विष देने की कथाएँ सिद्ध नहीं हैं।
+- पुत्र [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) को विषैली पोशाक से मारने और [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) को विष देने की कथाएँ सिद्ध नहीं हैं।
 - मृत्यु तिथि विवादित है।
 
 ## स्रोत

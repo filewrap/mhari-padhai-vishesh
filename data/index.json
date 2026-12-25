@@ -1949,6 +1949,1565 @@
       "file": "data/dynasties/bhati/persons/shalivahan-3.md"
     },
     {
+      "id": "abraham-lockett",
+      "name_hi": "अब्राहम लॉकेट",
+      "name_en": "Abraham Lockett",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1832",
+      "reign_end": "1833",
+      "capital_hi": "अजमेर",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मैरी बेली बार्नेट"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई नहीं, पद नया बना",
+      "successor": "अलेक्ज़ेंडर स्पीयर्स",
+      "verified": true,
+      "file": "data/dynasties/british/persons/abraham-lockett.md"
+    },
+    {
+      "id": "alexander-speirs",
+      "name_hi": "अलेक्ज़ेंडर स्पीयर्स",
+      "name_en": "Alexander Speirs",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1833",
+      "reign_end": "1834",
+      "capital_hi": "अजमेर",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अब्राहम लॉकेट",
+      "successor": "नाथैनियल ऐल्व्स",
+      "verified": true,
+      "file": "data/dynasties/british/persons/alexander-speirs.md"
+    },
+    {
+      "id": "alfred-comyns-lyall",
+      "name_hi": "अल्फ़्रेड कॉमिन्स लायल",
+      "name_en": "Alfred Comyns Lyall",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1874",
+      "reign_end": "1876",
+      "capital_hi": "माउंट आबू",
+      "father": "रेवरेंड अल्फ़्रेड लायल",
+      "mother": "मैरी ड्रमंड ब्रॉडवुड",
+      "spouse": [
+        "कॉर्नेलिया आर्नोल्डिना क्लोएटे, जिन्हें कोरा कहा जाता था"
+      ],
+      "sons": [
+        "2 पुत्र, नाम अज्ञात"
+      ],
+      "daughters": [
+        "2 पुत्रियाँ, एक मैरी एवेलिना"
+      ],
+      "predecessor": "सर लुइस पेली",
+      "successor": "सर लुइस पेली, फिर एडवर्ड ब्रैडफ़ोर्ड",
+      "verified": true,
+      "file": "data/dynasties/british/persons/alfred-comyns-lyall.md"
+    },
+    {
+      "id": "amherst",
+      "name_hi": "लॉर्ड एमहर्स्ट",
+      "name_en": "Lord Amherst",
+      "childhood_name_hi": "विलियम पिट एमहर्स्ट",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1823",
+      "reign_end": "1828",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "विलियम एमहर्स्ट (लेफ़्टिनेंट-जनरल)",
+      "mother": "एलिज़ाबेथ पैटरसन",
+      "spouse": [
+        "सारा आर्चर"
+      ],
+      "sons": [
+        "जेफ़्री एमहर्स्ट",
+        "विलियम पिट एमहर्स्ट",
+        "फ़्रेडरिक कैंपबेल एमहर्स्ट"
+      ],
+      "daughters": [
+        "सारा एलिज़ाबेथ एमहर्स्ट"
+      ],
+      "predecessor": "लॉर्ड हेस्टिंग्स (बीच में जॉन एडम कार्यवाहक)",
+      "successor": "लॉर्ड विलियम बेंटिक",
+      "verified": true,
+      "file": "data/dynasties/british/persons/amherst.md"
+    },
+    {
+      "id": "arthur-lothian",
+      "name_hi": "आर्थर लोथियन",
+      "name_en": "Arthur Cunningham Lothian",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1937",
+      "reign_end": "1942",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "नील लोथियन"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जॉर्ज ओगिल्वी",
+      "successor": "सर जॉर्ज गिलन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/arthur-lothian.md"
+    },
+    {
+      "id": "arthur-martindale",
+      "name_hi": "आर्थर मार्टिंडेल",
+      "name_en": "Arthur Henry Temple Martindale",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1898",
+      "reign_end": "1905",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रॉबर्ट क्रॉस्थवेट",
+      "successor": "एलियट कॉल्विन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/arthur-martindale.md"
+    },
+    {
+      "id": "auckland",
+      "name_hi": "लॉर्ड ऑकलैंड",
+      "name_en": "Lord Auckland",
+      "childhood_name_hi": "जॉर्ज ईडन",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1836",
+      "reign_end": "1842",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "विलियम ईडन, प्रथम बैरन ऑकलैंड",
+      "mother": "एलिनॉर इलियट",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "चार्ल्स मेटकाफ़ (कार्यवाहक)",
+      "successor": "लॉर्ड एलनबरो",
+      "verified": true,
+      "file": "data/dynasties/british/persons/auckland.md"
+    },
+    {
+      "id": "bentinck",
+      "name_hi": "लॉर्ड विलियम बेंटिक",
+      "name_en": "Lord William Bentinck",
+      "childhood_name_hi": "विलियम हेनरी कैवेंडिश-बेंटिक",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1828",
+      "reign_end": "1835",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "विलियम कैवेंडिश-बेंटिक, तृतीय ड्यूक ऑफ़ पोर्टलैंड",
+      "mother": "डोरोथी कैवेंडिश",
+      "spouse": [
+        "मेरी एचिसन"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "लॉर्ड एमहर्स्ट",
+      "successor": "चार्ल्स मेटकाफ़ (कार्यवाहक), फिर लॉर्ड ऑकलैंड",
+      "verified": true,
+      "file": "data/dynasties/british/persons/bentinck.md"
+    },
+    {
+      "id": "canning",
+      "name_hi": "लॉर्ड कैनिंग",
+      "name_en": "Lord Canning",
+      "childhood_name_hi": "चार्ल्स जॉन कैनिंग",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1856",
+      "reign_end": "1862",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "जॉर्ज कैनिंग (प्रधानमंत्री)",
+      "mother": "जोन स्कॉट, विस्काउंटेस कैनिंग",
+      "spouse": [
+        "शार्लोट स्टुअर्ट"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "लॉर्ड डलहौज़ी",
+      "successor": "लॉर्ड एल्गिन प्रथम",
+      "verified": true,
+      "file": "data/dynasties/british/persons/canning.md"
+    },
+    {
+      "id": "charles-walter",
+      "name_hi": "चार्ल्स वॉल्टर",
+      "name_en": "Charles Kenneth Mackenzie Walter",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1887",
+      "reign_end": "1890",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "रेवरेंड वीवर वॉल्टर",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "एडवर्ड ब्रैडफ़ोर्ड",
+      "successor": "जॉर्ज ट्रेवर",
+      "verified": true,
+      "file": "data/dynasties/british/persons/charles-walter.md"
+    },
+    {
+      "id": "chelmsford",
+      "name_hi": "लॉर्ड चेम्सफ़ोर्ड",
+      "name_en": "Lord Chelmsford",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1916",
+      "reign_end": "1921",
+      "capital_hi": "दिल्ली (ग्रीष्म में शिमला)",
+      "father": "फ़्रेडरिक थेसिगर, द्वितीय बैरन चेम्सफ़ोर्ड",
+      "mother": "एड्रिया हीथ",
+      "spouse": [
+        "फ़्रांसिस शार्लेट गेस्ट"
+      ],
+      "sons": [
+        "फ़्रेडरिक आइवर थेसिगर",
+        "एंड्रयू चार्ल्स जेराल्ड थेसिगर"
+      ],
+      "daughters": [
+        "जोन फ़्रांसिस वेर थेसिगर",
+        "ऐन मॉलिन्यू थेसिगर",
+        "ब्रिजेट मेरी थेसिगर",
+        "मार्गरेट सेंट क्लेयर सिडनी थेसिगर"
+      ],
+      "predecessor": "लॉर्ड हार्डिंग द्वितीय",
+      "successor": "लॉर्ड रीडिंग",
+      "verified": true,
+      "file": "data/dynasties/british/persons/chelmsford.md"
+    },
+    {
+      "id": "cornwallis",
+      "name_hi": "लॉर्ड कॉर्नवालिस",
+      "name_en": "Lord Cornwallis",
+      "childhood_name_hi": "चार्ल्स एडवर्ड कॉर्नवालिस; उपाधि विस्काउंट ब्रोम",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1786",
+      "reign_end": "1793",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "चार्ल्स कॉर्नवालिस, प्रथम अर्ल कॉर्नवालिस",
+      "mother": "एलिज़ाबेथ टाउनशेंड",
+      "spouse": [
+        "जेमाइमा टलीकिन जोन्स"
+      ],
+      "sons": [
+        "चार्ल्स कॉर्नवालिस (द्वितीय मार्क्वेस)"
+      ],
+      "daughters": [
+        "मेरी कॉर्नवालिस"
+      ],
+      "predecessor": "वारेन हेस्टिंग्स (बीच में जॉन मैकफ़र्सन कार्यवाहक); द्वितीय कार्यकाल में लॉर्ड वेलेज़ली",
+      "successor": "सर जॉन शोर; द्वितीय कार्यकाल के बाद जॉर्ज बार्लो (कार्यवाहक)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/cornwallis.md"
+    },
+    {
+      "id": "curzon",
+      "name_hi": "लॉर्ड कर्ज़न",
+      "name_en": "Lord Curzon",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1899",
+      "reign_end": "1905",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "अल्फ़्रेड कर्ज़न, चतुर्थ बैरन स्कार्सडेल",
+      "mother": "ब्लैंश पॉकलिंगटन-सेनहाउस",
+      "spouse": [
+        "मेरी विक्टोरिया लाइटर",
+        "ग्रेस डग्गन"
+      ],
+      "sons": [],
+      "daughters": [
+        "मेरी आइरीन कर्ज़न",
+        "सिंथिया ब्लैंश कर्ज़न",
+        "अलेक्ज़ेंड्रा नाल्डेरा कर्ज़न"
+      ],
+      "predecessor": "लॉर्ड एल्गिन द्वितीय",
+      "successor": "लॉर्ड मिंटो द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/british/persons/curzon.md"
+    },
+    {
+      "id": "dalhousie",
+      "name_hi": "लॉर्ड डलहौज़ी",
+      "name_en": "Lord Dalhousie",
+      "childhood_name_hi": "जेम्स एंड्रयू ब्रौन-रैमसे",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1848",
+      "reign_end": "1856",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "जॉर्ज रैमसे, नवम अर्ल ऑफ़ डलहौज़ी",
+      "mother": "क्रिस्टीना ब्रौन",
+      "spouse": [
+        "सुसन हे"
+      ],
+      "sons": [],
+      "daughters": [
+        "सुसन जॉर्जियाना रैमसे",
+        "एडिथ क्रिस्टीना रैमसे"
+      ],
+      "predecessor": "लॉर्ड हार्डिंग प्रथम",
+      "successor": "लॉर्ड कैनिंग",
+      "verified": true,
+      "file": "data/dynasties/british/persons/dalhousie.md"
+    },
+    {
+      "id": "dufferin",
+      "name_hi": "लॉर्ड डफ़रिन",
+      "name_en": "Lord Dufferin",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1884",
+      "reign_end": "1888",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "प्राइस ब्लैकवुड, चतुर्थ बैरन डफ़रिन",
+      "mother": "हेलेन सेलिना शेरिडन",
+      "spouse": [
+        "हैरियट जॉर्जिना रोवन-हैमिल्टन"
+      ],
+      "sons": [
+        "आर्चिबाल्ड हैमिल्टन-टेम्पल-ब्लैकवुड",
+        "टेरेंस हैमिल्टन-टेम्पल-ब्लैकवुड",
+        "इयान बेसिल हैमिल्टन-टेम्पल-ब्लैकवुड",
+        "फ़्रेडरिक हैमिल्टन-टेम्पल-ब्लैकवुड"
+      ],
+      "daughters": [
+        "हेलेन हर्मायनी हैमिल्टन-टेम्पल-ब्लैकवुड",
+        "हर्मायनी कैथरीन हेलेन हैमिल्टन-टेम्पल-ब्लैकवुड",
+        "विक्टोरिया अलेक्ज़ेंड्रिना हैमिल्टन-टेम्पल-ब्लैकवुड"
+      ],
+      "predecessor": "लॉर्ड रिपन",
+      "successor": "लॉर्ड लैंसडाउन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/dufferin.md"
+    },
+    {
+      "id": "e-k-elliot",
+      "name_hi": "ई. के. इलियट",
+      "name_en": "E. K. Elliot",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1864",
+      "reign_end": "1864",
+      "capital_hi": "माउंट आबू",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "एडवर्ड लॉक इलियट"
+      ],
+      "daughters": [
+        "जॉर्जियाना गॉर्डन इलियट (विवाह से ट्रेवर)"
+      ],
+      "predecessor": "जॉर्ज पैट्रिक लॉरेंस",
+      "successor": "विलियम फ़्रेडरिक ईडन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/e-k-elliot.md"
+    },
+    {
+      "id": "edward-bradford",
+      "name_hi": "एडवर्ड ब्रैडफ़ोर्ड",
+      "name_en": "Edward Ridley Colborne Bradford",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1878",
+      "reign_end": "1887",
+      "capital_hi": "माउंट आबू",
+      "father": "रेवरेंड विलियम मसेज किर्कवॉल ब्रैडफ़ोर्ड",
+      "mother": "अज्ञात",
+      "spouse": [
+        "एलिज़ाबेथ नाइट, विवाह 1866 में"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सर लुइस पेली",
+      "successor": "चार्ल्स वॉल्टर",
+      "verified": true,
+      "file": "data/dynasties/british/persons/edward-bradford.md"
+    },
+    {
+      "id": "elgin-1",
+      "name_hi": "लॉर्ड एल्गिन प्रथम",
+      "name_en": "Lord Elgin I",
+      "childhood_name_hi": "जेम्स ब्रूस",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1862",
+      "reign_end": "1863",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "थॉमस ब्रूस, सप्तम अर्ल ऑफ़ एल्गिन",
+      "mother": "एलिज़ाबेथ ऑसवाल्ड",
+      "spouse": [
+        "एलिज़ाबेथ कमिंग-ब्रूस",
+        "मेरी लैम्बटन"
+      ],
+      "sons": [
+        "विक्टर ब्रूस (नवम अर्ल)"
+      ],
+      "daughters": [
+        "प्रथम पत्नी से 2 पुत्रियाँ (नाम पूर्ण सत्यापित नहीं)"
+      ],
+      "predecessor": "लॉर्ड कैनिंग",
+      "successor": "सर जॉन लॉरेंस (बीच में रॉबर्ट नेपियर कार्यवाहक)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/elgin-1.md"
+    },
+    {
+      "id": "elgin-2",
+      "name_hi": "लॉर्ड एल्गिन द्वितीय",
+      "name_en": "Lord Elgin II",
+      "childhood_name_hi": "लॉर्ड ब्रूस (1863 तक शिष्टाचार उपाधि)",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1894",
+      "reign_end": "1899",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "जेम्स ब्रूस, अष्टम अर्ल ऑफ़ एल्गिन (लॉर्ड एल्गिन प्रथम)",
+      "mother": "मेरी लुईसा लैम्बटन",
+      "spouse": [
+        "कॉन्स्टेंस मेरी कार्नेगी",
+        "गर्ट्रूड लिलियन शेरब्रुक"
+      ],
+      "sons": [
+        "एडवर्ड जेम्स ब्रूस",
+        "रॉबर्ट ब्रूस",
+        "अलेक्ज़ेंडर ब्रूस",
+        "डेविड ब्रूस",
+        "जॉन बर्नार्ड ब्रूस",
+        "विक्टर अलेक्ज़ेंडर ब्रूस",
+        "बर्नार्ड ब्रूस"
+      ],
+      "daughters": [
+        "एलिज़ाबेथ मेरी ब्रूस",
+        "क्रिश्चियन ऑगस्टा ब्रूस",
+        "कॉन्स्टेंस वेरोनिका ब्रूस",
+        "मार्जोरी ब्रूस",
+        "रेचल कैथरीन ब्रूस"
+      ],
+      "predecessor": "लॉर्ड लैंसडाउन",
+      "successor": "लॉर्ड कर्ज़न",
+      "verified": true,
+      "file": "data/dynasties/british/persons/elgin-2.md"
+    },
+    {
+      "id": "ellenborough",
+      "name_hi": "लॉर्ड एलनबरो",
+      "name_en": "Lord Ellenborough",
+      "childhood_name_hi": "एडवर्ड लॉ",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1842",
+      "reign_end": "1844",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "एडवर्ड लॉ, प्रथम बैरन एलनबरो",
+      "mother": "ऐन टॉरी",
+      "spouse": [
+        "ऑक्टेविया स्टीवर्ट",
+        "जेन डिग्बी"
+      ],
+      "sons": [
+        "आर्थर डडली लॉ (शैशव में मृत्यु; पितृत्व विवादित)"
+      ],
+      "daughters": [],
+      "predecessor": "लॉर्ड ऑकलैंड",
+      "successor": "लॉर्ड हार्डिंग प्रथम",
+      "verified": true,
+      "file": "data/dynasties/british/persons/ellenborough.md"
+    },
+    {
+      "id": "elliot-colvin",
+      "name_hi": "एलियट कॉल्विन",
+      "name_en": "Elliot Graham Colvin",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1905",
+      "reign_end": "1918",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "बैज़ेट कॉल्विन (भारतीय नागरिक सेवा)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "एथेल ऑगस्टा (विवाह 7 दिसंबर 1889, कलकत्ता)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "ब्रेंडा कॉल्विन (1897-1981, उद्यान-वास्तुकार)"
+      ],
+      "predecessor": "आर्थर मार्टिंडेल",
+      "successor": "जॉन मैनर्स स्मिथ",
+      "verified": true,
+      "file": "data/dynasties/british/persons/elliot-colvin.md"
+    },
+    {
+      "id": "george-gillan",
+      "name_hi": "सर जॉर्ज गिलन",
+      "name_en": "Sir George Gillan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1942",
+      "reign_end": "1947",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय, 1944 तक)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सिबेल ग्राहम"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "आर्थर लोथियन",
+      "successor": "कोई नहीं (पद समाप्त)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/george-gillan.md"
+    },
+    {
+      "id": "george-ogilvie",
+      "name_hi": "जॉर्ज ओगिल्वी",
+      "name_en": "George Drummond Ogilvie",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1932",
+      "reign_end": "1937",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "जॉर्ज मैककार्टनी ओगिल्वी",
+      "mother": "लिलियन रोज़ हैमिल्टन",
+      "spouse": [
+        "लोर्ना रोम (विवाह सितंबर 1907)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "एलिज़ाबेथ वेर ड्रमंड ओगिल्वी (1909-1997)"
+      ],
+      "predecessor": "लियोनार्ड रेनॉल्ड्स",
+      "successor": "आर्थर लोथियन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/george-ogilvie.md"
+    },
+    {
+      "id": "george-patrick-lawrence",
+      "name_hi": "जॉर्ज पैट्रिक लॉरेंस",
+      "name_en": "George St. Patrick Lawrence",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1852",
+      "reign_end": "1864",
+      "capital_hi": "माउंट आबू",
+      "father": "लेफ्टिनेंट-कर्नल अलेक्ज़ेंडर लॉरेंस",
+      "mother": "लेटिशिया नॉक्स",
+      "spouse": [
+        "शार्लोट इसाबेला ब्राउन"
+      ],
+      "sons": [
+        "3 पुत्र, नामों का पूर्ण विवरण इस फ़ाइल में अज्ञात"
+      ],
+      "daughters": [
+        "6 पुत्रियाँ, नाम अज्ञात"
+      ],
+      "predecessor": "जॉन लो, फिर हेनरी मॉन्टगोमरी लॉरेंस",
+      "successor": "ई. के. इलियट (विवादित), फिर विलियम फ़्रेडरिक ईडन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/george-patrick-lawrence.md"
+    },
+    {
+      "id": "george-trevor",
+      "name_hi": "जॉर्ज ट्रेवर",
+      "name_en": "George Herbert Trevor",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1890",
+      "reign_end": "1895",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "रेवरेंड जॉर्ज ट्रेवर",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जॉर्जियाना (कर्नल किंग इलियट की पुत्री)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "चार्ल्स वॉल्टर",
+      "successor": "रॉबर्ट क्रॉस्थवेट",
+      "verified": true,
+      "file": "data/dynasties/british/persons/george-trevor.md"
+    },
+    {
+      "id": "hardinge-1",
+      "name_hi": "लॉर्ड हार्डिंग प्रथम",
+      "name_en": "Lord Hardinge I",
+      "childhood_name_hi": "हेनरी हार्डिंग",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1844",
+      "reign_end": "1848",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "हेनरी हार्डिंग (पादरी)",
+      "mother": "फ़्रांसिस बेस्ट",
+      "spouse": [
+        "एमिली जेन स्टीवर्ट"
+      ],
+      "sons": [
+        "चार्ल्स स्टीवर्ट हार्डिंग",
+        "आर्थर एडवर्ड हार्डिंग"
+      ],
+      "daughters": [
+        "फ़्रांसिस एलिज़ाबेथ हार्डिंग",
+        "एमिली कैरोलिन हार्डिंग"
+      ],
+      "predecessor": "लॉर्ड एलनबरो",
+      "successor": "लॉर्ड डलहौज़ी",
+      "verified": true,
+      "file": "data/dynasties/british/persons/hardinge-1.md"
+    },
+    {
+      "id": "hardinge-2",
+      "name_hi": "लॉर्ड हार्डिंग द्वितीय",
+      "name_en": "Lord Hardinge II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1910",
+      "reign_end": "1916",
+      "capital_hi": "कलकत्ता से दिल्ली (1911 की घोषणा के बाद)",
+      "father": "चार्ल्स स्टीवर्ट हार्डिंग, द्वितीय वाइकाउंट हार्डिंग",
+      "mother": "लैविनिया बिंघम",
+      "spouse": [
+        "विनिफ़्रेड सेलिना स्टर्ट"
+      ],
+      "sons": [
+        "एडवर्ड चार्ल्स हार्डिंग",
+        "अलेक्ज़ेंडर हेनरी लुई हार्डिंग"
+      ],
+      "daughters": [
+        "डायमंड एवलिन वायोलेट हार्डिंग"
+      ],
+      "predecessor": "लॉर्ड मिंटो द्वितीय",
+      "successor": "लॉर्ड चेम्सफ़ोर्ड",
+      "verified": true,
+      "file": "data/dynasties/british/persons/hardinge-2.md"
+    },
+    {
+      "id": "henry-montgomery-lawrence",
+      "name_hi": "हेनरी मॉन्टगोमरी लॉरेंस",
+      "name_en": "Henry Montgomery Lawrence",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1853",
+      "reign_end": "1857",
+      "capital_hi": "माउंट आबू",
+      "father": "कर्नल अलेक्ज़ेंडर लॉरेंस",
+      "mother": "लेटिशिया कैथरीन नॉक्स",
+      "spouse": [
+        "ऑनोरिया मार्शल"
+      ],
+      "sons": [
+        "अलेक्ज़ेंडर हचिंसन लॉरेंस",
+        "हेनरी वाल्डेमर लॉरेंस"
+      ],
+      "daughters": [
+        "लेटिशिया कैथरीन लॉरेंस",
+        "ऑनोरिया लेटिशिया लॉरेंस"
+      ],
+      "predecessor": "जॉर्ज पैट्रिक लॉरेंस (पहला कार्यकाल)",
+      "successor": "जॉर्ज पैट्रिक लॉरेंस (दूसरा कार्यकाल)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/henry-montgomery-lawrence.md"
+    },
+    {
+      "id": "hiranand-shivdasani",
+      "name_hi": "हीरानंद रूपचंद शिवदासानी",
+      "name_en": "Hiranand Rupchand Shivdasani",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "chief-commissioners-ajmer-merwara",
+      "reign_start": "1944",
+      "reign_end": "1947",
+      "capital_hi": "अजमेर",
+      "father": "रूपचंद शिवदासानी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "सर जॉर्ज गिलन (मुख्य आयुक्त के रूप में)",
+      "successor": "कोई नहीं (प्रांत समाप्त)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/hiranand-shivdasani.md"
+    },
+    {
+      "id": "irwin",
+      "name_hi": "लॉर्ड इरविन",
+      "name_en": "Lord Irwin",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1926",
+      "reign_end": "1931",
+      "capital_hi": "दिल्ली (ग्रीष्म में शिमला)",
+      "father": "चार्ल्स लिंडले वुड, द्वितीय वाइकाउंट हैलिफ़ैक्स",
+      "mother": "ऐग्नेस एलिज़ाबेथ कर्टने",
+      "spouse": [
+        "डोरोथी एवलिन ऑगस्टा ऑन्सलो"
+      ],
+      "sons": [
+        "चार्ल्स इंग्राम कर्टने वुड",
+        "फ़्रांसिस ह्यू पीटर कर्टने वुड",
+        "रिचर्ड फ़्रेडरिक वुड"
+      ],
+      "daughters": [
+        "ऐन डोरोथी वुड",
+        "मेरी ऐग्नेस वुड"
+      ],
+      "predecessor": "लॉर्ड रीडिंग",
+      "successor": "लॉर्ड विलिंगडन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/irwin.md"
+    },
+    {
+      "id": "james-sutherland",
+      "name_hi": "जेम्स सदरलैंड",
+      "name_en": "James Sutherland",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1839",
+      "reign_end": "1847",
+      "capital_hi": "अजमेर, 1845 से माउंट आबू",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "नाथैनियल ऐल्व्स",
+      "successor": "जॉन लो",
+      "verified": true,
+      "file": "data/dynasties/british/persons/james-sutherland.md"
+    },
+    {
+      "id": "john-lawrence",
+      "name_hi": "सर जॉन लॉरेंस",
+      "name_en": "Sir John Lawrence",
+      "childhood_name_hi": "जॉन लेयर्ड मेयर लॉरेंस",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1864",
+      "reign_end": "1869",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "अलेक्ज़ेंडर लॉरेंस (लेफ़्टिनेंट-कर्नल)",
+      "mother": "कैथरीन लेटिशिया नॉक्स (पुष्टि अपेक्षित)",
+      "spouse": [
+        "हैरियट हैमिल्टन"
+      ],
+      "sons": [
+        "जॉन हैमिल्टन लॉरेंस",
+        "हेनरी लॉरेंस",
+        "अन्य 2 पुत्र (नाम पूर्ण सत्यापित नहीं)"
+      ],
+      "daughters": [
+        "कैथरीन लेटिशिया लॉरेंस",
+        "हैरियट एमिली लॉरेंस",
+        "ऐलिस मार्गरेट लॉरेंस",
+        "मेरी एमा लॉरेंस",
+        "एडिथ हैमिल्टन लॉरेंस",
+        "मॉड ऐग्नेस लॉरेंस"
+      ],
+      "predecessor": "लॉर्ड एल्गिन प्रथम",
+      "successor": "लॉर्ड मेयो",
+      "verified": true,
+      "file": "data/dynasties/british/persons/john-lawrence.md"
+    },
+    {
+      "id": "john-low",
+      "name_hi": "जॉन लो",
+      "name_en": "John Low",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1847",
+      "reign_end": "1853",
+      "capital_hi": "माउंट आबू",
+      "father": "कैप्टन रॉबर्ट लो",
+      "mother": "डॉक्टर रॉबर्ट मैल्कम की पुत्री (नाम अज्ञात)",
+      "spouse": [
+        "ऑगस्टा शेक्सपियर"
+      ],
+      "sons": [
+        "विलियम मैल्कम लो",
+        "जॉन लो (छोटे) सहित अन्य, कुल 9 संतान, 7 जीवित रहीं"
+      ],
+      "daughters": [
+        "शार्लोट लो सहित अन्य"
+      ],
+      "predecessor": "जेम्स सदरलैंड",
+      "successor": "जॉर्ज पैट्रिक लॉरेंस",
+      "verified": true,
+      "file": "data/dynasties/british/persons/john-low.md"
+    },
+    {
+      "id": "john-manners-smith",
+      "name_hi": "जॉन मैनर्स स्मिथ",
+      "name_en": "John Manners Smith",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1918",
+      "reign_end": "1919",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "चार्ल्स मैनर्स स्मिथ (भारतीय चिकित्सा सेवा के सर्जन-जनरल)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "बर्था लैथम (विवाह 1896)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "एक पुत्री (नाम अज्ञात)"
+      ],
+      "predecessor": "एलियट कॉल्विन",
+      "successor": "रॉबर्ट हॉलैंड",
+      "verified": true,
+      "file": "data/dynasties/british/persons/john-manners-smith.md"
+    },
+    {
+      "id": "john-shore",
+      "name_hi": "सर जॉन शोर",
+      "name_en": "Sir John Shore",
+      "childhood_name_hi": "जॉन शोर",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1793",
+      "reign_end": "1798",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "थॉमस शोर",
+      "mother": "डोरोथी शेफ़र्ड",
+      "spouse": [
+        "शार्लोट कॉर्निश"
+      ],
+      "sons": [
+        "3 पुत्र, जिनमें चार्ल्स जॉन शोर"
+      ],
+      "daughters": [
+        "6 पुत्रियाँ (नाम पूर्ण सत्यापित नहीं)"
+      ],
+      "predecessor": "लॉर्ड कॉर्नवालिस",
+      "successor": "लॉर्ड वेलेज़ली",
+      "verified": true,
+      "file": "data/dynasties/british/persons/john-shore.md"
+    },
+    {
+      "id": "lansdowne",
+      "name_hi": "लॉर्ड लैंसडाउन",
+      "name_en": "Lord Lansdowne",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1888",
+      "reign_end": "1894",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "हेनरी पेटी-फ़िट्ज़मॉरिस, चतुर्थ मार्क्वेस ऑफ़ लैंसडाउन",
+      "mother": "एमिली डी फ़्लाहो, अष्टम लेडी नेयरन",
+      "spouse": [
+        "मॉड एवलिन हैमिल्टन"
+      ],
+      "sons": [
+        "हेनरी विलियम एडमंड पेटी-फ़िट्ज़मॉरिस",
+        "चार्ल्स जॉर्ज फ़्रांसिस पेटी-फ़िट्ज़मॉरिस"
+      ],
+      "daughters": [
+        "एवलिन एमिली मेरी पेटी-फ़िट्ज़मॉरिस",
+        "बिएट्रिक्स फ़्रांसिस पेटी-फ़िट्ज़मॉरिस"
+      ],
+      "predecessor": "लॉर्ड डफ़रिन",
+      "successor": "लॉर्ड एल्गिन द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/british/persons/lansdowne.md"
+    },
+    {
+      "id": "leonard-reynolds",
+      "name_hi": "लियोनार्ड रेनॉल्ड्स",
+      "name_en": "Leonard William Reynolds",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1927",
+      "reign_end": "1932",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "स्टीवर्ट पैटरसन",
+      "successor": "जॉर्ज ओगिल्वी",
+      "verified": true,
+      "file": "data/dynasties/british/persons/leonard-reynolds.md"
+    },
+    {
+      "id": "lewis-pelly",
+      "name_hi": "सर लुइस पेली",
+      "name_en": "Sir Lewis Pelly",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1873",
+      "reign_end": "1878",
+      "capital_hi": "माउंट आबू",
+      "father": "जॉन हिंड पेली",
+      "mother": "एलिज़ाबेथ लुइस",
+      "spouse": [
+        "ऐमी हेनरिएटा लाउडर, विवाह 1878 में, कार्यकाल के बाद"
+      ],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "रिचर्ड हार्ट कीटिंग",
+      "successor": "एडवर्ड ब्रैडफ़ोर्ड",
+      "verified": true,
+      "file": "data/dynasties/british/persons/lewis-pelly.md"
+    },
+    {
+      "id": "linlithgow",
+      "name_hi": "लॉर्ड लिनलिथगो",
+      "name_en": "Lord Linlithgow",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1936",
+      "reign_end": "1943",
+      "capital_hi": "दिल्ली (ग्रीष्म में शिमला)",
+      "father": "जॉन एड्रियन लुई होप, प्रथम मार्क्वेस ऑफ़ लिनलिथगो",
+      "mother": "हर्सी एवरली-डी-मोलिन्स",
+      "spouse": [
+        "डोरीन मॉड मिलनर"
+      ],
+      "sons": [
+        "चार्ल्स विलियम फ़्रेडरिक होप",
+        "जॉन एड्रियन लुई होप"
+      ],
+      "daughters": [
+        "ऐन एडेलिन होप",
+        "जोन इसाबेला होप",
+        "डोरीन हर्सी विनिफ़्रेड होप"
+      ],
+      "predecessor": "लॉर्ड विलिंगडन",
+      "successor": "लॉर्ड वेवेल",
+      "verified": true,
+      "file": "data/dynasties/british/persons/linlithgow.md"
+    },
+    {
+      "id": "lord-hastings",
+      "name_hi": "लॉर्ड हेस्टिंग्स (मोइरा)",
+      "name_en": "Lord Hastings (Moira)",
+      "childhood_name_hi": "फ़्रांसिस रॉडन",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1813",
+      "reign_end": "1823",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "जॉन रॉडन, प्रथम अर्ल ऑफ़ मोइरा",
+      "mother": "एलिज़ाबेथ हेस्टिंग्स",
+      "spouse": [
+        "फ़्लोरा कैंपबेल, काउंटेस ऑफ़ लाउडौन"
+      ],
+      "sons": [
+        "फ़्रांसिस जॉर्ज ऑगस्टस (शैशव में मृत्यु)",
+        "जॉर्ज ऑगस्टस फ़्रांसिस रॉडन-हेस्टिंग्स (द्वितीय मार्क्वेस)"
+      ],
+      "daughters": [
+        "फ़्लोरा एलिज़ाबेथ",
+        "सोफ़िया फ़्रेडरिका क्रिस्टीना",
+        "सेलिना कॉन्स्टेंस",
+        "एडिलेड ऑगस्टा लैवीनिया"
+      ],
+      "predecessor": "लॉर्ड मिंटो प्रथम",
+      "successor": "लॉर्ड एमहर्स्ट (बीच में जॉन एडम कार्यवाहक)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/lord-hastings.md"
+    },
+    {
+      "id": "lytton",
+      "name_hi": "लॉर्ड लिटन",
+      "name_en": "Lord Lytton",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1876",
+      "reign_end": "1880",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "एडवर्ड बुलवर-लिटन, प्रथम बैरन लिटन",
+      "mother": "रोज़िना डॉयल व्हीलर",
+      "spouse": [
+        "एडिथ विलियर्स"
+      ],
+      "sons": [
+        "एडवर्ड रोलैंड जॉन बुलवर-लिटन",
+        "हेनरी मेरेडिथ एडवर्ड बुलवर-लिटन",
+        "विक्टर बुलवर-लिटन",
+        "नेविल बुलवर-लिटन"
+      ],
+      "daughters": [
+        "एलिज़ाबेथ एडिथ बुलवर-लिटन",
+        "कॉन्स्टेंस बुलवर-लिटन",
+        "एमिली बुलवर-लिटन"
+      ],
+      "predecessor": "लॉर्ड नॉर्थब्रुक",
+      "successor": "लॉर्ड रिपन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/lytton.md"
+    },
+    {
+      "id": "mayo",
+      "name_hi": "लॉर्ड मेयो",
+      "name_en": "Lord Mayo",
+      "childhood_name_hi": "रिचर्ड साउथवेल बर्क; उपाधि लॉर्ड नेस",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1869",
+      "reign_end": "1872",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "रॉबर्ट बर्क, पंचम अर्ल ऑफ़ मेयो",
+      "mother": "ऐन शार्लोट जोसलिन",
+      "spouse": [
+        "ब्लैंश जूलिया विंडम"
+      ],
+      "sons": [
+        "डर्मट रॉबर्ट विंडम बर्क (सप्तम अर्ल)",
+        "मॉरिस आर्चिबाल्ड बर्क",
+        "ऐल्जरनॉन हेनरी बर्क",
+        "टेरेंस थियोबाल्ड बर्क"
+      ],
+      "daughters": [
+        "नोरा मेरी बर्क (शैशव में मृत्यु)",
+        "ईवा कॉन्स्टेंस एलाइन बर्क",
+        "फ़्लोरेंस ब्लैंश मैडलिन बर्क"
+      ],
+      "predecessor": "सर जॉन लॉरेंस",
+      "successor": "लॉर्ड नॉर्थब्रुक (बीच में कार्यवाहक रहे)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/mayo.md"
+    },
+    {
+      "id": "minto-1",
+      "name_hi": "लॉर्ड मिंटो प्रथम",
+      "name_en": "Lord Minto I",
+      "childhood_name_hi": "गिल्बर्ट इलियट",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1807",
+      "reign_end": "1813",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "सर गिल्बर्ट इलियट, तृतीय बैरोनेट",
+      "mother": "ऐग्नेस डैलरिम्पल-मरे-किनिनमाउंड",
+      "spouse": [
+        "ऐना मारिया एम्यैंड"
+      ],
+      "sons": [
+        "गिल्बर्ट इलियट-मरे-किनिनमाउंड (द्वितीय अर्ल)",
+        "जॉर्ज इलियट",
+        "जॉन एडमंड इलियट"
+      ],
+      "daughters": [
+        "ऐना मारिया इलियट",
+        "हैरियट मेरी फ़्रांसिस इलियट",
+        "कैथरीन सारा इलियट"
+      ],
+      "predecessor": "जॉर्ज बार्लो (कार्यवाहक)",
+      "successor": "लॉर्ड हेस्टिंग्स (मोइरा)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/minto-1.md"
+    },
+    {
+      "id": "minto-2",
+      "name_hi": "लॉर्ड मिंटो द्वितीय",
+      "name_en": "Lord Minto II",
+      "childhood_name_hi": "वाइकाउंट मेलगंड (1859 से शिष्टाचार उपाधि)",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1905",
+      "reign_end": "1910",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "विलियम एलियट-मरे-किनिनमाउंड, तृतीय अर्ल ऑफ़ मिंटो",
+      "mother": "एम्मा हिस्लॉप",
+      "spouse": [
+        "मेरी कैरोलिन ग्रे"
+      ],
+      "sons": [
+        "विक्टर एलियट-मरे-किनिनमाउंड",
+        "गैविन विलियम एस्मंड एलियट"
+      ],
+      "daughters": [
+        "आइलीन नीना एवलिन सिबेल एलियट",
+        "रूबी फ़्लोरेंस मेरी एलियट",
+        "वायोलेट मेरी एलियट"
+      ],
+      "predecessor": "लॉर्ड कर्ज़न",
+      "successor": "लॉर्ड हार्डिंग द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/british/persons/minto-2.md"
+    },
+    {
+      "id": "mountbatten",
+      "name_hi": "लॉर्ड माउंटबेटन",
+      "name_en": "Lord Mountbatten",
+      "childhood_name_hi": "डिकी (घर का नाम); जन्म नाम प्रिंस लुई ऑफ़ बैटनबर्ग",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1947",
+      "reign_end": "1947",
+      "capital_hi": "दिल्ली",
+      "father": "प्रिंस लुई ऑफ़ बैटनबर्ग, प्रथम मार्क्वेस ऑफ़ मिलफ़ोर्ड हेवन",
+      "mother": "राजकुमारी विक्टोरिया ऑफ़ हेस",
+      "spouse": [
+        "एडविना सिंथिया ऐनेट ऐशली"
+      ],
+      "sons": [],
+      "daughters": [
+        "पैट्रिशिया माउंटबेटन",
+        "पामेला माउंटबेटन"
+      ],
+      "predecessor": "लॉर्ड वेवेल",
+      "successor": "स्वयं भारत अधिराज्य के गवर्नर-जनरल बने; उनके बाद चक्रवर्ती राजगोपालाचारी",
+      "verified": true,
+      "file": "data/dynasties/british/persons/mountbatten.md"
+    },
+    {
+      "id": "nathaniel-alves",
+      "name_hi": "नाथैनियल ऐल्व्स",
+      "name_en": "Nathaniel Alves",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1834",
+      "reign_end": "1839",
+      "capital_hi": "अजमेर",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अलेक्ज़ेंडर स्पीयर्स",
+      "successor": "जेम्स सदरलैंड",
+      "verified": true,
+      "file": "data/dynasties/british/persons/nathaniel-alves.md"
+    },
+    {
+      "id": "northbrook",
+      "name_hi": "लॉर्ड नॉर्थब्रुक",
+      "name_en": "Lord Northbrook",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1872",
+      "reign_end": "1876",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "फ़्रांसिस बैरिंग, प्रथम बैरन नॉर्थब्रुक",
+      "mother": "जेन ग्रे",
+      "spouse": [
+        "एलिज़ाबेथ हैरियट स्टर्ट"
+      ],
+      "sons": [
+        "फ़्रांसिस जॉर्ज बैरिंग",
+        "आर्थर बैरिंग"
+      ],
+      "daughters": [
+        "जेन एम्मा बैरिंग"
+      ],
+      "predecessor": "लॉर्ड मेयो",
+      "successor": "लॉर्ड लिटन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/northbrook.md"
+    },
+    {
+      "id": "reading",
+      "name_hi": "लॉर्ड रीडिंग",
+      "name_en": "Lord Reading",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1921",
+      "reign_end": "1926",
+      "capital_hi": "दिल्ली (ग्रीष्म में शिमला)",
+      "father": "जोसेफ़ माइकल आइज़ैक्स",
+      "mother": "सारा डेविस",
+      "spouse": [
+        "ऐलिस एडिथ कोहेन",
+        "स्टेला चारनॉड"
+      ],
+      "sons": [
+        "जेराल्ड रूफ़स आइज़ैक्स"
+      ],
+      "daughters": [],
+      "predecessor": "लॉर्ड चेम्सफ़ोर्ड",
+      "successor": "लॉर्ड इरविन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/reading.md"
+    },
+    {
+      "id": "richard-harte-keatinge",
+      "name_hi": "रिचर्ड हार्ट कीटिंग",
+      "name_en": "Richard Harte Keatinge",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1867",
+      "reign_end": "1873",
+      "capital_hi": "माउंट आबू",
+      "father": "रिचर्ड कीटिंग, आयरलैंड के प्रोबेट न्यायालय के न्यायाधीश",
+      "mother": "अज्ञात",
+      "spouse": [
+        "दो विवाह, नाम अज्ञात"
+      ],
+      "sons": [
+        "कुल 4 संतान, विवरण अज्ञात"
+      ],
+      "daughters": [
+        "कुल 4 संतान में सम्मिलित, विवरण अज्ञात"
+      ],
+      "predecessor": "विलियम फ़्रेडरिक ईडन",
+      "successor": "सर लुइस पेली",
+      "verified": true,
+      "file": "data/dynasties/british/persons/richard-harte-keatinge.md"
+    },
+    {
+      "id": "ripon",
+      "name_hi": "लॉर्ड रिपन",
+      "name_en": "Lord Ripon",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1880",
+      "reign_end": "1884",
+      "capital_hi": "कलकत्ता (ग्रीष्म में शिमला)",
+      "father": "फ़्रेडरिक जॉन रॉबिन्सन, प्रथम अर्ल ऑफ़ रिपन",
+      "mother": "सारा हॉबर्ट",
+      "spouse": [
+        "हेनरिएटा ऐन थियोडोशिया वाइनर"
+      ],
+      "sons": [
+        "फ़्रेडरिक ऑलिवर रॉबिन्सन"
+      ],
+      "daughters": [
+        "मेरी सारा रॉबिन्सन"
+      ],
+      "predecessor": "लॉर्ड लिटन",
+      "successor": "लॉर्ड डफ़रिन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/ripon.md"
+    },
+    {
+      "id": "robert-crosthwaite",
+      "name_hi": "रॉबर्ट क्रॉस्थवेट",
+      "name_en": "Robert Joseph Crosthwaite",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1895",
+      "reign_end": "1898",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जॉर्ज ट्रेवर",
+      "successor": "आर्थर मार्टिंडेल",
+      "verified": true,
+      "file": "data/dynasties/british/persons/robert-crosthwaite.md"
+    },
+    {
+      "id": "robert-holland",
+      "name_hi": "रॉबर्ट हॉलैंड",
+      "name_en": "Robert Erskine Holland",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1919",
+      "reign_end": "1925",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "सर थॉमस एर्स्किन हॉलैंड (विधिवेत्ता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ग्वेंडोलिन क्रो (विवाह 1910)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जॉन मैनर्स स्मिथ",
+      "successor": "स्टीवर्ट पैटरसन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/robert-holland.md"
+    },
+    {
+      "id": "stewart-patterson",
+      "name_hi": "स्टीवर्ट पैटरसन",
+      "name_en": "Stewart Blakeley Agnew Patterson",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1925",
+      "reign_end": "1927",
+      "capital_hi": "माउंट आबू (मुख्यालय); अजमेर (मुख्य आयुक्त कार्यालय)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ऑगस्टा रेचेल ब्रूस (विवाह 1908)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रॉबर्ट हॉलैंड",
+      "successor": "लियोनार्ड रेनॉल्ड्स",
+      "verified": true,
+      "file": "data/dynasties/british/persons/stewart-patterson.md"
+    },
+    {
+      "id": "warren-hastings",
+      "name_hi": "वारेन हेस्टिंग्स",
+      "name_en": "Warren Hastings",
+      "childhood_name_hi": "वारेन हेस्टिंग्स",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1773",
+      "reign_end": "1785",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "पेनिस्टन हेस्टिंग्स",
+      "mother": "हेस्टर वॉरेन",
+      "spouse": [
+        "मेरी बुकानन",
+        "मेरियन हेस्टिंग्स (अन्ना मारिया इमहॉफ़)"
+      ],
+      "sons": [
+        "पहली पत्नी से 1 पुत्र (शैशव में मृत्यु)"
+      ],
+      "daughters": [
+        "पहली पत्नी से 1 पुत्री (शैशव में मृत्यु)"
+      ],
+      "predecessor": "कोई नहीं — बंगाल के प्रथम गवर्नर-जनरल",
+      "successor": "जॉन मैकफ़र्सन (कार्यवाहक), फिर लॉर्ड कॉर्नवालिस",
+      "verified": true,
+      "file": "data/dynasties/british/persons/warren-hastings.md"
+    },
+    {
+      "id": "wavell",
+      "name_hi": "लॉर्ड वेवेल",
+      "name_en": "Lord Wavell",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1943",
+      "reign_end": "1947",
+      "capital_hi": "दिल्ली (ग्रीष्म में शिमला)",
+      "father": "आर्चिबाल्ड ग्राहम वेवेल",
+      "mother": "लिली पर्सिवल",
+      "spouse": [
+        "यूजीनि मेरी क्वर्क"
+      ],
+      "sons": [
+        "आर्चिबाल्ड जॉन आर्थर वेवेल"
+      ],
+      "daughters": [
+        "यूजीनि पामेला वेवेल",
+        "फ़ेलिसिटी ऐन वेवेल",
+        "जोन पैट्रिशिया क्वर्क वेवेल"
+      ],
+      "predecessor": "लॉर्ड लिनलिथगो",
+      "successor": "लॉर्ड माउंटबेटन",
+      "verified": true,
+      "file": "data/dynasties/british/persons/wavell.md"
+    },
+    {
+      "id": "wellesley",
+      "name_hi": "लॉर्ड वेलेज़ली",
+      "name_en": "Lord Wellesley",
+      "childhood_name_hi": "रिचर्ड कॉलि वेस्ली",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1798",
+      "reign_end": "1805",
+      "capital_hi": "कोलकाता (मुख्यालय)",
+      "father": "गैरेट वेस्ली, प्रथम अर्ल ऑफ़ मॉर्निंगटन",
+      "mother": "ऐन हिल-ट्रेवर",
+      "spouse": [
+        "हायासिंथ गैब्रिएल रोलैंड",
+        "मेरियन कैटन पैटरसन"
+      ],
+      "sons": [
+        "रिचर्ड वेलेज़ली",
+        "जेराल्ड वेलेज़ली",
+        "हेनरी वेलेज़ली"
+      ],
+      "daughters": [
+        "ऐन वेलेज़ली",
+        "हायासिंथ मेरी वेलेज़ली"
+      ],
+      "predecessor": "सर जॉन शोर",
+      "successor": "लॉर्ड कॉर्नवालिस (द्वितीय कार्यकाल)",
+      "verified": true,
+      "file": "data/dynasties/british/persons/wellesley.md"
+    },
+    {
+      "id": "william-frederick-eden",
+      "name_hi": "विलियम फ़्रेडरिक ईडन",
+      "name_en": "William Frederick Eden",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "agg-rajputana",
+      "reign_start": "1864",
+      "reign_end": "1867",
+      "capital_hi": "माउंट आबू",
+      "father": "थॉमस ईडन",
+      "mother": "फ़्रांसिस एलिज़ा रॉडनी",
+      "spouse": [
+        "मैरी सिडोनी डेलासेल"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "ई. के. इलियट (विवादित)",
+      "successor": "रिचर्ड हार्ट कीटिंग",
+      "verified": true,
+      "file": "data/dynasties/british/persons/william-frederick-eden.md"
+    },
+    {
+      "id": "willingdon",
+      "name_hi": "लॉर्ड विलिंगडन",
+      "name_en": "Lord Willingdon",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "british",
+      "branch": "governors-general-viceroys",
+      "reign_start": "1931",
+      "reign_end": "1936",
+      "capital_hi": "दिल्ली (ग्रीष्म में शिमला)",
+      "father": "फ़्रीमैन फ़्रेडरिक थॉमस",
+      "mother": "मेबल ब्रैंड",
+      "spouse": [
+        "मेरी एडेलेड ब्रासी"
+      ],
+      "sons": [
+        "जेराल्ड फ़्रेडरिक फ़्रीमैन-थॉमस",
+        "इनिगो ब्रासी फ़्रीमैन-थॉमस"
+      ],
+      "daughters": [],
+      "predecessor": "लॉर्ड इरविन",
+      "successor": "लॉर्ड लिनलिथगो",
+      "verified": true,
+      "file": "data/dynasties/british/persons/willingdon.md"
+    },
+    {
       "id": "ahila",
       "name_hi": "अहिल",
       "name_en": "Ahila",

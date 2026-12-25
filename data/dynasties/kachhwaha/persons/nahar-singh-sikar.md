@@ -29,7 +29,7 @@ sources: ["https://en.wikipedia.org/wiki/Nahar_Singh_of_Sikar", "https://rajputs
 - पत्नी/पति: अज्ञात
 - पुत्र: अज्ञात
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव समरथ सिंह
+- पूर्ववर्ती शासक: [राव समरथ सिंह](samrath-singh-sikar.md)
 - उत्तराधिकारी: राव चांद सिंह (चाचा)
 
 ## शासनकाल

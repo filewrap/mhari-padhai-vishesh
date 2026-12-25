@@ -85,7 +85,7 @@ sources: ["https://en.wikipedia.org/wiki/Bhima_II", "https://en.wikipedia.org/wi
 - समाधि/छतरी: अज्ञात।
 
 ## विवादित बातें और किंवदंतियां
-- पृथ्वीराज रासो की भीम-[सोमेश्वर](../../chauhan-ajmer/persons/someshvara.md) वध-कथा असत्य है (ऊपर देखें)।
+- [पृथ्वीराज](../../deora-chauhan/persons/prithviraj.md) रासो की भीम-[सोमेश्वर](../../chauhan-ajmer/persons/someshvara.md) वध-कथा असत्य है (ऊपर देखें)।
 - माता की पहचान, सुमलादेवी का वंश और [त्रिभुवनपाल](tribhuvanapala.md) से संबंध अनिश्चित।
 - [उदयसिंह](../../songara-chauhan/persons/udayasimha.md)-संधि की ठीक तिथि अनिश्चित; लगभग 1221 ई. को तथ्य नहीं माना गया।
 - होयसल वीर बल्लाल द्वितीय द्वारा गुर्जर राजा को हराने का दावा संदिग्ध है।

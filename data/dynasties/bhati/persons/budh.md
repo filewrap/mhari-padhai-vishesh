@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://en.wikipedia.org/wiki/J
 
 ## क्या किया
 - [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) के पौत्र के रूप में अल्पायु में गद्दी संभाली।
-- उनके बाद चाचा तेज सिंह का अधिकार-हरण और अखै सिंह की पुनः स्थापना का संघर्ष हुआ।
+- उनके बाद चाचा [तेज सिंह](../../kachhwaha/persons/tej-singh-alwar.md) का अधिकार-हरण और अखै सिंह की पुनः स्थापना का संघर्ष हुआ।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
