@@ -1,0 +1,364 @@
+{
+  "id": "gurjara-pratihara",
+  "name_hi": "गुर्जर-प्रतिहार",
+  "name_en": "Gurjara-Pratihara",
+  "group": "inside-rajasthan",
+  "origin_summary_en": "No consensus whether Gurjara was a territory (Gurjaradesa, southern Rajasthan/north Gujarat) or a tribe with Pratihara as its clan; rulers called themselves Pratihara, neighbours/Arabs called them Gurjara. Lakshmana descent is the proven dynastic claim (837 Jodhpur and Gwalior inscriptions), not proven genealogy. Agnikula fire origin is later legend. Foreign/Huna origin unproven. Imperial founder Nagabhata I c.730; first seat Avanti/Ujjain vs Jalore/Bhinmal disputed. Mandore line appears related and later feudatory, exact genealogy unproven.",
+  "origin_disputed": true,
+  "founder": "Nagabhata I (imperial line); Harichandra (Mandore line)",
+  "branches": [
+    {
+      "id": "imperial-kannauj",
+      "name_hi": "साम्राज्य-शाखा (अवंती–कन्नौज)",
+      "name_en": "Imperial line (Avanti-Kannauj)",
+      "area": "Bhinmal/Jalore-Avanti origin disputed; capital Ujjain then Kannauj; ruled much of Rajasthan",
+      "period": "c.730-1036",
+      "person_count": 18,
+      "persons": [
+        {
+          "id": "nagabhata-1",
+          "name_hi": "नागभट्ट प्रथम",
+          "name_en": "Nagabhata I",
+          "reign_start": 730,
+          "reign_end": 760,
+          "notable": true
+        },
+        {
+          "id": "kakustha",
+          "name_hi": "काकुस्थ",
+          "name_en": "Kakustha (Kakkuka)",
+          "reign_start": 760,
+          "reign_end": 780,
+          "notable": false
+        },
+        {
+          "id": "devaraja",
+          "name_hi": "देवराज",
+          "name_en": "Devaraja (Devasakti)",
+          "reign_start": 760,
+          "reign_end": 780,
+          "notable": false
+        },
+        {
+          "id": "vatsaraja",
+          "name_hi": "वत्सराज",
+          "name_en": "Vatsaraja",
+          "reign_start": 780,
+          "reign_end": 800,
+          "notable": true
+        },
+        {
+          "id": "nagabhata-2",
+          "name_hi": "नागभट्ट द्वितीय",
+          "name_en": "Nagabhata II",
+          "reign_start": 800,
+          "reign_end": 833,
+          "notable": true
+        },
+        {
+          "id": "ramabhadra",
+          "name_hi": "रामभद्र",
+          "name_en": "Ramabhadra",
+          "reign_start": 833,
+          "reign_end": 836,
+          "notable": false
+        },
+        {
+          "id": "mihira-bhoja",
+          "name_hi": "मिहिर भोज (भोज प्रथम)",
+          "name_en": "Mihira Bhoja (Bhoja I)",
+          "reign_start": 836,
+          "reign_end": 885,
+          "notable": true
+        },
+        {
+          "id": "mahendrapala-1",
+          "name_hi": "महेंद्रपाल प्रथम",
+          "name_en": "Mahendrapala I",
+          "reign_start": 885,
+          "reign_end": 910,
+          "notable": true
+        },
+        {
+          "id": "bhoja-2",
+          "name_hi": "भोज द्वितीय",
+          "name_en": "Bhoja II",
+          "reign_start": 910,
+          "reign_end": 913,
+          "notable": false
+        },
+        {
+          "id": "mahipala-1",
+          "name_hi": "महिपाल प्रथम",
+          "name_en": "Mahipala I",
+          "reign_start": 913,
+          "reign_end": 944,
+          "notable": true
+        },
+        {
+          "id": "mahendrapala-2",
+          "name_hi": "महेंद्रपाल द्वितीय",
+          "name_en": "Mahendrapala II",
+          "reign_start": 944,
+          "reign_end": 948,
+          "notable": false
+        },
+        {
+          "id": "devapala",
+          "name_hi": "देवपाल",
+          "name_en": "Devapala",
+          "reign_start": 948,
+          "reign_end": 954,
+          "notable": false
+        },
+        {
+          "id": "vinayakapala-2",
+          "name_hi": "विनायकपाल द्वितीय",
+          "name_en": "Vinayakapala II",
+          "reign_start": 954,
+          "reign_end": 955,
+          "notable": false
+        },
+        {
+          "id": "mahipala-2",
+          "name_hi": "महिपाल द्वितीय",
+          "name_en": "Mahipala II",
+          "reign_start": 955,
+          "reign_end": 956,
+          "notable": false
+        },
+        {
+          "id": "vijayapala-2",
+          "name_hi": "विजयपाल द्वितीय",
+          "name_en": "Vijayapala II",
+          "reign_start": 956,
+          "reign_end": 960,
+          "notable": false
+        },
+        {
+          "id": "rajyapala",
+          "name_hi": "राज्यपाल",
+          "name_en": "Rajyapala",
+          "reign_start": 960,
+          "reign_end": 1018,
+          "notable": true
+        },
+        {
+          "id": "trilochanapala",
+          "name_hi": "त्रिलोचनपाल",
+          "name_en": "Trilochanapala",
+          "reign_start": 1018,
+          "reign_end": 1027,
+          "notable": false
+        },
+        {
+          "id": "yasahpala",
+          "name_hi": "यशःपाल",
+          "name_en": "Yasahpala",
+          "reign_start": 1024,
+          "reign_end": 1036,
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "mandore",
+      "name_hi": "मंडोर (मांडव्यपुर) शाखा",
+      "name_en": "Mandore (Mandavyapura) branch",
+      "area": "Mandore/Merta, Marwar, Rajasthan",
+      "period": "c.550/600-861 attested; later Inda branch to c.1395",
+      "person_count": 17,
+      "persons": [
+        {
+          "id": "harichandra",
+          "name_hi": "हरिश्चंद्र (रोहिल्लद्धि)",
+          "name_en": "Harichandra (Rohilladhi)",
+          "reign_start": 550,
+          "reign_end": null,
+          "notable": true
+        },
+        {
+          "id": "bhogabhatta",
+          "name_hi": "भोगभट्ट",
+          "name_en": "Bhogabhatta",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "kakka-elder",
+          "name_hi": "कक्क (ज्येष्ठ)",
+          "name_en": "Kakka the elder",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "dadda",
+          "name_hi": "दद्द",
+          "name_en": "Dadda",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "rajilla",
+          "name_hi": "राजिल्ल",
+          "name_en": "Rajilla (Rajjila)",
+          "reign_start": 575,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "narabhatta",
+          "name_hi": "नरभट्ट (पेल्लापेल्ली)",
+          "name_en": "Narabhatta (Pellapelli)",
+          "reign_start": 600,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "nagabhata-mandore",
+          "name_hi": "नागभट्ट (नाहड़)",
+          "name_en": "Nagabhata (Nahada) of Mandore",
+          "reign_start": 625,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "tata",
+          "name_hi": "टाट",
+          "name_en": "Tata",
+          "reign_start": 650,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "bhoja-mandore",
+          "name_hi": "भोज (मंडोर)",
+          "name_en": "Bhoja of Mandore",
+          "reign_start": 650,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "yashovardhana",
+          "name_hi": "यशोवर्धन",
+          "name_en": "Yashovardhana",
+          "reign_start": 675,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "chanduka",
+          "name_hi": "चंडुक",
+          "name_en": "Chanduka",
+          "reign_start": 700,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "shiluka",
+          "name_hi": "शिलुक",
+          "name_en": "Shiluka",
+          "reign_start": 725,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "jhota",
+          "name_hi": "झोट",
+          "name_en": "Jhota",
+          "reign_start": 750,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "bhilladitya",
+          "name_hi": "भिल्लादित्य",
+          "name_en": "Bhilladitya",
+          "reign_start": 775,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "kakka",
+          "name_hi": "कक्क",
+          "name_en": "Kakka",
+          "reign_start": 800,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "bauka",
+          "name_hi": "बाउक",
+          "name_en": "Bauka",
+          "reign_start": 825,
+          "reign_end": 837,
+          "notable": true
+        },
+        {
+          "id": "kakkuka",
+          "name_hi": "कक्कुक",
+          "name_en": "Kakkuka",
+          "reign_start": null,
+          "reign_end": 861,
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "rajor",
+      "name_hi": "राजोर (राजोरगढ़) शाखा",
+      "name_en": "Rajor (Rajorgarh) branch",
+      "area": "Rajor, Alwar district, Rajasthan",
+      "period": "attested 960",
+      "person_count": 2,
+      "persons": [
+        {
+          "id": "savata",
+          "name_hi": "सावत",
+          "name_en": "Savata",
+          "reign_start": null,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "mathanadeva",
+          "name_hi": "मथनदेव",
+          "name_en": "Mathanadeva",
+          "reign_start": null,
+          "reign_end": 960,
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 37,
+  "golden_period": "Mihira Bhoja I (c.836-885) and Mahendrapala I (c.885-910): peak power/prosperity, Sindh border to Bengal frontier claimed (Magadha/north Bengal claim now debunked), Himalayas to past Narmada, mostly loose feudatory suzerainty; Rajashekhara patronised by Mahendrapala I/Mahipala I.",
+  "connections": [
+    "Shakambhari Chauhans vassals at least c.784-948, independence gradual (Simharaja c.944-971)",
+    "Kalavati, sister of Chauhan Govindaraja II, married emperor of Kannauj identified as Bhoja I (Prithviraja Vijaya tradition, generation disputed in retellings)",
+    "Tripartite struggle with Palas and Rashtrakutas for Kannauj; Nagabhata II took Kannauj c.816; Indra III sacked Kannauj c.916",
+    "Arabs checked: Nagabhata I c.738 conventional; Bhoja pushed Arabs from Kutch/Sindan",
+    "End: Mahmud took Kannauj 1018/19, Rajyapala fled and was killed by Chandela Vidyadhara, Trilochanapala proxy, Yasahpala last attested 1036",
+    "Mandore Inda Pratihara princess married Rathore Rao Chunda c.1395, Mandore given in dowry; continuity from Kakkuka (861) to Indas undocumented",
+    "No Pratihara princely state (unverified negative; Mandore absorbed into Rathore Marwar/Jodhpur)",
+    "Feudatories who became independent: Chahamanas, Guhilas, Chandelas, Kalachuris, Paramaras, Tomaras, Chaulukyas"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty",
+    "https://en.wikipedia.org/wiki/Origin_of_the_Gurjara-Pratiharas",
+    "https://en.wikipedia.org/wiki/Pratiharas_of_Mandavyapura",
+    "https://en.wikipedia.org/wiki/Nagabhata_I",
+    "https://www.britannica.com/topic/Gurjara-Pratihara-dynasty",
+    "https://en.wikipedia.org/wiki/Mahendrapala_I",
+    "https://en.wikipedia.org/wiki/Bhoja_II_of_Kannauj",
+    "https://en.wikipedia.org/wiki/Govindaraja_II",
+    "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari",
+    "https://en.wikipedia.org/wiki/Rao_Chunda",
+    "https://indike.org/pramana/ins.general.tripathi-1937.c17",
+    "https://rajras.in/ras/pre/rajasthan/history/gurjara-pratihara-dynasty/"
+  ],
+  "verified": true
+}
