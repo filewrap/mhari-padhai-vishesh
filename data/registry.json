@@ -150,9 +150,9 @@
       "id": "maratha",
       "name_hi": "मराठा (होलकर/सिंधिया)",
       "group": "india",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 26
     },
     {
       "id": "indo-greek",
