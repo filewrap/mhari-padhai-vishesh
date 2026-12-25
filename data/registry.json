@@ -214,9 +214,9 @@
       "id": "mamluk",
       "name_hi": "ममलूक (दिल्ली सल्तनत)",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 11
     },
     {
       "id": "khalji",

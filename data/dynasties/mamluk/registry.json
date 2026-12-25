@@ -1,0 +1,144 @@
+{
+  "id": "mamluk",
+  "name_hi": "ममलूक (दिल्ली सल्तनत)",
+  "name_en": "Mamluk (Delhi Sultanate)",
+  "group": "outside",
+  "origin_summary_en": "Turkic military-slave (mamluk) sultans of Delhi, 1206-1290, three successive houses: Qutbi (Aibak, Aram Shah), First Ilbari/Shamsi (Iltutmish and descendants), Second Ilbari (Balban and descendants). Only Aibak, Iltutmish and Balban were themselves purchased slaves; successors were free-born descendants. NCERT calls them 'Early Turkish Rulers' and lists only Aibak, Iltutmish, Razia, Balban. Founded when Muhammad of Ghur's mamluk general Qutb-ud-din Aibak took power after Ghur's assassination in 1206; no connection with Egypt/Syria Mamluks.",
+  "origin_disputed": true,
+  "founder": "Qutb-ud-din Aibak (1206)",
+  "branches": [
+    {
+      "id": "delhi-sultanate",
+      "name_hi": "दिल्ली सल्तनत",
+      "name_en": "Delhi Sultanate",
+      "area": "Delhi; Rajasthan: Ajmer-Sambhar, Nagaur, Bayana-Thangir direct iqta; Ranthambore garrison 1226-c.1236/38 and disputed capture 1259-1283; Jalore tributary; Mewar raided only",
+      "period": "1206-1290",
+      "person_count": 11,
+      "persons": [
+        {
+          "id": "qutb-ud-din-aibak",
+          "name_hi": "कुतुबुद्दीन ऐबक",
+          "name_en": "Qutb-ud-din Aibak",
+          "reign_start": 1206,
+          "reign_end": 1210,
+          "notable": true
+        },
+        {
+          "id": "aram-shah",
+          "name_hi": "आराम शाह",
+          "name_en": "Aram Shah",
+          "reign_start": 1210,
+          "reign_end": 1211,
+          "notable": false
+        },
+        {
+          "id": "shams-ud-din-iltutmish",
+          "name_hi": "शम्सुद्दीन इल्तुतमिश",
+          "name_en": "Shams-ud-din Iltutmish",
+          "reign_start": 1211,
+          "reign_end": 1236,
+          "notable": true
+        },
+        {
+          "id": "rukn-ud-din-firuz",
+          "name_hi": "रुकनुद्दीन फिरोज़",
+          "name_en": "Rukn-ud-din Firuz",
+          "reign_start": 1236,
+          "reign_end": 1236,
+          "notable": false
+        },
+        {
+          "id": "razia-sultan",
+          "name_hi": "रज़िया सुल्तान",
+          "name_en": "Razia Sultan",
+          "reign_start": 1236,
+          "reign_end": 1240,
+          "notable": true
+        },
+        {
+          "id": "muiz-ud-din-bahram",
+          "name_hi": "मुइज़ुद्दीन बहराम",
+          "name_en": "Muiz-ud-din Bahram",
+          "reign_start": 1240,
+          "reign_end": 1242,
+          "notable": false
+        },
+        {
+          "id": "ala-ud-din-masud",
+          "name_hi": "अलाउद्दीन मसूद शाह",
+          "name_en": "Ala-ud-din Masud Shah",
+          "reign_start": 1242,
+          "reign_end": 1246,
+          "notable": false
+        },
+        {
+          "id": "nasir-ud-din-mahmud",
+          "name_hi": "नासिरुद्दीन महमूद",
+          "name_en": "Nasir-ud-din Mahmud",
+          "reign_start": 1246,
+          "reign_end": 1266,
+          "notable": true
+        },
+        {
+          "id": "ghiyas-ud-din-balban",
+          "name_hi": "गयासुद्दीन बलबन",
+          "name_en": "Ghiyas-ud-din Balban",
+          "reign_start": 1266,
+          "reign_end": 1287,
+          "notable": true
+        },
+        {
+          "id": "muiz-ud-din-qaiqabad",
+          "name_hi": "मुइज़ुद्दीन कैकुबाद",
+          "name_en": "Muiz-ud-din Qaiqabad",
+          "reign_start": 1287,
+          "reign_end": 1290,
+          "notable": false
+        },
+        {
+          "id": "shams-ud-din-kayumars",
+          "name_hi": "शम्सुद्दीन कयूमर्स",
+          "name_en": "Shams-ud-din Kayumars",
+          "reign_start": 1290,
+          "reign_end": 1290,
+          "notable": false
+        }
+      ]
+    }
+  ],
+  "total_person_count": 11,
+  "golden_period": "Iltutmish 1211-1236 (consolidation: Delhi capital, iqta, tanka/jital, Caliphal recognition 1229); second peak Balban 1266-1287 (restoration of crown authority, Mongol frontier defence). Historiographical judgement, not a dated fact.",
+  "connections": [
+    "Marriages intra-Turkic only in standard record: Aibak married Yildiz's daughter; Aibak's daughter Turkan Khatun married Iltutmish; Aibak's sister/daughters married Qubacha (exact relation disputed); Razia married Altunia 1240; Balban's daughter married Nasir-ud-din Mahmud c.1249; Bughra Khan married Mahmud's daughter. No recorded Rajput marriage found (absence of record, not absolute proof).",
+    "Mongol pressure: 1221 Chinggis at Indus, Iltutmish refused Mangbarni asylum; 1241 Lahore sacked; Balban frontier forts Bhatinda/Sunam/Samana/Dipalpur; Prince Muhammad killed fighting Mongols 1285/86 (disputed year).",
+    "Rajasthan direct iqta: Ajmer-Sambhar (lost/contested after Aibak, Adhai Din screen 1213, governor Ai-Tamar c.1227-28, continuity disputed), Nagaur (recovered late Iltutmish inferred, Kashlu Khan and Balban iqta 1253-54), Bayana-Thangir (lost after Aibak, recovered 1226-31).",
+    "Ranthambore: tributary c.1215, Iltutmish garrison 1226, Chauhan recovery under Razia c.1236-38, Delhi sieges failed 1248/1253, 1259 capture-vs-tribute disputed (verifier: capture held to 1283, poorly sourced in chronicles), Balban as Sultan failed to retake.",
+    "Jalore: Udayasimha Songara tributary intermittently (tribute 100 camels and 200 horses per Sharma, 20 horses in Firishta tradition; expeditions 1211-16 and/or 1228-29 may be one event), never annexed; fell only 1311 to Khalji.",
+    "Mewar: Iltutmish destroyed Nagda, Battle of Bhutala 1222-29 (date disputed), forced retreat by Jaitrasimha with Gujarat/Jalore/Abu allies; no tribute proven. Balban raided Mewar 1253-55 without capture.",
+    "Mandore captured 1227, soon recaptured by Rajputs; Nadol distinct, Muslim-held at least to c.1242. Mewat: punitive campaigns plus Balban's permanent thana/Gopalgir cordon after 1266, autonomy persisted. Sanchor/Bhinmal Chauhan-held; no record of Mamluk rule over Jaisalmer/Bhatner found.",
+    "End: Qaiqabad paralysed, infant Kayumars nominal sultan Feb-June 1290, Jalal-ud-din Khalji deposed him 13 June 1290 (Khalji Revolution, end of Ilbari nobility monopoly). Kayumars fate disputed."
+  ],
+  "sources": [
+    "https://www.britannica.com/print/article/548219",
+    "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)",
+    "https://en.wikipedia.org/wiki/List_of_sultans_of_Delhi",
+    "https://archive.org/stream/ncert-gess1/gess103_djvu.txt",
+    "https://indike.org/pramana/ins.general.habibullah-1945.c8",
+    "https://indike.org/pramana/ins.general.habibullah-1945.c10",
+    "http://indike.org/pramana/ins.general.srivastava-1950.c16",
+    "http://archive.org/stream/in.ernet.dli.2015.66317/2015.66317.Khalji-Sultans-In-Rajasthan_djvu.txt",
+    "https://en.wikipedia.org/wiki/Ranthambore_Fort",
+    "https://en.wikipedia.org/wiki/Udayasimha",
+    "https://en.wikipedia.org/wiki/Battle_of_Bhutala",
+    "https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson9.pdf"
+  ],
+  "verified": true,
+  "uncertain": [
+    "Aram Shah parentage disputed (Aibak's son or not); Kayumars nominal infant, 10-sultan lists exclude him",
+    "Ajmer-Sambhar continuity 1211-1228 disputed against 1213 mosque screen",
+    "Ranthambore 1259 capture vs tribute disputed; recovery 1283 poorly sourced in chronicles",
+    "Jalore tribute 200 vs 20 horses; 1211-16 and 1228-29 expeditions may be one event",
+    "Bhutala/Nagda date 1222-29 disputed; Prince Muhammad death 1285 vs 1286",
+    "Aibak-Qubacha marriage exact relationship disputed; no Rajput marriage = no record found, not absolute proof"
+  ]
+}
