@@ -94,9 +94,9 @@
       "id": "mauryan",
       "name_hi": "मौर्य",
       "group": "india",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 9
     },
     {
       "id": "gupta",

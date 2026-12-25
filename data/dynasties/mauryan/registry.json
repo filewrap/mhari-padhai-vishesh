@@ -1,0 +1,120 @@
+{
+  "id": "mauryan",
+  "name_hi": "मौर्य",
+  "name_en": "Mauryan",
+  "group": "india",
+  "origin_summary_en": "Power base Magadha (capital Pataliputra), founded by Chandragupta Maurya c.322/321 BCE after overthrowing the Nandas. Chandragupta's own origin is disputed: Buddhist tradition makes him of the Moriya Kshatriya clan of Pipphalivana, Jain tradition links him to peacock-tamers, later Brahmanical commentators invented descent from a maid Mura. Chanakya/Kautilya as his minister and Arthashastra author is later tradition; the Arthashastra in present form is composite, c.50 BCE-300 CE, and must not be read as a literal manual of his administration.",
+  "origin_disputed": true,
+  "founder": "Chandragupta Maurya",
+  "branches": [
+    {
+      "id": "mauryan-imperial",
+      "name_hi": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "name_en": "Maurya Empire (Pataliputra)",
+      "area": "Magadha capital; Rajasthan relevance: Matsya/Bairat in north-east proven by Ashoka's edicts, eastern corridor probable, Thar/western Rajasthan direct administration not proven",
+      "period": "c.322-185 BCE",
+      "person_count": 9,
+      "persons": [
+        {
+          "id": "chandragupta-maurya",
+          "name_hi": "चंद्रगुप्त मौर्य",
+          "name_en": "Chandragupta Maurya",
+          "reign_start": "c. 322 BCE",
+          "reign_end": "c. 297 BCE",
+          "notable": true
+        },
+        {
+          "id": "bindusara",
+          "name_hi": "बिंदुसार",
+          "name_en": "Bindusara",
+          "reign_start": "c. 297 BCE",
+          "reign_end": "c. 273 BCE",
+          "notable": true
+        },
+        {
+          "id": "ashoka",
+          "name_hi": "अशोक",
+          "name_en": "Ashoka",
+          "reign_start": "c. 268 BCE",
+          "reign_end": "c. 232 BCE",
+          "notable": true
+        },
+        {
+          "id": "dasharatha-maurya",
+          "name_hi": "दशरथ मौर्य",
+          "name_en": "Dasharatha Maurya",
+          "reign_start": "c. 232 BCE",
+          "reign_end": "c. 224 BCE",
+          "notable": false
+        },
+        {
+          "id": "samprati",
+          "name_hi": "संप्रति",
+          "name_en": "Samprati",
+          "reign_start": "c. 224 BCE",
+          "reign_end": "c. 215 BCE",
+          "notable": false
+        },
+        {
+          "id": "shalishuka",
+          "name_hi": "शालिशूक",
+          "name_en": "Shalishuka",
+          "reign_start": "c. 215 BCE",
+          "reign_end": "c. 202 BCE",
+          "notable": false
+        },
+        {
+          "id": "devavarman",
+          "name_hi": "देववर्मन",
+          "name_en": "Devavarman",
+          "reign_start": "c. 202 BCE",
+          "reign_end": "c. 195 BCE",
+          "notable": false
+        },
+        {
+          "id": "shatadhanvan",
+          "name_hi": "शतधन्वन",
+          "name_en": "Shatadhanvan",
+          "reign_start": "c. 195 BCE",
+          "reign_end": "c. 187 BCE",
+          "notable": false
+        },
+        {
+          "id": "brihadratha-maurya",
+          "name_hi": "बृहद्रथ मौर्य",
+          "name_en": "Brihadratha Maurya",
+          "reign_start": "c. 187 BCE",
+          "reign_end": "c. 185 BCE",
+          "notable": false
+        }
+      ]
+    }
+  ],
+  "total_person_count": 9,
+  "golden_period": "Ashoka c.268-232 BCE: greatest extent c.250 BCE, dhamma edicts across the empire; founding consolidation under Chandragupta and Bindusara. Empire was a network of core regions and routes, not uniform administration.",
+  "connections": [
+    "Seleucid settlement c.305-303 BCE: Seleucus ceded Gandhara, Paropamisadae and eastern Gedrosia (Arachosia/Aria debated); Chandragupta gave 500 elephants; epigamia marriage/intermarriage clause, no bride named in sources - do not state he married Seleucus's daughter as fact.",
+    "Ashoka's Buddhist patronage inscriptionally strong (Bairat/Bhabru edict in Rajasthan names seven Buddhist texts); 84,000 stupas, Third Council, Mahinda/Sanghamitta missions are Buddhist chronicle tradition.",
+    "Chandragupta Jain abdication/sallekhana and Samprati Jain patronage: later Jain tradition, contested, no contemporary inscription.",
+    "Dasharatha's Nagarjuni caves were dedicated to Ajivikas, not Buddhists - religious tolerance after Ashoka.",
+    "Kalinga war c.261 BCE: Rock Edict XIII figures 150,000 deported, 100,000 killed, many times more died; Kalinga retained, not freed.",
+    "Rajasthan: Bairat/Viratnagar, Matsya capital, has two Ashokan inscriptions (damaged Minor Rock Edict I; Calcutta-Bairat/Bhabru Edict found 1840, now Asiatic Society Kolkata) and circular chaitya + monastery excavated 1935-36. Only place in Rajasthan known to have yielded Ashokan inscriptions. No proof of direct administration of Thar/western Rajasthan; absence is unproven, not proof of independence.",
+    "Decline 232-185 BCE; Brihadratha assassinated by Pushyamitra Shunga c.185 BCE. In Rajasthan successor powers were local ganas - Shivi, Malava, Yaudheya, Arjunayana - with Indo-Greek pressure reaching Madhyamika; direct Shunga rule over Rajasthan not proven.",
+    "Later Mori/Maurya rulers of Chittor (7th-8th c. CE) are a different dynasty, not continuity of imperial Mauryas.",
+    "Kunala: Ashoka's son, non-reigning heir in conventional list, disputed/traditional, not counted in the 9."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Maurya_emperors",
+    "https://en.wikipedia.org/wiki/Maurya_Empire",
+    "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "https://www.speakingstonesofashoka.org/public/site.php?slug=bairat",
+    "https://en.wikipedia.org/wiki/Bairat_Temple",
+    "https://en.wikipedia.org/wiki/Matsya_kingdom",
+    "https://en.wikipedia.org/wiki/Treaty_of_Indus_(303_BCE)",
+    "https://en.wikipedia.org/wiki/Dasharatha_Maurya",
+    "https://en.wikipedia.org/wiki/Samprati",
+    "https://projects.iq.harvard.edu/timeline-southasianhistory/mauryan-empire-321-%E2%80%93-181-bce"
+  ],
+  "verified": true,
+  "notes_en": "All reign dates approximate (c.), post-Ashoka dates back-calculated from Puranic lists which disagree among themselves and with Buddhist/Jain lists. NCERT Class 12 Themes Part I Ch.2 official PDF accessed by verifier (dates Ashoka inscriptions c.272/268-231 BCE); NCERT Class 6 official PDF not verified in this phase, secondary summaries only."
+}
