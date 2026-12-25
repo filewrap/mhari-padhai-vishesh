@@ -1696,6 +1696,776 @@
       "type": "daughter"
     },
     {
+      "from": "abd-al-rashid",
+      "to_name": "मह्मूद ग़ज़नवी",
+      "type": "father"
+    },
+    {
+      "from": "abd-al-rashid",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "abd-al-rashid",
+      "to_name": "अली",
+      "type": "predecessor"
+    },
+    {
+      "from": "abd-al-rashid",
+      "to_name": "तुग़रिल",
+      "type": "successor"
+    },
+    {
+      "from": "abd-al-rashid",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "abd-al-rashid",
+      "to_name": "अज्ञात — कोई पुत्र दर्ज नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "abd-al-rashid",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "ali",
+      "to_name": "मसऊद प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "ali",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ali",
+      "to_name": "मसऊद द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "ali",
+      "to_name": "अब्दुर्रशीद",
+      "type": "successor"
+    },
+    {
+      "from": "ali",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ali",
+      "to_name": "अज्ञात — कोई पुत्र दर्ज नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "ali",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "arslan-shah",
+      "to_name": "मसऊद तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "arslan-shah",
+      "to_name": "गौहर ख़ातून, मलकशाह प्रथम की पुत्री",
+      "type": "mother"
+    },
+    {
+      "from": "arslan-shah",
+      "to_name": "शीरज़ाद",
+      "type": "predecessor"
+    },
+    {
+      "from": "arslan-shah",
+      "to_name": "बहराम शाह",
+      "type": "successor"
+    },
+    {
+      "from": "arslan-shah",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "arslan-shah",
+      "to_name": "अज्ञात — कोई पुत्र दर्ज नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "arslan-shah",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "मसऊद तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "विवादित — संभवतः गौहर ख़ातून नहीं, अन्य पत्नी (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "अर्सलान शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "ख़ुसरो शाह",
+      "type": "successor"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "नाम अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "दौलतशाह — संजर के पास बंधक, शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "ख़ुसरो शाह — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "bahram-shah",
+      "to_name": "नाम अज्ञात पुत्री — ग़ोरी क़ुत्बुद्दीन मुहम्मद से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "farrukh-zad",
+      "to_name": "मसऊद प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "farrukh-zad",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "farrukh-zad",
+      "to_name": "तुग़रिल",
+      "type": "predecessor"
+    },
+    {
+      "from": "farrukh-zad",
+      "to_name": "इब्राहीम",
+      "type": "successor"
+    },
+    {
+      "from": "farrukh-zad",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "farrukh-zad",
+      "to_name": "अज्ञात — कोई पुत्र दर्ज नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "farrukh-zad",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "मसऊद प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "फ़र्रुख़ज़ाद",
+      "type": "predecessor"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "मसऊद तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "नाम अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "मसऊद तृतीय — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "मह्मूद — भारत का राज्यपाल, ग़ज़ना का शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "नस्र — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "नाम अज्ञात — इतिहासकार जूज़जानी के परपरदादा से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "ibrahim",
+      "to_name": "नाम अज्ञात — अल्प अर्सलान के पुत्र अर्सलान शाह से विवाह का कथन, विवादित",
+      "type": "daughter"
+    },
+    {
+      "from": "ismail",
+      "to_name": "सबुक्तगीन",
+      "type": "father"
+    },
+    {
+      "from": "ismail",
+      "to_name": "अल्प तिगीन की पुत्री (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "ismail",
+      "to_name": "सबुक्तगीन",
+      "type": "predecessor"
+    },
+    {
+      "from": "ismail",
+      "to_name": "मह्मूद",
+      "type": "successor"
+    },
+    {
+      "from": "ismail",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ismail",
+      "to_name": "अज्ञात — कोई संतान दर्ज नहीं मिली",
+      "type": "son"
+    },
+    {
+      "from": "ismail",
+      "to_name": "अज्ञात — कोई संतान दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "khusrau-malik",
+      "to_name": "ख़ुसरो शाह",
+      "type": "father"
+    },
+    {
+      "from": "khusrau-malik",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "khusrau-malik",
+      "to_name": "ख़ुसरो शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "khusrau-malik",
+      "to_name": "कोई नहीं — पद समाप्त; लाहौर और पंजाब का ग़ोरी शासक मुहम्मद ग़ोरी",
+      "type": "successor"
+    },
+    {
+      "from": "khusrau-malik",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "khusrau-malik",
+      "to_name": "मलकशाह अथवा बहराम शाह — नामों में भ्रम है; कोई पुत्र शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "khusrau-malik",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "khusrau-shah",
+      "to_name": "बहराम शाह",
+      "type": "father"
+    },
+    {
+      "from": "khusrau-shah",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "khusrau-shah",
+      "to_name": "बहराम शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "khusrau-shah",
+      "to_name": "ख़ुसरो मलिक",
+      "type": "successor"
+    },
+    {
+      "from": "khusrau-shah",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "khusrau-shah",
+      "to_name": "ख़ुसरो मलिक — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "khusrau-shah",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "सबुक्तगीन",
+      "type": "father"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "ज़ाबुलिस्तान के भू-स्वामी परिवार की स्त्री (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "इस्माइल",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "मुहम्मद",
+      "type": "successor"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "फ़रीग़ूनी राजकुमारी, अबुल हारिस अहमद की पुत्री (नाम अज्ञात) — मसऊद और मुहम्मद की माता",
+      "type": "spouse"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "क़राख़ानी ईलीग ख़ान की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "मसऊद प्रथम — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "मुहम्मद — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "अब्दुर्रशीद — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "सुलैमान — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "इस्माइल — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "नस्र — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "इब्राहीम — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "ज़ैनब — क़राख़ानी यग़ानतिगीन से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "नाम अज्ञात — ज़ियारी मनूचेहर से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "mahmud",
+      "to_name": "नाम अज्ञात — ज़ियारी कैकावूस से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "मह्मूद ग़ज़नवी",
+      "type": "father"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "फ़रीग़ूनी राजकुमारी, अबुल हारिस अहमद की पुत्री (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "मुहम्मद",
+      "type": "predecessor"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "मुहम्मद (पुनः स्थापित), फिर मौदूद",
+      "type": "successor"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "ज़ियारी अबू कालिजार की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "क़राख़ानी ख़ाग़ान की पुत्री — कुछ सारांशों में कथित, सत्यापन आवश्यक",
+      "type": "spouse"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "मौदूद — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "अली — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "फ़र्रुख़ज़ाद — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "इब्राहीम — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "मजदूद — लाहौर संभाला, ग़ज़ना का शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "मरदान शाह — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "इज़दयार — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "सईद — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-1",
+      "to_name": "नाम अज्ञात पुत्री — दास-सरदार तुग़रिल से विवाह की परंपरा",
+      "type": "daughter"
+    },
+    {
+      "from": "masud-2",
+      "to_name": "मौदूद",
+      "type": "father"
+    },
+    {
+      "from": "masud-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "masud-2",
+      "to_name": "मौदूद",
+      "type": "predecessor"
+    },
+    {
+      "from": "masud-2",
+      "to_name": "अली",
+      "type": "successor"
+    },
+    {
+      "from": "masud-2",
+      "to_name": "कोई नहीं — शिशु था",
+      "type": "spouse"
+    },
+    {
+      "from": "masud-2",
+      "to_name": "कोई नहीं — शिशु था",
+      "type": "son"
+    },
+    {
+      "from": "masud-2",
+      "to_name": "कोई नहीं — शिशु था",
+      "type": "daughter"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "इब्राहीम",
+      "type": "father"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "इब्राहीम",
+      "type": "predecessor"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "शीरज़ाद",
+      "type": "successor"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "गौहर ख़ातून, महद-ए-इराक़, सेल्जुक सुल्तान मलकशाह प्रथम की पुत्री",
+      "type": "spouse"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "शीरज़ाद — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "अर्सलान शाह — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "बहराम शाह — शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "masud-3",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "mawdud",
+      "to_name": "मसऊद प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "mawdud",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mawdud",
+      "to_name": "मुहम्मद",
+      "type": "predecessor"
+    },
+    {
+      "from": "mawdud",
+      "to_name": "मसऊद द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "mawdud",
+      "to_name": "सेल्जुक चग़री बेग की पुत्री — एक पुराने वर्णन में कथित, सत्यापन आवश्यक",
+      "type": "spouse"
+    },
+    {
+      "from": "mawdud",
+      "to_name": "मसऊद द्वितीय — शासक बना, शिशु",
+      "type": "son"
+    },
+    {
+      "from": "mawdud",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "मह्मूद ग़ज़नवी",
+      "type": "father"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "फ़रीग़ूनी राजकुमारी, अबुल हारिस अहमद की पुत्री (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "मह्मूद ग़ज़नवी",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "मसऊद प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "फ़रीग़ूनी शासक अबुन्नस्र मुहम्मद की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "अब्दुर्रहमान — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "अहमद — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "muhammad",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "विवादित — जुक़ अथवा क़रा बेचकेम",
+      "type": "father"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "बोरितिगीन",
+      "type": "predecessor"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "इस्माइल",
+      "type": "successor"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "अल्प तिगीन की पुत्री (नाम अज्ञात) — इस्माइल की माता",
+      "type": "spouse"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "ज़ाबुलिस्तान के भू-स्वामी परिवार की स्त्री (नाम अज्ञात) — मह्मूद की माता",
+      "type": "spouse"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "मह्मूद — ग़ज़ना का शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "इस्माइल — ग़ज़ना का शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "नस्र — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "यूसुफ़ — शासक नहीं बना",
+      "type": "son"
+    },
+    {
+      "from": "sabuktigin",
+      "to_name": "हुर्रा ख़ुत्तली (हुर्रा क़लजी) — ख़्वारज़्म के अबुल हसन अली, फिर मामून द्वितीय से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "shir-zad",
+      "to_name": "मसऊद तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "shir-zad",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shir-zad",
+      "to_name": "मसऊद तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "shir-zad",
+      "to_name": "अर्सलान शाह",
+      "type": "successor"
+    },
+    {
+      "from": "shir-zad",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "shir-zad",
+      "to_name": "अज्ञात — कोई पुत्र दर्ज नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "shir-zad",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
+      "from": "toghrul",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "toghrul",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "toghrul",
+      "to_name": "अब्दुर्रशीद",
+      "type": "predecessor"
+    },
+    {
+      "from": "toghrul",
+      "to_name": "फ़र्रुख़ज़ाद",
+      "type": "successor"
+    },
+    {
+      "from": "toghrul",
+      "to_name": "मसऊद प्रथम की नाम अज्ञात पुत्री",
+      "type": "spouse"
+    },
+    {
+      "from": "toghrul",
+      "to_name": "अज्ञात — कोई पुत्र दर्ज नहीं मिला",
+      "type": "son"
+    },
+    {
+      "from": "toghrul",
+      "to_name": "अज्ञात — कोई पुत्री दर्ज नहीं मिली",
+      "type": "daughter"
+    },
+    {
       "from": "abbas-ibn-muhammad-bamiyan",
       "to_name": "शम्सुद्दीन मुहम्मद",
       "type": "father"
@@ -3184,6 +3954,501 @@
       "from": "shihabuddin-omar",
       "to_name": "क़ुतुबुद्दीन मुबारक शाह",
       "type": "successor"
+    },
+    {
+      "from": "heraios",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "heraios",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "heraios",
+      "to_name": "सपदबाइज़ेस नामक यूएची सरदार का नाम अनिश्चित रूप से जोड़ा जाता है",
+      "type": "predecessor"
+    },
+    {
+      "from": "heraios",
+      "to_name": "कुजुल कडफिसेस, यदि हेरायोस अलग व्यक्ति था",
+      "type": "successor"
+    },
+    {
+      "from": "heraios",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "heraios",
+      "to_name": "कोई ज्ञात नहीं; कुजुल कडफिसेस से पिता-पुत्र संबंध प्रमाणित नहीं",
+      "type": "son"
+    },
+    {
+      "from": "heraios",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "huvishka",
+      "to_name": "कनिष्क प्रथम, सामान्य मत; वंशावली-प्रमाण नहीं",
+      "type": "father"
+    },
+    {
+      "from": "huvishka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "huvishka",
+      "to_name": "कनिष्क प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "huvishka",
+      "to_name": "वासुदेव प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "huvishka",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "huvishka",
+      "to_name": "कोई प्रमाणित पुत्र नहीं; वासुदेव प्रथम पुत्र माना जाता है, प्रमाण नहीं",
+      "type": "son"
+    },
+    {
+      "from": "huvishka",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "kanishka-1",
+      "to_name": "विम कडफिसेस",
+      "type": "father"
+    },
+    {
+      "from": "kanishka-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kanishka-1",
+      "to_name": "विम कडफिसेस",
+      "type": "predecessor"
+    },
+    {
+      "from": "kanishka-1",
+      "to_name": "हुविष्क",
+      "type": "successor"
+    },
+    {
+      "from": "kanishka-1",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kanishka-1",
+      "to_name": "हुविष्क, जो शासक बना; पिता-पुत्र संबंध सामान्य मत है",
+      "type": "son"
+    },
+    {
+      "from": "kanishka-1",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "kanishka-2",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "kanishka-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kanishka-2",
+      "to_name": "वासुदेव प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kanishka-2",
+      "to_name": "वसिष्क",
+      "type": "successor"
+    },
+    {
+      "from": "kanishka-2",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kanishka-2",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "son"
+    },
+    {
+      "from": "kanishka-2",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "kanishka-3",
+      "to_name": "वसिष्क",
+      "type": "father"
+    },
+    {
+      "from": "kanishka-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kanishka-3",
+      "to_name": "वसिष्क",
+      "type": "predecessor"
+    },
+    {
+      "from": "kanishka-3",
+      "to_name": "वासुदेव द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "kanishka-3",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kanishka-3",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "son"
+    },
+    {
+      "from": "kanishka-3",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "kipunada",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "kipunada",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kipunada",
+      "to_name": "शक",
+      "type": "predecessor"
+    },
+    {
+      "from": "kipunada",
+      "to_name": "कोई कुषाण उत्तराधिकारी नहीं; किदारी आए",
+      "type": "successor"
+    },
+    {
+      "from": "kipunada",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kipunada",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "son"
+    },
+    {
+      "from": "kipunada",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "हेरायोस, विवादित; अन्य यूएची सरदार",
+      "type": "predecessor"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "विम तक्तो",
+      "type": "successor"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "विम तक्तो, जो शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "सदष्कण, जिसका राजा बनना सिद्ध नहीं",
+      "type": "son"
+    },
+    {
+      "from": "kujula-kadphises",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "mahi",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "mahi",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mahi",
+      "to_name": "वासुदेव द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahi",
+      "to_name": "शक",
+      "type": "successor"
+    },
+    {
+      "from": "mahi",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "mahi",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "son"
+    },
+    {
+      "from": "mahi",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "shaka-kushan",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "shaka-kushan",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shaka-kushan",
+      "to_name": "माही",
+      "type": "predecessor"
+    },
+    {
+      "from": "shaka-kushan",
+      "to_name": "किपुनाद",
+      "type": "successor"
+    },
+    {
+      "from": "shaka-kushan",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "shaka-kushan",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "son"
+    },
+    {
+      "from": "shaka-kushan",
+      "to_name": "कोई ज्ञात नहीं; समुद्रगुप्त से विवाह का नामित प्रमाण नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "vashishka",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vashishka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vashishka",
+      "to_name": "कनिष्क द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "vashishka",
+      "to_name": "कनिष्क तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "vashishka",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vashishka",
+      "to_name": "कनिष्क तृतीय, जो शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "vashishka",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "vasudeva-1",
+      "to_name": "अज्ञात; हुविष्क का पुत्र माना जाता है",
+      "type": "father"
+    },
+    {
+      "from": "vasudeva-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vasudeva-1",
+      "to_name": "हुविष्क",
+      "type": "predecessor"
+    },
+    {
+      "from": "vasudeva-1",
+      "to_name": "कनिष्क द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "vasudeva-1",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vasudeva-1",
+      "to_name": "कोई प्रमाणित पुत्र नहीं",
+      "type": "son"
+    },
+    {
+      "from": "vasudeva-1",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "vasudeva-2",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vasudeva-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vasudeva-2",
+      "to_name": "कनिष्क तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "vasudeva-2",
+      "to_name": "माही",
+      "type": "successor"
+    },
+    {
+      "from": "vasudeva-2",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vasudeva-2",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "son"
+    },
+    {
+      "from": "vasudeva-2",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "vima-kadphises",
+      "to_name": "विम तक्तो",
+      "type": "father"
+    },
+    {
+      "from": "vima-kadphises",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vima-kadphises",
+      "to_name": "विम तक्तो",
+      "type": "predecessor"
+    },
+    {
+      "from": "vima-kadphises",
+      "to_name": "कनिष्क प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "vima-kadphises",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vima-kadphises",
+      "to_name": "कनिष्क प्रथम, जो शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "vima-kadphises",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "vima-takto",
+      "to_name": "कुजुल कडफिसेस",
+      "type": "father"
+    },
+    {
+      "from": "vima-takto",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vima-takto",
+      "to_name": "कुजुल कडफिसेस",
+      "type": "predecessor"
+    },
+    {
+      "from": "vima-takto",
+      "to_name": "विम कडफिसेस",
+      "type": "successor"
+    },
+    {
+      "from": "vima-takto",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vima-takto",
+      "to_name": "विम कडफिसेस, जो शासक बना",
+      "type": "son"
+    },
+    {
+      "from": "vima-takto",
+      "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
     },
     {
       "from": "bahlul-lodi",

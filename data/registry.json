@@ -181,9 +181,10 @@
       "id": "kushan",
       "name_hi": "कुषाण",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 14
+      "person_count": 14,
+      "person_files": 14
     },
     {
       "id": "huna",
@@ -206,9 +207,10 @@
       "id": "ghaznavid",
       "name_hi": "गज़नवी",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 18
+      "person_count": 18,
+      "person_files": 18
     },
     {
       "id": "ghurid",

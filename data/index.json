@@ -910,6 +910,502 @@
       "file": "data/dynasties/arab/persons/yazid-iii.md"
     },
     {
+      "id": "abd-al-rashid",
+      "name_hi": "अब्दुर्रशीद",
+      "name_en": "Abd al-Rashid",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1049",
+      "reign_end": "1052",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मह्मूद ग़ज़नवी",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र दर्ज नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "अली",
+      "successor": "तुग़रिल",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/abd-al-rashid.md"
+    },
+    {
+      "id": "ali",
+      "name_hi": "अली",
+      "name_en": "Ali",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1048",
+      "reign_end": "1049",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मसऊद प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र दर्ज नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "मसऊद द्वितीय",
+      "successor": "अब्दुर्रशीद",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/ali.md"
+    },
+    {
+      "id": "arslan-shah",
+      "name_hi": "अर्सलान शाह",
+      "name_en": "Arslan-Shah",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1116",
+      "reign_end": "1117",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मसऊद तृतीय",
+      "mother": "गौहर ख़ातून, मलकशाह प्रथम की पुत्री",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र दर्ज नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "शीरज़ाद",
+      "successor": "बहराम शाह",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/arslan-shah.md"
+    },
+    {
+      "id": "bahram-shah",
+      "name_hi": "बहराम शाह",
+      "name_en": "Bahram Shah",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1117",
+      "reign_end": "1157",
+      "capital_hi": "ग़ज़नी; लाहौर द्वितीय राजधानी और शरण-स्थान",
+      "father": "मसऊद तृतीय",
+      "mother": "विवादित — संभवतः गौहर ख़ातून नहीं, अन्य पत्नी (नाम अज्ञात)",
+      "spouse": [
+        "नाम अज्ञात"
+      ],
+      "sons": [
+        "दौलतशाह — संजर के पास बंधक, शासक नहीं बना",
+        "ख़ुसरो शाह — शासक बना"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री — ग़ोरी क़ुत्बुद्दीन मुहम्मद से विवाह"
+      ],
+      "predecessor": "अर्सलान शाह",
+      "successor": "ख़ुसरो शाह",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/bahram-shah.md"
+    },
+    {
+      "id": "farrukh-zad",
+      "name_hi": "फ़र्रुख़ज़ाद",
+      "name_en": "Farrukh-Zad",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1053",
+      "reign_end": "1059",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मसऊद प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र दर्ज नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "तुग़रिल",
+      "successor": "इब्राहीम",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/farrukh-zad.md"
+    },
+    {
+      "id": "ibrahim",
+      "name_hi": "इब्राहीम",
+      "name_en": "Ibrahim",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1059",
+      "reign_end": "1099",
+      "capital_hi": "ग़ज़ना (ग़ज़नी); लाहौर ग़ज़नवी भारत की राजधानी",
+      "father": "मसऊद प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "नाम अज्ञात"
+      ],
+      "sons": [
+        "मसऊद तृतीय — शासक बना",
+        "मह्मूद — भारत का राज्यपाल, ग़ज़ना का शासक नहीं बना",
+        "नस्र — शासक नहीं बना"
+      ],
+      "daughters": [
+        "नाम अज्ञात — इतिहासकार जूज़जानी के परपरदादा से विवाह",
+        "नाम अज्ञात — अल्प अर्सलान के पुत्र अर्सलान शाह से विवाह का कथन, विवादित"
+      ],
+      "predecessor": "फ़र्रुख़ज़ाद",
+      "successor": "मसऊद तृतीय",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/ibrahim.md"
+    },
+    {
+      "id": "ismail",
+      "name_hi": "इस्माइल",
+      "name_en": "Ismail",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "997",
+      "reign_end": "998",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "सबुक्तगीन",
+      "mother": "अल्प तिगीन की पुत्री (नाम अज्ञात)",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — कोई संतान दर्ज नहीं मिली"
+      ],
+      "daughters": [
+        "अज्ञात — कोई संतान दर्ज नहीं मिली"
+      ],
+      "predecessor": "सबुक्तगीन",
+      "successor": "मह्मूद",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/ismail.md"
+    },
+    {
+      "id": "khusrau-malik",
+      "name_hi": "ख़ुसरो मलिक",
+      "name_en": "Khusrau Malik",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1160",
+      "reign_end": "1186",
+      "capital_hi": "लाहौर",
+      "father": "ख़ुसरो शाह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "मलकशाह अथवा बहराम शाह — नामों में भ्रम है; कोई पुत्र शासक नहीं बना"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "ख़ुसरो शाह",
+      "successor": "कोई नहीं — पद समाप्त; लाहौर और पंजाब का ग़ोरी शासक मुहम्मद ग़ोरी",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/khusrau-malik.md"
+    },
+    {
+      "id": "khusrau-shah",
+      "name_hi": "ख़ुसरो शाह",
+      "name_en": "Khusrau Shah",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1157",
+      "reign_end": "1160",
+      "capital_hi": "ग़ज़ना (ग़ज़नी), संभवतः; अंतिम निवास लाहौर की ओर",
+      "father": "बहराम शाह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "ख़ुसरो मलिक — शासक बना"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "बहराम शाह",
+      "successor": "ख़ुसरो मलिक",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/khusrau-shah.md"
+    },
+    {
+      "id": "mahmud",
+      "name_hi": "मह्मूद ग़ज़नवी",
+      "name_en": "Mahmud of Ghazni",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "998",
+      "reign_end": "1030",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "सबुक्तगीन",
+      "mother": "ज़ाबुलिस्तान के भू-स्वामी परिवार की स्त्री (नाम अज्ञात)",
+      "spouse": [
+        "फ़रीग़ूनी राजकुमारी, अबुल हारिस अहमद की पुत्री (नाम अज्ञात) — मसऊद और मुहम्मद की माता",
+        "क़राख़ानी ईलीग ख़ान की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "मसऊद प्रथम — शासक बना",
+        "मुहम्मद — शासक बना",
+        "अब्दुर्रशीद — शासक बना",
+        "सुलैमान — शासक नहीं बना",
+        "इस्माइल — शासक नहीं बना",
+        "नस्र — शासक नहीं बना",
+        "इब्राहीम — शासक नहीं बना"
+      ],
+      "daughters": [
+        "ज़ैनब — क़राख़ानी यग़ानतिगीन से विवाह",
+        "नाम अज्ञात — ज़ियारी मनूचेहर से विवाह",
+        "नाम अज्ञात — ज़ियारी कैकावूस से विवाह"
+      ],
+      "predecessor": "इस्माइल",
+      "successor": "मुहम्मद",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/mahmud.md"
+    },
+    {
+      "id": "masud-1",
+      "name_hi": "मसऊद प्रथम",
+      "name_en": "Masud I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1030",
+      "reign_end": "1041",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मह्मूद ग़ज़नवी",
+      "mother": "फ़रीग़ूनी राजकुमारी, अबुल हारिस अहमद की पुत्री (नाम अज्ञात)",
+      "spouse": [
+        "ज़ियारी अबू कालिजार की पुत्री (नाम अज्ञात)",
+        "क़राख़ानी ख़ाग़ान की पुत्री — कुछ सारांशों में कथित, सत्यापन आवश्यक"
+      ],
+      "sons": [
+        "मौदूद — शासक बना",
+        "अली — शासक बना",
+        "फ़र्रुख़ज़ाद — शासक बना",
+        "इब्राहीम — शासक बना",
+        "मजदूद — लाहौर संभाला, ग़ज़ना का शासक नहीं बना",
+        "मरदान शाह — शासक नहीं बना",
+        "इज़दयार — शासक नहीं बना",
+        "सईद — शासक नहीं बना"
+      ],
+      "daughters": [
+        "नाम अज्ञात पुत्री — दास-सरदार तुग़रिल से विवाह की परंपरा"
+      ],
+      "predecessor": "मुहम्मद",
+      "successor": "मुहम्मद (पुनः स्थापित), फिर मौदूद",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/masud-1.md"
+    },
+    {
+      "id": "masud-2",
+      "name_hi": "मसऊद द्वितीय",
+      "name_en": "Masud II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1048",
+      "reign_end": "1048",
+      "capital_hi": "ग़ज़ना (ग़ज़नी), नाममात्र",
+      "father": "मौदूद",
+      "mother": "अज्ञात",
+      "spouse": [
+        "कोई नहीं — शिशु था"
+      ],
+      "sons": [
+        "कोई नहीं — शिशु था"
+      ],
+      "daughters": [
+        "कोई नहीं — शिशु था"
+      ],
+      "predecessor": "मौदूद",
+      "successor": "अली",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/masud-2.md"
+    },
+    {
+      "id": "masud-3",
+      "name_hi": "मसऊद तृतीय",
+      "name_en": "Masud III",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1099",
+      "reign_end": "1115",
+      "capital_hi": "ग़ज़ना (ग़ज़नी); लाहौर भारतीय क्षेत्रीय केंद्र",
+      "father": "इब्राहीम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गौहर ख़ातून, महद-ए-इराक़, सेल्जुक सुल्तान मलकशाह प्रथम की पुत्री"
+      ],
+      "sons": [
+        "शीरज़ाद — शासक बना",
+        "अर्सलान शाह — शासक बना",
+        "बहराम शाह — शासक बना"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "इब्राहीम",
+      "successor": "शीरज़ाद",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/masud-3.md"
+    },
+    {
+      "id": "mawdud",
+      "name_hi": "मौदूद",
+      "name_en": "Mawdud",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1041",
+      "reign_end": "1048",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मसऊद प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सेल्जुक चग़री बेग की पुत्री — एक पुराने वर्णन में कथित, सत्यापन आवश्यक"
+      ],
+      "sons": [
+        "मसऊद द्वितीय — शासक बना, शिशु"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "मुहम्मद",
+      "successor": "मसऊद द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/mawdud.md"
+    },
+    {
+      "id": "muhammad",
+      "name_hi": "मुहम्मद",
+      "name_en": "Muhammad",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1030",
+      "reign_end": "1030",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मह्मूद ग़ज़नवी",
+      "mother": "फ़रीग़ूनी राजकुमारी, अबुल हारिस अहमद की पुत्री (नाम अज्ञात)",
+      "spouse": [
+        "फ़रीग़ूनी शासक अबुन्नस्र मुहम्मद की पुत्री (नाम अज्ञात)"
+      ],
+      "sons": [
+        "अब्दुर्रहमान — शासक नहीं बना",
+        "अहमद — शासक नहीं बना"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "मह्मूद ग़ज़नवी",
+      "successor": "मसऊद प्रथम",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/muhammad.md"
+    },
+    {
+      "id": "sabuktigin",
+      "name_hi": "सबुक्तगीन",
+      "name_en": "Sabuktigin",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "977",
+      "reign_end": "997",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "विवादित — जुक़ अथवा क़रा बेचकेम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अल्प तिगीन की पुत्री (नाम अज्ञात) — इस्माइल की माता",
+        "ज़ाबुलिस्तान के भू-स्वामी परिवार की स्त्री (नाम अज्ञात) — मह्मूद की माता"
+      ],
+      "sons": [
+        "मह्मूद — ग़ज़ना का शासक बना",
+        "इस्माइल — ग़ज़ना का शासक बना",
+        "नस्र — शासक नहीं बना",
+        "यूसुफ़ — शासक नहीं बना"
+      ],
+      "daughters": [
+        "हुर्रा ख़ुत्तली (हुर्रा क़लजी) — ख़्वारज़्म के अबुल हसन अली, फिर मामून द्वितीय से विवाह"
+      ],
+      "predecessor": "बोरितिगीन",
+      "successor": "इस्माइल",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/sabuktigin.md"
+    },
+    {
+      "id": "shir-zad",
+      "name_hi": "शीरज़ाद",
+      "name_en": "Shir-Zad",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1115",
+      "reign_end": "1116",
+      "capital_hi": "ग़ज़ना (ग़ज़नी)",
+      "father": "मसऊद तृतीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र दर्ज नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "मसऊद तृतीय",
+      "successor": "अर्सलान शाह",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/shir-zad.md"
+    },
+    {
+      "id": "toghrul",
+      "name_hi": "तुग़रिल",
+      "name_en": "Toghrul (usurper)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "ghaznavid",
+      "branch": "ghazni-lahore",
+      "reign_start": "1052",
+      "reign_end": "1053",
+      "capital_hi": "ग़ज़ना (ग़ज़नी), हड़पी हुई",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "मसऊद प्रथम की नाम अज्ञात पुत्री"
+      ],
+      "sons": [
+        "अज्ञात — कोई पुत्र दर्ज नहीं मिला"
+      ],
+      "daughters": [
+        "अज्ञात — कोई पुत्री दर्ज नहीं मिली"
+      ],
+      "predecessor": "अब्दुर्रशीद",
+      "successor": "फ़र्रुख़ज़ाद",
+      "verified": true,
+      "file": "data/dynasties/ghaznavid/persons/toghrul.md"
+    },
+    {
       "id": "abbas-ibn-muhammad-bamiyan",
       "name_hi": "अब्बास इब्न मुहम्मद",
       "name_en": "Abbas ibn Muhammad",
@@ -1928,6 +2424,371 @@
       "successor": "क़ुतुबुद्दीन मुबारक शाह",
       "verified": true,
       "file": "data/dynasties/khalji/persons/shihabuddin-omar.md"
+    },
+    {
+      "id": "heraios",
+      "name_hi": "हेरायोस",
+      "name_en": "Heraios",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 1 CE",
+      "reign_end": "c. 30 CE",
+      "capital_hi": "अज्ञात, बैक्ट्रिया संभावित",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात नहीं; कुजुल कडफिसेस से पिता-पुत्र संबंध प्रमाणित नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "सपदबाइज़ेस नामक यूएची सरदार का नाम अनिश्चित रूप से जोड़ा जाता है",
+      "successor": "कुजुल कडफिसेस, यदि हेरायोस अलग व्यक्ति था",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/heraios.md"
+    },
+    {
+      "id": "huvishka",
+      "name_hi": "हुविष्क",
+      "name_en": "Huvishka",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 151 CE",
+      "reign_end": "c. 190 CE",
+      "capital_hi": "पुरुषपुर और मथुरा; ग्रीष्मकालीन कपिशा",
+      "father": "कनिष्क प्रथम, सामान्य मत; वंशावली-प्रमाण नहीं",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई प्रमाणित पुत्र नहीं; वासुदेव प्रथम पुत्र माना जाता है, प्रमाण नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "कनिष्क प्रथम",
+      "successor": "वासुदेव प्रथम",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/huvishka.md"
+    },
+    {
+      "id": "kanishka-1",
+      "name_hi": "कनिष्क प्रथम",
+      "name_en": "Kanishka I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "127 CE",
+      "reign_end": "c. 150 CE",
+      "capital_hi": "पुरुषपुर और मथुरा; ग्रीष्मकालीन कपिशा",
+      "father": "विम कडफिसेस",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "हुविष्क, जो शासक बना; पिता-पुत्र संबंध सामान्य मत है"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "विम कडफिसेस",
+      "successor": "हुविष्क",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/kanishka-1.md"
+    },
+    {
+      "id": "kanishka-2",
+      "name_hi": "कनिष्क द्वितीय",
+      "name_en": "Kanishka II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 230 CE",
+      "reign_end": "c. 247 CE",
+      "capital_hi": "पूर्वी क्षेत्र, मथुरा केंद्र; गांधार-कपिशा कभी-कभी पुनः अधिकार में",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "वासुदेव प्रथम",
+      "successor": "वसिष्क",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/kanishka-2.md"
+    },
+    {
+      "id": "kanishka-3",
+      "name_hi": "कनिष्क तृतीय",
+      "name_en": "Kanishka III",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "little-kushans",
+      "reign_start": "c. 267 CE",
+      "reign_end": "c. 270 CE",
+      "capital_hi": "तक्षशिला परंपरागत; पंजाब क्षेत्र",
+      "father": "वसिष्क",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "वसिष्क",
+      "successor": "वासुदेव द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/kanishka-3.md"
+    },
+    {
+      "id": "kipunada",
+      "name_hi": "किपुनाद",
+      "name_en": "Kipunada",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "little-kushans",
+      "reign_start": "c. 335 CE",
+      "reign_end": "c. 350 CE",
+      "capital_hi": "तक्षशिला परंपरागत; उत्तर-पश्चिमी पंजाब",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "शक",
+      "successor": "कोई कुषाण उत्तराधिकारी नहीं; किदारी आए",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/kipunada.md"
+    },
+    {
+      "id": "kujula-kadphises",
+      "name_hi": "कुजुल कडफिसेस",
+      "name_en": "Kujula Kadphises",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 50 CE",
+      "reign_end": "c. 90 CE",
+      "capital_hi": "अज्ञात; पहले बैक्ट्रिया, फिर काबुल-गांधार क्षेत्र",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "विम तक्तो, जो शासक बना",
+        "सदष्कण, जिसका राजा बनना सिद्ध नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "हेरायोस, विवादित; अन्य यूएची सरदार",
+      "successor": "विम तक्तो",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/kujula-kadphises.md"
+    },
+    {
+      "id": "mahi",
+      "name_hi": "माही",
+      "name_en": "Mahi",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "little-kushans",
+      "reign_start": "c. 300 CE",
+      "reign_end": "c. 305 CE",
+      "capital_hi": "तक्षशिला परंपरागत; पंजाब क्षेत्र",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "वासुदेव द्वितीय",
+      "successor": "शक",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/mahi.md"
+    },
+    {
+      "id": "shaka-kushan",
+      "name_hi": "शक",
+      "name_en": "Shaka",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "little-kushans",
+      "reign_start": "c. 305 CE",
+      "reign_end": "c. 335 CE",
+      "capital_hi": "तक्षशिला परंपरागत; पंजाब क्षेत्र",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं; समुद्रगुप्त से विवाह का नामित प्रमाण नहीं"
+      ],
+      "predecessor": "माही",
+      "successor": "किपुनाद",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/shaka-kushan.md"
+    },
+    {
+      "id": "vashishka",
+      "name_hi": "वसिष्क",
+      "name_en": "Vashishka",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 247 CE",
+      "reign_end": "c. 267 CE",
+      "capital_hi": "मथुरा और पंजाब क्षेत्र; बैक्ट्रिया हाथ से जा चुका था",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कनिष्क तृतीय, जो शासक बना"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "कनिष्क द्वितीय",
+      "successor": "कनिष्क तृतीय",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/vashishka.md"
+    },
+    {
+      "id": "vasudeva-1",
+      "name_hi": "वासुदेव प्रथम",
+      "name_en": "Vasudeva I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 190 CE",
+      "reign_end": "c. 230 CE",
+      "capital_hi": "मथुरा मुख्य केंद्र; पुरुषपुर और बल्ख व्यवस्था में रहे",
+      "father": "अज्ञात; हुविष्क का पुत्र माना जाता है",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई प्रमाणित पुत्र नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "हुविष्क",
+      "successor": "कनिष्क द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/vasudeva-1.md"
+    },
+    {
+      "id": "vasudeva-2",
+      "name_hi": "वासुदेव द्वितीय",
+      "name_en": "Vasudeva II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "little-kushans",
+      "reign_start": "c. 270 CE",
+      "reign_end": "c. 300 CE",
+      "capital_hi": "तक्षशिला परंपरागत; पश्चिमी पंजाब",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई ज्ञात नहीं"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "कनिष्क तृतीय",
+      "successor": "माही",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/vasudeva-2.md"
+    },
+    {
+      "id": "vima-kadphises",
+      "name_hi": "विम कडफिसेस",
+      "name_en": "Vima Kadphises",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 113 CE",
+      "reign_end": "c. 127 CE",
+      "capital_hi": "अज्ञात; गांधार और मथुरा केंद्र विरासत में मिले",
+      "father": "विम तक्तो",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कनिष्क प्रथम, जो शासक बना"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "विम तक्तो",
+      "successor": "कनिष्क प्रथम",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/vima-kadphises.md"
+    },
+    {
+      "id": "vima-takto",
+      "name_hi": "विम तक्तो",
+      "name_en": "Vima Takto (Soter Megas)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "kushan",
+      "branch": "great-kushans",
+      "reign_start": "c. 90 CE",
+      "reign_end": "c. 113 CE",
+      "capital_hi": "अज्ञात; बैक्ट्रिया-गांधार और मथुरा केंद्र बनता हुआ",
+      "father": "कुजुल कडफिसेस",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "विम कडफिसेस, जो शासक बना"
+      ],
+      "daughters": [
+        "कोई ज्ञात नहीं"
+      ],
+      "predecessor": "कुजुल कडफिसेस",
+      "successor": "विम कडफिसेस",
+      "verified": true,
+      "file": "data/dynasties/kushan/persons/vima-takto.md"
     },
     {
       "id": "bahlul-lodi",
