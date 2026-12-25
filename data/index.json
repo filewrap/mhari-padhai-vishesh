@@ -1923,6 +1923,767 @@
       "file": "data/dynasties/ghurid/persons/shams-al-din-muhammad-masud.md"
     },
     {
+      "id": "adityasena",
+      "name_hi": "आदित्यसेन",
+      "name_en": "Adityasena",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 655",
+      "reign_end": "लगभग 680",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "माधवगुप्त",
+      "mother": "श्रीमती",
+      "spouse": [
+        "कोणादेवी"
+      ],
+      "sons": [
+        "देवगुप्त द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात नाम (मौखरि भोगवर्मन की पत्नी)"
+      ],
+      "predecessor": "माधवगुप्त",
+      "successor": "देवगुप्त द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/adityasena.md"
+    },
+    {
+      "id": "bhanugupta",
+      "name_hi": "भानुगुप्त",
+      "name_en": "Bhanugupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "disputed-collateral",
+      "reign_start": "लगभग ५१० ईस्वी",
+      "reign_end": "लगभग ५११ ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अज्ञात",
+      "successor": "अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/bhanugupta.md"
+    },
+    {
+      "id": "budhagupta",
+      "name_hi": "बुधगुप्त",
+      "name_en": "Budhagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ४७६ ईस्वी",
+      "reign_end": "लगभग ४९५ ईस्वी",
+      "capital_hi": "अज्ञात, पाटलिपुत्र सामान्य राजधानी",
+      "father": "पुरुगुप्त",
+      "mother": "चंद्रदेवी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कुमारगुप्त द्वितीय",
+      "successor": "नरसिंहगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/budhagupta.md"
+    },
+    {
+      "id": "chandragupta-i",
+      "name_hi": "चंद्रगुप्त प्रथम",
+      "name_en": "Chandragupta I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ३१९ ईस्वी",
+      "reign_end": "लगभग ३३५ ईस्वी",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "घटोत्कच",
+      "mother": "अज्ञात",
+      "spouse": [
+        "कुमारदेवी"
+      ],
+      "sons": [
+        "समुद्रगुप्त"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "घटोत्कच",
+      "successor": "समुद्रगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/chandragupta-i.md"
+    },
+    {
+      "id": "chandragupta-ii",
+      "name_hi": "चंद्रगुप्त द्वितीय विक्रमादित्य",
+      "name_en": "Chandragupta II Vikramaditya",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ३७५ ईस्वी",
+      "reign_end": "लगभग ४१५ ईस्वी",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "समुद्रगुप्त",
+      "mother": "दत्तदेवी",
+      "spouse": [
+        "ध्रुवदेवी",
+        "कुबेरनागा"
+      ],
+      "sons": [
+        "कुमारगुप्त प्रथम",
+        "गोविंदगुप्त"
+      ],
+      "daughters": [
+        "प्रभावतीगुप्ता"
+      ],
+      "predecessor": "समुद्रगुप्त",
+      "successor": "कुमारगुप्त प्रथम",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/chandragupta-ii.md"
+    },
+    {
+      "id": "damodaragupta",
+      "name_hi": "दामोदरगुप्त",
+      "name_en": "Damodaragupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 560",
+      "reign_end": "लगभग 562",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "कुमारगुप्त (परवर्ती)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "महासेनगुप्त"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कुमारगुप्त (परवर्ती)",
+      "successor": "महासेनगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/damodaragupta.md"
+    },
+    {
+      "id": "devagupta-ii",
+      "name_hi": "देवगुप्त द्वितीय",
+      "name_en": "Devagupta II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 680",
+      "reign_end": "लगभग 700",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "आदित्यसेन",
+      "mother": "कोणादेवी (संभावित, अभिलेख में स्पष्ट नहीं)",
+      "spouse": [
+        "कमलादेवी"
+      ],
+      "sons": [
+        "विष्णुगुप्त (परवर्ती)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "आदित्यसेन",
+      "successor": "विष्णुगुप्त (परवर्ती)",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/devagupta-ii.md"
+    },
+    {
+      "id": "ghatotkacha",
+      "name_hi": "घटोत्कच",
+      "name_en": "Ghatotkacha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "pre-imperial",
+      "reign_start": "लगभग २८० ईस्वी",
+      "reign_end": "लगभग ३१९ ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "श्रीगुप्त (गुप्त)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "चंद्रगुप्त प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "श्रीगुप्त (गुप्त)",
+      "successor": "चंद्रगुप्त प्रथम",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/ghatotkacha.md"
+    },
+    {
+      "id": "ghatotkachagupta",
+      "name_hi": "घटोत्कचगुप्त",
+      "name_en": "Ghatotkachagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "disputed-collateral",
+      "reign_start": "लगभग ४३५ ईस्वी",
+      "reign_end": "लगभग ४३५ ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "कुमारगुप्त प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अज्ञात",
+      "successor": "अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/ghatotkachagupta.md"
+    },
+    {
+      "id": "harshagupta",
+      "name_hi": "हर्षगुप्त",
+      "name_en": "Harshagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 505",
+      "reign_end": "लगभग 525",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "कृष्णगुप्त",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "जीवितगुप्त प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कृष्णगुप्त",
+      "successor": "जीवितगुप्त प्रथम",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/harshagupta.md"
+    },
+    {
+      "id": "jivitagupta-i",
+      "name_hi": "जीवितगुप्त प्रथम",
+      "name_en": "Jivitagupta I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 525",
+      "reign_end": "लगभग 550",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "हर्षगुप्त",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कुमारगुप्त (परवर्ती)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "हर्षगुप्त",
+      "successor": "कुमारगुप्त (परवर्ती)",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/jivitagupta-i.md"
+    },
+    {
+      "id": "jivitagupta-ii",
+      "name_hi": "जीवितगुप्त द्वितीय",
+      "name_en": "Jivitagupta II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "आठवीं शताब्दी का प्रारंभ",
+      "reign_end": "लगभग 725–750",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "विष्णुगुप्त (परवर्ती)",
+      "mother": "इज्जादेवी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "विष्णुगुप्त (परवर्ती)",
+      "successor": "मुख्य वंश में कोई ज्ञात नहीं (वंश के अंतिम ज्ञात राजा)",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/jivitagupta-ii.md"
+    },
+    {
+      "id": "kacha",
+      "name_hi": "काच",
+      "name_en": "Kacha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "disputed-collateral",
+      "reign_start": "लगभग ३३५ ईस्वी",
+      "reign_end": "लगभग ३५० ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अज्ञात",
+      "successor": "अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/kacha.md"
+    },
+    {
+      "id": "krishnagupta",
+      "name_hi": "कृष्णगुप्त",
+      "name_en": "Krishnagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 490",
+      "reign_end": "लगभग 505",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "हर्षगुप्त"
+      ],
+      "daughters": [
+        "हर्षगुप्ता"
+      ],
+      "predecessor": "कोई ज्ञात नहीं (वंश के प्रथम ज्ञात राजा)",
+      "successor": "हर्षगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/krishnagupta.md"
+    },
+    {
+      "id": "kumaragupta-i",
+      "name_hi": "कुमारगुप्त प्रथम",
+      "name_en": "Kumaragupta I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ४१५ ईस्वी",
+      "reign_end": "लगभग ४५५ ईस्वी",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "चंद्रगुप्त द्वितीय",
+      "mother": "ध्रुवदेवी",
+      "spouse": [
+        "अनंतदेवी"
+      ],
+      "sons": [
+        "स्कंदगुप्त",
+        "पुरुगुप्त"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "चंद्रगुप्त द्वितीय",
+      "successor": "स्कंदगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/kumaragupta-i.md"
+    },
+    {
+      "id": "kumaragupta-ii",
+      "name_hi": "कुमारगुप्त द्वितीय",
+      "name_en": "Kumaragupta II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ४७३ ईस्वी",
+      "reign_end": "लगभग ४७६ ईस्वी",
+      "capital_hi": "अज्ञात, पाटलिपुत्र सामान्य राजधानी",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "पुरुगुप्त",
+      "successor": "बुधगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/kumaragupta-ii.md"
+    },
+    {
+      "id": "kumaragupta-iii",
+      "name_hi": "कुमारगुप्त तृतीय",
+      "name_en": "Kumaragupta III",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ५३० ईस्वी",
+      "reign_end": "लगभग ५४० ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "नरसिंहगुप्त",
+      "mother": "मित्रदेवी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "विष्णुगुप्त"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "नरसिंहगुप्त",
+      "successor": "विष्णुगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/kumaragupta-iii.md"
+    },
+    {
+      "id": "kumaragupta-later",
+      "name_hi": "कुमारगुप्त (परवर्ती)",
+      "name_en": "Kumaragupta (Later Gupta)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 550",
+      "reign_end": "लगभग 560",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "जीवितगुप्त प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "दामोदरगुप्त"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जीवितगुप्त प्रथम",
+      "successor": "दामोदरगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/kumaragupta-later.md"
+    },
+    {
+      "id": "madhavagupta",
+      "name_hi": "माधवगुप्त",
+      "name_en": "Madhavagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 601",
+      "reign_end": "लगभग 655",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "महासेनगुप्त",
+      "mother": "अज्ञात",
+      "spouse": [
+        "श्रीमती"
+      ],
+      "sons": [
+        "आदित्यसेन"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "महासेनगुप्त (मालवा में देवगुप्त का अंतराल)",
+      "successor": "आदित्यसेन",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/madhavagupta.md"
+    },
+    {
+      "id": "mahasenagupta",
+      "name_hi": "महासेनगुप्त",
+      "name_en": "Mahasenagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 562",
+      "reign_end": "लगभग 601",
+      "capital_hi": "अज्ञात (पहले मगध, फिर मालवा; किसी अभिलेख में राजधानी का नाम नहीं)",
+      "father": "दामोदरगुप्त",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "देवगुप्त (मालवा)",
+        "कुमारगुप्त",
+        "माधवगुप्त"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "दामोदरगुप्त",
+      "successor": "विवादित (मालवा में देवगुप्त; मगध-वंश में माधवगुप्त)",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/mahasenagupta.md"
+    },
+    {
+      "id": "narasimhagupta",
+      "name_hi": "नरसिंहगुप्त बालादित्य",
+      "name_en": "Narasimhagupta Baladitya",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ४९५ ईस्वी",
+      "reign_end": "लगभग ५३० ईस्वी",
+      "capital_hi": "अज्ञात, मगध केंद्र",
+      "father": "पुरुगुप्त",
+      "mother": "चंद्रदेवी",
+      "spouse": [
+        "श्रीमित्रदेवी"
+      ],
+      "sons": [
+        "कुमारगुप्त तृतीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "बुधगुप्त",
+      "successor": "कुमारगुप्त तृतीय",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/narasimhagupta.md"
+    },
+    {
+      "id": "purugupta",
+      "name_hi": "पुरुगुप्त",
+      "name_en": "Purugupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ४६७ ईस्वी",
+      "reign_end": "लगभग ४७३ ईस्वी",
+      "capital_hi": "अज्ञात, पाटलिपुत्र सामान्य राजधानी",
+      "father": "कुमारगुप्त प्रथम",
+      "mother": "अनंतदेवी",
+      "spouse": [
+        "चंद्रदेवी"
+      ],
+      "sons": [
+        "नरसिंहगुप्त",
+        "बुधगुप्त",
+        "वैन्यगुप्त"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "स्कंदगुप्त",
+      "successor": "कुमारगुप्त द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/purugupta.md"
+    },
+    {
+      "id": "ramagupta",
+      "name_hi": "रामगुप्त",
+      "name_en": "Ramagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "disputed-collateral",
+      "reign_start": "लगभग ३७० ईस्वी",
+      "reign_end": "लगभग ३८१ ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "समुद्रगुप्त",
+      "mother": "अज्ञात",
+      "spouse": [
+        "ध्रुवदेवी"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "समुद्रगुप्त",
+      "successor": "चंद्रगुप्त द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/ramagupta.md"
+    },
+    {
+      "id": "samudragupta",
+      "name_hi": "समुद्रगुप्त",
+      "name_en": "Samudragupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ३३५ ईस्वी",
+      "reign_end": "लगभग ३७५ ईस्वी",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "चंद्रगुप्त प्रथम",
+      "mother": "कुमारदेवी",
+      "spouse": [
+        "दत्तदेवी"
+      ],
+      "sons": [
+        "चंद्रगुप्त द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "चंद्रगुप्त प्रथम",
+      "successor": "चंद्रगुप्त द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/samudragupta.md"
+    },
+    {
+      "id": "skandagupta",
+      "name_hi": "स्कंदगुप्त",
+      "name_en": "Skandagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ४५५ ईस्वी",
+      "reign_end": "लगभग ४६७ ईस्वी",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "कुमारगुप्त प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कुमारगुप्त प्रथम",
+      "successor": "पुरुगुप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/skandagupta.md"
+    },
+    {
+      "id": "sri-gupta",
+      "name_hi": "श्रीगुप्त (गुप्त)",
+      "name_en": "Sri Gupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "pre-imperial",
+      "reign_start": "लगभग २४०/२६० ईस्वी",
+      "reign_end": "लगभग २८०/३०० ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "घटोत्कच"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कोई ज्ञात नहीं, वंश-संस्थापक",
+      "successor": "घटोत्कच",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/sri-gupta.md"
+    },
+    {
+      "id": "vainyagupta",
+      "name_hi": "वैन्यगुप्त",
+      "name_en": "Vainyagupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "disputed-collateral",
+      "reign_start": "लगभग ५०७ ईस्वी",
+      "reign_end": "लगभग ५०८ ईस्वी",
+      "capital_hi": "अज्ञात, कृपुरा विजय शिविर",
+      "father": "पुरुगुप्त",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अज्ञात",
+      "successor": "अज्ञात",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/vainyagupta.md"
+    },
+    {
+      "id": "vishnugupta-later",
+      "name_hi": "विष्णुगुप्त (परवर्ती)",
+      "name_en": "Vishnugupta (Later Gupta)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "later-gupta",
+      "reign_start": "लगभग 700",
+      "reign_end": "लगभग 710 या उसके बाद",
+      "capital_hi": "अज्ञात (मगध-केंद्रित; पाटलिपुत्र परंपरागत, इस वंश के लिए अप्रमाणित)",
+      "father": "देवगुप्त द्वितीय",
+      "mother": "कमलादेवी (संभावित, अभिलेख में स्पष्ट नहीं)",
+      "spouse": [
+        "इज्जादेवी"
+      ],
+      "sons": [
+        "जीवितगुप्त द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "देवगुप्त द्वितीय",
+      "successor": "जीवितगुप्त द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/vishnugupta-later.md"
+    },
+    {
+      "id": "vishnugupta",
+      "name_hi": "विष्णुगुप्त",
+      "name_en": "Vishnugupta",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "gupta",
+      "branch": "imperial-main",
+      "reign_start": "लगभग ५४० ईस्वी",
+      "reign_end": "लगभग ५५० ईस्वी",
+      "capital_hi": "अज्ञात",
+      "father": "कुमारगुप्त तृतीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "कुमारगुप्त तृतीय",
+      "successor": "कोई नहीं, मुख्य वंश समाप्त",
+      "verified": true,
+      "file": "data/dynasties/gupta/persons/vishnugupta.md"
+    },
+    {
       "id": "bhawani-singh",
       "name_hi": "भवानी सिंह",
       "name_en": "Bhawani Singh",

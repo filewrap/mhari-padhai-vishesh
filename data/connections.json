@@ -3171,6 +3171,1056 @@
       "type": "son"
     },
     {
+      "from": "adityasena",
+      "to_name": "माधवगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "adityasena",
+      "to_name": "श्रीमती",
+      "type": "mother"
+    },
+    {
+      "from": "adityasena",
+      "to_name": "माधवगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "adityasena",
+      "to_name": "देवगुप्त द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "adityasena",
+      "to_name": "कोणादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "adityasena",
+      "to_name": "देवगुप्त द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "adityasena",
+      "to_name": "अज्ञात नाम (मौखरि भोगवर्मन की पत्नी)",
+      "type": "daughter"
+    },
+    {
+      "from": "bhanugupta",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "bhanugupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhanugupta",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhanugupta",
+      "to_name": "अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "bhanugupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "bhanugupta",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "bhanugupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "budhagupta",
+      "to_name": "पुरुगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "budhagupta",
+      "to_name": "चंद्रदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "budhagupta",
+      "to_name": "कुमारगुप्त द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "budhagupta",
+      "to_name": "नरसिंहगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "budhagupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "budhagupta",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "budhagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "chandragupta-i",
+      "to_name": "घटोत्कच",
+      "type": "father"
+    },
+    {
+      "from": "chandragupta-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandragupta-i",
+      "to_name": "घटोत्कच",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandragupta-i",
+      "to_name": "समुद्रगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "chandragupta-i",
+      "to_name": "कुमारदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "chandragupta-i",
+      "to_name": "समुद्रगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "chandragupta-i",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "समुद्रगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "दत्तदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "समुद्रगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "कुमारगुप्त प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "ध्रुवदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "कुबेरनागा",
+      "type": "spouse"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "कुमारगुप्त प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "गोविंदगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "chandragupta-ii",
+      "to_name": "प्रभावतीगुप्ता",
+      "type": "daughter"
+    },
+    {
+      "from": "damodaragupta",
+      "to_name": "कुमारगुप्त (परवर्ती)",
+      "type": "father"
+    },
+    {
+      "from": "damodaragupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "damodaragupta",
+      "to_name": "कुमारगुप्त (परवर्ती)",
+      "type": "predecessor"
+    },
+    {
+      "from": "damodaragupta",
+      "to_name": "महासेनगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "damodaragupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "damodaragupta",
+      "to_name": "महासेनगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "damodaragupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "devagupta-ii",
+      "to_name": "आदित्यसेन",
+      "type": "father"
+    },
+    {
+      "from": "devagupta-ii",
+      "to_name": "कोणादेवी (संभावित, अभिलेख में स्पष्ट नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "devagupta-ii",
+      "to_name": "आदित्यसेन",
+      "type": "predecessor"
+    },
+    {
+      "from": "devagupta-ii",
+      "to_name": "विष्णुगुप्त (परवर्ती)",
+      "type": "successor"
+    },
+    {
+      "from": "devagupta-ii",
+      "to_name": "कमलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "devagupta-ii",
+      "to_name": "विष्णुगुप्त (परवर्ती)",
+      "type": "son"
+    },
+    {
+      "from": "devagupta-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ghatotkacha",
+      "to_name": "श्रीगुप्त (गुप्त)",
+      "type": "father"
+    },
+    {
+      "from": "ghatotkacha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ghatotkacha",
+      "to_name": "श्रीगुप्त (गुप्त)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ghatotkacha",
+      "to_name": "चंद्रगुप्त प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "ghatotkacha",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ghatotkacha",
+      "to_name": "चंद्रगुप्त प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "ghatotkacha",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ghatotkachagupta",
+      "to_name": "कुमारगुप्त प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "ghatotkachagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ghatotkachagupta",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "ghatotkachagupta",
+      "to_name": "अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "ghatotkachagupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "ghatotkachagupta",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "ghatotkachagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "harshagupta",
+      "to_name": "कृष्णगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "harshagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "harshagupta",
+      "to_name": "कृष्णगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "harshagupta",
+      "to_name": "जीवितगुप्त प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "harshagupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "harshagupta",
+      "to_name": "जीवितगुप्त प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "harshagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "jivitagupta-i",
+      "to_name": "हर्षगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "jivitagupta-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jivitagupta-i",
+      "to_name": "हर्षगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "jivitagupta-i",
+      "to_name": "कुमारगुप्त (परवर्ती)",
+      "type": "successor"
+    },
+    {
+      "from": "jivitagupta-i",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "jivitagupta-i",
+      "to_name": "कुमारगुप्त (परवर्ती)",
+      "type": "son"
+    },
+    {
+      "from": "jivitagupta-i",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "jivitagupta-ii",
+      "to_name": "विष्णुगुप्त (परवर्ती)",
+      "type": "father"
+    },
+    {
+      "from": "jivitagupta-ii",
+      "to_name": "इज्जादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "jivitagupta-ii",
+      "to_name": "विष्णुगुप्त (परवर्ती)",
+      "type": "predecessor"
+    },
+    {
+      "from": "jivitagupta-ii",
+      "to_name": "मुख्य वंश में कोई ज्ञात नहीं (वंश के अंतिम ज्ञात राजा)",
+      "type": "successor"
+    },
+    {
+      "from": "jivitagupta-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "jivitagupta-ii",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "jivitagupta-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kacha",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "kacha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kacha",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "kacha",
+      "to_name": "अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "kacha",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kacha",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kacha",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "krishnagupta",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "krishnagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "krishnagupta",
+      "to_name": "कोई ज्ञात नहीं (वंश के प्रथम ज्ञात राजा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishnagupta",
+      "to_name": "हर्षगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "krishnagupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "krishnagupta",
+      "to_name": "हर्षगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "krishnagupta",
+      "to_name": "हर्षगुप्ता",
+      "type": "daughter"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "चंद्रगुप्त द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "ध्रुवदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "चंद्रगुप्त द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "स्कंदगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "अनंतदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "स्कंदगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "पुरुगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "kumaragupta-i",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kumaragupta-ii",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "kumaragupta-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kumaragupta-ii",
+      "to_name": "पुरुगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "kumaragupta-ii",
+      "to_name": "बुधगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "kumaragupta-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kumaragupta-ii",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "kumaragupta-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kumaragupta-iii",
+      "to_name": "नरसिंहगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "kumaragupta-iii",
+      "to_name": "मित्रदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "kumaragupta-iii",
+      "to_name": "नरसिंहगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "kumaragupta-iii",
+      "to_name": "विष्णुगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "kumaragupta-iii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kumaragupta-iii",
+      "to_name": "विष्णुगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "kumaragupta-iii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kumaragupta-later",
+      "to_name": "जीवितगुप्त प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "kumaragupta-later",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kumaragupta-later",
+      "to_name": "जीवितगुप्त प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "kumaragupta-later",
+      "to_name": "दामोदरगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "kumaragupta-later",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kumaragupta-later",
+      "to_name": "दामोदरगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "kumaragupta-later",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "madhavagupta",
+      "to_name": "महासेनगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "madhavagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "madhavagupta",
+      "to_name": "महासेनगुप्त (मालवा में देवगुप्त का अंतराल)",
+      "type": "predecessor"
+    },
+    {
+      "from": "madhavagupta",
+      "to_name": "आदित्यसेन",
+      "type": "successor"
+    },
+    {
+      "from": "madhavagupta",
+      "to_name": "श्रीमती",
+      "type": "spouse"
+    },
+    {
+      "from": "madhavagupta",
+      "to_name": "आदित्यसेन",
+      "type": "son"
+    },
+    {
+      "from": "madhavagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "दामोदरगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "दामोदरगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "विवादित (मालवा में देवगुप्त; मगध-वंश में माधवगुप्त)",
+      "type": "successor"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "देवगुप्त (मालवा)",
+      "type": "son"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "कुमारगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "माधवगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "mahasenagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "narasimhagupta",
+      "to_name": "पुरुगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "narasimhagupta",
+      "to_name": "चंद्रदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "narasimhagupta",
+      "to_name": "बुधगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "narasimhagupta",
+      "to_name": "कुमारगुप्त तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "narasimhagupta",
+      "to_name": "श्रीमित्रदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "narasimhagupta",
+      "to_name": "कुमारगुप्त तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "narasimhagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "कुमारगुप्त प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "अनंतदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "स्कंदगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "कुमारगुप्त द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "चंद्रदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "नरसिंहगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "बुधगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "वैन्यगुप्त",
+      "type": "son"
+    },
+    {
+      "from": "purugupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "ramagupta",
+      "to_name": "समुद्रगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "ramagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ramagupta",
+      "to_name": "समुद्रगुप्त",
+      "type": "predecessor"
+    },
+    {
+      "from": "ramagupta",
+      "to_name": "चंद्रगुप्त द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "ramagupta",
+      "to_name": "ध्रुवदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "ramagupta",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "ramagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "samudragupta",
+      "to_name": "चंद्रगुप्त प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "samudragupta",
+      "to_name": "कुमारदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "samudragupta",
+      "to_name": "चंद्रगुप्त प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "samudragupta",
+      "to_name": "चंद्रगुप्त द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "samudragupta",
+      "to_name": "दत्तदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "samudragupta",
+      "to_name": "चंद्रगुप्त द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "samudragupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "skandagupta",
+      "to_name": "कुमारगुप्त प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "skandagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "skandagupta",
+      "to_name": "कुमारगुप्त प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "skandagupta",
+      "to_name": "पुरुगुप्त",
+      "type": "successor"
+    },
+    {
+      "from": "skandagupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "skandagupta",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "skandagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "sri-gupta",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "sri-gupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sri-gupta",
+      "to_name": "कोई ज्ञात नहीं, वंश-संस्थापक",
+      "type": "predecessor"
+    },
+    {
+      "from": "sri-gupta",
+      "to_name": "घटोत्कच",
+      "type": "successor"
+    },
+    {
+      "from": "sri-gupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "sri-gupta",
+      "to_name": "घटोत्कच",
+      "type": "son"
+    },
+    {
+      "from": "sri-gupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "vainyagupta",
+      "to_name": "पुरुगुप्त",
+      "type": "father"
+    },
+    {
+      "from": "vainyagupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vainyagupta",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "vainyagupta",
+      "to_name": "अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "vainyagupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vainyagupta",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "vainyagupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "vishnugupta-later",
+      "to_name": "देवगुप्त द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "vishnugupta-later",
+      "to_name": "कमलादेवी (संभावित, अभिलेख में स्पष्ट नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "vishnugupta-later",
+      "to_name": "देवगुप्त द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "vishnugupta-later",
+      "to_name": "जीवितगुप्त द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "vishnugupta-later",
+      "to_name": "इज्जादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "vishnugupta-later",
+      "to_name": "जीवितगुप्त द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "vishnugupta-later",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "vishnugupta",
+      "to_name": "कुमारगुप्त तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "vishnugupta",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vishnugupta",
+      "to_name": "कुमारगुप्त तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "vishnugupta",
+      "to_name": "कोई नहीं, मुख्य वंश समाप्त",
+      "type": "successor"
+    },
+    {
+      "from": "vishnugupta",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "vishnugupta",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "vishnugupta",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
       "from": "bhawani-singh",
       "to_name": "छत्रसाल सिंह",
       "type": "father"

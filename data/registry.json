@@ -105,9 +105,10 @@
       "id": "gupta",
       "name_hi": "गुप्त",
       "group": "india",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 29
+      "person_count": 29,
+      "person_files": 29
     },
     {
       "id": "pushyabhuti",
