@@ -190,9 +190,9 @@
       "id": "arab",
       "name_hi": "अरब (उमय्यद)",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 30
     },
     {
       "id": "ghaznavid",

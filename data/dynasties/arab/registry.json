@@ -1,0 +1,292 @@
+{
+  "id": "arab",
+  "name_hi": "अरब (उमय्यद)",
+  "name_en": "Arab (Umayyad)",
+  "group": "outside",
+  "origin_summary_en": "Umayyad Caliphate (Damascus, 661-750), Banu Umayya of Quraysh; Sufyanid then Marwanid lines. Sindh campaigns ordered by al-Hajjaj ibn Yusuf, viceroy of Iraq/east, under Caliph al-Walid I. Durable rule only in Sindh/Multan; Rajasthan saw tribute claims (712-715), Junayd's brief claimed annexation of Bhinmal/Gurjaradesa and campaigns 723-726, collapse under Tamim, al-Hakam's second offensive 731-740, and loss of all Rajasthan/Gujarat gains by c.743. No durable Arab administration in Rajasthan; tax agents imply attempted fiscal control only. Place identifications (Mermad=Maru-Mada, al-Baylaman=Bhinmal, Jurz=Gurjaradesa, al-Mandal=Mandore/Okha) are modern reconstructions of varying certainty. NCERT/RBSE textbooks not directly accessed; secondary summaries only.",
+  "origin_disputed": false,
+  "founder": "Mu'awiya I (caliphate); Muhammad ibn al-Qasim (Sindh province)",
+  "branches": [
+    {
+      "id": "caliphs",
+      "name_hi": "उमय्यद ख़लीफ़ा (दमिश्क़)",
+      "name_en": "Umayyad Caliphs (Damascus)",
+      "area": "Damascus caliphate",
+      "period": "661-750",
+      "person_count": 14,
+      "persons": [
+        {
+          "id": "muawiya-i",
+          "name_hi": "मुआविया प्रथम",
+          "name_en": "Mu'awiya I",
+          "reign_start": 661,
+          "reign_end": 680,
+          "notable": true
+        },
+        {
+          "id": "yazid-i",
+          "name_hi": "यज़ीद प्रथम",
+          "name_en": "Yazid I",
+          "reign_start": 680,
+          "reign_end": 683,
+          "notable": false
+        },
+        {
+          "id": "muawiya-ii",
+          "name_hi": "मुआविया द्वितीय",
+          "name_en": "Mu'awiya II",
+          "reign_start": 683,
+          "reign_end": 684,
+          "notable": false
+        },
+        {
+          "id": "marwan-i",
+          "name_hi": "मरवान प्रथम",
+          "name_en": "Marwan I",
+          "reign_start": 684,
+          "reign_end": 685,
+          "notable": false
+        },
+        {
+          "id": "abd-al-malik",
+          "name_hi": "अब्द अल-मलिक",
+          "name_en": "Abd al-Malik",
+          "reign_start": 685,
+          "reign_end": 705,
+          "notable": true
+        },
+        {
+          "id": "al-walid-i",
+          "name_hi": "अल-वलीद प्रथम",
+          "name_en": "al-Walid I",
+          "reign_start": 705,
+          "reign_end": 715,
+          "notable": true
+        },
+        {
+          "id": "sulayman",
+          "name_hi": "सुलैमान",
+          "name_en": "Sulayman ibn Abd al-Malik",
+          "reign_start": 715,
+          "reign_end": 717,
+          "notable": false
+        },
+        {
+          "id": "umar-ii",
+          "name_hi": "उमर द्वितीय",
+          "name_en": "Umar II",
+          "reign_start": 717,
+          "reign_end": 720,
+          "notable": false
+        },
+        {
+          "id": "yazid-ii",
+          "name_hi": "यज़ीद द्वितीय",
+          "name_en": "Yazid II",
+          "reign_start": 720,
+          "reign_end": 724,
+          "notable": false
+        },
+        {
+          "id": "hisham",
+          "name_hi": "हिशाम",
+          "name_en": "Hisham ibn Abd al-Malik",
+          "reign_start": 724,
+          "reign_end": 743,
+          "notable": true
+        },
+        {
+          "id": "al-walid-ii",
+          "name_hi": "अल-वलीद द्वितीय",
+          "name_en": "al-Walid II",
+          "reign_start": 743,
+          "reign_end": 744,
+          "notable": false
+        },
+        {
+          "id": "yazid-iii",
+          "name_hi": "यज़ीद तृतीय",
+          "name_en": "Yazid III",
+          "reign_start": 744,
+          "reign_end": 744,
+          "notable": false
+        },
+        {
+          "id": "ibrahim-ibn-al-walid",
+          "name_hi": "इब्राहीम इब्न अल-वलीद",
+          "name_en": "Ibrahim ibn al-Walid",
+          "reign_start": 744,
+          "reign_end": 744,
+          "notable": false
+        },
+        {
+          "id": "marwan-ii",
+          "name_hi": "मरवान द्वितीय",
+          "name_en": "Marwan II",
+          "reign_start": 744,
+          "reign_end": 750,
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "sindh-governors",
+      "name_hi": "सिंध के सेनापति व राज्यपाल",
+      "name_en": "India commanders and Sindh governors",
+      "area": "Sindh, Multan, campaigns into Rajasthan/Gujarat",
+      "period": "711-750",
+      "person_count": 16,
+      "persons": [
+        {
+          "id": "ubaydullah-ibn-nabhan",
+          "name_hi": "उबैदुल्लाह इब्न नभान",
+          "name_en": "Ubaydullah ibn Nabhan",
+          "reign_start": null,
+          "reign_end": 711,
+          "notable": false
+        },
+        {
+          "id": "budail-ibn-tahfa",
+          "name_hi": "बुदैल इब्न तहफ़ा",
+          "name_en": "Budail ibn Tahfa al-Bajali",
+          "reign_start": null,
+          "reign_end": 711,
+          "notable": false
+        },
+        {
+          "id": "muhammad-ibn-al-qasim",
+          "name_hi": "मुहम्मद इब्न अल-क़ासिम",
+          "name_en": "Muhammad ibn al-Qasim",
+          "reign_start": 711,
+          "reign_end": 715,
+          "notable": true
+        },
+        {
+          "id": "yazid-ibn-abi-kabsha",
+          "name_hi": "यज़ीद इब्न अबी कबशा (वित्तीय)",
+          "name_en": "Yazid ibn Abi Kabsha al-Saksaki (fiscal)",
+          "reign_start": 715,
+          "reign_end": 715,
+          "notable": false
+        },
+        {
+          "id": "ubaydallah-ibn-abi-kabsha",
+          "name_hi": "उबैदल्लाह इब्न अबी कबशा (वित्तीय)",
+          "name_en": "Ubaydallah ibn Abi Kabsha al-Saksaki (fiscal)",
+          "reign_start": 715,
+          "reign_end": 715,
+          "notable": false
+        },
+        {
+          "id": "imran-ibn-al-numan",
+          "name_hi": "इमरान इब्न अल-नुमान (वित्तीय)",
+          "name_en": "Imran ibn al-Nu'man al-Kala'i (fiscal)",
+          "reign_start": 715,
+          "reign_end": 715,
+          "notable": false
+        },
+        {
+          "id": "habib-ibn-al-muhallab",
+          "name_hi": "हबीब इब्न अल-मुहल्लब",
+          "name_en": "Habib ibn al-Muhallab al-Azdi",
+          "reign_start": 715,
+          "reign_end": 717,
+          "notable": false
+        },
+        {
+          "id": "abd-al-malik-ibn-misma",
+          "name_hi": "अब्द अल-मलिक इब्न मिस्मा",
+          "name_en": "Abd al-Malik ibn Misma",
+          "reign_start": 717,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "amr-ibn-muslim",
+          "name_hi": "अम्र इब्न मुस्लिम",
+          "name_en": "Amr ibn Muslim al-Bahili",
+          "reign_start": null,
+          "reign_end": 720,
+          "notable": false
+        },
+        {
+          "id": "ubaydallah-ibn-ali",
+          "name_hi": "उबैदल्लाह इब्न अली",
+          "name_en": "Ubaydallah ibn Ali al-Sulami",
+          "reign_start": 721,
+          "reign_end": null,
+          "notable": false
+        },
+        {
+          "id": "junayd",
+          "name_hi": "जुनैद इब्न अब्द अल-रहमान",
+          "name_en": "Junayd ibn Abd al-Rahman al-Murri",
+          "reign_start": 723,
+          "reign_end": 726,
+          "notable": true
+        },
+        {
+          "id": "tamim-ibn-zayd",
+          "name_hi": "तमीम इब्न ज़ैद",
+          "name_en": "Tamim ibn Zayd al-Utbi",
+          "reign_start": 726,
+          "reign_end": 731,
+          "notable": false
+        },
+        {
+          "id": "al-hakam-ibn-awana",
+          "name_hi": "अल-हकम इब्न अवाना",
+          "name_en": "al-Hakam ibn Awana al-Kalbi",
+          "reign_start": 731,
+          "reign_end": 740,
+          "notable": true
+        },
+        {
+          "id": "amr-ibn-muhammad",
+          "name_hi": "अम्र इब्न मुहम्मद",
+          "name_en": "Amr ibn Muhammad ibn al-Qasim",
+          "reign_start": 740,
+          "reign_end": 744,
+          "notable": false
+        },
+        {
+          "id": "yazid-ibn-irar",
+          "name_hi": "यज़ीद इब्न इरार (अनिश्चित)",
+          "name_en": "Yazid ibn Irar al-Kalbi (uncertain)",
+          "reign_start": 744,
+          "reign_end": 747,
+          "notable": false
+        },
+        {
+          "id": "mansur-ibn-jumhur",
+          "name_hi": "मंसूर इब्न जुमहूर (विद्रोही धारक)",
+          "name_en": "Mansur ibn Jumhur al-Kalbi (rebel holder)",
+          "reign_start": 747,
+          "reign_end": 750,
+          "notable": false
+        }
+      ]
+    }
+  ],
+  "total_person_count": 30,
+  "golden_period": "No golden age in India; phased: 711-713 conquest of Sindh, contraction after 715, peak inland offensive under Junayd 723-726, reversal under Tamim, renewed offensive under al-Hakam 731-740, final loss by c.743 (verifier-corrected framing).",
+  "connections": [
+    "Dahir of Aror (Chach dynasty) defeated/killed June 712 (accession year disputed)",
+    "Bhinmal/Gurjaradesa tribute claim 712-715, brief annexation claim 723-726 and 731-740, never durable",
+    "Resistance combined: Nagabhata I (Gwalior inscription, 9th c. retrospective), Jayabhata IV 736, Avanijanashraya Pulakeshin at Navsari 738-739 (contemporary plate), Maitraka/Med forces; Bappa Rawal tradition disputed",
+    "No verified marriage alliance with any Indian royal house; Rani Ladi and Dahir's daughters stories Chachnama-only, disputed",
+    "Sindh administration: kharaj/jizya claims, dhimmi status claim for Hindus/Buddhists disputed in scope, dirham coinage at Debal/al-Hind, Mansura foundation disputed (Amr ibn Muhammad c.730s vs Mansur ibn Jumhur late 740s)"
+  ],
+  "sources": [
+    "https://www.britannica.com/topic/Umayyad-dynasty-Islamic-history",
+    "https://en.wikipedia.org/wiki/List_of_Umayyad_rulers",
+    "https://en.wikipedia.org/wiki/Sind_(caliphal_province)",
+    "http://en.wikipedia.org/wiki/Umayyad_campaigns_in_India",
+    "https://en.wikipedia.org/wiki/Junayd_ibn_Abd_ar-Rahman_al-Murri",
+    "https://en.wikipedia.org/wiki/Al-Hakam_ibn_Awana",
+    "https://en.wikipedia.org/wiki/Nagabhata_I",
+    "https://en.wikipedia.org/wiki/Dahir_of_Aror",
+    "http://egyankosh.ac.in/bitstream/123456789/111149/1/Unit-25.pdf"
+  ],
+  "verified": true
+}
