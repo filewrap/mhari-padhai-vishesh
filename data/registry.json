@@ -118,9 +118,9 @@
       "id": "parmar",
       "name_hi": "परमार (मालवा)",
       "group": "india",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 65
     },
     {
       "id": "solanki",

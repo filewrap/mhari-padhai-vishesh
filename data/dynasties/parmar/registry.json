@@ -1,0 +1,639 @@
+{
+  "id": "parmar",
+  "name_hi": "परमार (मालवा)",
+  "name_en": "Parmar / Paramara (Malwa)",
+  "group": "india",
+  "origin_summary_en": "Agnikula fire-origin at Abu is legend: earliest in Padmagupta's Nava-sahasanka-charita (court of Sindhuraja, c.997-1010), absent from earlier inscriptions (Harsola plates of Siyaka II, 949 CE); four-clan version is a later Prithviraj Raso recension, possibly 16th c. Historical founder Upendra/Krishnaraja, early 9th c., no contemporary record; early Paramaras were Rashtrakuta feudatories in Malwa, Siyaka II made them sovereign by sacking Manyakheta c.972 (conventional start 948 is his accession). Abu branch: collateral house, exact genealogical junction with Malwa unproven; Kiradu inscription makes Utpalaraja son of Sindhuraja of Marumandala. NCERT Class 7 text accessed only via mirror; RBSE textbook not accessed first-hand, only secondary notes.",
+  "origin_disputed": true,
+  "founder": "Upendra (Krishnaraja), early 9th c. (Malwa); Utpalaraja c.910 (Abu branch)",
+  "branches": [
+    {
+      "id": "malwa-main",
+      "name_hi": "मालवा मुख्य वंश",
+      "name_en": "Malwa main line",
+      "area": "Malwa (Ujjain, then Dhara); influence into southern/eastern Rajasthan at peak",
+      "period": "9th c.-1305 (sovereign c.972-1305, interregnum c.1143-1175)",
+      "person_count": 24,
+      "persons": [
+        {
+          "id": "upendra-krishnaraja",
+          "name_hi": "उपेन्द्र (कृष्णराज)",
+          "name_en": "Upendra (Krishnaraja)",
+          "reign_start": "c.800",
+          "reign_end": "c.818",
+          "notable": true
+        },
+        {
+          "id": "vairisimha-1",
+          "name_hi": "वैरिसिंह प्रथम",
+          "name_en": "Vairisimha I",
+          "reign_start": "early 9th c.",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "siyaka-1",
+          "name_hi": "सीयक प्रथम",
+          "name_en": "Siyaka I",
+          "reign_start": "mid-9th c.",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "vakpatiraja-1",
+          "name_hi": "वाक्पतिराज प्रथम",
+          "name_en": "Vakpatiraja I",
+          "reign_start": "late 9th c.",
+          "reign_end": "early 10th c.",
+          "notable": false
+        },
+        {
+          "id": "vairisimha-2",
+          "name_hi": "वैरिसिंह द्वितीय",
+          "name_en": "Vairisimha II",
+          "reign_start": "mid-10th c.",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "siyaka-2",
+          "name_hi": "सीयक द्वितीय (हर्ष)",
+          "name_en": "Siyaka II (Harsha)",
+          "reign_start": "c.948",
+          "reign_end": "972",
+          "notable": true
+        },
+        {
+          "id": "munja",
+          "name_hi": "वाक्पतिराज द्वितीय (मुञ्ज)",
+          "name_en": "Vakpatiraja II (Munja)",
+          "reign_start": "c.972",
+          "reign_end": "c.994-998",
+          "notable": true
+        },
+        {
+          "id": "sindhuraja-malwa",
+          "name_hi": "सिन्धुराज",
+          "name_en": "Sindhuraja",
+          "reign_start": "c.990",
+          "reign_end": "c.1010",
+          "notable": true
+        },
+        {
+          "id": "bhoja",
+          "name_hi": "भोज",
+          "name_en": "Bhoja",
+          "reign_start": "c.1010",
+          "reign_end": "1055",
+          "notable": true
+        },
+        {
+          "id": "jayasimha-1",
+          "name_hi": "जयसिंह प्रथम",
+          "name_en": "Jayasimha I",
+          "reign_start": "c.1055",
+          "reign_end": "c.1070",
+          "notable": false
+        },
+        {
+          "id": "udayaditya",
+          "name_hi": "उदयादित्य",
+          "name_en": "Udayaditya",
+          "reign_start": "c.1070",
+          "reign_end": "c.1086",
+          "notable": true
+        },
+        {
+          "id": "lakshmadeva",
+          "name_hi": "लक्ष्मदेव",
+          "name_en": "Lakshmadeva",
+          "reign_start": "c.1086",
+          "reign_end": "c.1094",
+          "notable": false
+        },
+        {
+          "id": "naravarman",
+          "name_hi": "नरवर्मन",
+          "name_en": "Naravarman",
+          "reign_start": "c.1094",
+          "reign_end": "c.1133",
+          "notable": false
+        },
+        {
+          "id": "yashovarman",
+          "name_hi": "यशोवर्मन",
+          "name_en": "Yashovarman",
+          "reign_start": "c.1133",
+          "reign_end": "c.1142",
+          "notable": false
+        },
+        {
+          "id": "jayavarman-1",
+          "name_hi": "जयवर्मन प्रथम",
+          "name_en": "Jayavarman I",
+          "reign_start": "c.1142",
+          "reign_end": "c.1143",
+          "notable": false
+        },
+        {
+          "id": "vindhyavarman",
+          "name_hi": "विन्ध्यवर्मन",
+          "name_en": "Vindhyavarman",
+          "reign_start": "c.1175",
+          "reign_end": "c.1194",
+          "notable": true
+        },
+        {
+          "id": "subhatavarman",
+          "name_hi": "सुभटवर्मन",
+          "name_en": "Subhatavarman",
+          "reign_start": "c.1194",
+          "reign_end": "c.1209",
+          "notable": false
+        },
+        {
+          "id": "arjunavarman-1",
+          "name_hi": "अर्जुनवर्मन प्रथम",
+          "name_en": "Arjunavarman I",
+          "reign_start": "c.1210",
+          "reign_end": "c.1215",
+          "notable": false
+        },
+        {
+          "id": "devapala",
+          "name_hi": "देवपाल",
+          "name_en": "Devapala",
+          "reign_start": "c.1215",
+          "reign_end": "c.1239",
+          "notable": false
+        },
+        {
+          "id": "jaitugideva",
+          "name_hi": "जैतुगिदेव",
+          "name_en": "Jaitugideva",
+          "reign_start": "c.1239",
+          "reign_end": "c.1255",
+          "notable": false
+        },
+        {
+          "id": "jayavarman-2",
+          "name_hi": "जयवर्मन द्वितीय",
+          "name_en": "Jayavarman II",
+          "reign_start": "c.1255",
+          "reign_end": "c.1274",
+          "notable": false
+        },
+        {
+          "id": "arjunavarman-2",
+          "name_hi": "अर्जुनवर्मन द्वितीय",
+          "name_en": "Arjunavarman II",
+          "reign_start": "c.1274",
+          "reign_end": "c.1285",
+          "notable": false
+        },
+        {
+          "id": "bhoja-2",
+          "name_hi": "भोज द्वितीय",
+          "name_en": "Bhoja II",
+          "reign_start": "c.1285",
+          "reign_end": "c.1301",
+          "notable": false
+        },
+        {
+          "id": "mahalakadeva",
+          "name_hi": "महलकदेव",
+          "name_en": "Mahalakadeva",
+          "reign_start": "c.1301",
+          "reign_end": "1305",
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "abu-chandravati",
+      "name_hi": "आबू / चन्द्रावती शाखा",
+      "name_en": "Abu / Chandravati branch",
+      "area": "Arbuda-mandala around Mount Abu, capital Chandravati (Sirohi region)",
+      "period": "c.910-c.1311/1315",
+      "person_count": 19,
+      "persons": [
+        {
+          "id": "utpalaraja",
+          "name_hi": "उत्पलराज",
+          "name_en": "Utpalaraja",
+          "reign_start": "c.910",
+          "reign_end": "c.930",
+          "notable": true
+        },
+        {
+          "id": "aranyaraja",
+          "name_hi": "अरण्यराज / अर्णोराज",
+          "name_en": "Aranyaraja / Arnnoraja",
+          "reign_start": "c.930",
+          "reign_end": "c.950",
+          "notable": false
+        },
+        {
+          "id": "krishnaraja-abu",
+          "name_hi": "कृष्णराज",
+          "name_en": "Krishnaraja I",
+          "reign_start": "c.950",
+          "reign_end": "c.979",
+          "notable": false
+        },
+        {
+          "id": "dharanivaraha",
+          "name_hi": "धरणीवराह",
+          "name_en": "Dharanivaraha",
+          "reign_start": "c.970",
+          "reign_end": "c.990",
+          "notable": false
+        },
+        {
+          "id": "dhurbhata",
+          "name_hi": "धूर्भट",
+          "name_en": "Dhurbhata",
+          "reign_start": "c.990",
+          "reign_end": "c.1000",
+          "notable": false
+        },
+        {
+          "id": "mahipala-abu",
+          "name_hi": "महीपाल",
+          "name_en": "Mahipala",
+          "reign_start": "c.1000",
+          "reign_end": "c.1020",
+          "notable": false
+        },
+        {
+          "id": "dhandhuka",
+          "name_hi": "धंधुक",
+          "name_en": "Dhandhuka",
+          "reign_start": "c.1020",
+          "reign_end": "c.1040",
+          "notable": true
+        },
+        {
+          "id": "purnapala",
+          "name_hi": "पूर्णपाल / पुण्यपाल",
+          "name_en": "Purnapala / Punyapala",
+          "reign_start": "c.1040",
+          "reign_end": "c.1050",
+          "notable": false
+        },
+        {
+          "id": "dantivarman",
+          "name_hi": "दंतिवर्मन",
+          "name_en": "Dantivarman",
+          "reign_start": "c.1050",
+          "reign_end": "c.1060",
+          "notable": false
+        },
+        {
+          "id": "krishnadeva-abu",
+          "name_hi": "कृष्णदेव",
+          "name_en": "Krishnadeva II",
+          "reign_start": "c.1060",
+          "reign_end": "c.1090",
+          "notable": false
+        },
+        {
+          "id": "kakkaladeva",
+          "name_hi": "कक्कलदेव",
+          "name_en": "Kakkaladeva",
+          "reign_start": "c.1090",
+          "reign_end": "c.1115",
+          "notable": false
+        },
+        {
+          "id": "vikramasimha-1",
+          "name_hi": "विक्रमसिंह प्रथम",
+          "name_en": "Vikramasimha I",
+          "reign_start": "c.1115",
+          "reign_end": "c.1145",
+          "notable": false
+        },
+        {
+          "id": "yashodhavala",
+          "name_hi": "यशोधवल",
+          "name_en": "Yashodhavala",
+          "reign_start": "c.1145",
+          "reign_end": "c.1160",
+          "notable": true
+        },
+        {
+          "id": "ranasimha",
+          "name_hi": "रणसिंह",
+          "name_en": "Ranasimha (regent/usurper, disputed)",
+          "reign_start": "c.1150",
+          "reign_end": "c.1163",
+          "notable": false
+        },
+        {
+          "id": "dharavarsha",
+          "name_hi": "धारावर्ष",
+          "name_en": "Dharavarsha",
+          "reign_start": "c.1160",
+          "reign_end": "c.1219/1220",
+          "notable": true
+        },
+        {
+          "id": "somasimha-abu",
+          "name_hi": "सोमसिंह",
+          "name_en": "Somasimha",
+          "reign_start": "c.1220",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "krishnadeva-3",
+          "name_hi": "कृष्णदेव तृतीय",
+          "name_en": "Krishnadeva III",
+          "reign_start": "mid-13th c.",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "pratapasimha-abu",
+          "name_hi": "प्रतापसिंह / प्रतापमल्ल",
+          "name_en": "Pratapasimha / Pratapamalla",
+          "reign_start": "",
+          "reign_end": "1287",
+          "notable": true
+        },
+        {
+          "id": "vikramasimha-2",
+          "name_hi": "विक्रमसिंह द्वितीय",
+          "name_en": "Vikramasimha II",
+          "reign_start": "",
+          "reign_end": "1299 (attested)",
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "jalore",
+      "name_hi": "जालोर शाखा",
+      "name_en": "Jalore branch",
+      "area": "Jalore, western Rajasthan",
+      "period": "late 10th c.-12th c.",
+      "person_count": 8,
+      "persons": [
+        {
+          "id": "vakpatiraja-jalore",
+          "name_hi": "वाक्पतिराज",
+          "name_en": "Vakpatiraja",
+          "reign_start": "c.960",
+          "reign_end": "c.985",
+          "notable": false
+        },
+        {
+          "id": "chandana-jalore",
+          "name_hi": "चन्दन",
+          "name_en": "Chandana",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "devaraja-jalore",
+          "name_hi": "देवराज",
+          "name_en": "Devaraja",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "aparajita-jalore",
+          "name_hi": "अपराजित",
+          "name_en": "Aparajita",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "vijjala",
+          "name_hi": "विज्जल",
+          "name_en": "Vijjala",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "dharavarsha-jalore",
+          "name_hi": "धारावर्ष (जालोर)",
+          "name_en": "Dharavarsha of Jalore",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "visala-jalore",
+          "name_hi": "विशाल",
+          "name_en": "Visala",
+          "reign_start": "",
+          "reign_end": "1118 (attested)",
+          "notable": false
+        },
+        {
+          "id": "vijayaraja-jalore",
+          "name_hi": "विजयराज",
+          "name_en": "Vijayaraja",
+          "reign_start": "1103",
+          "reign_end": "1109",
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "bhinmal-kiradu",
+      "name_hi": "भीनमाल-किरीडू शाखा",
+      "name_en": "Bhinmal-Kiradu branch",
+      "area": "Kiradu/Bhinmal, Barmer region",
+      "period": "11th-12th c. (distinct segment counted)",
+      "person_count": 4,
+      "persons": [
+        {
+          "id": "krishnaraja-kiradu",
+          "name_hi": "कृष्णराज",
+          "name_en": "Krishnaraja",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "sochcharaja",
+          "name_hi": "सोच्छराज",
+          "name_en": "Sochcharaja",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "udayaraja-kiradu",
+          "name_hi": "उदयराज",
+          "name_en": "Udayaraja",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "someshvara-kiradu",
+          "name_hi": "सोमेश्वर",
+          "name_en": "Someshvara",
+          "reign_start": "1148",
+          "reign_end": "1161 (attested)",
+          "notable": true
+        }
+      ]
+    },
+    {
+      "id": "vagad-arthuna",
+      "name_hi": "वागड़ / अर्थुणा शाखा",
+      "name_en": "Vagad / Arthuna branch",
+      "area": "Vagad (Dungarpur-Banswara), capital Arthuna",
+      "period": "11th-early 12th c. (genealogy from 10th c.)",
+      "person_count": 10,
+      "persons": [
+        {
+          "id": "dambarasimha",
+          "name_hi": "डम्बरसिंह",
+          "name_en": "Dambarasimha",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "dhanika",
+          "name_hi": "धनिक",
+          "name_en": "Dhanika",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "chachcha",
+          "name_hi": "चच्च",
+          "name_en": "Chachcha",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "kankadeva",
+          "name_hi": "कंकदेव",
+          "name_en": "Kankadeva",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "chandapa",
+          "name_hi": "चण्डप",
+          "name_en": "Chandapa",
+          "reign_start": "c.1000",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "satyaraja",
+          "name_hi": "सत्यराज",
+          "name_en": "Satyaraja",
+          "reign_start": "c.1025",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "limbaraja",
+          "name_hi": "लिम्बराज",
+          "name_en": "Limbaraja",
+          "reign_start": "",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "mandanadeva",
+          "name_hi": "मण्डनदेव / मण्डलिक",
+          "name_en": "Mandanadeva / Mandalika",
+          "reign_start": "c.1050",
+          "reign_end": "",
+          "notable": false
+        },
+        {
+          "id": "chamundaraja",
+          "name_hi": "चामुण्डराज",
+          "name_en": "Chamundaraja",
+          "reign_start": "1079/80 (attested)",
+          "reign_end": "c.1100",
+          "notable": true
+        },
+        {
+          "id": "vijayaraja-vagad",
+          "name_hi": "विजयराज",
+          "name_en": "Vijayaraja",
+          "reign_start": "1108/1109 (attested)",
+          "reign_end": "",
+          "notable": false
+        }
+      ]
+    }
+  ],
+  "total_person_count": 65,
+  "golden_period": "Malwa: Munja-Sindhuraja-Bhoja, peak Bhoja c.1010-1055 (scholar-king, Dhara court, reported extent Chittor to Konkan, Sabarmati to Vidisha). Abu: Yashodhavala-Dharavarsha c.1145-1219, Dharavarsha greatest of branch (Kasahrada 1178).",
+  "connections": [
+    {
+      "type": "marriage",
+      "detail": "Shyamaladevi, daughter of Udayaditya of Malwa, married Guhila Vijayasimha of Mewar; their daughter Alhanadevi married Kalachuri Gayakarna of Tripuri (Bheraghat inscription, 1155 CE) - confirmed."
+    },
+    {
+      "type": "marriage",
+      "detail": "Shringara-devi, daughter of Kelhanadeva of Nadol, married Dharavarsha of Abu - reported by Abu worker/Rajasthan notes; verifier found no primary source, DISPUTED-UNVERIFIABLE. Second queen Gigadevi weaker tradition."
+    },
+    {
+      "type": "overlord",
+      "detail": "Malwa: Rashtrakuta feudatories, sovereign c.972, Chaulukya province c.1143-1175 (Ballala usurpation, Kumarapala), restored by Vindhyavarman, annexed by Alauddin Khalji via Ain al-Mulk 1305 (Mahalakadeva killed, Mandu fell 23 Nov 1305; NE Malwa survival to 1310)."
+    },
+    {
+      "type": "overlord",
+      "detail": "Abu/Jalore/Bhinmal-Kiradu: Chaulukya feudatories with repeated rebellions (Dhandhuka vs Bhima I, Vikramasimha I vs Kumarapala); Vagad: Malwa feudatories, then independent, Guhila Samantasimha established c.1179 after ~70-year gap from last known Vijayaraja (1108/09)."
+    },
+    {
+      "type": "war",
+      "detail": "Kasahrada 1178: joint Chaulukya victory under Mularaja II regency, feudatories Dharavarsha, Kelhana, Kirtipala defeated Muhammad of Ghor; Naikidevi battlefield command is later tradition. Second Kasahrada 1197 lost to Aibak."
+    },
+    {
+      "type": "war",
+      "detail": "Siyaka II sacked Manyakheta 972; Munja captured/killed by Tailapa II 994-998; Bhoja died 1055 amid Bhima I + Karna attack, not proven killed; Bhoja killing Viryarama is literary (Prithviraja Vijaya) only."
+    },
+    {
+      "type": "transfer",
+      "detail": "Abu/Chandravati to Deora Chauhan Lumbha c.1311 by tradition, epigraphically between 1299 (Vikramasimha II) and 1315; Jalore to Chahamana Kirtipala c.1160-1182 (1181 date not inscriptional); Dilwara temples not Paramara-built (Vimal Shah 1031, Vastupala-Tejapala 1230)."
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Paramara_dynasty",
+    "https://en.wikipedia.org/wiki/Paramaras_of_Chandravati",
+    "https://en.wikipedia.org/wiki/Bhoja",
+    "https://en.wikipedia.org/wiki/Dharavarsha",
+    "https://en.wikipedia.org/wiki/Battle_of_Kasahrada",
+    "https://en.wikipedia.org/wiki/Dilwara_Temples",
+    "https://en.wikipedia.org/wiki/List_of_kings_of_Malwa",
+    "https://en.wikipedia.org/wiki/Gayakarna",
+    "https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/inscriptionsoftheparamarasofchandravati48.html",
+    "https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/inscriptionsoftheparamarasofbhinmal10.html",
+    "https://jainqq.org/explore/032575/70",
+    "https://rajras.in/ras/pre/rajasthan/history/medieval/parmar-dynasty/"
+  ],
+  "verified": true,
+  "count_convention": "65 named persons: Malwa 24 historical (legendary eponym Paramara excluded; warm-up 25 corrected - 25 only if legendary counted, sovereign Siyaka II onward 19), Abu 19 incl. Ranasimha regent/usurper (18 sovereigns; Trivedi list to Dharavarsha is 15, +Somasimha, Krishnadeva III, Pratapasimha, Vikramasimha II after him), Jalore 8 (7 inscriptional genealogy + Vijayaraja 1103-1109), Bhinmal-Kiradu 4 distinct segment (fuller genealogy overlaps Abu ancestors, names lost in damaged Kiradu inscription), Vagad 10 epigraphic genealogy. Dhumraja, Yogaraja, Ramadeva, Prahladana (yuvaraja) named dynasts not counted as reigning kings.",
+  "uncertain": [
+    "All pre-Siyaka II Malwa dates; early 5 rulers scanty, possibly duplicated names",
+    "Munja reign end/death year (972-990 in lists vs death 994-998)",
+    "Abu-Malwa genealogical junction; Abu dates before Dharavarsha schematic, overlaps",
+    "Ranasimha status; Prahladana succession; Pratapasimha-Jaitrasimha chronology tension",
+    "Jalore inscription date 1087 vs 1118, reign years for rulers 2-7 unknown, Visala successors unknown",
+    "Bhinmal-Kiradu genealogy damaged/incomplete; Krishnadeva identity vs Abu Krishnadeva",
+    "Vagad founder parentage; Samantasimha 1179 vs textbook 1119; Limbaraja name reading",
+    "Shringara-devi marriage unverified; NCERT official text and RBSE textbook not accessed first-hand"
+  ]
+}
