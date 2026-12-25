@@ -126,9 +126,9 @@
       "id": "solanki",
       "name_hi": "सोलंकी/चालुक्य (गुजरात)",
       "group": "india",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 17
     },
     {
       "id": "rashtrakuta",

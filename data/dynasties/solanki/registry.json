@@ -1,0 +1,192 @@
+{
+  "id": "solanki",
+  "name_hi": "सोलंकी/चौलुक्य (गुजरात)",
+  "name_en": "Solanki/Chaulukya (Gujarat)",
+  "group": "india",
+  "origin_summary_en": "Origin historically uncertain. Founder Mularaja I supplanted Chavda Samantasimha at Anahilavada/Patan; foundation c.940/941/942, variant 961 in Merutunga/IGNOU/gazetteer tradition. Dynasty's own myth: Brahma created Chulukya from his chuluka (Vadnagar prashasti). Agnikula membership is a later bardic attribution (16th-century Prithviraj Raso recension), not a Chaulukya self-claim. Common descent with Vatapi Chalukyas unproven. NCERT/RBSE direct text not accessed; no claim cites them.",
+  "origin_disputed": true,
+  "founder": "Mularaja I",
+  "branches": [
+    {
+      "id": "chaulukya-main",
+      "name_hi": "चौलुक्य मुख्य वंश (पाटन)",
+      "name_en": "Chaulukya main line (Patan)",
+      "area": "Gujarat core; Rajasthan feudatory belt Abu/Nadol/Jalore, contested Chittor",
+      "period": "c.940-1244",
+      "person_count": 12,
+      "persons": [
+        {
+          "id": "mularaja-i",
+          "name_hi": "मूलराज प्रथम",
+          "name_en": "Mularaja I",
+          "reign_start": "c.940",
+          "reign_end": "c.995",
+          "notable": true
+        },
+        {
+          "id": "chamundaraja",
+          "name_hi": "चामुंडराज",
+          "name_en": "Chamundaraja",
+          "reign_start": "c.996",
+          "reign_end": "c.1008",
+          "notable": false
+        },
+        {
+          "id": "vallabharaja",
+          "name_hi": "वल्लभराज",
+          "name_en": "Vallabharaja",
+          "reign_start": "c.1008",
+          "reign_end": "c.1008",
+          "notable": false
+        },
+        {
+          "id": "durlabharaja",
+          "name_hi": "दुर्लभराज",
+          "name_en": "Durlabharaja",
+          "reign_start": "c.1008",
+          "reign_end": "c.1022",
+          "notable": false
+        },
+        {
+          "id": "bhima-i",
+          "name_hi": "भीमदेव प्रथम",
+          "name_en": "Bhima I",
+          "reign_start": "c.1022",
+          "reign_end": "c.1064",
+          "notable": true
+        },
+        {
+          "id": "karna-i",
+          "name_hi": "कर्ण प्रथम",
+          "name_en": "Karna I",
+          "reign_start": "c.1064",
+          "reign_end": "c.1092",
+          "notable": false
+        },
+        {
+          "id": "jayasimha-siddharaja",
+          "name_hi": "जयसिंह सिद्धराज",
+          "name_en": "Jayasimha Siddharaja",
+          "reign_start": "c.1092",
+          "reign_end": "c.1142",
+          "notable": true
+        },
+        {
+          "id": "kumarapala",
+          "name_hi": "कुमारपाल",
+          "name_en": "Kumarapala",
+          "reign_start": "c.1142",
+          "reign_end": "c.1171",
+          "notable": true
+        },
+        {
+          "id": "ajayapala",
+          "name_hi": "अजयपाल",
+          "name_en": "Ajayapala",
+          "reign_start": "c.1171",
+          "reign_end": "c.1175",
+          "notable": false
+        },
+        {
+          "id": "mularaja-ii",
+          "name_hi": "मूलराज द्वितीय",
+          "name_en": "Mularaja II",
+          "reign_start": "c.1175",
+          "reign_end": "c.1178",
+          "notable": true
+        },
+        {
+          "id": "bhima-ii",
+          "name_hi": "भीमदेव द्वितीय",
+          "name_en": "Bhima II",
+          "reign_start": "c.1178",
+          "reign_end": "c.1240",
+          "notable": true
+        },
+        {
+          "id": "tribhuvanapala",
+          "name_hi": "त्रिभुवनपाल",
+          "name_en": "Tribhuvanapala",
+          "reign_start": "c.1240",
+          "reign_end": "c.1244",
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "vaghela-successor",
+      "name_hi": "वाघेला उत्तराधिकारी वंश",
+      "name_en": "Vaghela successor dynasty (counted separately)",
+      "area": "Gujarat; Abu/Jalore alliances",
+      "period": "c.1244-1304",
+      "person_count": 5,
+      "persons": [
+        {
+          "id": "visaladeva",
+          "name_hi": "वीसलदेव",
+          "name_en": "Visaladeva",
+          "reign_start": "c.1244",
+          "reign_end": "c.1262",
+          "notable": true
+        },
+        {
+          "id": "arjunadeva",
+          "name_hi": "अर्जुनदेव",
+          "name_en": "Arjunadeva",
+          "reign_start": "c.1262",
+          "reign_end": "c.1275",
+          "notable": false
+        },
+        {
+          "id": "rama-vaghela",
+          "name_hi": "राम",
+          "name_en": "Rama",
+          "reign_start": "c.1275",
+          "reign_end": "c.1275",
+          "notable": false
+        },
+        {
+          "id": "sarangadeva",
+          "name_hi": "सारंगदेव",
+          "name_en": "Sarangadeva",
+          "reign_start": "c.1275",
+          "reign_end": "c.1296",
+          "notable": true
+        },
+        {
+          "id": "karna-ii",
+          "name_hi": "कर्णदेव द्वितीय",
+          "name_en": "Karna II",
+          "reign_start": "c.1296",
+          "reign_end": "c.1304",
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 17,
+  "golden_period": "12th-century zenith under Jayasimha Siddharaja and Kumarapala (c.1092-1171); broader Solanki era c.942-1304 called golden age of Gujarat in Gujarati Vishwakosh usage",
+  "connections": [
+    "Abu Paramara feudatories; Dhandhuka rebelled, Bhima I appointed Vimala dandapati c.1031, Vimala Vasahi at Dilwara (1031 date from 1321 restoration inscription)",
+    "Nadol Chauhans: early rivals/victors over Chaulukyas; Asharaja vassal in exile c.1119, Alhanadeva Kumarapala's vassal, temporarily replaced by governor then reinstated",
+    "Jalore Songara feudatories under Kirtipala/Samarasimha; Liladevi (Samarasimha's daughter, Udayasimha's sister) married Bhima II per Kadi inscription 1205 as cited; Udayasimha rebelled and forced treaty (date not c.1221 as fact), absorbed former Chaulukya districts",
+    "Kanchanadevi, daughter of Jayasimha, married Arnoraja of Shakambhari; son Someshvara raised at Chaulukya court, father of Prithviraj III; Jahlana, Arnoraja's daughter, married Kumarapala c.1150",
+    "Kasahrada 1178: victory in Mularaja II's reign during Naikidevi regency, with Dharavarsha (Abu), Kelhanadeva (Nadol), Kirtipala (Jalore); Naikidevi personal command is later Merutunga tradition",
+    "Bhima I fled capital before Mahmud; Somnath sacked Jan 1026 (variants 1024/1025-26)",
+    "Luna Vasahi, Dilwara consecrated 1230 by Tejapala alone per inscription, minister of Vaghela Viradhavala; joint Vastupala-Tejapala attribution is popular but inscriptionally wrong",
+    "Chittor under Kumarapala's samanta Sajjana by 1150/1151, contested/lost, not stable direct annexation; 'to Jaisalmer' extent = influence/claim, not direct rule",
+    "Decline: Aibak sack 1197, Jayantasimha usurpation sometime 1205-1210, Bhima II regained throne 1223-1226 (usurper not counted); Vaghela takeover c.1244; Khalji sack 1299, final annexation 1304",
+    "Rama of Vaghela: few-months reign in genealogy/tradition, epigraphically uncertain; older lists give 4 Vaghela rulers"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Chaulukya_dynasty",
+    "https://en.wikipedia.org/wiki/Vaghela_dynasty",
+    "https://en.wikipedia.org/wiki/Battle_of_Kasahrada",
+    "https://en.wikipedia.org/wiki/Bhima_I",
+    "https://en.wikipedia.org/wiki/Arnoraja",
+    "https://egyankosh.ac.in/bitstream/123456789/116353/3/Unit-2.pdf",
+    "https://allaboutgujarat.in/history/solanki-era/",
+    "https://hi.wikipedia.org/wiki/सोलंकी_वंश"
+  ],
+  "verified": true
+}
