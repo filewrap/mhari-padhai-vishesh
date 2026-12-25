@@ -75,7 +75,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari", "https://en
 - समाधि/छतरी: अज्ञात।
 
 ## विवादित बातें और किंवदंतियां
-पृथ्वीराजविजय नाम नहीं देता, केवल बड़े पुत्र द्वारा पिता की हत्या का संकेत देता है; नाम बाद के ग्रन्थों से है।
+[पृथ्वीराज](../../deora-chauhan/persons/prithviraj.md)विजय नाम नहीं देता, केवल बड़े पुत्र द्वारा पिता की हत्या का संकेत देता है; नाम बाद के ग्रन्थों से है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari

@@ -3366,6 +3366,1671 @@
       "type": "successor"
     },
     {
+      "from": "akheraj-i",
+      "to_name": "राव जगमाल प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "राव जगमाल प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "रायसिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "सज्जन देवी (बागोर के महाराज रूपसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "रायसिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "दूदा",
+      "type": "son"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "सुरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "akheraj-i",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "रायसिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "गुमान कुंवर",
+      "type": "mother"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "रायसिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "वैरीसाल प्रथम (संरक्षक उदयसिंह द्वितीय)",
+      "type": "successor"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "रतन कुंवर (ईडर के राव कल्याणमल की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "शारदा देवी (मोडासा के ठाकुर रामसिंह गोविंदासोत राठौड़ की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "मेवाशी जी (दुदावत के ठाकुर मेघराज सिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "उदयभाण",
+      "type": "son"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "उदयसिंह द्वितीय (संरक्षक)",
+      "type": "son"
+    },
+    {
+      "from": "akheraj-ii",
+      "to_name": "आनंद कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "जगतसिंह",
+      "type": "father"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "जगतसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "उदयभाणसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "अभय कुंवर (ईडर के टीटोई के ठाकुर मदनसिंह हरिसिंहोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "जस कुंवर (चानोद के ठाकुर बदनसिंह शिवसिंहोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "उदयभाणसिंह",
+      "type": "son"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "अखैराज (भड़जा)",
+      "type": "son"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "शिवसिंह",
+      "type": "son"
+    },
+    {
+      "from": "bairisal-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "उदयसिंह द्वितीय (संरक्षक)",
+      "type": "father"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "सुरताण द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "मानसिंह तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "देपेदा (कुंवर फतेहसिंह सार्दासिंघोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "उत्तम देवी (साणंद के राजा हाते सिंह जगतसिंघोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "रोपंदे (साणंद के राजा कृष्णसिंह जगमालोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "मानसिंह तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "कल्याण कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "रूप कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "chattarsal",
+      "to_name": "लाड कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "dudaji",
+      "to_name": "अखैराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "dudaji",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dudaji",
+      "to_name": "रायसिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "dudaji",
+      "to_name": "उदयसिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "dudaji",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "dudaji",
+      "to_name": "मानसिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "dudaji",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "मानसिंह तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "तख्तसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "वैरीसाल द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "चंदा देवी (हरजी के ठाकुर रामसिंह रूपसिंहोत की पुत्री) — केवल एक वंशावली-स्रोत में",
+      "type": "spouse"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "वैरीसाल द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "सगतसिंह (शक्तिसिंह)",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "उदयभाणसिंह",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "कृष्णसिंह",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "उदयसिंह",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "बड़े सिंह (भड़जा)",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "फतेहसिंह",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "दौलतसिंह",
+      "type": "son"
+    },
+    {
+      "from": "jagat-singh",
+      "to_name": "दौलत कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "राव लाखा",
+      "type": "father"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "राव लाखा",
+      "type": "predecessor"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "अखैराज प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "आनंदाबाई (महाराणा रायमल की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "अखैराज प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "मेहजल",
+      "type": "son"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "रतनसिंह",
+      "type": "son"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "देदा",
+      "type": "son"
+    },
+    {
+      "from": "jagmal-i",
+      "to_name": "पद्मा बाई",
+      "type": "daughter"
+    },
+    {
+      "from": "kanhar-dev",
+      "to_name": "राव तेज सिंह",
+      "type": "father"
+    },
+    {
+      "from": "kanhar-dev",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kanhar-dev",
+      "to_name": "राव तेज सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kanhar-dev",
+      "to_name": "राव सामंत सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kanhar-dev",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "kanhar-dev",
+      "to_name": "राव सामंत सिंह (परंपरा के अनुसार उत्तराधिकारी)",
+      "type": "son"
+    },
+    {
+      "from": "kanhar-dev",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "उम्मेदसिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "राठौड़जी रानी (नाम अज्ञात, विवादित)",
+      "type": "mother"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "उम्मेदसिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "स्वरूप रामसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "गुमान कुंवर (दाँता के महाराणा जालमसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "चंदन कुंवर (वरसोड़ा के ठाकुर की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "मान कंवर (धरमपुर के राजा नरेंद्रदेवजी की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "राठौड़जी महारानी (भिनाय के राव मंगलसिंह की पुत्री, नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "मानसिंह",
+      "type": "son"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "स्वरूप रामसिंह",
+      "type": "son"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "लक्ष्मणसिंह",
+      "type": "son"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "नारायणसिंह",
+      "type": "son"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "आनंद कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "हेत कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "kesari-singh",
+      "to_name": "पद्मा कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "lakha",
+      "to_name": "राव सहसमल",
+      "type": "father"
+    },
+    {
+      "from": "lakha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "lakha",
+      "to_name": "राव सहसमल",
+      "type": "predecessor"
+    },
+    {
+      "from": "lakha",
+      "to_name": "राव जगमाल प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "lakha",
+      "to_name": "राजेंद्र कुंवर (जैसलमेर के रावल रायसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "lakha",
+      "to_name": "जतना देवी (जोधपुर के राव सूदा की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "lakha",
+      "to_name": "जसना देवी (माणसा के चावड़ा हमीरसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "lakha",
+      "to_name": "देवा देवी (साणंद के वाघसिंह वाघेला की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "lakha",
+      "to_name": "खुंबा देवी (राजा भोज देपावत सोलंकी की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "lakha",
+      "to_name": "जगमाल प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "lakha",
+      "to_name": "हमीरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "lakha",
+      "to_name": "शंकरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "lakha",
+      "to_name": "उदयसिंह",
+      "type": "son"
+    },
+    {
+      "from": "lakha",
+      "to_name": "मंडनसिंह",
+      "type": "son"
+    },
+    {
+      "from": "lakha",
+      "to_name": "पृथ्वीसिंह",
+      "type": "son"
+    },
+    {
+      "from": "lakha",
+      "to_name": "रणारावसिंह",
+      "type": "son"
+    },
+    {
+      "from": "lakha",
+      "to_name": "चंपा कंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "lakha",
+      "to_name": "फूल कुंवर (विवादित)",
+      "type": "daughter"
+    },
+    {
+      "from": "lavanyakarna",
+      "to_name": "वीजड़ (विजयराज)",
+      "type": "father"
+    },
+    {
+      "from": "lavanyakarna",
+      "to_name": "नामल्लदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "lavanyakarna",
+      "to_name": "वीजड़ (विजयराज)",
+      "type": "predecessor"
+    },
+    {
+      "from": "lavanyakarna",
+      "to_name": "राव लुम्बा",
+      "type": "successor"
+    },
+    {
+      "from": "lavanyakarna",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "lavanyakarna",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "lavanyakarna",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "lumba",
+      "to_name": "वीजड़ (विजयराज)",
+      "type": "father"
+    },
+    {
+      "from": "lumba",
+      "to_name": "नामल्लदेवी (शिलालेखीय परंपरा)",
+      "type": "mother"
+    },
+    {
+      "from": "lumba",
+      "to_name": "लावण्यकर्ण",
+      "type": "predecessor"
+    },
+    {
+      "from": "lumba",
+      "to_name": "राव तेज सिंह",
+      "type": "successor"
+    },
+    {
+      "from": "lumba",
+      "to_name": "सहोदरा देवी (मेवाड़ के रावल रतन सिंह की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "lumba",
+      "to_name": "गुमान देवी (जैसलमेर के रावल मेहजल की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "lumba",
+      "to_name": "द्रुपा देवी (जोहल के ठाकुर जेतमलोत राठौड़ की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "lumba",
+      "to_name": "राव तेज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "lumba",
+      "to_name": "तिहुणक (तिहुना)",
+      "type": "son"
+    },
+    {
+      "from": "lumba",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "दूदा",
+      "type": "father"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "उदयसिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "सुरताण प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "बारमेरी (अन्य पत्नियों के नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "अनाम पुत्र (मरणोपरांत जन्म, 1572 में मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "अखंडकर देवी",
+      "type": "daughter"
+    },
+    {
+      "from": "man-singh-ii",
+      "to_name": "अनाम पुत्री (जगमाल सिसोदिया की पत्नी)",
+      "type": "daughter"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "छत्रसाल",
+      "type": "father"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "उत्तम देवी",
+      "type": "mother"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "छत्रसाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "पृथ्वीराज",
+      "type": "successor"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "कृष्णा कुंवर (जासोल के ठाकुर जेतमाल भारमलोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "तख्तंदे कुंवर (सुदासणा के ठाकुर सरदारसिंह जसवोजी की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "रंभा देवी (साणंद के ठाकुर भभूतसिंह कृष्णसिंघोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "लालदे कुंवर (माणसा के ठाकुर प्रतापसिंह पृथ्वीसिंघोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "बदना देवी (ठाकुर अभिराम गोपीनाथोत राठौड़ की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "पृथ्वीराज",
+      "type": "son"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "जगतसिंह",
+      "type": "son"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "जोरावरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "जस कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "इंदर कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "अखा कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "सूरज कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "man-singh-iii",
+      "to_name": "फूल कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "मानसिंह तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "मानसिंह तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "तख्तसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "तख्तसिंह",
+      "type": "son"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "रतनसिंह (विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "अखासिंह (विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "prithviraj",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "अखैराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "अखैराज प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "दूदा",
+      "type": "successor"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "भवोड़ा (जोधपुर के राव वाघसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "जालमदे (मेवाड़ के देलवाड़ा के राजा अजयसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "चंपा बाई (जोधपुर के राव गंगा की पुत्री, विवादित)",
+      "type": "spouse"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "उदयसिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "rai-singh-i",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "सुरताण प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "रायदा कुंवर",
+      "type": "mother"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "सुरताण प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "अखैराज द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "गुमान कुंवर (लूणावाड़ा के वीरपुर के ठाकुर वनवीर की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "दारादेवी (मेहजल के ठाकुर जसराजसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "अखैराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "rai-singh-ii",
+      "to_name": "दीप कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "राव सलखा",
+      "type": "father"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "राव सलखा",
+      "type": "predecessor"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "राव शिवभाण",
+      "type": "successor"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "भगवती देवी (जैसलमेर के राव मेहजल की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "जतना देवी (राव सेखा वागावत की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "राव शिवभाण",
+      "type": "son"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "गज सिंह",
+      "type": "son"
+    },
+    {
+      "from": "ranmal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "राव शिवभाण",
+      "type": "father"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "चंदा देवी (वंशावली परंपरा, अनिश्चित)",
+      "type": "mother"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "राव शिवभाण",
+      "type": "predecessor"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "राव लाखा",
+      "type": "successor"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "राजदेवी (बागोर के महाराज जसराज की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "वाजा देवी (मेहवाल के ठाकुर सामंत सिंह की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "देवी सिंह",
+      "type": "son"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "राव लाखा",
+      "type": "son"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "शंगा सिंह",
+      "type": "son"
+    },
+    {
+      "from": "sahasmal",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "salkha",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "salkha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "salkha",
+      "to_name": "राव सामंत सिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "salkha",
+      "to_name": "राव रणमल",
+      "type": "successor"
+    },
+    {
+      "from": "salkha",
+      "to_name": "जतना देवी (देलवाड़ा के झाला राजा अज सिंह की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "salkha",
+      "to_name": "सरला देवी (चुड़ासमा के राव भाण की पुत्री, वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "salkha",
+      "to_name": "राव रणमल",
+      "type": "son"
+    },
+    {
+      "from": "salkha",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "samant-singh",
+      "to_name": "राव कान्हर देव (परंपरा, अनिश्चित)",
+      "type": "father"
+    },
+    {
+      "from": "samant-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "samant-singh",
+      "to_name": "राव कान्हर देव",
+      "type": "predecessor"
+    },
+    {
+      "from": "samant-singh",
+      "to_name": "राव सलखा",
+      "type": "successor"
+    },
+    {
+      "from": "samant-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "samant-singh",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "samant-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "केशरीसिंह",
+      "type": "father"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "गुमान कुंवर (पुआरजी महारानी)",
+      "type": "mother"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "केशरीसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "तेज रामसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "कृष्णा कुंवरबा (कच्छ के महाराव खेंगारजी तृतीय की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "गोपाल कुंवर (रतलाम के महाराजा रणजीतसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "मान कुंवर",
+      "type": "spouse"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "सज्जन कुंवर (जूनिया के ठाकुर की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "लखपत रामसिंह (खांडा पत्नी से)",
+      "type": "son"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "जीत कुंवरबा",
+      "type": "daughter"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "गुलाब कुंवरबा",
+      "type": "daughter"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "अर्बुद कुंवरबा",
+      "type": "daughter"
+    },
+    {
+      "from": "sarup-ram-singh",
+      "to_name": "जाम कुंवरबा (खांडा पत्नी से)",
+      "type": "daughter"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "वैरीसाल द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "उदयभाणसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "उम्मेदसिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "सरदार कुंवर",
+      "type": "spouse"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "सूरज कुंवर",
+      "type": "spouse"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "चतुर कुंवर",
+      "type": "spouse"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "जस कंवर",
+      "type": "spouse"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "अभय कुंवर",
+      "type": "spouse"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "दौलत कुंवर",
+      "type": "spouse"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "गुमानसिंह",
+      "type": "son"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "उम्मेदसिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "हमीरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "जेतसिंह",
+      "type": "son"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "जवानसिंह",
+      "type": "son"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "जमातसिंह",
+      "type": "son"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "तेजसिंह",
+      "type": "son"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "रतन कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "उम्मेद कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "गुलाब कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "चाँद कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "sheo-singh",
+      "to_name": "फूल कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "राव रणमल",
+      "type": "father"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "भगवती देवी (वंशावली परंपरा)",
+      "type": "mother"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "राव रणमल",
+      "type": "predecessor"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "राव सहसमल",
+      "type": "successor"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "चंदा देवी (वंशावली परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "राव सहसमल",
+      "type": "son"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "शिहाजी",
+      "type": "son"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "सतल",
+      "type": "son"
+    },
+    {
+      "from": "shivbhan",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "भाणसिंह (नांदिया), दत्तक पिता मानसिंह द्वितीय बताए जाते हैं",
+      "type": "father"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "मानसिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "रायसिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "रायदा कुंवर (पटोली के ठाकुर आशकरण जयसिंघोत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "माया देवी (जैसलमेर के रावल भोजराज सिंह वाघावत की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "रायसिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "सुरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "surtan-i",
+      "to_name": "जेत कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "surtan-ii",
+      "to_name": "वैरीसाल प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "surtan-ii",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "surtan-ii",
+      "to_name": "वैरीसाल प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "surtan-ii",
+      "to_name": "छत्रसाल",
+      "type": "successor"
+    },
+    {
+      "from": "surtan-ii",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "surtan-ii",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "surtan-ii",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "takhat-singh",
+      "to_name": "पृथ्वीराज",
+      "type": "father"
+    },
+    {
+      "from": "takhat-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "takhat-singh",
+      "to_name": "पृथ्वीराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "takhat-singh",
+      "to_name": "जगतसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "takhat-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "takhat-singh",
+      "to_name": "कोई नहीं",
+      "type": "son"
+    },
+    {
+      "from": "takhat-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "भोपालसिंह (जन्मदाता पिता); स्वरूप रामसिंह (गोद लेने वाले पिता)",
+      "type": "father"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "स्वरूप रामसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "अभयसिंह (नाममात्र उत्तराधिकारी, 1950 से)",
+      "type": "successor"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "रूप देवी (जालोर के सामूजा के ठाकुर करणसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "सुमेरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "महावीरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "tej-ram-singh",
+      "to_name": "बादल कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "tej-singh",
+      "to_name": "राव लुम्बा",
+      "type": "father"
+    },
+    {
+      "from": "tej-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "tej-singh",
+      "to_name": "राव लुम्बा",
+      "type": "predecessor"
+    },
+    {
+      "from": "tej-singh",
+      "to_name": "राव कान्हर देव",
+      "type": "successor"
+    },
+    {
+      "from": "tej-singh",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "tej-singh",
+      "to_name": "राव कान्हर देव",
+      "type": "son"
+    },
+    {
+      "from": "tej-singh",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "udai-singh-i",
+      "to_name": "रायसिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "udai-singh-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "udai-singh-i",
+      "to_name": "दूदा",
+      "type": "predecessor"
+    },
+    {
+      "from": "udai-singh-i",
+      "to_name": "मानसिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "udai-singh-i",
+      "to_name": "पुष्पावती देवी (बीकानेर के राव कल्याणमल की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "udai-singh-i",
+      "to_name": "अज्ञात",
+      "type": "son"
+    },
+    {
+      "from": "udai-singh-i",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "udai-singh-ii-regent",
+      "to_name": "अखैराज द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "udai-singh-ii-regent",
+      "to_name": "शारदा देवी",
+      "type": "mother"
+    },
+    {
+      "from": "udai-singh-ii-regent",
+      "to_name": "अखैराज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "udai-singh-ii-regent",
+      "to_name": "वैरीसाल प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "udai-singh-ii-regent",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "udai-singh-ii-regent",
+      "to_name": "छत्रसाल (दुर्जनसिंह)",
+      "type": "son"
+    },
+    {
+      "from": "udai-singh-ii-regent",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "वैरीसाल द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "वैरीसाल द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "शिवसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "गुलाब कुंवर (मानसा के राव जेतसिंह चावड़ा की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "इंदर कुंवर (मारवाड़ के नारलाई के ठाकुर पृथ्वीसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "जैत कंवर (खारड़ा के खेजड़ली के ठाकुर सलामसिंह की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "कोई नहीं",
+      "type": "son"
+    },
+    {
+      "from": "udaibhan-singh",
+      "to_name": "कोई नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "umaid-singh-ii",
+      "to_name": "शिवसिंह",
+      "type": "father"
+    },
+    {
+      "from": "umaid-singh-ii",
+      "to_name": "अभय कुंवर",
+      "type": "mother"
+    },
+    {
+      "from": "umaid-singh-ii",
+      "to_name": "शिवसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "umaid-singh-ii",
+      "to_name": "केशरीसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "umaid-singh-ii",
+      "to_name": "राठौड़जी रानी (ईडर के महाराजा जवानसिंह की बड़ी पुत्री) — नाम विवादित",
+      "type": "spouse"
+    },
+    {
+      "from": "umaid-singh-ii",
+      "to_name": "केशरीसिंह",
+      "type": "son"
+    },
+    {
+      "from": "umaid-singh-ii",
+      "to_name": "जस कुंवर",
+      "type": "daughter"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "उदयभाण",
+      "type": "father"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "अखैराज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "सुरताण द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "सुरताण द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "भीमसिंह",
+      "type": "son"
+    },
+    {
+      "from": "varisal-i",
+      "to_name": "अज्ञात",
+      "type": "daughter"
+    },
+    {
       "from": "abd-al-rashid",
       "to_name": "मह्मूद ग़ज़नवी",
       "type": "father"

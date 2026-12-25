@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 - पुत्र: [धरणीवराह](dharanivaraha.md)
 - पुत्री: अज्ञात (विवाह का प्रमाण नहीं मिला)
 - पूर्ववर्ती शासक: अरण्यराज
-- उत्तराधिकारी: धरणीवराह
+- उत्तराधिकारी: [धरणीवराह](dharanivaraha.md)
 
 ## शासनकाल
 - कब से कब तक: लगभग 950 से लगभग 979 ई. तक

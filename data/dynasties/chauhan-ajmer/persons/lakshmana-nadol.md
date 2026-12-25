@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wikipedia.org/wiki/Battle_of_Kasahrada", "https://en.wikipedia.org/wiki/Kelhanadeva", "https://en.wikipedia.org/wiki/Alhanadeva_Chahamana"]
 ---
 
-# लक्ष्मण (राव लाखा)
+# लक्ष्मण ([राव लाखा](../../deora-chauhan/persons/lakha.md))
 
 ## परिचय
 - बचपन का नाम: लाखा / लाखण

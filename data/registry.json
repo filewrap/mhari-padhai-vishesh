@@ -40,9 +40,10 @@
       "id": "deora-chauhan",
       "name_hi": "देवड़ा चौहान (सिरोही)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 34
+      "person_count": 34,
+      "person_files": 34
     },
     {
       "id": "songara-chauhan",

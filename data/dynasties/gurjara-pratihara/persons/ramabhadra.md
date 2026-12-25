@@ -31,7 +31,7 @@ sources:
 - पिता: [नागभट्ट द्वितीय](nagabhata-2.md)
 - माता: ईशतादेवी
 - पत्नी/पति: अप्पादेवी
-- पुत्र: [मिहिर [भोज](../../parmar/persons/bhoja.md) (भोज 1)](mihira-bhoja.md)
+- पुत्र: [मिहिर [भोज](../../parmar/persons/bhoja.md) ([भोज](../../parmar/persons/bhoja.md) 1)](mihira-bhoja.md)
 - पुत्री: अज्ञात/प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [नागभट्ट द्वितीय](nagabhata-2.md)
 - उत्तराधिकारी: [मिहिर भोज (भोज 1)](mihira-bhoja.md)

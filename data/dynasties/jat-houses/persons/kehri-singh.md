@@ -73,7 +73,7 @@ sources: ["https://royalark.net/India/bharat3.htm", "https://www.bharatpuronline
 
 ## विवादित बातें और किंवदंतियां
 - शासन-अंत और मृत्यु-वर्ष 1771, 1776, 1777 या 1778 विवादित रखा गया है।
-- कुछ पुराने विवरण उन्हें रणजीत सिंह का पुत्र आदि गलत संबंधों में रखते हैं; विश्वसनीय वंशावली में वे [रतन सिंह](ratan-singh-bharatpur.md) के पुत्र हैं।
+- कुछ पुराने विवरण उन्हें [रणजीत सिंह](ranjit-singh-bharatpur.md) का पुत्र आदि गलत संबंधों में रखते हैं; विश्वसनीय वंशावली में वे [रतन सिंह](ratan-singh-bharatpur.md) के पुत्र हैं।
 
 ## स्रोत
 - https://royalark.net/India/bharat3.htm

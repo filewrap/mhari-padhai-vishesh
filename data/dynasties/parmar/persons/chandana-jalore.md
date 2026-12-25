@@ -30,7 +30,7 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninsc
 - पुत्र: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
 - पुत्री: अज्ञात; विवाह, संतान और आगे की कड़ी का प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: वाक्पतिराज
-- उत्तराधिकारी: देवराज
+- उत्तराधिकारी: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
 
 ## शासनकाल
 - कब से कब तक: अज्ञात; वाक्पतिराज के बाद और देवराज से पहले, संभवतः 10वीं–11वीं शताब्दी

@@ -29,7 +29,7 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninsc
 - पत्नी/पति: अज्ञात
 - पुत्र: विज्जल
 - पुत्री: अज्ञात; विवाह, संतान और आगे की कड़ी का प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: देवराज
+- पूर्ववर्ती शासक: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
 - उत्तराधिकारी: विज्जल
 
 ## शासनकाल

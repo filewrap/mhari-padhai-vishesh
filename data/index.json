@@ -2248,6 +2248,985 @@
       "file": "data/dynasties/chauhan-ajmer/persons/viryarama.md"
     },
     {
+      "id": "akheraj-i",
+      "name_hi": "अखैराज प्रथम",
+      "name_en": "Akheraj I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1523",
+      "reign_end": "1533",
+      "capital_hi": "सिरोही",
+      "father": "राव जगमाल प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सज्जन देवी (बागोर के महाराज रूपसिंह की पुत्री)"
+      ],
+      "sons": [
+        "रायसिंह प्रथम",
+        "दूदा",
+        "सुरसिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव जगमाल प्रथम",
+      "successor": "रायसिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/akheraj-i.md"
+    },
+    {
+      "id": "akheraj-ii",
+      "name_hi": "अखैराज द्वितीय",
+      "name_en": "Akheraj II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1620",
+      "reign_end": "1673",
+      "capital_hi": "सिरोही",
+      "father": "रायसिंह द्वितीय",
+      "mother": "गुमान कुंवर",
+      "spouse": [
+        "रतन कुंवर (ईडर के राव कल्याणमल की पुत्री)",
+        "शारदा देवी (मोडासा के ठाकुर रामसिंह गोविंदासोत राठौड़ की पुत्री)",
+        "मेवाशी जी (दुदावत के ठाकुर मेघराज सिंह की पुत्री)"
+      ],
+      "sons": [
+        "उदयभाण",
+        "उदयसिंह द्वितीय (संरक्षक)"
+      ],
+      "daughters": [
+        "आनंद कुंवर"
+      ],
+      "predecessor": "रायसिंह द्वितीय",
+      "successor": "वैरीसाल प्रथम (संरक्षक उदयसिंह द्वितीय)",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/akheraj-ii.md"
+    },
+    {
+      "id": "bairisal-ii",
+      "name_hi": "वैरीसाल द्वितीय",
+      "name_en": "Bairisal II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1782",
+      "reign_end": "1809",
+      "capital_hi": "सिरोही",
+      "father": "जगतसिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अभय कुंवर (ईडर के टीटोई के ठाकुर मदनसिंह हरिसिंहोत की पुत्री)",
+        "जस कुंवर (चानोद के ठाकुर बदनसिंह शिवसिंहोत की पुत्री)"
+      ],
+      "sons": [
+        "उदयभाणसिंह",
+        "अखैराज (भड़जा)",
+        "शिवसिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "जगतसिंह",
+      "successor": "उदयभाणसिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/bairisal-ii.md"
+    },
+    {
+      "id": "chattarsal",
+      "name_hi": "छत्रसाल",
+      "name_en": "Chattarsal",
+      "childhood_name_hi": "दुर्जनसिंह",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1697",
+      "reign_end": "1705",
+      "capital_hi": "सिरोही",
+      "father": "उदयसिंह द्वितीय (संरक्षक)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "देपेदा (कुंवर फतेहसिंह सार्दासिंघोत की पुत्री)",
+        "उत्तम देवी (साणंद के राजा हाते सिंह जगतसिंघोत की पुत्री)",
+        "रोपंदे (साणंद के राजा कृष्णसिंह जगमालोत की पुत्री)"
+      ],
+      "sons": [
+        "मानसिंह तृतीय"
+      ],
+      "daughters": [
+        "कल्याण कुंवर",
+        "रूप कुंवर",
+        "लाड कुंवर"
+      ],
+      "predecessor": "सुरताण द्वितीय",
+      "successor": "मानसिंह तृतीय",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/chattarsal.md"
+    },
+    {
+      "id": "dudaji",
+      "name_hi": "दूदा",
+      "name_en": "Dudaji (Durjan Sal)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1543",
+      "reign_end": "1553",
+      "capital_hi": "सिरोही",
+      "father": "अखैराज प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "मानसिंह द्वितीय"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "रायसिंह प्रथम",
+      "successor": "उदयसिंह प्रथम",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/dudaji.md"
+    },
+    {
+      "id": "jagat-singh",
+      "name_hi": "जगतसिंह",
+      "name_en": "Jagat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1781",
+      "reign_end": "1782",
+      "capital_hi": "सिरोही",
+      "father": "मानसिंह तृतीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "चंदा देवी (हरजी के ठाकुर रामसिंह रूपसिंहोत की पुत्री) — केवल एक वंशावली-स्रोत में"
+      ],
+      "sons": [
+        "वैरीसाल द्वितीय",
+        "सगतसिंह (शक्तिसिंह)",
+        "उदयभाणसिंह",
+        "कृष्णसिंह",
+        "उदयसिंह",
+        "बड़े सिंह (भड़जा)",
+        "फतेहसिंह",
+        "दौलतसिंह"
+      ],
+      "daughters": [
+        "दौलत कुंवर"
+      ],
+      "predecessor": "तख्तसिंह",
+      "successor": "वैरीसाल द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/jagat-singh.md"
+    },
+    {
+      "id": "jagmal-i",
+      "name_hi": "राव जगमाल प्रथम",
+      "name_en": "Rao Jagmal I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1483",
+      "reign_end": "1523",
+      "capital_hi": "सिरोही",
+      "father": "राव लाखा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "आनंदाबाई (महाराणा रायमल की पुत्री)"
+      ],
+      "sons": [
+        "अखैराज प्रथम",
+        "मेहजल",
+        "रतनसिंह",
+        "देदा"
+      ],
+      "daughters": [
+        "पद्मा बाई"
+      ],
+      "predecessor": "राव लाखा",
+      "successor": "अखैराज प्रथम",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/jagmal-i.md"
+    },
+    {
+      "id": "kanhar-dev",
+      "name_hi": "राव कान्हर देव",
+      "name_en": "Rao Kanhar Dev",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1336",
+      "reign_end": "1343",
+      "capital_hi": "चंद्रावती",
+      "father": "राव तेज सिंह",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव सामंत सिंह (परंपरा के अनुसार उत्तराधिकारी)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव तेज सिंह",
+      "successor": "राव सामंत सिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/kanhar-dev.md"
+    },
+    {
+      "id": "kesari-singh",
+      "name_hi": "केशरीसिंह",
+      "name_en": "Kesari Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1875",
+      "reign_end": "1920",
+      "capital_hi": "सिरोही",
+      "father": "उम्मेदसिंह द्वितीय",
+      "mother": "राठौड़जी रानी (नाम अज्ञात, विवादित)",
+      "spouse": [
+        "गुमान कुंवर (दाँता के महाराणा जालमसिंह की पुत्री)",
+        "चंदन कुंवर (वरसोड़ा के ठाकुर की पुत्री)",
+        "मान कंवर (धरमपुर के राजा नरेंद्रदेवजी की पुत्री)",
+        "राठौड़जी महारानी (भिनाय के राव मंगलसिंह की पुत्री, नाम अज्ञात)"
+      ],
+      "sons": [
+        "मानसिंह",
+        "स्वरूप रामसिंह",
+        "लक्ष्मणसिंह",
+        "नारायणसिंह"
+      ],
+      "daughters": [
+        "आनंद कुंवर",
+        "हेत कुंवर",
+        "पद्मा कुंवर"
+      ],
+      "predecessor": "उम्मेदसिंह द्वितीय",
+      "successor": "स्वरूप रामसिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/kesari-singh.md"
+    },
+    {
+      "id": "lakha",
+      "name_hi": "राव लाखा",
+      "name_en": "Rao Lakha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1451",
+      "reign_end": "1483",
+      "capital_hi": "सिरोही",
+      "father": "राव सहसमल",
+      "mother": "अज्ञात",
+      "spouse": [
+        "राजेंद्र कुंवर (जैसलमेर के रावल रायसिंह की पुत्री)",
+        "जतना देवी (जोधपुर के राव सूदा की पुत्री)",
+        "जसना देवी (माणसा के चावड़ा हमीरसिंह की पुत्री)",
+        "देवा देवी (साणंद के वाघसिंह वाघेला की पुत्री)",
+        "खुंबा देवी (राजा भोज देपावत सोलंकी की पुत्री)"
+      ],
+      "sons": [
+        "जगमाल प्रथम",
+        "हमीरसिंह",
+        "शंकरसिंह",
+        "उदयसिंह",
+        "मंडनसिंह",
+        "पृथ्वीसिंह",
+        "रणारावसिंह"
+      ],
+      "daughters": [
+        "चंपा कंवर",
+        "फूल कुंवर (विवादित)"
+      ],
+      "predecessor": "राव सहसमल",
+      "successor": "राव जगमाल प्रथम",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/lakha.md"
+    },
+    {
+      "id": "lavanyakarna",
+      "name_hi": "लावण्यकर्ण",
+      "name_en": "Lavanyakarna",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "अज्ञात (आबू-चंद्रावती विजय से पहले की छोटी देवड़ा रियासत)",
+      "father": "वीजड़ (विजयराज)",
+      "mother": "नामल्लदेवी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "वीजड़ (विजयराज)",
+      "successor": "राव लुम्बा",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/lavanyakarna.md"
+    },
+    {
+      "id": "lumba",
+      "name_hi": "राव लुम्बा",
+      "name_en": "Rao Lumba",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1311",
+      "reign_end": "1321",
+      "capital_hi": "चंद्रावती",
+      "father": "वीजड़ (विजयराज)",
+      "mother": "नामल्लदेवी (शिलालेखीय परंपरा)",
+      "spouse": [
+        "सहोदरा देवी (मेवाड़ के रावल रतन सिंह की पुत्री, वंशावली परंपरा)",
+        "गुमान देवी (जैसलमेर के रावल मेहजल की पुत्री, वंशावली परंपरा)",
+        "द्रुपा देवी (जोहल के ठाकुर जेतमलोत राठौड़ की पुत्री, वंशावली परंपरा)"
+      ],
+      "sons": [
+        "राव तेज सिंह",
+        "तिहुणक (तिहुना)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "लावण्यकर्ण",
+      "successor": "राव तेज सिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/lumba.md"
+    },
+    {
+      "id": "man-singh-ii",
+      "name_hi": "मानसिंह द्वितीय",
+      "name_en": "Man Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1562",
+      "reign_end": "1572",
+      "capital_hi": "सिरोही",
+      "father": "दूदा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "बारमेरी (अन्य पत्नियों के नाम अज्ञात)"
+      ],
+      "sons": [
+        "अनाम पुत्र (मरणोपरांत जन्म, 1572 में मृत्यु)"
+      ],
+      "daughters": [
+        "अखंडकर देवी",
+        "अनाम पुत्री (जगमाल सिसोदिया की पत्नी)"
+      ],
+      "predecessor": "उदयसिंह प्रथम",
+      "successor": "सुरताण प्रथम",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/man-singh-ii.md"
+    },
+    {
+      "id": "man-singh-iii",
+      "name_hi": "मानसिंह तृतीय",
+      "name_en": "Man Singh III",
+      "childhood_name_hi": "उम्मेदसिंह",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1705",
+      "reign_end": "1749",
+      "capital_hi": "सिरोही",
+      "father": "छत्रसाल",
+      "mother": "उत्तम देवी",
+      "spouse": [
+        "कृष्णा कुंवर (जासोल के ठाकुर जेतमाल भारमलोत की पुत्री)",
+        "तख्तंदे कुंवर (सुदासणा के ठाकुर सरदारसिंह जसवोजी की पुत्री)",
+        "रंभा देवी (साणंद के ठाकुर भभूतसिंह कृष्णसिंघोत की पुत्री)",
+        "लालदे कुंवर (माणसा के ठाकुर प्रतापसिंह पृथ्वीसिंघोत की पुत्री)",
+        "बदना देवी (ठाकुर अभिराम गोपीनाथोत राठौड़ की पुत्री)"
+      ],
+      "sons": [
+        "पृथ्वीराज",
+        "जगतसिंह",
+        "जोरावरसिंह"
+      ],
+      "daughters": [
+        "जस कुंवर",
+        "इंदर कुंवर",
+        "अखा कुंवर",
+        "सूरज कुंवर",
+        "फूल कुंवर"
+      ],
+      "predecessor": "छत्रसाल",
+      "successor": "पृथ्वीराज",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/man-singh-iii.md"
+    },
+    {
+      "id": "prithviraj",
+      "name_hi": "पृथ्वीराज",
+      "name_en": "Prithviraj",
+      "childhood_name_hi": "पृथ्वीसिंह",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1749",
+      "reign_end": "1772",
+      "capital_hi": "सिरोही",
+      "father": "मानसिंह तृतीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "तख्तसिंह",
+        "रतनसिंह (विवादित)",
+        "अखासिंह (विवादित)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "मानसिंह तृतीय",
+      "successor": "तख्तसिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/prithviraj.md"
+    },
+    {
+      "id": "rai-singh-i",
+      "name_hi": "रायसिंह प्रथम",
+      "name_en": "Rai Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1533",
+      "reign_end": "1543",
+      "capital_hi": "सिरोही",
+      "father": "अखैराज प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "भवोड़ा (जोधपुर के राव वाघसिंह की पुत्री)",
+        "जालमदे (मेवाड़ के देलवाड़ा के राजा अजयसिंह की पुत्री)",
+        "चंपा बाई (जोधपुर के राव गंगा की पुत्री, विवादित)"
+      ],
+      "sons": [
+        "उदयसिंह प्रथम"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अखैराज प्रथम",
+      "successor": "दूदा",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/rai-singh-i.md"
+    },
+    {
+      "id": "rai-singh-ii",
+      "name_hi": "रायसिंह द्वितीय",
+      "name_en": "Rai Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1610",
+      "reign_end": "1620",
+      "capital_hi": "सिरोही",
+      "father": "सुरताण प्रथम",
+      "mother": "रायदा कुंवर",
+      "spouse": [
+        "गुमान कुंवर (लूणावाड़ा के वीरपुर के ठाकुर वनवीर की पुत्री)",
+        "दारादेवी (मेहजल के ठाकुर जसराजसिंह की पुत्री)"
+      ],
+      "sons": [
+        "अखैराज द्वितीय"
+      ],
+      "daughters": [
+        "दीप कुंवर"
+      ],
+      "predecessor": "सुरताण प्रथम",
+      "successor": "अखैराज द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/rai-singh-ii.md"
+    },
+    {
+      "id": "ranmal",
+      "name_hi": "राव रणमल",
+      "name_en": "Rao Ranmal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "",
+      "reign_end": "1392",
+      "capital_hi": "चंद्रावती (पुराना सिरोही बसाने की परंपरा भी है)",
+      "father": "राव सलखा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "भगवती देवी (जैसलमेर के राव मेहजल की पुत्री, वंशावली परंपरा)",
+        "जतना देवी (राव सेखा वागावत की पुत्री, वंशावली परंपरा)"
+      ],
+      "sons": [
+        "राव शिवभाण",
+        "गज सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव सलखा",
+      "successor": "राव शिवभाण",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/ranmal.md"
+    },
+    {
+      "id": "sahasmal",
+      "name_hi": "राव सहसमल",
+      "name_en": "Rao Sahasmal",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1424",
+      "reign_end": "1451",
+      "capital_hi": "शिवपुरी, फिर सिरोही (1425 से)",
+      "father": "राव शिवभाण",
+      "mother": "चंदा देवी (वंशावली परंपरा, अनिश्चित)",
+      "spouse": [
+        "राजदेवी (बागोर के महाराज जसराज की पुत्री, वंशावली परंपरा)",
+        "वाजा देवी (मेहवाल के ठाकुर सामंत सिंह की पुत्री, वंशावली परंपरा)"
+      ],
+      "sons": [
+        "देवी सिंह",
+        "राव लाखा",
+        "शंगा सिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव शिवभाण",
+      "successor": "राव लाखा",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/sahasmal.md"
+    },
+    {
+      "id": "salkha",
+      "name_hi": "राव सलखा",
+      "name_en": "Rao Salkha",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "",
+      "reign_end": "",
+      "capital_hi": "चंद्रावती",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "जतना देवी (देलवाड़ा के झाला राजा अज सिंह की पुत्री, वंशावली परंपरा)",
+        "सरला देवी (चुड़ासमा के राव भाण की पुत्री, वंशावली परंपरा)"
+      ],
+      "sons": [
+        "राव रणमल"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव सामंत सिंह",
+      "successor": "राव रणमल",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/salkha.md"
+    },
+    {
+      "id": "samant-singh",
+      "name_hi": "राव सामंत सिंह",
+      "name_en": "Rao Samant Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1343",
+      "reign_end": "",
+      "capital_hi": "चंद्रावती",
+      "father": "राव कान्हर देव (परंपरा, अनिश्चित)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव कान्हर देव",
+      "successor": "राव सलखा",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/samant-singh.md"
+    },
+    {
+      "id": "sarup-ram-singh",
+      "name_hi": "स्वरूप रामसिंह",
+      "name_en": "Sarup Ram Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1920",
+      "reign_end": "1946",
+      "capital_hi": "सिरोही",
+      "father": "केशरीसिंह",
+      "mother": "गुमान कुंवर (पुआरजी महारानी)",
+      "spouse": [
+        "कृष्णा कुंवरबा (कच्छ के महाराव खेंगारजी तृतीय की पुत्री)",
+        "गोपाल कुंवर (रतलाम के महाराजा रणजीतसिंह की पुत्री)",
+        "मान कुंवर",
+        "सज्जन कुंवर (जूनिया के ठाकुर की पुत्री)"
+      ],
+      "sons": [
+        "लखपत रामसिंह (खांडा पत्नी से)"
+      ],
+      "daughters": [
+        "जीत कुंवरबा",
+        "गुलाब कुंवरबा",
+        "अर्बुद कुंवरबा",
+        "जाम कुंवरबा (खांडा पत्नी से)"
+      ],
+      "predecessor": "केशरीसिंह",
+      "successor": "तेज रामसिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/sarup-ram-singh.md"
+    },
+    {
+      "id": "sheo-singh",
+      "name_hi": "शिवसिंह",
+      "name_en": "Sheo Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1847",
+      "reign_end": "1862",
+      "capital_hi": "सिरोही",
+      "father": "वैरीसाल द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "सरदार कुंवर",
+        "सूरज कुंवर",
+        "चतुर कुंवर",
+        "जस कंवर",
+        "अभय कुंवर",
+        "दौलत कुंवर"
+      ],
+      "sons": [
+        "गुमानसिंह",
+        "उम्मेदसिंह द्वितीय",
+        "हमीरसिंह",
+        "जेतसिंह",
+        "जवानसिंह",
+        "जमातसिंह",
+        "तेजसिंह"
+      ],
+      "daughters": [
+        "रतन कुंवर",
+        "उम्मेद कुंवर",
+        "गुलाब कुंवर",
+        "चाँद कुंवर",
+        "फूल कुंवर"
+      ],
+      "predecessor": "उदयभाणसिंह",
+      "successor": "उम्मेदसिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/sheo-singh.md"
+    },
+    {
+      "id": "shivbhan",
+      "name_hi": "राव शिवभाण",
+      "name_en": "Rao Shivbhan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1392",
+      "reign_end": "1424",
+      "capital_hi": "चंद्रावती, फिर शिवपुरी (1405 से)",
+      "father": "राव रणमल",
+      "mother": "भगवती देवी (वंशावली परंपरा)",
+      "spouse": [
+        "चंदा देवी (वंशावली परंपरा)"
+      ],
+      "sons": [
+        "राव सहसमल",
+        "शिहाजी",
+        "सतल"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव रणमल",
+      "successor": "राव सहसमल",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/shivbhan.md"
+    },
+    {
+      "id": "surtan-i",
+      "name_hi": "सुरताण प्रथम",
+      "name_en": "Surtan Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1572",
+      "reign_end": "1610",
+      "capital_hi": "सिरोही",
+      "father": "भाणसिंह (नांदिया), दत्तक पिता मानसिंह द्वितीय बताए जाते हैं",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रायदा कुंवर (पटोली के ठाकुर आशकरण जयसिंघोत की पुत्री)",
+        "माया देवी (जैसलमेर के रावल भोजराज सिंह वाघावत की पुत्री)"
+      ],
+      "sons": [
+        "रायसिंह द्वितीय",
+        "सुरसिंह"
+      ],
+      "daughters": [
+        "जेत कुंवर"
+      ],
+      "predecessor": "मानसिंह द्वितीय",
+      "successor": "रायसिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/surtan-i.md"
+    },
+    {
+      "id": "surtan-ii",
+      "name_hi": "सुरताण द्वितीय",
+      "name_en": "Surtan Singh II",
+      "childhood_name_hi": "सुल्तानसिंह",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1697",
+      "reign_end": "1697",
+      "capital_hi": "सिरोही",
+      "father": "वैरीसाल प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "वैरीसाल प्रथम",
+      "successor": "छत्रसाल",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/surtan-ii.md"
+    },
+    {
+      "id": "takhat-singh",
+      "name_hi": "तख्तसिंह",
+      "name_en": "Takhat Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1772",
+      "reign_end": "1781",
+      "capital_hi": "सिरोही",
+      "father": "पृथ्वीराज",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "कोई नहीं"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "पृथ्वीराज",
+      "successor": "जगतसिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/takhat-singh.md"
+    },
+    {
+      "id": "tej-ram-singh",
+      "name_hi": "तेज रामसिंह",
+      "name_en": "Tej Ram Singh",
+      "childhood_name_hi": "तेजसिंह",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1946",
+      "reign_end": "1947",
+      "capital_hi": "सिरोही",
+      "father": "भोपालसिंह (जन्मदाता पिता); स्वरूप रामसिंह (गोद लेने वाले पिता)",
+      "mother": "अज्ञात",
+      "spouse": [
+        "रूप देवी (जालोर के सामूजा के ठाकुर करणसिंह की पुत्री)"
+      ],
+      "sons": [
+        "सुमेरसिंह",
+        "महावीरसिंह"
+      ],
+      "daughters": [
+        "बादल कुंवर"
+      ],
+      "predecessor": "स्वरूप रामसिंह",
+      "successor": "अभयसिंह (नाममात्र उत्तराधिकारी, 1950 से)",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/tej-ram-singh.md"
+    },
+    {
+      "id": "tej-singh",
+      "name_hi": "राव तेज सिंह",
+      "name_en": "Rao Tej Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1321",
+      "reign_end": "1336",
+      "capital_hi": "चंद्रावती",
+      "father": "राव लुम्बा",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "राव कान्हर देव"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "राव लुम्बा",
+      "successor": "राव कान्हर देव",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/tej-singh.md"
+    },
+    {
+      "id": "udai-singh-i",
+      "name_hi": "उदयसिंह प्रथम",
+      "name_en": "Udai Singh I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1553",
+      "reign_end": "1562",
+      "capital_hi": "सिरोही",
+      "father": "रायसिंह प्रथम",
+      "mother": "अज्ञात",
+      "spouse": [
+        "पुष्पावती देवी (बीकानेर के राव कल्याणमल की पुत्री)"
+      ],
+      "sons": [
+        "अज्ञात"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "दूदा",
+      "successor": "मानसिंह द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/udai-singh-i.md"
+    },
+    {
+      "id": "udai-singh-ii-regent",
+      "name_hi": "उदयसिंह द्वितीय (संरक्षक)",
+      "name_en": "Udai Singh II (regent)",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1673",
+      "reign_end": "1676",
+      "capital_hi": "सिरोही",
+      "father": "अखैराज द्वितीय",
+      "mother": "शारदा देवी",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "छत्रसाल (दुर्जनसिंह)"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अखैराज द्वितीय",
+      "successor": "वैरीसाल प्रथम",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/udai-singh-ii-regent.md"
+    },
+    {
+      "id": "udaibhan-singh",
+      "name_hi": "उदयभाणसिंह",
+      "name_en": "Udaibhan Singh",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1809",
+      "reign_end": "1847",
+      "capital_hi": "सिरोही",
+      "father": "वैरीसाल द्वितीय",
+      "mother": "अज्ञात",
+      "spouse": [
+        "गुलाब कुंवर (मानसा के राव जेतसिंह चावड़ा की पुत्री)",
+        "इंदर कुंवर (मारवाड़ के नारलाई के ठाकुर पृथ्वीसिंह की पुत्री)",
+        "जैत कंवर (खारड़ा के खेजड़ली के ठाकुर सलामसिंह की पुत्री)"
+      ],
+      "sons": [
+        "कोई नहीं"
+      ],
+      "daughters": [
+        "कोई नहीं"
+      ],
+      "predecessor": "वैरीसाल द्वितीय",
+      "successor": "शिवसिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/udaibhan-singh.md"
+    },
+    {
+      "id": "umaid-singh-ii",
+      "name_hi": "उम्मेदसिंह द्वितीय",
+      "name_en": "Umaid Singh II",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1862",
+      "reign_end": "1875",
+      "capital_hi": "सिरोही",
+      "father": "शिवसिंह",
+      "mother": "अभय कुंवर",
+      "spouse": [
+        "राठौड़जी रानी (ईडर के महाराजा जवानसिंह की बड़ी पुत्री) — नाम विवादित"
+      ],
+      "sons": [
+        "केशरीसिंह"
+      ],
+      "daughters": [
+        "जस कुंवर"
+      ],
+      "predecessor": "शिवसिंह",
+      "successor": "केशरीसिंह",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/umaid-singh-ii.md"
+    },
+    {
+      "id": "varisal-i",
+      "name_hi": "वैरीसाल प्रथम",
+      "name_en": "Varisal I",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "deora-chauhan",
+      "branch": "सिरोही",
+      "reign_start": "1673",
+      "reign_end": "1697",
+      "capital_hi": "सिरोही",
+      "father": "उदयभाण",
+      "mother": "अज्ञात",
+      "spouse": [
+        "अज्ञात"
+      ],
+      "sons": [
+        "सुरताण द्वितीय",
+        "भीमसिंह"
+      ],
+      "daughters": [
+        "अज्ञात"
+      ],
+      "predecessor": "अखैराज द्वितीय",
+      "successor": "सुरताण द्वितीय",
+      "verified": true,
+      "file": "data/dynasties/deora-chauhan/persons/varisal-i.md"
+    },
+    {
       "id": "abd-al-rashid",
       "name_hi": "अब्दुर्रशीद",
       "name_en": "Abd al-Rashid",
