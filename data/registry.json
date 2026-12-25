@@ -158,9 +158,9 @@
       "id": "indo-greek",
       "name_hi": "हिंद-यवन",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 36
     },
     {
       "id": "shaka",
@@ -174,9 +174,9 @@
       "id": "kushan",
       "name_hi": "कुषाण",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 14
     },
     {
       "id": "huna",

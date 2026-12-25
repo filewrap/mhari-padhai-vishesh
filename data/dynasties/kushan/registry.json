@@ -1,0 +1,168 @@
+{
+  "id": "kushan",
+  "name_hi": "कुषाण",
+  "name_en": "Kushan",
+  "group": "outside",
+  "origin_summary_en": "Guishuang, one of five Yuezhi tribes/clans migrating from northwestern China (Gansu/Xinjiang) after Xiongnu pressure, settling in Bactria; Kujula Kadphises subdued the other four chiefs and founded the dynasty, taking Kabul/Gandhara. Tocharian origin often suggested, not proven; Iranic/Saka origin also proposed. Heraios may be Kujula himself or his predecessor, not a certain separate king.",
+  "origin_disputed": true,
+  "founder": "Kujula Kadphises (कुजुल कडफिसेस)",
+  "branches": [
+    {
+      "id": "great-kushans",
+      "name_hi": "महान कुषाण (साम्राज्य-काल)",
+      "name_en": "Great Kushans (imperial phase)",
+      "area": "Bactria, Gandhara, Punjab, Mathura; Rajasthan: eastern/northern fringe only",
+      "period": "c. 1-267 CE (Heraios disputed; certain line c. 50-267 CE)",
+      "person_count": 9,
+      "persons": [
+        {
+          "id": "heraios",
+          "name_hi": "हेरायोस",
+          "name_en": "Heraios",
+          "reign_start": "c. 1 CE",
+          "reign_end": "c. 30 CE",
+          "notable": false
+        },
+        {
+          "id": "kujula-kadphises",
+          "name_hi": "कुजुल कडफिसेस",
+          "name_en": "Kujula Kadphises",
+          "reign_start": "c. 50 CE",
+          "reign_end": "c. 90 CE",
+          "notable": true
+        },
+        {
+          "id": "vima-takto",
+          "name_hi": "विम तक्तो",
+          "name_en": "Vima Takto (Soter Megas)",
+          "reign_start": "c. 90 CE",
+          "reign_end": "c. 113 CE",
+          "notable": true
+        },
+        {
+          "id": "vima-kadphises",
+          "name_hi": "विम कडफिसेस",
+          "name_en": "Vima Kadphises",
+          "reign_start": "c. 113 CE",
+          "reign_end": "c. 127 CE",
+          "notable": true
+        },
+        {
+          "id": "kanishka-1",
+          "name_hi": "कनिष्क प्रथम",
+          "name_en": "Kanishka I",
+          "reign_start": "127 CE",
+          "reign_end": "c. 150 CE",
+          "notable": true
+        },
+        {
+          "id": "huvishka",
+          "name_hi": "हुविष्क",
+          "name_en": "Huvishka",
+          "reign_start": "c. 151 CE",
+          "reign_end": "c. 190 CE",
+          "notable": true
+        },
+        {
+          "id": "vasudeva-1",
+          "name_hi": "वासुदेव प्रथम",
+          "name_en": "Vasudeva I",
+          "reign_start": "c. 190 CE",
+          "reign_end": "c. 230 CE",
+          "notable": true
+        },
+        {
+          "id": "kanishka-2",
+          "name_hi": "कनिष्क द्वितीय",
+          "name_en": "Kanishka II",
+          "reign_start": "c. 230 CE",
+          "reign_end": "c. 247 CE",
+          "notable": false
+        },
+        {
+          "id": "vashishka",
+          "name_hi": "वसिष्क",
+          "name_en": "Vashishka",
+          "reign_start": "c. 247 CE",
+          "reign_end": "c. 267 CE",
+          "notable": false
+        }
+      ]
+    },
+    {
+      "id": "little-kushans",
+      "name_hi": "लघु कुषाण",
+      "name_en": "Little Kushans",
+      "area": "Punjab/Taxila based; no proven Rajasthan rule",
+      "period": "c. 267-350 CE, final subjugation c. 360-375 CE",
+      "person_count": 5,
+      "persons": [
+        {
+          "id": "kanishka-3",
+          "name_hi": "कनिष्क तृतीय",
+          "name_en": "Kanishka III",
+          "reign_start": "c. 267 CE",
+          "reign_end": "c. 270 CE",
+          "notable": false
+        },
+        {
+          "id": "vasudeva-2",
+          "name_hi": "वासुदेव द्वितीय",
+          "name_en": "Vasudeva II",
+          "reign_start": "c. 270 CE",
+          "reign_end": "c. 300 CE",
+          "notable": false
+        },
+        {
+          "id": "mahi",
+          "name_hi": "माही",
+          "name_en": "Mahi",
+          "reign_start": "c. 300 CE",
+          "reign_end": "c. 305 CE",
+          "notable": false
+        },
+        {
+          "id": "shaka-kushan",
+          "name_hi": "शक",
+          "name_en": "Shaka",
+          "reign_start": "c. 305 CE",
+          "reign_end": "c. 335 CE",
+          "notable": false
+        },
+        {
+          "id": "kipunada",
+          "name_hi": "किपुनाद",
+          "name_en": "Kipunada",
+          "reign_start": "c. 335 CE",
+          "reign_end": "c. 350 CE",
+          "notable": false
+        }
+      ]
+    }
+  ],
+  "total_person_count": 14,
+  "count_scope_note_en": "14 including disputed Heraios; 13 certain dynastic kings Kujula to Kipunada excluding Heraios. 6 imperial kings to Vasudeva I (Kujula, Vima Takto, Vima Kadphises, Kanishka I, Huvishka, Vasudeva I); 'Great Kushans' heading in recent lists = 8 (adding Kanishka II, Vashishka), then 5 Little Kushans. Kanishka era year 1 = c.127/128 CE (Falk), not 78 CE. All reign years circa.",
+  "golden_period": "Kanishka I (127-c.150 CE) zenith, within longer high phase c.127-230 CE through Huvishka and Vasudeva I; capitals Purushapura and Mathura, summer capital Kapisa.",
+  "connections": [
+    "Buddhist patronage: tradition credits Kanishka I with Fourth Buddhist Council in Kashmir (later tradition, not contemporary proof); coinage pluralist - Greek, Iranian, Hindu, Buddhist deities",
+    "Gandhara and Mathura art schools under Kushan patronage; earliest anthropomorphic Buddha images",
+    "Silk Road junction of Han China, Parthia/Sasanian Persia, India, Roman world; gold dinars",
+    "Rajasthan: direct rule NOT proven for whole Rajasthan; no Kushan inscription/governor/mint found in present Rajasthan. Probable rule/close control Mathura-Deeg-Bharatpur fringe (Bahaj excavation, 34 Kushan copper coins); strong late-Kushan coin/material presence Ghaggar-Hanumangarh (Rang Mahal: Kanishka I 3, Huvishka 4, Vasudeva 4, Kanishka III 22 coins); Sambhar/Naliasar coin circulation (105 coins claim needs primary-report check); Noh coin claim disputed; Bairat Kushan presence not proven; Tonk hoard = coin survival only",
+    "Yaudheya overlordship c.130-180 CE probable inference (Huvishka Mahasena coins, Rabatak claim), formal annexation disputed; Yaudheya resurgence c.180-200 CE",
+    "Central/southern/western Rajasthan: Malava, Shivi, Arjunayana ganas and Western Satraps, not uniform Kushan province",
+    "Decline after Vasudeva I c.225/230: Sasanians/Kushano-Sasanians west, Yaudheya/local powers east, Samudragupta suzerainty mid-4th c., Kidarites c.360-375 final; Hephthalites later 5th c."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kushana",
+    "https://en.wikipedia.org/wiki/Kushan_Empire",
+    "https://www.iranicaonline.org/articles/kushan-dynasty-04/",
+    "https://www.iranicaonline.org/articles/kushan-dynasty-i-history/",
+    "https://www.britannica.com/print/article/325483",
+    "https://archive.org/stream/ncert-lehs1/lehs102_djvu.txt",
+    "https://www.academia.edu/10217371/A_Note_on_the_Rang_Mahal_pottery",
+    "https://bssspublications.com/PublishedPaper/Publish_752.pdf",
+    "https://en.wikipedia.org/wiki/Yaudheya_kingdom",
+    "https://egyankosh.ac.in/bitstream/123456789/102527/1/Unit-4.pdf"
+  ],
+  "verified": true
+}

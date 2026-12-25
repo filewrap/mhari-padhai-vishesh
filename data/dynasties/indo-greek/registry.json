@@ -1,0 +1,422 @@
+{
+  "id": "indo-greek",
+  "name_hi": "हिंद-यवन",
+  "name_en": "Indo-Greek",
+  "group": "outside",
+  "origin_summary_en": "From Greco-Bactria north of Hindu Kush. Diodotus made Bactria independent c.255-250 BCE; Euthydemus I c.230-200 BCE; his son Demetrius I crossed Hindu Kush c.200-180 BCE into Kabul valley/Arachosia/Gandhara. Apollodotus I c.180-160 BCE often first properly Indo-Greek king south of Hindu Kush. Eucratides I usurped Bactria c.171-145 BCE creating western line. Never one unified kingdom; competing regional kingdoms, chronology mainly numismatic and disputed. Rajasthan: Yavana siege of Madhyamika (Nagari) in Patanjali c.150 BCE, attribution Demetrius/Menander disputed, Menander preferred; Bairat hoard 28 Indo-Greek coins incl. 16 Menander. Sustained rule over Rajasthan unproven; incursion + coin circulation/contact.",
+  "origin_disputed": true,
+  "founder": "Demetrius I (conventional); Apollodotus I first properly Indo-Greek south of Hindu Kush",
+  "branches": [
+    {
+      "id": "euthydemid-eastern",
+      "name_hi": "यूथिदेमिद / पूर्वी (मेनांडर) शाखा",
+      "name_en": "Euthydemid / Eastern (Menander) line",
+      "area": "Kabul valley, Gandhara, Punjab; campaigns toward Mathura/Rajputana disputed",
+      "period": "c. 200 BCE-c. 10 CE",
+      "person_count": 18,
+      "persons": [
+        {
+          "id": "demetrius-i",
+          "name_hi": "देमेत्रियस प्रथम",
+          "name_en": "Demetrius I",
+          "reign_start": "c. 200 BCE",
+          "reign_end": "c. 180/170 BCE",
+          "notable": true,
+          "evidence": "coins+text",
+          "rajasthan_relevance": "disputed: older attribution for Yavana invasion; no specific Rajasthan proof"
+        },
+        {
+          "id": "agathocles",
+          "name_hi": "अगाथोक्लीस",
+          "name_en": "Agathocles",
+          "reign_start": "c. 190 BCE",
+          "reign_end": "c. 180 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "pantaleon",
+          "name_hi": "पंतालेओन",
+          "name_en": "Pantaleon",
+          "reign_start": "c. 190 BCE",
+          "reign_end": "c. 185 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "apollodotus-i",
+          "name_hi": "अपोलोडोटस प्रथम",
+          "name_en": "Apollodotus I",
+          "reign_start": "c. 180 BCE",
+          "reign_end": "c. 160 BCE",
+          "notable": true,
+          "evidence": "coins+text",
+          "rajasthan_relevance": "moderate/uncertain: 1 Bairat coin; uncertain Rairh fragment"
+        },
+        {
+          "id": "antimachus-ii",
+          "name_hi": "अंतिमाखस द्वितीय",
+          "name_en": "Antimachus II Nikephoros",
+          "reign_start": "c. 174/160 BCE",
+          "reign_end": "c. 165/155 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "coin circulation only: 1 Bairat coin"
+        },
+        {
+          "id": "demetrius-ii",
+          "name_hi": "देमेत्रियस द्वितीय",
+          "name_en": "Demetrius II",
+          "reign_start": "c. 175/155 BCE",
+          "reign_end": "c. 170/150 BCE",
+          "notable": false,
+          "evidence": "coins",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "menander-i",
+          "name_hi": "मेनांडर प्रथम (मिलिंद)",
+          "name_en": "Menander I Soter",
+          "reign_start": "c. 165/155 BCE",
+          "reign_end": "c. 130 BCE",
+          "notable": true,
+          "evidence": "coins+text+inscription",
+          "rajasthan_relevance": "strongest: probable Madhyamika siege attribution; 16 Bairat coins; reported Nagari coins"
+        },
+        {
+          "id": "agathokleia",
+          "name_hi": "अगाथोक्लेइआ",
+          "name_en": "Agathokleia",
+          "reign_start": "c. 130 BCE",
+          "reign_end": "c. 125 BCE",
+          "notable": true,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "strato-i",
+          "name_hi": "स्त्रातो प्रथम",
+          "name_en": "Strato I",
+          "reign_start": "c. 130/125 BCE",
+          "reign_end": "c. 110 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "coin circulation only: 2 Bairat coins"
+        },
+        {
+          "id": "heliokles-ii",
+          "name_hi": "हेलिओक्लीस द्वितीय",
+          "name_en": "Heliokles II",
+          "reign_start": "c. 110 BCE",
+          "reign_end": "c. 100 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established; do not confuse with Heliocles I Bairat coin"
+        },
+        {
+          "id": "polyxenos",
+          "name_hi": "पोलीक्सेनोस",
+          "name_en": "Polyxenos",
+          "reign_start": "c. 100 BCE",
+          "reign_end": "c. 100 BCE",
+          "notable": false,
+          "evidence": "coins only, very rare",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "demetrius-iii",
+          "name_hi": "देमेत्रियस तृतीय",
+          "name_en": "Demetrius III Aniketos",
+          "reign_start": "c. 100 BCE",
+          "reign_end": "c. 100 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "apollodotus-ii",
+          "name_hi": "अपोलोडोटस द्वितीय",
+          "name_en": "Apollodotus II",
+          "reign_start": "c. 80 BCE",
+          "reign_end": "c. 65 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "dionysios",
+          "name_hi": "दिओनीसिओस",
+          "name_en": "Dionysios",
+          "reign_start": "c. 65 BCE",
+          "reign_end": "c. 55 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "unresolved: possible alternative owner of uncertain Rairh fragment"
+        },
+        {
+          "id": "zoilos-ii",
+          "name_hi": "ज़ोइलोस द्वितीय",
+          "name_en": "Zoilos II",
+          "reign_start": "c. 55 BCE",
+          "reign_end": "c. 35 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "unresolved: possible alternative owner of uncertain Rairh fragment (Zoilos unspecified)"
+        },
+        {
+          "id": "apollophanes",
+          "name_hi": "अपोलोफानेस",
+          "name_en": "Apollophanes",
+          "reign_start": "c. 35 BCE",
+          "reign_end": "c. 25 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "strato-ii",
+          "name_hi": "स्त्रातो द्वितीय",
+          "name_en": "Strato II",
+          "reign_start": "c. 25 BCE",
+          "reign_end": "c. 10 CE",
+          "notable": true,
+          "evidence": "coins",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "strato-iii",
+          "name_hi": "स्त्रातो तृतीय",
+          "name_en": "Strato III",
+          "reign_start": "c. 25 BCE",
+          "reign_end": "c. 10 CE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        }
+      ]
+    },
+    {
+      "id": "eucratidid-western",
+      "name_hi": "यूकैटिडिड / पश्चिमी शाखा",
+      "name_en": "Eucratidid / Western line",
+      "area": "Paropamisadae, Arachosia, Gandhara, Taxila",
+      "period": "c. 130-c. 70 BCE (after Eucratides I in Bactria)",
+      "person_count": 8,
+      "persons": [
+        {
+          "id": "zoilos-i",
+          "name_hi": "ज़ोइलोस प्रथम",
+          "name_en": "Zoilos I",
+          "reign_start": "c. 130 BCE",
+          "reign_end": "c. 120 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "unresolved Rairh fragment alternative"
+        },
+        {
+          "id": "lysias",
+          "name_hi": "लीसिआस",
+          "name_en": "Lysias",
+          "reign_start": "c. 130/120 BCE",
+          "reign_end": "c. 110 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "antialcidas",
+          "name_hi": "अंतिआल्किदास",
+          "name_en": "Antialcidas",
+          "reign_start": "c. 115 BCE",
+          "reign_end": "c. 95 BCE",
+          "notable": true,
+          "evidence": "coins+inscription (Heliodorus pillar)",
+          "rajasthan_relevance": "coin circulation only: 1 Bairat coin"
+        },
+        {
+          "id": "philoxenus",
+          "name_hi": "फिलोक्षेनोस",
+          "name_en": "Philoxenus",
+          "reign_start": "c. 100 BCE",
+          "reign_end": "c. 95 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "diomedes",
+          "name_hi": "दिओमेदेस",
+          "name_en": "Diomedes",
+          "reign_start": "c. 95 BCE",
+          "reign_end": "c. 90 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "theophilos",
+          "name_hi": "थेओफिलोस",
+          "name_en": "Theophilos",
+          "reign_start": "c. 90 BCE",
+          "reign_end": "c. 90 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "nicias",
+          "name_hi": "निकिआस",
+          "name_en": "Nicias",
+          "reign_start": "c. 90 BCE",
+          "reign_end": "c. 85 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "hermaeus",
+          "name_hi": "हेर्माइओस",
+          "name_en": "Hermaeus",
+          "reign_start": "c. 90 BCE",
+          "reign_end": "c. 70/80 BCE",
+          "notable": true,
+          "evidence": "coins",
+          "rajasthan_relevance": "coin circulation only: 6 Bairat coins incl. joint with Calliope"
+        }
+      ]
+    },
+    {
+      "id": "later-fragmented",
+      "name_hi": "परवर्ती विखंडित शाखाएं",
+      "name_en": "Later fragmented lines",
+      "area": "Arachosia, Gandhara, western/eastern Punjab, Bajaur",
+      "period": "c. 95 BCE-1st century CE",
+      "person_count": 10,
+      "persons": [
+        {
+          "id": "amyntas",
+          "name_hi": "अमीन्तास",
+          "name_en": "Amyntas Nikator",
+          "reign_start": "c. 95 BCE",
+          "reign_end": "c. 90 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "epander",
+          "name_hi": "एपांदेर",
+          "name_en": "Epander",
+          "reign_start": "c. 95 BCE",
+          "reign_end": "c. 90 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "peukolaos",
+          "name_hi": "पेउकोलाओस",
+          "name_en": "Peukolaos",
+          "reign_start": "c. 90 BCE",
+          "reign_end": "c. 90 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "thraso",
+          "name_hi": "थ्रासो",
+          "name_en": "Thraso",
+          "reign_start": "c. 90 BCE",
+          "reign_end": "c. 80 BCE",
+          "notable": false,
+          "evidence": "coins only, extremely rare",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "menander-ii",
+          "name_hi": "मेनांडर द्वितीय",
+          "name_en": "Menander II Dikaios",
+          "reign_start": "c. 90 BCE (Senior: c. 65 BCE)",
+          "reign_end": "c. 85 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "archebios",
+          "name_hi": "आर्खेबिओस",
+          "name_en": "Archebios",
+          "reign_start": "c. 90 BCE",
+          "reign_end": "c. 80 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "artemidoros",
+          "name_hi": "आर्तेमिदोरोस",
+          "name_en": "Artemidoros",
+          "reign_start": "c. 85 BCE",
+          "reign_end": "c. 80 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "telephos",
+          "name_hi": "तेलेफोस",
+          "name_en": "Telephos",
+          "reign_start": "c. 75 BCE",
+          "reign_end": "c. 70 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "hippostratos",
+          "name_hi": "हिप्पोस्त्रातोस",
+          "name_en": "Hippostratos",
+          "reign_start": "c. 65 BCE",
+          "reign_end": "c. 55 BCE",
+          "notable": false,
+          "evidence": "coins only",
+          "rajasthan_relevance": "none established"
+        },
+        {
+          "id": "theodamas",
+          "name_hi": "थेओदामास",
+          "name_en": "Theodamas",
+          "reign_start": "1st century CE",
+          "reign_end": "1st century CE",
+          "notable": false,
+          "evidence": "inscription only (signet), no coins",
+          "rajasthan_relevance": "none established"
+        }
+      ]
+    }
+  ],
+  "total_person_count": 36,
+  "counting_rule": "36 = 35 coin-issuing rulers south of Hindu Kush incl. Queen Agathokleia and Strato III, plus inscription-only Theodamas. Conventional Bopearachchi-based count; over 30 is safest general wording. Borderline Bactrian rulers (Euthydemus II, Antimachus I, Eucratides I, Plato, Eucratides II, Heliocles I) excluded from total; Heliocles I has 1 Bairat coin.",
+  "golden_period": "Menander I (Milinda), c.165/155-130 BCE: largest extent Kabul valley to Punjab toward Mathura, capital Sagala/Sialkot, most widespread coinage, Milindapanha dialogue with Nagasena. Far campaigns/annexations disputed.",
+  "connections": [
+    "Shunga wars: Patanjali Saketa and Madhyamika sieges; Yuga Purana Yavana advance; Vasumitra defeated Yavanas on Sindhu (later Kalidasa)",
+    "Heliodorus, envoy of Antialcidas of Taxila, Besnagar Garuda pillar to Vasudeva at Bhagabhadra court, late 2nd c. BCE conventionally c.113 BCE — diplomacy, not rule over Vidisha/Rajasthan",
+    "Bairat coin hoard: Heliocles I 1, Apollodotus 1, Menander 16, Antialcidas 1, Strato I 2, Antimachus II 1, Hermaeus+Calliope 2, Hermaeus 4 = 28 Indo-Greek + 8 punch-marked",
+    "Decline: Yuezhi took Bactria c.130 BCE; Maues/Moga Indo-Scythian c.90-80 BCE; Azes I ended Gandhara Greek rule c.55-47 BCE; Rajuvula ended Strato II/III eastern Punjab c.10 CE; Kushans inherited Greek script/coin forms",
+    "No Indo-Greek royal inscription, mint or administrative record found in Rajasthan; Hathibada-Ghosundi inscription is local Sarvatata, not Greek"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom",
+    "https://en.wikipedia.org/wiki/Timeline_of_Indo-Greek_kingdoms",
+    "https://en.wikipedia.org/wiki/History_of_the_Indo-Greek_Kingdom",
+    "https://en.wikipedia.org/wiki/Nagari,_Rajasthan",
+    "https://dn721809.ca.archive.org/0/items/in.ernet.dli.2015.35884/2015.35884.Archaeological-Remains-And-Excavations-At-Bairat_djvu.txt",
+    "https://en.wikipedia.org/wiki/Heliodorus_pillar",
+    "https://asi.nic.in/admin/publications/ePublicationReportsDetails/download/48",
+    "https://archive.org/stream/ncert-lehs1/lehs102_djvu.txt"
+  ],
+  "verified": true
+}
