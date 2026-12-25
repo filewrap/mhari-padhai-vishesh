@@ -145,7 +145,7 @@
         },
         {
           "id": "prithviraj-singh-1",
-          "name_hi": "पृथ्वीराज सिंह प्रथम",
+          "name_hi": "पृथ्वीराज सिंह 1",
           "name_en": "Prithviraj Singh 1",
           "reign_start": 1503,
           "reign_end": 1527,
@@ -201,7 +201,7 @@
         },
         {
           "id": "man-singh-1",
-          "name_hi": "मान सिंह प्रथम",
+          "name_hi": "मान सिंह 1",
           "name_en": "Man Singh 1",
           "reign_start": 1589,
           "reign_end": 1614,
@@ -217,7 +217,7 @@
         },
         {
           "id": "jai-singh-1",
-          "name_hi": "मिर्ज़ा राजा जय सिंह प्रथम",
+          "name_hi": "मिर्ज़ा राजा जय सिंह 1",
           "name_en": "Mirza Raja Jai Singh 1",
           "reign_start": 1621,
           "reign_end": 1667,
@@ -225,7 +225,7 @@
         },
         {
           "id": "ram-singh-1",
-          "name_hi": "राम सिंह प्रथम",
+          "name_hi": "राम सिंह 1",
           "name_en": "Ram Singh 1",
           "reign_start": 1667,
           "reign_end": 1688,
@@ -241,7 +241,7 @@
         },
         {
           "id": "sawai-jai-singh-2",
-          "name_hi": "सवाई जय सिंह द्वितीय",
+          "name_hi": "सवाई जय सिंह 2",
           "name_en": "Sawai Jai Singh 2",
           "reign_start": 1699,
           "reign_end": 1743,
@@ -257,7 +257,7 @@
         },
         {
           "id": "madho-singh-1",
-          "name_hi": "माधो सिंह प्रथम",
+          "name_hi": "माधो सिंह 1",
           "name_en": "Madho Singh 1",
           "reign_start": 1750,
           "reign_end": 1768,
@@ -265,7 +265,7 @@
         },
         {
           "id": "prithvi-singh-2",
-          "name_hi": "पृथ्वी सिंह द्वितीय",
+          "name_hi": "पृथ्वी सिंह 2",
           "name_en": "Prithvi Singh 2",
           "reign_start": 1768,
           "reign_end": 1778,
@@ -281,7 +281,7 @@
         },
         {
           "id": "jagat-singh-2",
-          "name_hi": "जगत सिंह द्वितीय",
+          "name_hi": "जगत सिंह 2",
           "name_en": "Jagat Singh 2",
           "reign_start": 1803,
           "reign_end": 1818,
@@ -289,7 +289,7 @@
         },
         {
           "id": "jai-singh-3",
-          "name_hi": "जय सिंह तृतीय",
+          "name_hi": "जय सिंह 3",
           "name_en": "Jai Singh 3",
           "reign_start": 1819,
           "reign_end": 1835,
@@ -297,7 +297,7 @@
         },
         {
           "id": "ram-singh-2",
-          "name_hi": "राम सिंह द्वितीय",
+          "name_hi": "राम सिंह 2",
           "name_en": "Ram Singh 2",
           "reign_start": 1835,
           "reign_end": 1880,
@@ -305,7 +305,7 @@
         },
         {
           "id": "madho-singh-2",
-          "name_hi": "माधो सिंह द्वितीय",
+          "name_hi": "माधो सिंह 2",
           "name_en": "Madho Singh 2",
           "reign_start": 1880,
           "reign_end": 1922,
@@ -313,7 +313,7 @@
         },
         {
           "id": "man-singh-2",
-          "name_hi": "मान सिंह द्वितीय",
+          "name_hi": "मान सिंह 2",
           "name_en": "Man Singh 2",
           "reign_start": 1922,
           "reign_end": 1949,

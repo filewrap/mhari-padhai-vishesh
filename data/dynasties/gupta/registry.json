@@ -43,7 +43,7 @@
       "persons": [
         {
           "id": "chandragupta-i",
-          "name_hi": "चंद्रगुप्त प्रथम",
+          "name_hi": "चंद्रगुप्त 1",
           "name_en": "Chandragupta 1",
           "reign_start": "c.319",
           "reign_end": "c.335",
@@ -59,7 +59,7 @@
         },
         {
           "id": "chandragupta-ii",
-          "name_hi": "चंद्रगुप्त द्वितीय विक्रमादित्य",
+          "name_hi": "चंद्रगुप्त 2 विक्रमादित्य",
           "name_en": "Chandragupta 2 Vikramaditya",
           "reign_start": "c.375",
           "reign_end": "c.415",
@@ -67,7 +67,7 @@
         },
         {
           "id": "kumaragupta-i",
-          "name_hi": "कुमारगुप्त प्रथम",
+          "name_hi": "कुमारगुप्त 1",
           "name_en": "Kumaragupta 1",
           "reign_start": "c.415",
           "reign_end": "c.455",
@@ -91,7 +91,7 @@
         },
         {
           "id": "kumaragupta-ii",
-          "name_hi": "कुमारगुप्त द्वितीय",
+          "name_hi": "कुमारगुप्त 2",
           "name_en": "Kumaragupta 2",
           "reign_start": "c.473",
           "reign_end": "c.476",
@@ -115,7 +115,7 @@
         },
         {
           "id": "kumaragupta-iii",
-          "name_hi": "कुमारगुप्त तृतीय",
+          "name_hi": "कुमारगुप्त 3",
           "name_en": "Kumaragupta 3",
           "reign_start": "c.530",
           "reign_end": "c.540",
@@ -207,7 +207,7 @@
         },
         {
           "id": "jivitagupta-i",
-          "name_hi": "जीवितगुप्त प्रथम",
+          "name_hi": "जीवितगुप्त 1",
           "name_en": "Jivitagupta 1",
           "reign_start": "",
           "reign_end": "",
@@ -255,7 +255,7 @@
         },
         {
           "id": "devagupta-ii",
-          "name_hi": "देवगुप्त द्वितीय",
+          "name_hi": "देवगुप्त 2",
           "name_en": "Devagupta 2",
           "reign_start": "",
           "reign_end": "",
@@ -271,7 +271,7 @@
         },
         {
           "id": "jivitagupta-ii",
-          "name_hi": "जीवितगुप्त द्वितीय",
+          "name_hi": "जीवितगुप्त 2",
           "name_en": "Jivitagupta 2",
           "reign_start": "",
           "reign_end": "c.750",

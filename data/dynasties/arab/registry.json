@@ -17,7 +17,7 @@
       "persons": [
         {
           "id": "muawiya-i",
-          "name_hi": "मुआविया प्रथम",
+          "name_hi": "मुआविया 1",
           "name_en": "Mu'awiya 1",
           "reign_start": 661,
           "reign_end": 680,
@@ -25,7 +25,7 @@
         },
         {
           "id": "yazid-i",
-          "name_hi": "यज़ीद प्रथम",
+          "name_hi": "यज़ीद 1",
           "name_en": "Yazid 1",
           "reign_start": 680,
           "reign_end": 683,
@@ -33,7 +33,7 @@
         },
         {
           "id": "muawiya-ii",
-          "name_hi": "मुआविया द्वितीय",
+          "name_hi": "मुआविया 2",
           "name_en": "Mu'awiya 2",
           "reign_start": 683,
           "reign_end": 684,
@@ -41,7 +41,7 @@
         },
         {
           "id": "marwan-i",
-          "name_hi": "मरवान प्रथम",
+          "name_hi": "मरवान 1",
           "name_en": "Marwan 1",
           "reign_start": 684,
           "reign_end": 685,
@@ -57,7 +57,7 @@
         },
         {
           "id": "al-walid-i",
-          "name_hi": "अल-वलीद प्रथम",
+          "name_hi": "अल-वलीद 1",
           "name_en": "al-Walid 1",
           "reign_start": 705,
           "reign_end": 715,
@@ -73,7 +73,7 @@
         },
         {
           "id": "umar-ii",
-          "name_hi": "उमर द्वितीय",
+          "name_hi": "उमर 2",
           "name_en": "Umar 2",
           "reign_start": 717,
           "reign_end": 720,
@@ -81,7 +81,7 @@
         },
         {
           "id": "yazid-ii",
-          "name_hi": "यज़ीद द्वितीय",
+          "name_hi": "यज़ीद 2",
           "name_en": "Yazid 2",
           "reign_start": 720,
           "reign_end": 724,
@@ -97,7 +97,7 @@
         },
         {
           "id": "al-walid-ii",
-          "name_hi": "अल-वलीद द्वितीय",
+          "name_hi": "अल-वलीद 2",
           "name_en": "al-Walid 2",
           "reign_start": 743,
           "reign_end": 744,
@@ -105,7 +105,7 @@
         },
         {
           "id": "yazid-iii",
-          "name_hi": "यज़ीद तृतीय",
+          "name_hi": "यज़ीद 3",
           "name_en": "Yazid 3",
           "reign_start": 744,
           "reign_end": 744,
@@ -121,7 +121,7 @@
         },
         {
           "id": "marwan-ii",
-          "name_hi": "मरवान द्वितीय",
+          "name_hi": "मरवान 2",
           "name_en": "Marwan 2",
           "reign_start": 744,
           "reign_end": 750,

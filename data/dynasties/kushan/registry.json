@@ -49,7 +49,7 @@
         },
         {
           "id": "kanishka-1",
-          "name_hi": "कनिष्क प्रथम",
+          "name_hi": "कनिष्क 1",
           "name_en": "Kanishka 1",
           "reign_start": "127 CE",
           "reign_end": "c. 150 CE",
@@ -65,7 +65,7 @@
         },
         {
           "id": "vasudeva-1",
-          "name_hi": "वासुदेव प्रथम",
+          "name_hi": "वासुदेव 1",
           "name_en": "Vasudeva 1",
           "reign_start": "c. 190 CE",
           "reign_end": "c. 230 CE",
@@ -73,7 +73,7 @@
         },
         {
           "id": "kanishka-2",
-          "name_hi": "कनिष्क द्वितीय",
+          "name_hi": "कनिष्क 2",
           "name_en": "Kanishka 2",
           "reign_start": "c. 230 CE",
           "reign_end": "c. 247 CE",
@@ -99,7 +99,7 @@
       "persons": [
         {
           "id": "kanishka-3",
-          "name_hi": "कनिष्क तृतीय",
+          "name_hi": "कनिष्क 3",
           "name_en": "Kanishka 3",
           "reign_start": "c. 267 CE",
           "reign_end": "c. 270 CE",
@@ -107,7 +107,7 @@
         },
         {
           "id": "vasudeva-2",
-          "name_hi": "वासुदेव द्वितीय",
+          "name_hi": "वासुदेव 2",
           "name_en": "Vasudeva 2",
           "reign_start": "c. 270 CE",
           "reign_end": "c. 300 CE",

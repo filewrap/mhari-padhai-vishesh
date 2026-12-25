@@ -251,7 +251,7 @@
       "persons": [
         {
           "id": "dharam-pal-ii",
-          "name_hi": "धर्म पाल द्वितीय",
+          "name_hi": "धर्म पाल 2",
           "name_en": "Dharam Pal 2",
           "reign_start": "1655",
           "reign_end": "1674",
@@ -267,7 +267,7 @@
         },
         {
           "id": "kunwar-pal-ii",
-          "name_hi": "कुंवर पाल द्वितीय",
+          "name_hi": "कुंवर पाल 2",
           "name_en": "Kunwar Pal 2",
           "reign_start": "1688",
           "reign_end": "1724",
@@ -363,7 +363,7 @@
         },
         {
           "id": "arjun-pal-ii",
-          "name_hi": "अर्जुन पाल द्वितीय",
+          "name_hi": "अर्जुन पाल 2",
           "name_en": "Arjun Pal 2",
           "reign_start": "1876",
           "reign_end": "1886",

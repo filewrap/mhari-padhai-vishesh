@@ -17,7 +17,7 @@
       "persons": [
         {
           "id": "nagabhata-1",
-          "name_hi": "नागभट्ट प्रथम",
+          "name_hi": "नागभट्ट 1",
           "name_en": "Nagabhata 1",
           "reign_start": 730,
           "reign_end": 760,
@@ -49,7 +49,7 @@
         },
         {
           "id": "nagabhata-2",
-          "name_hi": "नागभट्ट द्वितीय",
+          "name_hi": "नागभट्ट 2",
           "name_en": "Nagabhata 2",
           "reign_start": 800,
           "reign_end": 833,
@@ -65,7 +65,7 @@
         },
         {
           "id": "mihira-bhoja",
-          "name_hi": "मिहिर भोज (भोज प्रथम)",
+          "name_hi": "मिहिर भोज (भोज 1)",
           "name_en": "Mihira Bhoja (Bhoja 1)",
           "reign_start": 836,
           "reign_end": 885,
@@ -73,7 +73,7 @@
         },
         {
           "id": "mahendrapala-1",
-          "name_hi": "महेंद्रपाल प्रथम",
+          "name_hi": "महेंद्रपाल 1",
           "name_en": "Mahendrapala 1",
           "reign_start": 885,
           "reign_end": 910,
@@ -81,7 +81,7 @@
         },
         {
           "id": "bhoja-2",
-          "name_hi": "भोज द्वितीय",
+          "name_hi": "भोज 2",
           "name_en": "Bhoja 2",
           "reign_start": 910,
           "reign_end": 913,
@@ -89,7 +89,7 @@
         },
         {
           "id": "mahipala-1",
-          "name_hi": "महिपाल प्रथम",
+          "name_hi": "महिपाल 1",
           "name_en": "Mahipala 1",
           "reign_start": 913,
           "reign_end": 944,
@@ -97,7 +97,7 @@
         },
         {
           "id": "mahendrapala-2",
-          "name_hi": "महेंद्रपाल द्वितीय",
+          "name_hi": "महेंद्रपाल 2",
           "name_en": "Mahendrapala 2",
           "reign_start": 944,
           "reign_end": 948,
@@ -113,7 +113,7 @@
         },
         {
           "id": "vinayakapala-2",
-          "name_hi": "विनायकपाल द्वितीय",
+          "name_hi": "विनायकपाल 2",
           "name_en": "Vinayakapala 2",
           "reign_start": 954,
           "reign_end": 955,
@@ -121,7 +121,7 @@
         },
         {
           "id": "mahipala-2",
-          "name_hi": "महिपाल द्वितीय",
+          "name_hi": "महिपाल 2",
           "name_en": "Mahipala 2",
           "reign_start": 955,
           "reign_end": 956,
@@ -129,7 +129,7 @@
         },
         {
           "id": "vijayapala-2",
-          "name_hi": "विजयपाल द्वितीय",
+          "name_hi": "विजयपाल 2",
           "name_en": "Vijayapala 2",
           "reign_start": 956,
           "reign_end": 960,

@@ -25,7 +25,7 @@
         },
         {
           "id": "vairisimha-1",
-          "name_hi": "वैरिसिंह प्रथम",
+          "name_hi": "वैरिसिंह 1",
           "name_en": "Vairisimha 1",
           "reign_start": "early 9th c.",
           "reign_end": "",
@@ -33,7 +33,7 @@
         },
         {
           "id": "siyaka-1",
-          "name_hi": "सीयक प्रथम",
+          "name_hi": "सीयक 1",
           "name_en": "Siyaka 1",
           "reign_start": "mid-9th c.",
           "reign_end": "",
@@ -41,7 +41,7 @@
         },
         {
           "id": "vakpatiraja-1",
-          "name_hi": "वाक्पतिराज प्रथम",
+          "name_hi": "वाक्पतिराज 1",
           "name_en": "Vakpatiraja 1",
           "reign_start": "late 9th c.",
           "reign_end": "early 10th c.",
@@ -49,7 +49,7 @@
         },
         {
           "id": "vairisimha-2",
-          "name_hi": "वैरिसिंह द्वितीय",
+          "name_hi": "वैरिसिंह 2",
           "name_en": "Vairisimha 2",
           "reign_start": "mid-10th c.",
           "reign_end": "",
@@ -57,7 +57,7 @@
         },
         {
           "id": "siyaka-2",
-          "name_hi": "सीयक द्वितीय (हर्ष)",
+          "name_hi": "सीयक 2 (हर्ष)",
           "name_en": "Siyaka 2 (Harsha)",
           "reign_start": "c.948",
           "reign_end": "972",
@@ -65,7 +65,7 @@
         },
         {
           "id": "munja",
-          "name_hi": "वाक्पतिराज द्वितीय (मुञ्ज)",
+          "name_hi": "वाक्पतिराज 2 (मुञ्ज)",
           "name_en": "Vakpatiraja 2 (Munja)",
           "reign_start": "c.972",
           "reign_end": "c.994-998",
@@ -89,7 +89,7 @@
         },
         {
           "id": "jayasimha-1",
-          "name_hi": "जयसिंह प्रथम",
+          "name_hi": "जयसिंह 1",
           "name_en": "Jayasimha 1",
           "reign_start": "c.1055",
           "reign_end": "c.1070",
@@ -129,7 +129,7 @@
         },
         {
           "id": "jayavarman-1",
-          "name_hi": "जयवर्मन प्रथम",
+          "name_hi": "जयवर्मन 1",
           "name_en": "Jayavarman 1",
           "reign_start": "c.1142",
           "reign_end": "c.1143",
@@ -153,7 +153,7 @@
         },
         {
           "id": "arjunavarman-1",
-          "name_hi": "अर्जुनवर्मन प्रथम",
+          "name_hi": "अर्जुनवर्मन 1",
           "name_en": "Arjunavarman 1",
           "reign_start": "c.1210",
           "reign_end": "c.1215",
@@ -177,7 +177,7 @@
         },
         {
           "id": "jayavarman-2",
-          "name_hi": "जयवर्मन द्वितीय",
+          "name_hi": "जयवर्मन 2",
           "name_en": "Jayavarman 2",
           "reign_start": "c.1255",
           "reign_end": "c.1274",
@@ -185,7 +185,7 @@
         },
         {
           "id": "arjunavarman-2",
-          "name_hi": "अर्जुनवर्मन द्वितीय",
+          "name_hi": "अर्जुनवर्मन 2",
           "name_en": "Arjunavarman 2",
           "reign_start": "c.1274",
           "reign_end": "c.1285",
@@ -193,7 +193,7 @@
         },
         {
           "id": "bhoja-2",
-          "name_hi": "भोज द्वितीय",
+          "name_hi": "भोज 2",
           "name_en": "Bhoja 2",
           "reign_start": "c.1285",
           "reign_end": "c.1301",
@@ -307,7 +307,7 @@
         },
         {
           "id": "vikramasimha-1",
-          "name_hi": "विक्रमसिंह प्रथम",
+          "name_hi": "विक्रमसिंह 1",
           "name_en": "Vikramasimha 1",
           "reign_start": "c.1115",
           "reign_end": "c.1145",
@@ -347,7 +347,7 @@
         },
         {
           "id": "krishnadeva-3",
-          "name_hi": "कृष्णदेव तृतीय",
+          "name_hi": "कृष्णदेव 3",
           "name_en": "Krishnadeva 3",
           "reign_start": "mid-13th c.",
           "reign_end": "",
@@ -363,7 +363,7 @@
         },
         {
           "id": "vikramasimha-2",
-          "name_hi": "विक्रमसिंह द्वितीय",
+          "name_hi": "विक्रमसिंह 2",
           "name_en": "Vikramasimha 2",
           "reign_start": "",
           "reign_end": "1299 (attested)",

@@ -17,7 +17,7 @@
       "persons": [
         {
           "id": "madho-singh-i",
-          "name_hi": "माधो सिंह प्रथम",
+          "name_hi": "माधो सिंह 1",
           "name_en": "Madho Singh 1",
           "reign_start": "c.1696 (service); Faujdar after 1707",
           "reign_end": "c.1740",
@@ -25,7 +25,7 @@
         },
         {
           "id": "madan-singh-i",
-          "name_hi": "मदन सिंह प्रथम",
+          "name_hi": "मदन सिंह 1",
           "name_en": "Madan Singh 1",
           "reign_start": "c.1740",
           "reign_end": "c.1753",
@@ -41,7 +41,7 @@
         },
         {
           "id": "zalim-singh-i",
-          "name_hi": "ज़ालिम सिंह प्रथम",
+          "name_hi": "ज़ालिम सिंह 1",
           "name_en": "Zalim Singh 1",
           "reign_start": "1758 (Faujdar); regent/de facto ruler 17 Jan 1771",
           "reign_end": "1824 (15 June; 1823 in Shastri - disputed)",
@@ -49,7 +49,7 @@
         },
         {
           "id": "madho-singh-ii",
-          "name_hi": "माधो सिंह द्वितीय",
+          "name_hi": "माधो सिंह 2",
           "name_en": "Madho Singh 2",
           "reign_start": "1820 acting; 1824 formal",
           "reign_end": "1834",
@@ -57,7 +57,7 @@
         },
         {
           "id": "madan-singh-ii",
-          "name_hi": "मदन सिंह द्वितीय",
+          "name_hi": "मदन सिंह 2",
           "name_en": "Madan Singh 2",
           "reign_start": "26 Feb 1834 (Musahib-i-Ala, Kota)",
           "reign_end": "27 Apr 1838 (Kota office); then Jhalawar ruler",
@@ -75,7 +75,7 @@
       "persons": [
         {
           "id": "madan-singh-ii",
-          "name_hi": "मदन सिंह द्वितीय",
+          "name_hi": "मदन सिंह 2",
           "name_en": "Madan Singh 2",
           "reign_start": "8 Apr 1838",
           "reign_end": "1845",
@@ -91,7 +91,7 @@
         },
         {
           "id": "zalim-singh-ii",
-          "name_hi": "ज़ालिम सिंह द्वितीय",
+          "name_hi": "ज़ालिम सिंह 2",
           "name_en": "Zalim Singh 2",
           "reign_start": "1875 (installed 24 June 1876; regency to 21 Feb 1884)",
           "reign_end": "22 Mar 1896 (deposed)",

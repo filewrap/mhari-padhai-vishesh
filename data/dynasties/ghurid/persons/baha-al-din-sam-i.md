@@ -1,6 +1,6 @@
 ---
 id: "baha-al-din-sam-i"
-name_hi: "बहाउद्दीन साम प्रथम"
+name_hi: "बहाउद्दीन साम 1"
 name_en: "Baha al-Din Sam 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "ghurid"
@@ -25,7 +25,7 @@ sources:
   - "https://en.wikipedia.org/wiki/Baha_al-Din_Sam_I"
 ---
 
-# बहाउद्दीन साम प्रथम
+# बहाउद्दीन साम 1
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला।

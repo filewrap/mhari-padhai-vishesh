@@ -9,12 +9,12 @@ reign_start: "लगभग 222"
 reign_end: "लगभग 222"
 reign_years: "लगभग एक वर्ष से कम या एक ही वर्ष में ज्ञात"
 capital_hi: "उज्जैन, अनुमानित"
-father: "रुद्रसेन प्रथम"
+father: "रुद्रसेन 1"
 mother: "अज्ञात"
 spouse: []
 sons: []
 daughters: []
-predecessor: "रुद्रसेन प्रथम"
+predecessor: "रुद्रसेन 1"
 successor: "संघदामन"
 verified: true
 sources: ["https://coinindia.com/WK-Legends.pdf", "https://en.wikipedia.org/wiki/List_of_Indo-Scythian_dynasties_and_rulers", "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_27/032581/350", "https://www.whatisindia.com/inscriptions/earlyguptakings/politicalhistory53.html", "https://esnible.github.io/jons/ONS_203.html", "http://okgw.hmlibrary.ac.in:8080/jspui/bitstream/123456789/448/8/08_chapter%202.pdf"]
@@ -25,14 +25,14 @@ sources: ["https://coinindia.com/WK-Legends.pdf", "https://en.wikipedia.org/wiki
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
 - जन्म: अज्ञात।
-- पिता: रुद्रसेन प्रथम।
+- पिता: रुद्रसेन 1।
 - माता: अज्ञात, प्रमाण नहीं मिला।
 - पत्नी/पति: अज्ञात, प्रमाण नहीं मिला।
 - पुत्र: अज्ञात।
 - पुत्री: अज्ञात।
-- पूर्ववर्ती शासक: रुद्रसेन प्रथम।
+- पूर्ववर्ती शासक: रुद्रसेन 1।
 - उत्तराधिकारी: संघदामन।
-- ये रुद्रसेन प्रथम के पुत्र थे। सिक्के के पितृनाम-लेख से पिता का नाम ज्ञात होता है। ये दामसेन के पुत्र नहीं थे।
+- ये रुद्रसेन 1 के पुत्र थे। सिक्के के पितृनाम-लेख से पिता का नाम ज्ञात होता है। ये दामसेन के पुत्र नहीं थे।
 
 ## शासनकाल
 - कब से कब तक: सूची अनुसार लगभग 222 ईस्वी से लगभग 222 ईस्वी तक। तिथियां सिक्कों पर लिखे शक वर्षों से निकाली जाती हैं, इसलिए लगभग हैं।

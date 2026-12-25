@@ -166,9 +166,10 @@
       "id": "indo-greek",
       "name_hi": "हिंद-यवन",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 36
+      "person_count": 36,
+      "person_files": 36
     },
     {
       "id": "shaka",

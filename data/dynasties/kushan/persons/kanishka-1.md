@@ -1,6 +1,6 @@
 ---
 id: "kanishka-1"
-name_hi: "कनिष्क प्रथम"
+name_hi: "कनिष्क 1"
 name_en: "Kanishka 1"
 childhood_name_hi: "अज्ञात"
 dynasty: "kushan"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.iranicaonline.org/articles/kushan-dynasty-i-history/?generate_pdf=1", "https://en.wikipedia.org/wiki/Kanishka_the_Great", "https://en.wikipedia.org/wiki/Rabatak_inscription", "https://en.wikipedia.org/wiki/Surkh_Kotal", "https://www.britishmuseum.org/collection/object/C_IOC-289?selectedImageId=783671001", "https://bssspublications.com/PublishedPaper/Publish_752.pdf"]
 ---
 
-# कनिष्क प्रथम
+# कनिष्क 1
 
 ## परिचय
 - बचपन का नाम: अज्ञात। खोतान या कश्मीर में जन्म के पुराने मत रबातक वंशावली के बाद स्वीकार नहीं किए जाते।

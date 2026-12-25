@@ -189,7 +189,7 @@
       "persons": [
         {
           "id": "singhandev-i",
-          "name_hi": "सिंहनदेव प्रथम",
+          "name_hi": "सिंहनदेव 1",
           "name_en": "Singhandev 1",
           "reign_start": "",
           "reign_end": "",
@@ -197,7 +197,7 @@
         },
         {
           "id": "singhandev-ii",
-          "name_hi": "सिंहनदेव द्वितीय",
+          "name_hi": "सिंहनदेव 2",
           "name_en": "Singhandev 2 / Sujan Deo",
           "reign_start": "1505",
           "reign_end": "1524",

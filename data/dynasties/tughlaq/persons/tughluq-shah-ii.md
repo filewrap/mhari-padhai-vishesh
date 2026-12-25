@@ -1,6 +1,6 @@
 ---
 id: "tughluq-shah-ii"
-name_hi: "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय"
+name_hi: "ग़ियासुद्दीन तुग़लक़ शाह 2"
 name_en: "Ghiyath al-Din Tughluq Shah 2"
 childhood_name_hi: "तुग़लक़ ख़ान"
 dynasty: "tughlaq"
@@ -20,10 +20,10 @@ verified: true
 sources: ["https://www.historymarg.com/2023/11/successors-of-firuz-shah-tughluq.html", "https://en.wikipedia.org/wiki/Tughluq_Khan", "https://archive.org/stream/in.ernet.dli.2015.63388/2015.63388.The-History-Of-India-Voliv_djvu.txt", "https://en.banglapedia.org/index.php/Tarikh-i-Mubarakshahi", "https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/"]
 ---
 
-# ग़ियासुद्दीन तुग़लक़ शाह द्वितीय
+# ग़ियासुद्दीन तुग़लक़ शाह 2
 
 ## परिचय
-- बचपन का नाम: सिंहासन से पहले का नाम तुग़लक़ ख़ान था; सिंहासन पर ग़ियासुद्दीन तुग़लक़ शाह द्वितीय उपाधि ली। अलग बाल-नाम का प्रमाण नहीं मिला।
+- बचपन का नाम: सिंहासन से पहले का नाम तुग़लक़ ख़ान था; सिंहासन पर ग़ियासुद्दीन तुग़लक़ शाह 2 उपाधि ली। अलग बाल-नाम का प्रमाण नहीं मिला।
 - जन्म: तिथि और स्थान ज्ञात नहीं। इतिवृत्त उन्हें युवा और अनुभवहीन कहते हैं, परंतु आयु नहीं देते।
 - पिता: फ़तह ख़ान, पहले नियत उत्तराधिकारी, जिनकी मृत्यु फ़िरोज़ शाह से पहले हो गई थी। फ़तेह खान फ़िरोज़ के पुत्र थे या पौत्र (फ़िरोज़ खान के पुत्र), यह विवादित है।
 - माता: ज्ञात नहीं।

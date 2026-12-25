@@ -14,8 +14,8 @@ mother: "अज्ञात"
 spouse: []
 sons: []
 daughters: []
-predecessor: "यशोदामन प्रथम"
-successor: "दामजदश्री तृतीय"
+predecessor: "यशोदामन 1"
+successor: "दामजदश्री 3"
 verified: true
 sources: ["https://coinindia.com/WK-Legends.pdf", "https://en.wikipedia.org/wiki/List_of_Indo-Scythian_dynasties_and_rulers", "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_27/032581/350", "https://www.whatisindia.com/inscriptions/earlyguptakings/politicalhistory53.html", "https://en.wikipedia.org/wiki/Vijayasena", "https://indike.org/pramana/ins.general.majumdar-altekar-1946.c9"]
 ---
@@ -30,8 +30,8 @@ sources: ["https://coinindia.com/WK-Legends.pdf", "https://en.wikipedia.org/wiki
 - पत्नी/पति: अज्ञात, प्रमाण नहीं मिला।
 - पुत्र: अज्ञात।
 - पुत्री: अज्ञात।
-- पूर्ववर्ती शासक: यशोदामन प्रथम।
-- उत्तराधिकारी: दामजदश्री तृतीय।
+- पूर्ववर्ती शासक: यशोदामन 1।
+- उत्तराधिकारी: दामजदश्री 3।
 - ये दामसेन के पुत्र थे। सिक्के के पितृनाम-लेख में स्पष्ट आता है कि ये महाक्षत्रप दामसेन के पुत्र महाक्षत्रप विजयसेन हैं।
 
 ## शासनकाल
@@ -74,7 +74,7 @@ sources: ["https://coinindia.com/WK-Legends.pdf", "https://en.wikipedia.org/wiki
 - समाधि/छतरी: कोई ज्ञात नहीं।
 
 ## विवादित बातें और किंवदंतियां
-- ईश्वरदत्त का काल सबसे बड़ा विवाद है। इनके पुत्र शासक हुए या नहीं और पुत्रियों का विवाह कहां हुआ, इसका प्रमाण नहीं मिला। उत्तराधिकारी इनके भाई दामजदश्री तृतीय बने।
+- ईश्वरदत्त का काल सबसे बड़ा विवाद है। इनके पुत्र शासक हुए या नहीं और पुत्रियों का विवाह कहां हुआ, इसका प्रमाण नहीं मिला। उत्तराधिकारी इनके भाई दामजदश्री 3 बने।
 - इनसे जुड़ी कोई विश्वसनीय किंवदंती प्रमाण के रूप में नहीं मिली। विक्रमादित्य द्वारा शक-पराजय की परंपरा इस शासक से नहीं जोड़ी जा सकती।
 
 ## स्रोत

@@ -49,7 +49,7 @@
         },
         {
           "id": "minto-1",
-          "name_hi": "लॉर्ड मिंटो प्रथम",
+          "name_hi": "लॉर्ड मिंटो 1",
           "name_en": "Lord Minto 1",
           "reign_start": 1807,
           "reign_end": 1813,
@@ -97,7 +97,7 @@
         },
         {
           "id": "hardinge-1",
-          "name_hi": "लॉर्ड हार्डिंग प्रथम",
+          "name_hi": "लॉर्ड हार्डिंग 1",
           "name_en": "Lord Hardinge 1",
           "reign_start": 1844,
           "reign_end": 1848,
@@ -121,7 +121,7 @@
         },
         {
           "id": "elgin-1",
-          "name_hi": "लॉर्ड एल्गिन प्रथम",
+          "name_hi": "लॉर्ड एल्गिन 1",
           "name_en": "Lord Elgin 1",
           "reign_start": 1862,
           "reign_end": 1863,
@@ -185,7 +185,7 @@
         },
         {
           "id": "elgin-2",
-          "name_hi": "लॉर्ड एल्गिन द्वितीय",
+          "name_hi": "लॉर्ड एल्गिन 2",
           "name_en": "Lord Elgin 2",
           "reign_start": 1894,
           "reign_end": 1899,
@@ -201,7 +201,7 @@
         },
         {
           "id": "minto-2",
-          "name_hi": "लॉर्ड मिंटो द्वितीय",
+          "name_hi": "लॉर्ड मिंटो 2",
           "name_en": "Lord Minto 2",
           "reign_start": 1905,
           "reign_end": 1910,
@@ -209,7 +209,7 @@
         },
         {
           "id": "hardinge-2",
-          "name_hi": "लॉर्ड हार्डिंग द्वितीय",
+          "name_hi": "लॉर्ड हार्डिंग 2",
           "name_en": "Lord Hardinge 2",
           "reign_start": 1910,
           "reign_end": 1916,

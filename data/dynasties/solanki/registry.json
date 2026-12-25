@@ -17,7 +17,7 @@
       "persons": [
         {
           "id": "mularaja-i",
-          "name_hi": "मूलराज प्रथम",
+          "name_hi": "मूलराज 1",
           "name_en": "Mularaja 1",
           "reign_start": "c.940",
           "reign_end": "c.995",
@@ -49,7 +49,7 @@
         },
         {
           "id": "bhima-i",
-          "name_hi": "भीमदेव प्रथम",
+          "name_hi": "भीमदेव 1",
           "name_en": "Bhima 1",
           "reign_start": "c.1022",
           "reign_end": "c.1064",
@@ -57,7 +57,7 @@
         },
         {
           "id": "karna-i",
-          "name_hi": "कर्ण प्रथम",
+          "name_hi": "कर्ण 1",
           "name_en": "Karna 1",
           "reign_start": "c.1064",
           "reign_end": "c.1092",
@@ -89,7 +89,7 @@
         },
         {
           "id": "mularaja-ii",
-          "name_hi": "मूलराज द्वितीय",
+          "name_hi": "मूलराज 2",
           "name_en": "Mularaja 2",
           "reign_start": "c.1175",
           "reign_end": "c.1178",
@@ -97,7 +97,7 @@
         },
         {
           "id": "bhima-ii",
-          "name_hi": "भीमदेव द्वितीय",
+          "name_hi": "भीमदेव 2",
           "name_en": "Bhima 2",
           "reign_start": "c.1178",
           "reign_end": "c.1240",
@@ -155,7 +155,7 @@
         },
         {
           "id": "karna-ii",
-          "name_hi": "कर्णदेव द्वितीय",
+          "name_hi": "कर्णदेव 2",
           "name_en": "Karna 2",
           "reign_start": "c.1296",
           "reign_end": "c.1304",

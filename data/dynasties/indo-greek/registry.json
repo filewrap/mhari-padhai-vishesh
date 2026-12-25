@@ -17,7 +17,7 @@
       "persons": [
         {
           "id": "demetrius-i",
-          "name_hi": "देमेत्रियस प्रथम",
+          "name_hi": "देमेत्रियस 1",
           "name_en": "Demetrius 1",
           "reign_start": "c. 200 BCE",
           "reign_end": "c. 180/170 BCE",
@@ -47,7 +47,7 @@
         },
         {
           "id": "apollodotus-i",
-          "name_hi": "अपोलोडोटस प्रथम",
+          "name_hi": "अपोलोडोटस 1",
           "name_en": "Apollodotus 1",
           "reign_start": "c. 180 BCE",
           "reign_end": "c. 160 BCE",
@@ -57,7 +57,7 @@
         },
         {
           "id": "antimachus-ii",
-          "name_hi": "अंतिमाखस द्वितीय",
+          "name_hi": "अंतिमाखस 2",
           "name_en": "Antimachus 2 Nikephoros",
           "reign_start": "c. 174/160 BCE",
           "reign_end": "c. 165/155 BCE",
@@ -67,7 +67,7 @@
         },
         {
           "id": "demetrius-ii",
-          "name_hi": "देमेत्रियस द्वितीय",
+          "name_hi": "देमेत्रियस 2",
           "name_en": "Demetrius 2",
           "reign_start": "c. 175/155 BCE",
           "reign_end": "c. 170/150 BCE",
@@ -77,7 +77,7 @@
         },
         {
           "id": "menander-i",
-          "name_hi": "मेनांडर प्रथम (मिलिंद)",
+          "name_hi": "मेनांडर 1 (मिलिंद)",
           "name_en": "Menander 1 Soter",
           "reign_start": "c. 165/155 BCE",
           "reign_end": "c. 130 BCE",
@@ -97,7 +97,7 @@
         },
         {
           "id": "strato-i",
-          "name_hi": "स्त्रातो प्रथम",
+          "name_hi": "स्त्रातो 1",
           "name_en": "Strato 1",
           "reign_start": "c. 130/125 BCE",
           "reign_end": "c. 110 BCE",
@@ -107,7 +107,7 @@
         },
         {
           "id": "heliokles-ii",
-          "name_hi": "हेलिओक्लीस द्वितीय",
+          "name_hi": "हेलिओक्लीस 2",
           "name_en": "Heliokles 2",
           "reign_start": "c. 110 BCE",
           "reign_end": "c. 100 BCE",
@@ -127,7 +127,7 @@
         },
         {
           "id": "demetrius-iii",
-          "name_hi": "देमेत्रियस तृतीय",
+          "name_hi": "देमेत्रियस 3",
           "name_en": "Demetrius 3 Aniketos",
           "reign_start": "c. 100 BCE",
           "reign_end": "c. 100 BCE",
@@ -137,7 +137,7 @@
         },
         {
           "id": "apollodotus-ii",
-          "name_hi": "अपोलोडोटस द्वितीय",
+          "name_hi": "अपोलोडोटस 2",
           "name_en": "Apollodotus 2",
           "reign_start": "c. 80 BCE",
           "reign_end": "c. 65 BCE",
@@ -157,7 +157,7 @@
         },
         {
           "id": "zoilos-ii",
-          "name_hi": "ज़ोइलोस द्वितीय",
+          "name_hi": "ज़ोइलोस 2",
           "name_en": "Zoilos 2",
           "reign_start": "c. 55 BCE",
           "reign_end": "c. 35 BCE",
@@ -177,7 +177,7 @@
         },
         {
           "id": "strato-ii",
-          "name_hi": "स्त्रातो द्वितीय",
+          "name_hi": "स्त्रातो 2",
           "name_en": "Strato 2",
           "reign_start": "c. 25 BCE",
           "reign_end": "c. 10 CE",
@@ -187,7 +187,7 @@
         },
         {
           "id": "strato-iii",
-          "name_hi": "स्त्रातो तृतीय",
+          "name_hi": "स्त्रातो 3",
           "name_en": "Strato 3",
           "reign_start": "c. 25 BCE",
           "reign_end": "c. 10 CE",
@@ -207,7 +207,7 @@
       "persons": [
         {
           "id": "zoilos-i",
-          "name_hi": "ज़ोइलोस प्रथम",
+          "name_hi": "ज़ोइलोस 1",
           "name_en": "Zoilos 1",
           "reign_start": "c. 130 BCE",
           "reign_end": "c. 120 BCE",
@@ -337,7 +337,7 @@
         },
         {
           "id": "menander-ii",
-          "name_hi": "मेनांडर द्वितीय",
+          "name_hi": "मेनांडर 2",
           "name_en": "Menander 2 Dikaios",
           "reign_start": "c. 90 BCE (Senior: c. 65 BCE)",
           "reign_end": "c. 85 BCE",

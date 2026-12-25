@@ -17,7 +17,7 @@
       "persons": [
         {
           "id": "malhar-rao-holkar-1",
-          "name_hi": "मल्हार राव होलकर प्रथम",
+          "name_hi": "मल्हार राव होलकर 1",
           "name_en": "Malhar Rao Holkar 1",
           "reign_start": "1731/32",
           "reign_end": "1766",
@@ -41,7 +41,7 @@
         },
         {
           "id": "tukoji-rao-holkar-1",
-          "name_hi": "तुकोजी राव होलकर प्रथम",
+          "name_hi": "तुकोजी राव होलकर 1",
           "name_en": "Tukoji Rao Holkar 1",
           "reign_start": "1795",
           "reign_end": "1797",
@@ -65,7 +65,7 @@
         },
         {
           "id": "yashwant-rao-holkar-1",
-          "name_hi": "यशवंत राव होलकर प्रथम",
+          "name_hi": "यशवंत राव होलकर 1",
           "name_en": "Yashwant Rao Holkar 1",
           "reign_start": "1806",
           "reign_end": "1811",
@@ -73,7 +73,7 @@
         },
         {
           "id": "malhar-rao-holkar-3",
-          "name_hi": "मल्हार राव होलकर तृतीय",
+          "name_hi": "मल्हार राव होलकर 3",
           "name_en": "Malhar Rao Holkar 3",
           "reign_start": "1811",
           "reign_end": "1833",
@@ -97,7 +97,7 @@
         },
         {
           "id": "khande-rao-holkar-2",
-          "name_hi": "खंडे राव होलकर द्वितीय",
+          "name_hi": "खंडे राव होलकर 2",
           "name_en": "Khande Rao Holkar 2",
           "reign_start": "1843",
           "reign_end": "1844",
@@ -105,7 +105,7 @@
         },
         {
           "id": "tukoji-rao-holkar-2",
-          "name_hi": "तुकोजी राव होलकर द्वितीय",
+          "name_hi": "तुकोजी राव होलकर 2",
           "name_en": "Tukoji Rao Holkar 2",
           "reign_start": "1844",
           "reign_end": "1886",
@@ -121,7 +121,7 @@
         },
         {
           "id": "tukoji-rao-holkar-3",
-          "name_hi": "तुकोजी राव होलकर तृतीय",
+          "name_hi": "तुकोजी राव होलकर 3",
           "name_en": "Tukoji Rao Holkar 3",
           "reign_start": "1903",
           "reign_end": "1926",
@@ -129,7 +129,7 @@
         },
         {
           "id": "yashwant-rao-holkar-2",
-          "name_hi": "यशवंत राव होलकर द्वितीय",
+          "name_hi": "यशवंत राव होलकर 2",
           "name_en": "Yashwant Rao Holkar 2",
           "reign_start": "1926",
           "reign_end": "1947",
@@ -163,7 +163,7 @@
         },
         {
           "id": "jankoji-scindia-1",
-          "name_hi": "जानकोजी सिंधिया प्रथम",
+          "name_hi": "जानकोजी सिंधिया 1",
           "name_en": "Jankoji Rao Scindia 1",
           "reign_start": "1755",
           "reign_end": "1761",
@@ -203,7 +203,7 @@
         },
         {
           "id": "jankoji-scindia-2",
-          "name_hi": "जानकोजी सिंधिया द्वितीय",
+          "name_hi": "जानकोजी सिंधिया 2",
           "name_en": "Jankoji Rao Scindia 2",
           "reign_start": "1827",
           "reign_end": "1843",

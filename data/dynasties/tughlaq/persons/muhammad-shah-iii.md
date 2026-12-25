@@ -1,6 +1,6 @@
 ---
 id: "muhammad-shah-iii"
-name_hi: "नासिरुद्दीन मुहम्मद शाह तृतीय"
+name_hi: "नासिरुद्दीन मुहम्मद शाह 3"
 name_en: "Nasir al-Din Muhammad Shah 3"
 childhood_name_hi: "मुहम्मद ख़ान (राजकुमार मुहम्मद)"
 dynasty: "tughlaq"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.historymarg.com/2023/11/successors-of-firuz-shah-tughluq.html", "https://en.wikipedia.org/wiki/Muhammad_Shah_III", "https://en.wikipedia.org/wiki/Muzaffar_Shah_I", "https://archive.org/stream/in.ernet.dli.2015.63388/2015.63388.The-History-Of-India-Voliv_djvu.txt", "https://www.chiefacoins.com/Database/Countries/Sultanate_of_Delhi.htm", "https://en.banglapedia.org/index.php/Tarikh-i-Mubarakshahi", "https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/", "https://en.wikipedia.org/wiki/Nagaur"]
 ---
 
-# नासिरुद्दीन मुहम्मद शाह तृतीय
+# नासिरुद्दीन मुहम्मद शाह 3
 
 ## परिचय
 - बचपन का नाम: राजकुमार मुहम्मद या मुहम्मद ख़ान; 1387 में पिता ने नासिरुद्दीन मुहम्मद शाह उपाधि दी, वही उपाधि 1390 में सिंहासन पर भी रही। अलग बाल-नाम का प्रमाण नहीं मिला।

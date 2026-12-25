@@ -97,7 +97,7 @@
         },
         {
           "id": "jagmal-i",
-          "name_hi": "राव जगमाल प्रथम",
+          "name_hi": "राव जगमाल 1",
           "name_en": "Rao Jagmal 1",
           "reign_start": 1483,
           "reign_end": 1523,
@@ -105,7 +105,7 @@
         },
         {
           "id": "akheraj-i",
-          "name_hi": "अखैराज प्रथम",
+          "name_hi": "अखैराज 1",
           "name_en": "Akheraj 1",
           "reign_start": 1523,
           "reign_end": 1533,
@@ -113,7 +113,7 @@
         },
         {
           "id": "rai-singh-i",
-          "name_hi": "रायसिंह प्रथम",
+          "name_hi": "रायसिंह 1",
           "name_en": "Rai Singh 1",
           "reign_start": 1533,
           "reign_end": 1543,
@@ -129,7 +129,7 @@
         },
         {
           "id": "udai-singh-i",
-          "name_hi": "उदयसिंह प्रथम",
+          "name_hi": "उदयसिंह 1",
           "name_en": "Udai Singh 1",
           "reign_start": 1553,
           "reign_end": 1562,
@@ -137,7 +137,7 @@
         },
         {
           "id": "man-singh-ii",
-          "name_hi": "मानसिंह द्वितीय",
+          "name_hi": "मानसिंह 2",
           "name_en": "Man Singh 2",
           "reign_start": 1562,
           "reign_end": 1572,
@@ -145,7 +145,7 @@
         },
         {
           "id": "surtan-i",
-          "name_hi": "सुरताण प्रथम",
+          "name_hi": "सुरताण 1",
           "name_en": "Surtan Singh 1",
           "reign_start": 1572,
           "reign_end": 1610,
@@ -153,7 +153,7 @@
         },
         {
           "id": "rai-singh-ii",
-          "name_hi": "रायसिंह द्वितीय",
+          "name_hi": "रायसिंह 2",
           "name_en": "Rai Singh 2",
           "reign_start": 1610,
           "reign_end": 1620,
@@ -161,7 +161,7 @@
         },
         {
           "id": "akheraj-ii",
-          "name_hi": "अखैराज द्वितीय",
+          "name_hi": "अखैराज 2",
           "name_en": "Akheraj 2",
           "reign_start": 1620,
           "reign_end": 1673,
@@ -169,7 +169,7 @@
         },
         {
           "id": "udai-singh-ii-regent",
-          "name_hi": "उदयसिंह द्वितीय (संरक्षक)",
+          "name_hi": "उदयसिंह 2 (संरक्षक)",
           "name_en": "Udai Singh 2 (regent)",
           "reign_start": 1673,
           "reign_end": 1676,
@@ -177,7 +177,7 @@
         },
         {
           "id": "varisal-i",
-          "name_hi": "वैरीसाल प्रथम",
+          "name_hi": "वैरीसाल 1",
           "name_en": "Varisal 1",
           "reign_start": 1673,
           "reign_end": 1697,
@@ -185,7 +185,7 @@
         },
         {
           "id": "surtan-ii",
-          "name_hi": "सुरताण द्वितीय",
+          "name_hi": "सुरताण 2",
           "name_en": "Surtan Singh 2",
           "reign_start": 1697,
           "reign_end": 1697,
@@ -201,7 +201,7 @@
         },
         {
           "id": "man-singh-iii",
-          "name_hi": "मानसिंह तृतीय",
+          "name_hi": "मानसिंह 3",
           "name_en": "Man Singh 3",
           "reign_start": 1705,
           "reign_end": 1749,
@@ -233,7 +233,7 @@
         },
         {
           "id": "bairisal-ii",
-          "name_hi": "वैरीसाल द्वितीय",
+          "name_hi": "वैरीसाल 2",
           "name_en": "Bairisal 2",
           "reign_start": 1782,
           "reign_end": 1809,
@@ -257,7 +257,7 @@
         },
         {
           "id": "umaid-singh-ii",
-          "name_hi": "उम्मेदसिंह द्वितीय",
+          "name_hi": "उम्मेदसिंह 2",
           "name_en": "Umaid Singh 2",
           "reign_start": 1862,
           "reign_end": 1875,

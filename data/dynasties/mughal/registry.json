@@ -49,7 +49,7 @@
         },
         {
           "id": "shah-jahan",
-          "name_hi": "शाहजहाँ प्रथम",
+          "name_hi": "शाहजहाँ 1",
           "name_en": "Shah Jahan 1",
           "reign_start": "1628",
           "reign_end": "1658",
@@ -57,7 +57,7 @@
         },
         {
           "id": "aurangzeb",
-          "name_hi": "औरंगज़ेब (आलमगीर प्रथम)",
+          "name_hi": "औरंगज़ेब (आलमगीर 1)",
           "name_en": "Aurangzeb (Alamgir 1)",
           "reign_start": "1658",
           "reign_end": "1707",
@@ -73,7 +73,7 @@
         },
         {
           "id": "bahadur-shah-i",
-          "name_hi": "बहादुर शाह प्रथम (शाह आलम प्रथम)",
+          "name_hi": "बहादुर शाह 1 (शाह आलम 1)",
           "name_en": "Bahadur Shah 1",
           "reign_start": "1707",
           "reign_end": "1712",
@@ -105,7 +105,7 @@
         },
         {
           "id": "shah-jahan-ii",
-          "name_hi": "शाहजहाँ द्वितीय (रफ़ी-उद-दौला)",
+          "name_hi": "शाहजहाँ 2 (रफ़ी-उद-दौला)",
           "name_en": "Shah Jahan 2",
           "reign_start": "1719",
           "reign_end": "1719",
@@ -129,7 +129,7 @@
         },
         {
           "id": "alamgir-ii",
-          "name_hi": "आलमगीर द्वितीय",
+          "name_hi": "आलमगीर 2",
           "name_en": "Alamgir 2",
           "reign_start": "1754",
           "reign_end": "1759",
@@ -137,7 +137,7 @@
         },
         {
           "id": "shah-jahan-iii",
-          "name_hi": "शाहजहाँ तृतीय",
+          "name_hi": "शाहजहाँ 3",
           "name_en": "Shah Jahan 3",
           "reign_start": "1759",
           "reign_end": "1760",
@@ -145,7 +145,7 @@
         },
         {
           "id": "shah-alam-ii",
-          "name_hi": "शाह आलम द्वितीय",
+          "name_hi": "शाह आलम 2",
           "name_en": "Shah Alam 2",
           "reign_start": "1760",
           "reign_end": "1806",
@@ -153,7 +153,7 @@
         },
         {
           "id": "shah-jahan-iv",
-          "name_hi": "शाहजहाँ चतुर्थ (बेदार बख़्त)",
+          "name_hi": "शाहजहाँ 4 (बेदार बख़्त)",
           "name_en": "Shah Jahan 4 (Bidar Bakht)",
           "reign_start": "1788",
           "reign_end": "1788",
@@ -161,7 +161,7 @@
         },
         {
           "id": "akbar-shah-ii",
-          "name_hi": "अकबर शाह द्वितीय",
+          "name_hi": "अकबर शाह 2",
           "name_en": "Akbar Shah 2",
           "reign_start": "1806",
           "reign_end": "1837",
@@ -169,7 +169,7 @@
         },
         {
           "id": "bahadur-shah-ii",
-          "name_hi": "बहादुर शाह द्वितीय ज़फ़र",
+          "name_hi": "बहादुर शाह 2 ज़फ़र",
           "name_en": "Bahadur Shah 2 Zafar",
           "reign_start": "1837",
           "reign_end": "1857",

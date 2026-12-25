@@ -67,7 +67,7 @@
         },
         {
           "id": "rudradaman-1",
-          "name_hi": "रुद्रदामन प्रथम",
+          "name_hi": "रुद्रदामन 1",
           "name_en": "Rudradaman 1",
           "reign_start": "लगभग 130",
           "reign_end": "150 के बाद, कुछ मतों में लगभग 165",
@@ -75,7 +75,7 @@
         },
         {
           "id": "damajadasri-1",
-          "name_hi": "दामजदश्री प्रथम",
+          "name_hi": "दामजदश्री 1",
           "name_en": "Damajadasri 1",
           "reign_start": "लगभग 170",
           "reign_end": "लगभग 175",
@@ -91,7 +91,7 @@
         },
         {
           "id": "rudrasimha-1",
-          "name_hi": "रुद्रसिंह प्रथम",
+          "name_hi": "रुद्रसिंह 1",
           "name_en": "Rudrasimha 1",
           "reign_start": "180",
           "reign_end": "188, पुनः 191-197",
@@ -107,7 +107,7 @@
         },
         {
           "id": "rudrasena-1",
-          "name_hi": "रुद्रसेन प्रथम",
+          "name_hi": "रुद्रसेन 1",
           "name_en": "Rudrasena 1",
           "reign_start": "लगभग 200",
           "reign_end": "लगभग 222",
@@ -139,7 +139,7 @@
         },
         {
           "id": "damajadasri-2",
-          "name_hi": "दामजदश्री द्वितीय",
+          "name_hi": "दामजदश्री 2",
           "name_en": "Damajadasri 2",
           "reign_start": "लगभग 232",
           "reign_end": "लगभग 239",
@@ -155,7 +155,7 @@
         },
         {
           "id": "yasodaman-1",
-          "name_hi": "यशोदामन प्रथम",
+          "name_hi": "यशोदामन 1",
           "name_en": "Yasodaman 1",
           "reign_start": "लगभग 239",
           "reign_end": "लगभग 239",
@@ -171,7 +171,7 @@
         },
         {
           "id": "damajadasri-3",
-          "name_hi": "दामजदश्री तृतीय",
+          "name_hi": "दामजदश्री 3",
           "name_en": "Damajadasri 3",
           "reign_start": "लगभग 251",
           "reign_end": "लगभग 255",
@@ -179,7 +179,7 @@
         },
         {
           "id": "rudrasena-2",
-          "name_hi": "रुद्रसेन द्वितीय",
+          "name_hi": "रुद्रसेन 2",
           "name_en": "Rudrasena 2",
           "reign_start": "लगभग 255",
           "reign_end": "लगभग 277",
@@ -213,7 +213,7 @@
     },
     {
       "id": "kardamaka-rudrasimha-2",
-      "name_hi": "रुद्रसिंह द्वितीय परिवार",
+      "name_hi": "रुद्रसिंह 2 परिवार",
       "name_en": "Family of Rudrasimha 2",
       "area": "मालवा, गुजरात, सौराष्ट्र, काठियावाड़",
       "period": "लगभग 304-395/415 ई. (अंत विवादित)",
@@ -221,7 +221,7 @@
       "persons": [
         {
           "id": "rudrasimha-2",
-          "name_hi": "रुद्रसिंह द्वितीय",
+          "name_hi": "रुद्रसिंह 2",
           "name_en": "Rudrasimha 2",
           "reign_start": "लगभग 304",
           "reign_end": "लगभग 348",
@@ -229,7 +229,7 @@
         },
         {
           "id": "yasodaman-2",
-          "name_hi": "यशोदामन द्वितीय",
+          "name_hi": "यशोदामन 2",
           "name_en": "Yasodaman 2",
           "reign_start": "लगभग 317",
           "reign_end": "लगभग 332",
@@ -237,7 +237,7 @@
         },
         {
           "id": "rudradaman-2",
-          "name_hi": "रुद्रदामन द्वितीय",
+          "name_hi": "रुद्रदामन 2",
           "name_en": "Rudradaman 2",
           "reign_start": "लगभग 332",
           "reign_end": "लगभग 348",
@@ -245,7 +245,7 @@
         },
         {
           "id": "rudrasena-3",
-          "name_hi": "रुद्रसेन तृतीय",
+          "name_hi": "रुद्रसेन 3",
           "name_en": "Rudrasena 3",
           "reign_start": "लगभग 348",
           "reign_end": "लगभग 380",
@@ -261,7 +261,7 @@
         },
         {
           "id": "rudrasena-4",
-          "name_hi": "रुद्रसेन चतुर्थ",
+          "name_hi": "रुद्रसेन 4",
           "name_en": "Rudrasena 4",
           "reign_start": "लगभग 382",
           "reign_end": "लगभग 388",
@@ -269,7 +269,7 @@
         },
         {
           "id": "rudrasimha-3",
-          "name_hi": "रुद्रसिंह तृतीय",
+          "name_hi": "रुद्रसिंह 3",
           "name_en": "Rudrasimha 3",
           "reign_start": "लगभग 388",
           "reign_end": "विवादित 395/409-415",

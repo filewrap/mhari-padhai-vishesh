@@ -1,6 +1,6 @@
 ---
 id: "khande-rao-holkar-2"
-name_hi: "खंडे राव होलकर द्वितीय"
+name_hi: "खंडे राव होलकर 2"
 name_en: "Khande Rao Holkar 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "maratha"
@@ -15,12 +15,12 @@ spouse: []
 sons: []
 daughters: []
 predecessor: "हरि राव होलकर"
-successor: "तुकोजी राव होलकर द्वितीय"
+successor: "तुकोजी राव होलकर 2"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Khande_Rao_Holkar_II", "https://www.royalark.net/India/indore4.htm", "https://centipedia.org/articles/house-of-holkar", "https://archive.org/stream/in.ernet.dli.2015.131417/2015.131417.The-Revolt-Of-1857-In-Central-India-Malwa_djvu.txt"]
 ---
 
-# खंडे राव होलकर द्वितीय
+# खंडे राव होलकर 2
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Khande_Rao_Holkar_II", "https://www.roy
 - पुत्र: कोई नहीं; उत्तराधिकारी गोद नहीं लिया।
 - पुत्री: कोई नहीं ज्ञात।
 - पूर्ववर्ती शासक: हरि राव होलकर (दत्तक-पिता)।
-- उत्तराधिकारी: तुकोजी राव होलकर द्वितीय (दूर के संबंधी, अंग्रेज़ों द्वारा चयनित)।
+- उत्तराधिकारी: तुकोजी राव होलकर 2 (दूर के संबंधी, अंग्रेज़ों द्वारा चयनित)।
 
 ## शासनकाल
 - कब से कब तक: उत्तराधिकार 24 अक्टूबर 1843; गद्दी 13 नवंबर 1843; मृत्यु फरवरी/मार्च 1844 (तिथि विवादित)।

@@ -25,7 +25,7 @@
         },
         {
           "id": "krishna-i",
-          "name_hi": "कृष्ण प्रथम",
+          "name_hi": "कृष्ण 1",
           "name_en": "Krishna 1",
           "reign_start": "756",
           "reign_end": "774",
@@ -33,7 +33,7 @@
         },
         {
           "id": "govinda-ii",
-          "name_hi": "गोविंद द्वितीय",
+          "name_hi": "गोविंद 2",
           "name_en": "Govinda 2",
           "reign_start": "774",
           "reign_end": "780",
@@ -49,7 +49,7 @@
         },
         {
           "id": "govinda-iii",
-          "name_hi": "गोविंद तृतीय",
+          "name_hi": "गोविंद 3",
           "name_en": "Govinda 3",
           "reign_start": "793",
           "reign_end": "814",
@@ -57,7 +57,7 @@
         },
         {
           "id": "amoghavarsha-i",
-          "name_hi": "अमोघवर्ष प्रथम",
+          "name_hi": "अमोघवर्ष 1",
           "name_en": "Amoghavarsha 1",
           "reign_start": "814",
           "reign_end": "878",
@@ -65,7 +65,7 @@
         },
         {
           "id": "krishna-ii",
-          "name_hi": "कृष्ण द्वितीय",
+          "name_hi": "कृष्ण 2",
           "name_en": "Krishna 2",
           "reign_start": "878",
           "reign_end": "914",
@@ -73,7 +73,7 @@
         },
         {
           "id": "indra-iii",
-          "name_hi": "इंद्र तृतीय",
+          "name_hi": "इंद्र 3",
           "name_en": "Indra 3",
           "reign_start": "914",
           "reign_end": "929",
@@ -81,7 +81,7 @@
         },
         {
           "id": "amoghavarsha-ii",
-          "name_hi": "अमोघवर्ष द्वितीय",
+          "name_hi": "अमोघवर्ष 2",
           "name_en": "Amoghavarsha 2",
           "reign_start": "929",
           "reign_end": "930",
@@ -89,7 +89,7 @@
         },
         {
           "id": "govinda-iv",
-          "name_hi": "गोविंद चतुर्थ",
+          "name_hi": "गोविंद 4",
           "name_en": "Govinda 4",
           "reign_start": "930",
           "reign_end": "936",
@@ -97,7 +97,7 @@
         },
         {
           "id": "amoghavarsha-iii",
-          "name_hi": "अमोघवर्ष तृतीय",
+          "name_hi": "अमोघवर्ष 3",
           "name_en": "Amoghavarsha 3",
           "reign_start": "936",
           "reign_end": "939",
@@ -105,7 +105,7 @@
         },
         {
           "id": "krishna-iii",
-          "name_hi": "कृष्ण तृतीय",
+          "name_hi": "कृष्ण 3",
           "name_en": "Krishna 3",
           "reign_start": "939",
           "reign_end": "967",
@@ -121,7 +121,7 @@
         },
         {
           "id": "karka-ii",
-          "name_hi": "कर्क द्वितीय",
+          "name_hi": "कर्क 2",
           "name_en": "Karka 2",
           "reign_start": "972",
           "reign_end": "973",
@@ -129,7 +129,7 @@
         },
         {
           "id": "indra-iv",
-          "name_hi": "इंद्र चतुर्थ (दावेदार)",
+          "name_hi": "इंद्र 4 (दावेदार)",
           "name_en": "Indra 4 (claimant)",
           "reign_start": "973",
           "reign_end": "982",

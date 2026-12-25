@@ -15,7 +15,7 @@ spouse: []
 sons: []
 daughters: []
 predecessor: "काशी राव होलकर"
-successor: "यशवंत राव होलकर प्रथम"
+successor: "यशवंत राव होलकर 1"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Khande_Rao_Holkar", "https://centipedia.org/articles/indore-state", "https://en.wikipedia.org/wiki/Yashwantrao_Holkar"]
 ---
@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Khande_Rao_Holkar", "https://centipedia
 - पुत्र: कोई नहीं।
 - पुत्री: कोई नहीं।
 - पूर्ववर्ती शासक: काशी राव होलकर।
-- उत्तराधिकारी: यशवंत राव होलकर प्रथम, जो पहले उनके संरक्षक थे।
+- उत्तराधिकारी: यशवंत राव होलकर 1, जो पहले उनके संरक्षक थे।
 - राजपूत राजघरानों से वैवाहिक संबंध का प्रमाण उपलब्ध अभिलेखों में नहीं मिला; यह अभिलेख की अनुपस्थिति है, पूर्ण अनुपस्थिति का अंतिम प्रमाण नहीं।
 
 ## शासनकाल

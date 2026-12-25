@@ -1,6 +1,6 @@
 ---
 id: "karna-ii"
-name_hi: "कर्णदेव द्वितीय"
+name_hi: "कर्णदेव 2"
 name_en: "Karna 2"
 childhood_name_hi: "अज्ञात"
 dynasty: "solanki"
@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Karna_II", "https://en.wikipedia.org/wiki/Vaghela_dynasty", "https://en.wikipedia.org/wiki/Alauddin_Khalji%27s_conquest_of_Gujarat", "https://en.wikipedia.org/wiki/Alauddin_Khalji%27s_conquest_of_Devagiri"]
 ---
 
-# कर्णदेव द्वितीय
+# कर्णदेव 2
 
 ## परिचय
 - बचपन का नाम: अज्ञात। कर्ण, कर्णदेव, राय कर्ण और करण देव नाम भी मिलते हैं; कर्ण घेलो बाद की साहित्यिक परंपरा है।
