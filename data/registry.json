@@ -191,9 +191,10 @@
       "id": "huna",
       "name_hi": "हूण",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 13
+      "person_count": 13,
+      "person_files": 13
     },
     {
       "id": "arab",
