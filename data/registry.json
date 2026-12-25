@@ -262,9 +262,9 @@
       "id": "tonk",
       "name_hi": "टोंक नवाब",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 9
     },
     {
       "id": "british",
