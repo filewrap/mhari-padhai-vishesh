@@ -246,17 +246,17 @@
       "id": "lodi",
       "name_hi": "लोदी",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 3
     },
     {
       "id": "mughal",
       "name_hi": "मुग़ल",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 20
     },
     {
       "id": "tonk",

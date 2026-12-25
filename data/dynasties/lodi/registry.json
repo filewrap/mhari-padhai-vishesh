@@ -1,0 +1,66 @@
+{
+  "id": "lodi",
+  "name_hi": "लोदी वंश (दिल्ली सल्तनत)",
+  "name_en": "Lodi dynasty (Delhi Sultanate)",
+  "group": "outside",
+  "origin_summary_en": "Afghan Lodi tribe, Sahu-khail section; grandfather Malik Bahram horse trader/chief, uncle Sultan Shah (Islam Khan) received Sirhind in 1419, Bahlul his nephew and son-in-law. Bahlul took Delhi 19 April 1451 after Alam Shah retired to Badaun (1448) and vizier Hamid Khan invited him. Ghilzai affiliation and Bibi Matu genealogy are 17th-century tradition, disputed.",
+  "origin_disputed": true,
+  "founder": "Bahlul Lodi",
+  "branches": [
+    {
+      "id": "delhi-lodi",
+      "name_hi": "दिल्ली लोदी",
+      "name_en": "Delhi Lodi",
+      "area": "Delhi, Punjab, Doab, Jaunpur, Bihar; eastern Rajasthan fringe (Bayana, Dholpur, Mandrayal)",
+      "period": "1451-1526",
+      "person_count": 3,
+      "persons": [
+        {
+          "id": "bahlul-lodi",
+          "name_hi": "बहलोल लोदी",
+          "name_en": "Bahlul Lodi",
+          "reign_start": 1451,
+          "reign_end": 1489,
+          "notable": true
+        },
+        {
+          "id": "sikandar-lodi",
+          "name_hi": "सिकंदर लोदी",
+          "name_en": "Sikandar Lodi",
+          "reign_start": 1489,
+          "reign_end": 1517,
+          "notable": true
+        },
+        {
+          "id": "ibrahim-lodi",
+          "name_hi": "इब्राहीम लोदी",
+          "name_en": "Ibrahim Lodi",
+          "reign_start": 1517,
+          "reign_end": 1526,
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 3,
+  "golden_period": "Sikandar Lodi (1489-1517) conventionally golden period/greatest Lodi: Bihar and Jaunpur secured, Bayana 1492, Dholpur 1501, Mandrayal 1504/05, Agra founded 1504; limits: Gwalior fort never taken, Rajasthan beyond eastern fringe not held.",
+  "connections": [
+    "No Rajput marriage attested for the 3 sultans; Bahlul wives Shams Khatun (cousin) and Hindu goldsmith's daughter Ambha/Hima/Zarrina (name/status disputed), mother of Sikandar; attributed tomb at Dholpur uncertain",
+    "Mewat: Ahmad Khan ceded seven parganas 1451/52, tributary",
+    "Nagaur: Muhammad Khan submission/protection c.1509-11, not conquest; no Ajmer capture attested",
+    "Sanga beat Ibrahim at Khatoli 1517 (1518 variant; Lodi prince captured, not Ibrahim) and Bari/Dholpur 1518-19 (Ibrahim likely absent, Mian Makhan commander; Hussain defection unverified)",
+    "Claimants separate from sultans: Barbak Shah, Azam Humayun (1489 claimant, distinct from Azam Humayun Sarwani), Jalal Khan, Alam Khan, Daulat Khan Lodi (Babur inviter), Mahmud Lodi (proclaimed after Panipat, Khanwa 16 Mar 1527 with Sanga, Ghaghra 6 May 1529, died after 1532 unresolved)",
+    "End: Babur invited by Daulat Khan and Alam Khan (Sanga invitation disputed), First Panipat 21 Apr 1526, Ibrahim killed"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lodi_dynasty",
+    "https://en.wikipedia.org/wiki/Bahlul_Lodi",
+    "https://en.wikipedia.org/wiki/Sikandar_Lodhi",
+    "https://en.wikipedia.org/wiki/Rana_Sanga",
+    "https://www.gktoday.in/lodi-dynasty/",
+    "https://indike.org/pramana/ins.general.srivastava-1950.c22",
+    "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/lady-of-gold-sikandar-lodis-mother-c-83714339221516-and-the-tomb-attributed-to-her-at-dholpur-rajasthan1/15C621EC1818AEAD315A39E1C7C5D62F"
+  ],
+  "verified": true,
+  "notes_en": "NCERT/RBSE official text not directly accessed; mirror/secondary only. Date variants flagged in README."
+}

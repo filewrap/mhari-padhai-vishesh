@@ -1,0 +1,215 @@
+{
+  "id": "mughal",
+  "name_hi": "मुग़ल",
+  "name_en": "Mughal",
+  "group": "outside",
+  "origin_summary_en": "Timurid dynasty from Central Asia. Babur, Timurid prince of Ferghana, lost Samarkand/Ferghana to Uzbeks, took Kabul 1504, invaded India and won Panipat 21 April 1526. Paternal descent from Timur, maternal from Genghis Khan line.",
+  "origin_disputed": false,
+  "founder": "Babur (बाबर)",
+  "branches": [
+    {
+      "id": "imperial-line",
+      "name_hi": "शाही वंशावली",
+      "name_en": "Imperial line",
+      "area": "Delhi/Agra empire; Rajasthan as Ajmer Subah and Rajput mansab states",
+      "period": "1526-1857",
+      "person_count": 20,
+      "persons": [
+        {
+          "id": "babur",
+          "name_hi": "बाबर",
+          "name_en": "Babur",
+          "reign_start": "1526",
+          "reign_end": "1530",
+          "notable": true
+        },
+        {
+          "id": "humayun",
+          "name_hi": "हुमायूँ",
+          "name_en": "Humayun",
+          "reign_start": "1530",
+          "reign_end": "1556",
+          "notable": true
+        },
+        {
+          "id": "akbar",
+          "name_hi": "अकबर",
+          "name_en": "Akbar I",
+          "reign_start": "1556",
+          "reign_end": "1605",
+          "notable": true
+        },
+        {
+          "id": "jahangir",
+          "name_hi": "जहाँगीर",
+          "name_en": "Jahangir",
+          "reign_start": "1605",
+          "reign_end": "1627",
+          "notable": true
+        },
+        {
+          "id": "shah-jahan",
+          "name_hi": "शाहजहाँ प्रथम",
+          "name_en": "Shah Jahan I",
+          "reign_start": "1628",
+          "reign_end": "1658",
+          "notable": true
+        },
+        {
+          "id": "aurangzeb",
+          "name_hi": "औरंगज़ेब (आलमगीर प्रथम)",
+          "name_en": "Aurangzeb (Alamgir I)",
+          "reign_start": "1658",
+          "reign_end": "1707",
+          "notable": true
+        },
+        {
+          "id": "azam-shah",
+          "name_hi": "आज़म शाह",
+          "name_en": "Azam Shah",
+          "reign_start": "1707",
+          "reign_end": "1707",
+          "notable": false
+        },
+        {
+          "id": "bahadur-shah-i",
+          "name_hi": "बहादुर शाह प्रथम (शाह आलम प्रथम)",
+          "name_en": "Bahadur Shah I",
+          "reign_start": "1707",
+          "reign_end": "1712",
+          "notable": true
+        },
+        {
+          "id": "jahandar-shah",
+          "name_hi": "जहाँदार शाह",
+          "name_en": "Jahandar Shah",
+          "reign_start": "1712",
+          "reign_end": "1713",
+          "notable": false
+        },
+        {
+          "id": "farrukhsiyar",
+          "name_hi": "फ़र्रुख़सियर",
+          "name_en": "Farrukhsiyar",
+          "reign_start": "1713",
+          "reign_end": "1719",
+          "notable": true
+        },
+        {
+          "id": "rafi-ud-darajat",
+          "name_hi": "रफ़ी-उद-दरजात",
+          "name_en": "Rafi ud-Darajat",
+          "reign_start": "1719",
+          "reign_end": "1719",
+          "notable": false
+        },
+        {
+          "id": "shah-jahan-ii",
+          "name_hi": "शाहजहाँ द्वितीय (रफ़ी-उद-दौला)",
+          "name_en": "Shah Jahan II",
+          "reign_start": "1719",
+          "reign_end": "1719",
+          "notable": false
+        },
+        {
+          "id": "muhammad-shah",
+          "name_hi": "मुहम्मद शाह रंगीला",
+          "name_en": "Muhammad Shah",
+          "reign_start": "1719",
+          "reign_end": "1748",
+          "notable": true
+        },
+        {
+          "id": "ahmad-shah-bahadur",
+          "name_hi": "अहमद शाह बहादुर",
+          "name_en": "Ahmad Shah Bahadur",
+          "reign_start": "1748",
+          "reign_end": "1754",
+          "notable": false
+        },
+        {
+          "id": "alamgir-ii",
+          "name_hi": "आलमगीर द्वितीय",
+          "name_en": "Alamgir II",
+          "reign_start": "1754",
+          "reign_end": "1759",
+          "notable": false
+        },
+        {
+          "id": "shah-jahan-iii",
+          "name_hi": "शाहजहाँ तृतीय",
+          "name_en": "Shah Jahan III",
+          "reign_start": "1759",
+          "reign_end": "1760",
+          "notable": false
+        },
+        {
+          "id": "shah-alam-ii",
+          "name_hi": "शाह आलम द्वितीय",
+          "name_en": "Shah Alam II",
+          "reign_start": "1760",
+          "reign_end": "1806",
+          "notable": true
+        },
+        {
+          "id": "shah-jahan-iv",
+          "name_hi": "शाहजहाँ चतुर्थ (बेदार बख़्त)",
+          "name_en": "Shah Jahan IV (Bidar Bakht)",
+          "reign_start": "1788",
+          "reign_end": "1788",
+          "notable": false
+        },
+        {
+          "id": "akbar-shah-ii",
+          "name_hi": "अकबर शाह द्वितीय",
+          "name_en": "Akbar Shah II",
+          "reign_start": "1806",
+          "reign_end": "1837",
+          "notable": false
+        },
+        {
+          "id": "bahadur-shah-ii",
+          "name_hi": "बहादुर शाह द्वितीय ज़फ़र",
+          "name_en": "Bahadur Shah II Zafar",
+          "reign_start": "1837",
+          "reign_end": "1857",
+          "notable": true
+        }
+      ]
+    }
+  ],
+  "total_person_count": 20,
+  "count_note_en": "20-count list incl. Azam Shah, Rafi ud-Darajat, Shah Jahan II, Shah Jahan III, Shah Jahan IV. 18-count lists exist excluding different names. Claimants not counted: Shahryar, Dawar Bakhsh (1627-28), Kam Bakhsh (1707-09), Neku Siyar (1719), Muhammad Ibrahim/Jahangir II (1719-20). Humayun reigned 1530-40 and 1555-56 with Sur interregnum. Shah Alam II interrupted 1788 by Shah Jahan IV, restored 1788-1806.",
+  "golden_period": "1556-1658 (Akbar to Shah Jahan) as registry interpretation: state-building peak under Akbar, cultural/architectural zenith under Shah Jahan; not a universally canonical label. Greatest extent under Aurangzeb.",
+  "connections": [
+    "Khanwa 16 March 1527 (17 March in some accounts): Babur defeated Rana Sanga of Mewar",
+    "Amber marriage 6 Feb 1562: Bharmal's daughter, titled Mariam-uz-Zamani, married Akbar; son Salim became Jahangir. Jodha Bai name for her is a misnomer",
+    "Chittor siege 1567-68 taken by Akbar; Ranthambore surrendered by Surjan Hada 1569, mansab 2000, no-marriage condition",
+    "Nagaur 1570: Bikaner (Kalyan Mal, two nieces Raj Kanwar and Bhanumati married Akbar) and Jaisalmer (Harraj, daughter Nathi Bai married Akbar; date disputed 1570 vs 1562) submitted",
+    "Haldighati 18 June 1576: Mughal army under Man Singh I defeated Maharana Pratap tactically; Pratap recovered much of Mewar except Chittor",
+    "Ajmer Subah created 1580, one of 12 subahs, 7 sarkars, roughly modern Rajasthan",
+    "Man Bai of Amber married Salim 1585, mother of Khusrau (rebelled 1606, killed 1622, never emperor)",
+    "Jagat Gosain/Jodh Bai of Marwar married Salim 1586, mother of Khurram/Shah Jahan",
+    "Mewar treaty 1615: Amar Singh accepted suzerainty, Chittor restored not to be refortified, no personal attendance, no marriage, Karan Singh mansab 5000",
+    "Mansab bound Rajput houses: Bharmal 5000, Man Singh I 7000 zat (sawar 6000/7000 disputed), Jai Singh I 7000/7000, Jaswant Singh 7000/7000",
+    "Marwar war 1679-1707 after Jaswant Singh's death, Ajit Singh rescued by Durgadas; Mewar treaty 1681 ceding Pur/Mandal/Badnor in lieu of jizya",
+    "Rajput rebellion 1708-10: Ajit Singh, Jai Singh II, Amar Singh II retook Jodhpur/Amber; Bahadur Shah I recognised them 1710",
+    "Indira Kanwar of Marwar married Farrukhsiyar 1715, no children, returned to Jodhpur 1719; last major Mughal-Rajput royal marriage",
+    "Nawab Bai, mother of Bahadur Shah I; parentage disputed (Rajauri Jarral house), not a Rajasthan Rajput alliance"
+  ],
+  "sources": [
+    "https://archive.org/stream/ncert-gess1/gess104_djvu.txt",
+    "https://archive.org/stream/ncert-gess1/gess110_djvu.txt",
+    "https://www.britannica.com/biography/Babur",
+    "https://www.britannica.com/topic/Battle-of-Khanua",
+    "https://en.wikipedia.org/wiki/Emperor_of_Hindustan",
+    "https://vajiramandravi.com/current-affairs/list-of-mughal-emperors/",
+    "https://en.wikipedia.org/wiki/Ajmer_Subah",
+    "https://en.wikipedia.org/wiki/Mariam_Zamani",
+    "https://en.wikipedia.org/wiki/Jagat_Gosain",
+    "https://en.wikipedia.org/wiki/Rathore_rebellion_(1679%E2%80%931707)",
+    "https://en.wikipedia.org/wiki/Rajput_Rebellion_(1708-1710)",
+    "https://en.wikipedia.org/wiki/Indira_Kanwar"
+  ],
+  "verified": true
+}
