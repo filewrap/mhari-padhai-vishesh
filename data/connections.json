@@ -1696,6 +1696,1676 @@
       "type": "daughter"
     },
     {
+      "from": "ahila",
+      "to_name": "अश्वपाल",
+      "type": "father"
+    },
+    {
+      "from": "ahila",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ahila",
+      "to_name": "अश्वपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "ahila",
+      "to_name": "अणहिल्ल (चाचा)",
+      "type": "successor"
+    },
+    {
+      "from": "ajayaraja-1",
+      "to_name": "अज्ञात (कुछ वंशावलियों में सामन्तराज के पुत्र, विवादित)",
+      "type": "father"
+    },
+    {
+      "from": "ajayaraja-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ajayaraja-1",
+      "to_name": "नरदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "ajayaraja-1",
+      "to_name": "विग्रहराज प्रथम (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "ajayaraja-1",
+      "to_name": "विग्रहराज प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "ajayaraja-2",
+      "to_name": "पृथ्वीराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "ajayaraja-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ajayaraja-2",
+      "to_name": "पृथ्वीराज प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "ajayaraja-2",
+      "to_name": "अर्णोराज",
+      "type": "successor"
+    },
+    {
+      "from": "ajayaraja-2",
+      "to_name": "सोमल्लदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "ajayaraja-2",
+      "to_name": "अर्णोराज",
+      "type": "son"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "आशाराज",
+      "type": "father"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "देल्हणदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "कटुकराज (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "केल्हणदेव",
+      "type": "successor"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "अनल्लदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "शंकरदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "केल्हणदेव",
+      "type": "son"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "गजसिंह",
+      "type": "son"
+    },
+    {
+      "from": "alhanadeva",
+      "to_name": "कीर्तिपाल",
+      "type": "son"
+    },
+    {
+      "from": "anahilla",
+      "to_name": "महिन्द्र (महिन्दु)",
+      "type": "father"
+    },
+    {
+      "from": "anahilla",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "anahilla",
+      "to_name": "अहिल (भतीजा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "anahilla",
+      "to_name": "बालप्रसाद",
+      "type": "successor"
+    },
+    {
+      "from": "anahilla",
+      "to_name": "बालप्रसाद",
+      "type": "son"
+    },
+    {
+      "from": "anahilla",
+      "to_name": "जेन्द्रराज",
+      "type": "son"
+    },
+    {
+      "from": "aparagangeya-amaragangeya",
+      "to_name": "विग्रहराज चतुर्थ",
+      "type": "father"
+    },
+    {
+      "from": "aparagangeya-amaragangeya",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "aparagangeya-amaragangeya",
+      "to_name": "विग्रहराज चतुर्थ",
+      "type": "predecessor"
+    },
+    {
+      "from": "aparagangeya-amaragangeya",
+      "to_name": "पृथ्वीराज द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "अजयराज द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "सोमल्लदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "अजयराज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "जगद्देव",
+      "type": "successor"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "सुधवा",
+      "type": "spouse"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "काञ्चनदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "जगद्देव",
+      "type": "son"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "विग्रहराज चतुर्थ",
+      "type": "son"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "देवदत्त",
+      "type": "son"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "सोमेश्वर",
+      "type": "son"
+    },
+    {
+      "from": "arnoraja",
+      "to_name": "झल्हणा",
+      "type": "daughter"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "जेन्द्रराज",
+      "type": "father"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "जोजल्लदेव (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "रत्नपाल (भतीजा, पदच्युत किया)",
+      "type": "successor"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "देल्हणदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "चन्दलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "कटुकराज",
+      "type": "son"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "अल्हणदेव",
+      "type": "son"
+    },
+    {
+      "from": "asharaja",
+      "to_name": "पूर्णपक्ष",
+      "type": "son"
+    },
+    {
+      "from": "ashvapala",
+      "to_name": "महिन्द्र (महिन्दु)",
+      "type": "father"
+    },
+    {
+      "from": "ashvapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ashvapala",
+      "to_name": "महिन्द्र (महिन्दु)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ashvapala",
+      "to_name": "अहिल",
+      "type": "successor"
+    },
+    {
+      "from": "ashvapala",
+      "to_name": "अहिल",
+      "type": "son"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अणहिल्ल",
+      "type": "father"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "अणहिल्ल",
+      "type": "predecessor"
+    },
+    {
+      "from": "balaprasada",
+      "to_name": "जेन्द्रराज (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "baliraja",
+      "to_name": "शोभित",
+      "type": "father"
+    },
+    {
+      "from": "baliraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "baliraja",
+      "to_name": "शोभित",
+      "type": "predecessor"
+    },
+    {
+      "from": "baliraja",
+      "to_name": "विग्रहपाल (चाचा)",
+      "type": "successor"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "वाक्पतिराज द्वितीय (विवादित; दशरथ शर्मा के अनुसार गोविन्दराज तृतीय)",
+      "type": "father"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "वीर्यराम",
+      "type": "predecessor"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "दुर्लभराज तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "दुर्लभराज तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "विग्रहराज तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "chandanaraja",
+      "to_name": "गोविन्दराज द्वितीय (गुवक 2)",
+      "type": "father"
+    },
+    {
+      "from": "chandanaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandanaraja",
+      "to_name": "गोविन्दराज द्वितीय (गुवक 2) (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandanaraja",
+      "to_name": "वाक्पतिराज प्रथम (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "chandanaraja",
+      "to_name": "रुद्राणी (आत्मप्रभा, योगिनी)",
+      "type": "spouse"
+    },
+    {
+      "from": "chandanaraja",
+      "to_name": "वाक्पतिराज प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "chandraraja-1",
+      "to_name": "विग्रहराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "chandraraja-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandraraja-1",
+      "to_name": "विग्रहराज प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandraraja-1",
+      "to_name": "गोपेन्द्रराज (भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "chandraraja-1",
+      "to_name": "दुर्लभराज प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "chandraraja-2",
+      "to_name": "गोविन्दराज प्रथम (गुवक 1)",
+      "type": "father"
+    },
+    {
+      "from": "chandraraja-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandraraja-2",
+      "to_name": "गोविन्दराज प्रथम (गुवक 1) (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandraraja-2",
+      "to_name": "गोविन्दराज द्वितीय (गुवक 2) (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "chandraraja-2",
+      "to_name": "गोविन्दराज द्वितीय (गुवक 2)",
+      "type": "son"
+    },
+    {
+      "from": "durlabharaja-1",
+      "to_name": "चन्द्रराज प्रथम (एक मत से गोपेन्द्रराज, विवादित)",
+      "type": "father"
+    },
+    {
+      "from": "durlabharaja-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "durlabharaja-1",
+      "to_name": "गोपेन्द्रराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "durlabharaja-1",
+      "to_name": "गोविन्दराज प्रथम (गुवक 1) (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "durlabharaja-1",
+      "to_name": "गोविन्दराज प्रथम (गुवक 1)",
+      "type": "son"
+    },
+    {
+      "from": "durlabharaja-2",
+      "to_name": "सिंहराज",
+      "type": "father"
+    },
+    {
+      "from": "durlabharaja-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "durlabharaja-2",
+      "to_name": "विग्रहराज द्वितीय (भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "durlabharaja-2",
+      "to_name": "गोविन्दराज तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "durlabharaja-2",
+      "to_name": "गोविन्दराज तृतीय (दशरथ शर्मा के अनुसार पुत्र; कुछ सूचियों में भाई कहा गया है, विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "durlabharaja-3",
+      "to_name": "चामुण्डराज",
+      "type": "father"
+    },
+    {
+      "from": "durlabharaja-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "durlabharaja-3",
+      "to_name": "चामुण्डराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "durlabharaja-3",
+      "to_name": "विग्रहराज तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "gopendraraja",
+      "to_name": "विग्रहराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "gopendraraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "gopendraraja",
+      "to_name": "चन्द्रराज प्रथम (भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "gopendraraja",
+      "to_name": "दुर्लभराज प्रथम (भतीजा, एक मत से; दूसरे मत से पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "govindaraja-1-guvaka-1",
+      "to_name": "दुर्लभराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "govindaraja-1-guvaka-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "govindaraja-1-guvaka-1",
+      "to_name": "दुर्लभराज प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "govindaraja-1-guvaka-1",
+      "to_name": "चन्द्रराज द्वितीय (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "govindaraja-1-guvaka-1",
+      "to_name": "चन्द्रराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "govindaraja-2-guvaka-2",
+      "to_name": "चन्द्रराज द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "govindaraja-2-guvaka-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "govindaraja-2-guvaka-2",
+      "to_name": "चन्द्रराज द्वितीय (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "govindaraja-2-guvaka-2",
+      "to_name": "चन्दनराज (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "govindaraja-2-guvaka-2",
+      "to_name": "चन्दनराज",
+      "type": "son"
+    },
+    {
+      "from": "govindaraja-3",
+      "to_name": "विवादित: सिंहराज (दुर्लभराज द्वितीय के भाई) या दुर्लभराज द्वितीय (उनके पुत्र)",
+      "type": "father"
+    },
+    {
+      "from": "govindaraja-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "govindaraja-3",
+      "to_name": "दुर्लभराज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "govindaraja-3",
+      "to_name": "वाक्पतिराज द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "govindaraja-3",
+      "to_name": "वाक्पतिराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "govindaraja-4",
+      "to_name": "पृथ्वीराज तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "govindaraja-4",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "govindaraja-4",
+      "to_name": "पृथ्वीराज तृतीय (अजमेर में); रणथम्भौर शाखा के संस्थापक",
+      "type": "predecessor"
+    },
+    {
+      "from": "govindaraja-4",
+      "to_name": "वाल्हण (बाल्हणदेव)",
+      "type": "successor"
+    },
+    {
+      "from": "govindaraja-4",
+      "to_name": "वाल्हण (बाल्हणदेव)",
+      "type": "son"
+    },
+    {
+      "from": "hammiradeva",
+      "to_name": "जैत्रसिंह",
+      "type": "father"
+    },
+    {
+      "from": "hammiradeva",
+      "to_name": "हीरा देवी",
+      "type": "mother"
+    },
+    {
+      "from": "hammiradeva",
+      "to_name": "जैत्रसिंह (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "hammiradeva",
+      "to_name": "कोई नहीं; जाजा को उत्तराधिकारी बनाया गया, पर राज्य समाप्त हो गया",
+      "type": "successor"
+    },
+    {
+      "from": "hammiradeva",
+      "to_name": "रंगा देवी (प्रमुख रानी)",
+      "type": "spouse"
+    },
+    {
+      "from": "hammiradeva",
+      "to_name": "देवल देवी (देवल्लदेवी)",
+      "type": "daughter"
+    },
+    {
+      "from": "hariraja",
+      "to_name": "सोमेश्वर",
+      "type": "father"
+    },
+    {
+      "from": "hariraja",
+      "to_name": "कर्पूरदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "hariraja",
+      "to_name": "गोविन्दराज चतुर्थ (गौरी के अधीन)",
+      "type": "predecessor"
+    },
+    {
+      "from": "hariraja",
+      "to_name": "कोई नहीं; मुख्य शाखा समाप्त",
+      "type": "successor"
+    },
+    {
+      "from": "hariraja",
+      "to_name": "प्रतापदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "jagaddeva",
+      "to_name": "अर्णोराज",
+      "type": "father"
+    },
+    {
+      "from": "jagaddeva",
+      "to_name": "सुधवा",
+      "type": "mother"
+    },
+    {
+      "from": "jagaddeva",
+      "to_name": "अर्णोराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "jagaddeva",
+      "to_name": "विग्रहराज चतुर्थ",
+      "type": "successor"
+    },
+    {
+      "from": "jagaddeva",
+      "to_name": "पृथ्वीराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "वाग्भट",
+      "type": "father"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "वाग्भट",
+      "type": "predecessor"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "हम्मीरदेव (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "हीरा देवी",
+      "type": "spouse"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "सुरत्राण",
+      "type": "son"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "वीरम",
+      "type": "son"
+    },
+    {
+      "from": "jaitrasimha-ranthambore",
+      "to_name": "हम्मीरदेव",
+      "type": "son"
+    },
+    {
+      "from": "jayatasimha-nadol",
+      "to_name": "केल्हणदेव",
+      "type": "father"
+    },
+    {
+      "from": "jayatasimha-nadol",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jayatasimha-nadol",
+      "to_name": "केल्हणदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayatasimha-nadol",
+      "to_name": "सामन्तसिंह (सम्भावित)",
+      "type": "successor"
+    },
+    {
+      "from": "jendraraja",
+      "to_name": "अणहिल्ल",
+      "type": "father"
+    },
+    {
+      "from": "jendraraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jendraraja",
+      "to_name": "बालप्रसाद (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "jendraraja",
+      "to_name": "पृथ्वीपाल",
+      "type": "successor"
+    },
+    {
+      "from": "jendraraja",
+      "to_name": "पृथ्वीपाल",
+      "type": "son"
+    },
+    {
+      "from": "jendraraja",
+      "to_name": "जोजल्लदेव",
+      "type": "son"
+    },
+    {
+      "from": "jendraraja",
+      "to_name": "आशाराज",
+      "type": "son"
+    },
+    {
+      "from": "jojalladeva",
+      "to_name": "जेन्द्रराज",
+      "type": "father"
+    },
+    {
+      "from": "jojalladeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jojalladeva",
+      "to_name": "पृथ्वीपाल (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "jojalladeva",
+      "to_name": "आशाराज (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "katukaraja",
+      "to_name": "आशाराज",
+      "type": "father"
+    },
+    {
+      "from": "katukaraja",
+      "to_name": "अज्ञात, देल्हणदेवी अल्हण की माता थीं",
+      "type": "mother"
+    },
+    {
+      "from": "katukaraja",
+      "to_name": "रायपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "katukaraja",
+      "to_name": "अल्हणदेव (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "katukaraja",
+      "to_name": "जयतसिंह (सेवाड़ी भुक्ति वाले, नाडोल के जयतसिंह से अलग)",
+      "type": "son"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "अल्हणदेव",
+      "type": "father"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "अनल्लदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "अल्हणदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "जयतसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "महिबलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "जल्हणदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "जयतसिंह",
+      "type": "son"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "सोधलदेव",
+      "type": "son"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "कुमारसिंह",
+      "type": "son"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "सिंहविक्रम",
+      "type": "son"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "शृंगारदेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "kelhanadeva",
+      "to_name": "लल्हणदेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "lakshmana-nadol",
+      "to_name": "वाक्पतिराज प्रथम (शाकम्भरी)",
+      "type": "father"
+    },
+    {
+      "from": "lakshmana-nadol",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "lakshmana-nadol",
+      "to_name": "कोई नहीं, शाखा के संस्थापक",
+      "type": "predecessor"
+    },
+    {
+      "from": "lakshmana-nadol",
+      "to_name": "शोभित",
+      "type": "successor"
+    },
+    {
+      "from": "lakshmana-nadol",
+      "to_name": "अज्ञात नाम, परम्परा में वैश्य महिला",
+      "type": "spouse"
+    },
+    {
+      "from": "lakshmana-nadol",
+      "to_name": "शोभित",
+      "type": "son"
+    },
+    {
+      "from": "lakshmana-nadol",
+      "to_name": "विग्रहपाल",
+      "type": "son"
+    },
+    {
+      "from": "mahindra-mahindu",
+      "to_name": "विग्रहपाल",
+      "type": "father"
+    },
+    {
+      "from": "mahindra-mahindu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mahindra-mahindu",
+      "to_name": "विग्रहपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahindra-mahindu",
+      "to_name": "अश्वपाल",
+      "type": "successor"
+    },
+    {
+      "from": "mahindra-mahindu",
+      "to_name": "अश्वपाल",
+      "type": "son"
+    },
+    {
+      "from": "mahindra-mahindu",
+      "to_name": "अणहिल्ल",
+      "type": "son"
+    },
+    {
+      "from": "mahindra-mahindu",
+      "to_name": "लक्ष्मीदेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "naradeva",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "naradeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "naradeva",
+      "to_name": "सामन्तराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "naradeva",
+      "to_name": "अजयराज प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "prahladana",
+      "to_name": "वाल्हण (बाल्हणदेव)",
+      "type": "father"
+    },
+    {
+      "from": "prahladana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "prahladana",
+      "to_name": "वाल्हण (बाल्हणदेव)",
+      "type": "predecessor"
+    },
+    {
+      "from": "prahladana",
+      "to_name": "वीरनारायण",
+      "type": "successor"
+    },
+    {
+      "from": "prahladana",
+      "to_name": "वीरनारायण",
+      "type": "son"
+    },
+    {
+      "from": "prithvipala-nadol",
+      "to_name": "जेन्द्रराज",
+      "type": "father"
+    },
+    {
+      "from": "prithvipala-nadol",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "prithvipala-nadol",
+      "to_name": "जेन्द्रराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithvipala-nadol",
+      "to_name": "जोजल्लदेव (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "prithvipala-nadol",
+      "to_name": "रत्नपाल",
+      "type": "son"
+    },
+    {
+      "from": "prithviraja-1",
+      "to_name": "विग्रहराज तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "prithviraja-1",
+      "to_name": "राजदेवी (सम्भवतः; निश्चित नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "prithviraja-1",
+      "to_name": "विग्रहराज तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithviraja-1",
+      "to_name": "अजयराज द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "prithviraja-1",
+      "to_name": "अजयराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "prithviraja-2",
+      "to_name": "जगद्देव",
+      "type": "father"
+    },
+    {
+      "from": "prithviraja-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "prithviraja-2",
+      "to_name": "अपरगांगेय / अमरगांगेय",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithviraja-2",
+      "to_name": "सोमेश्वर",
+      "type": "successor"
+    },
+    {
+      "from": "prithviraja-2",
+      "to_name": "सुहवादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "prithviraja-3",
+      "to_name": "सोमेश्वर",
+      "type": "father"
+    },
+    {
+      "from": "prithviraja-3",
+      "to_name": "कर्पूरदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "prithviraja-3",
+      "to_name": "सोमेश्वर",
+      "type": "predecessor"
+    },
+    {
+      "from": "prithviraja-3",
+      "to_name": "गोविन्दराज चतुर्थ (गौरी के अधीन); फिर हरिराज",
+      "type": "successor"
+    },
+    {
+      "from": "prithviraja-3",
+      "to_name": "गोविन्दराज चतुर्थ",
+      "type": "son"
+    },
+    {
+      "from": "ratnapala",
+      "to_name": "पृथ्वीपाल",
+      "type": "father"
+    },
+    {
+      "from": "ratnapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ratnapala",
+      "to_name": "आशाराज (चाचा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "ratnapala",
+      "to_name": "रायपाल",
+      "type": "successor"
+    },
+    {
+      "from": "ratnapala",
+      "to_name": "रायपाल",
+      "type": "son"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "रत्नपाल",
+      "type": "father"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "रत्नपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "कटुकराज",
+      "type": "successor"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "पद्मलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "मनलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "सहजपाल",
+      "type": "son"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "सहनपाल",
+      "type": "son"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "रुद्रपाल",
+      "type": "son"
+    },
+    {
+      "from": "rayapala",
+      "to_name": "अमृतपाल",
+      "type": "son"
+    },
+    {
+      "from": "samantaraja",
+      "to_name": "अज्ञात (वासुदेव के वंश में जन्म कहा गया है)",
+      "type": "father"
+    },
+    {
+      "from": "samantaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "samantaraja",
+      "to_name": "वासुदेव (अगले ज्ञात शासक के रूप में; अन्तराल अज्ञात)",
+      "type": "predecessor"
+    },
+    {
+      "from": "samantaraja",
+      "to_name": "नरदेव",
+      "type": "successor"
+    },
+    {
+      "from": "samantaraja",
+      "to_name": "अजयराज प्रथम (कुछ वंशावलियों में पुत्र कहा गया है, विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "samantasimha-nadol",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "samantasimha-nadol",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "samantasimha-nadol",
+      "to_name": "जयतसिंह (सम्भावित पूर्ववर्ती)",
+      "type": "predecessor"
+    },
+    {
+      "from": "samantasimha-nadol",
+      "to_name": "अज्ञात, बाद में नाडोल जालोर के उदयसिंह के पास गया",
+      "type": "successor"
+    },
+    {
+      "from": "shobhita",
+      "to_name": "लक्ष्मण",
+      "type": "father"
+    },
+    {
+      "from": "shobhita",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shobhita",
+      "to_name": "लक्ष्मण",
+      "type": "predecessor"
+    },
+    {
+      "from": "shobhita",
+      "to_name": "बलिराज",
+      "type": "successor"
+    },
+    {
+      "from": "shobhita",
+      "to_name": "बलिराज",
+      "type": "son"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "वाक्पतिराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "वाक्पतिराज प्रथम (पिता; बीच में विन्ध्यनृपति का नाम विवादित है)",
+      "type": "predecessor"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "विग्रहराज द्वितीय (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "विग्रहराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "दुर्लभराज द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "चन्द्रराज",
+      "type": "son"
+    },
+    {
+      "from": "simharaja",
+      "to_name": "गोविन्दराज (गोविन्दराज तृतीय से सम्बन्ध विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "someshvara",
+      "to_name": "अर्णोराज",
+      "type": "father"
+    },
+    {
+      "from": "someshvara",
+      "to_name": "काञ्चनदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "someshvara",
+      "to_name": "पृथ्वीराज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "someshvara",
+      "to_name": "पृथ्वीराज तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "someshvara",
+      "to_name": "कर्पूरदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "someshvara",
+      "to_name": "पृथ्वीराज तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "someshvara",
+      "to_name": "हरिराज",
+      "type": "son"
+    },
+    {
+      "from": "vagabhata",
+      "to_name": "वाल्हण (बाल्हणदेव)",
+      "type": "father"
+    },
+    {
+      "from": "vagabhata",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vagabhata",
+      "to_name": "वीरनारायण (भतीजा); बीच में दुर्ग दिल्ली के पास रहा",
+      "type": "predecessor"
+    },
+    {
+      "from": "vagabhata",
+      "to_name": "जैत्रसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "vagabhata",
+      "to_name": "जैत्रसिंह",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "चन्दनराज",
+      "type": "father"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "रुद्राणी (आत्मप्रभा) — रानी होने से माता समझी जाती हैं, स्पष्ट प्रमाण नहीं मिला",
+      "type": "mother"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "चन्दनराज (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "सिंहराज (पुत्र; बिजोलिया शिलालेख में बीच में विन्ध्यनृपति का नाम है)",
+      "type": "successor"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "सिंहराज",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "लक्ष्मण (नाडोल शाखा के संस्थापक)",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "वत्सराज",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "विन्ध्यराज (विवादित, बड़े भाई/पुत्र)",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-2",
+      "to_name": "गोविन्दराज तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "vakpatiraja-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vakpatiraja-2",
+      "to_name": "गोविन्दराज तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "vakpatiraja-2",
+      "to_name": "वीर्यराम",
+      "type": "successor"
+    },
+    {
+      "from": "vakpatiraja-2",
+      "to_name": "वीर्यराम",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-2",
+      "to_name": "चामुण्डराज",
+      "type": "son"
+    },
+    {
+      "from": "valhana-balhana",
+      "to_name": "गोविन्दराज चतुर्थ",
+      "type": "father"
+    },
+    {
+      "from": "valhana-balhana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "valhana-balhana",
+      "to_name": "गोविन्दराज चतुर्थ",
+      "type": "predecessor"
+    },
+    {
+      "from": "valhana-balhana",
+      "to_name": "प्रह्लादन",
+      "type": "successor"
+    },
+    {
+      "from": "valhana-balhana",
+      "to_name": "प्रह्लादन (बड़ा पुत्र)",
+      "type": "son"
+    },
+    {
+      "from": "valhana-balhana",
+      "to_name": "वाग्भट (छोटा पुत्र)",
+      "type": "son"
+    },
+    {
+      "from": "vasudeva",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vasudeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vasudeva",
+      "to_name": "कोई नहीं (प्रथम ऐतिहासिक शासक माने जाते हैं; चाहमान पौराणिक पूर्वज हैं, गिने नहीं गए)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vasudeva",
+      "to_name": "सामन्तराज (अगले ज्ञात शासक; बीच का अन्तराल और सम्बन्ध स्पष्ट नहीं)",
+      "type": "successor"
+    },
+    {
+      "from": "vigrahapala",
+      "to_name": "लक्ष्मण",
+      "type": "father"
+    },
+    {
+      "from": "vigrahapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vigrahapala",
+      "to_name": "बलिराज (भतीजा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vigrahapala",
+      "to_name": "महिन्द्र (महिन्दु)",
+      "type": "successor"
+    },
+    {
+      "from": "vigrahapala",
+      "to_name": "महिन्द्र (महिन्दु)",
+      "type": "son"
+    },
+    {
+      "from": "vigraharaja-1",
+      "to_name": "अजयराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "vigraharaja-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vigraharaja-1",
+      "to_name": "अजयराज प्रथम (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vigraharaja-1",
+      "to_name": "चन्द्रराज प्रथम (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "vigraharaja-1",
+      "to_name": "चन्द्रराज प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "vigraharaja-1",
+      "to_name": "गोपेन्द्रराज",
+      "type": "son"
+    },
+    {
+      "from": "vigraharaja-2",
+      "to_name": "सिंहराज",
+      "type": "father"
+    },
+    {
+      "from": "vigraharaja-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vigraharaja-2",
+      "to_name": "सिंहराज (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vigraharaja-2",
+      "to_name": "दुर्लभराज द्वितीय (भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "vigraharaja-3",
+      "to_name": "चामुण्डराज",
+      "type": "father"
+    },
+    {
+      "from": "vigraharaja-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vigraharaja-3",
+      "to_name": "दुर्लभराज तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "vigraharaja-3",
+      "to_name": "पृथ्वीराज प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "vigraharaja-3",
+      "to_name": "राजदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "vigraharaja-3",
+      "to_name": "पृथ्वीराज प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "vigraharaja-4",
+      "to_name": "अर्णोराज",
+      "type": "father"
+    },
+    {
+      "from": "vigraharaja-4",
+      "to_name": "सुधवा",
+      "type": "mother"
+    },
+    {
+      "from": "vigraharaja-4",
+      "to_name": "जगद्देव",
+      "type": "predecessor"
+    },
+    {
+      "from": "vigraharaja-4",
+      "to_name": "अपरगांगेय / अमरगांगेय",
+      "type": "successor"
+    },
+    {
+      "from": "vigraharaja-4",
+      "to_name": "अपरगांगेय / अमरगांगेय",
+      "type": "son"
+    },
+    {
+      "from": "vigraharaja-4",
+      "to_name": "नागार्जुन",
+      "type": "son"
+    },
+    {
+      "from": "viranarayana",
+      "to_name": "प्रह्लादन",
+      "type": "father"
+    },
+    {
+      "from": "viranarayana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "viranarayana",
+      "to_name": "प्रह्लादन",
+      "type": "predecessor"
+    },
+    {
+      "from": "viranarayana",
+      "to_name": "वाग्भट (चाचा)",
+      "type": "successor"
+    },
+    {
+      "from": "viryarama",
+      "to_name": "वाक्पतिराज द्वितीय (विवादित; दशरथ शर्मा के अनुसार गोविन्दराज तृतीय)",
+      "type": "father"
+    },
+    {
+      "from": "viryarama",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "viryarama",
+      "to_name": "वाक्पतिराज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "viryarama",
+      "to_name": "चामुण्डराज",
+      "type": "successor"
+    },
+    {
       "from": "abd-al-rashid",
       "to_name": "मह्मूद ग़ज़नवी",
       "type": "father"
@@ -13514,6 +15184,1661 @@
       "from": "shah-jahan",
       "to_name": "गौहरआरा बेगम",
       "type": "daughter"
+    },
+    {
+      "from": "aparajita-jalore",
+      "to_name": "देवराज",
+      "type": "father"
+    },
+    {
+      "from": "aparajita-jalore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "aparajita-jalore",
+      "to_name": "देवराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "aparajita-jalore",
+      "to_name": "विज्जल",
+      "type": "successor"
+    },
+    {
+      "from": "aparajita-jalore",
+      "to_name": "विज्जल",
+      "type": "son"
+    },
+    {
+      "from": "aranyaraja",
+      "to_name": "उत्पलराज",
+      "type": "father"
+    },
+    {
+      "from": "aranyaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "aranyaraja",
+      "to_name": "उत्पलराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "aranyaraja",
+      "to_name": "कृष्णराज",
+      "type": "successor"
+    },
+    {
+      "from": "aranyaraja",
+      "to_name": "कृष्णराज",
+      "type": "son"
+    },
+    {
+      "from": "arjunavarman-1",
+      "to_name": "सुभटवर्मन",
+      "type": "father"
+    },
+    {
+      "from": "arjunavarman-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "arjunavarman-1",
+      "to_name": "सुभटवर्मन",
+      "type": "predecessor"
+    },
+    {
+      "from": "arjunavarman-1",
+      "to_name": "देवपाल",
+      "type": "successor"
+    },
+    {
+      "from": "arjunavarman-2",
+      "to_name": "जयवर्मन द्वितीय, संभवतः",
+      "type": "father"
+    },
+    {
+      "from": "arjunavarman-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "arjunavarman-2",
+      "to_name": "जयवर्मन द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "arjunavarman-2",
+      "to_name": "भोज द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "अर्जुनवर्मन द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhoja-2",
+      "to_name": "महलकदेव",
+      "type": "successor"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "सिन्धुराज",
+      "type": "father"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "सावित्री, भोजप्रबंध के अनुसार, अनिश्चित",
+      "type": "mother"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "सिन्धुराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "जयसिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "लीलावती अथवा लीलादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "पद्मावती",
+      "type": "spouse"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "चन्द्रमुखी",
+      "type": "spouse"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "कमला",
+      "type": "spouse"
+    },
+    {
+      "from": "bhoja",
+      "to_name": "जयसिंह प्रथम, संभवतः",
+      "type": "son"
+    },
+    {
+      "from": "chachcha",
+      "to_name": "धनिक के भाई (नाम अज्ञात)",
+      "type": "father"
+    },
+    {
+      "from": "chachcha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chachcha",
+      "to_name": "धनिक (चाचा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chachcha",
+      "to_name": "कंकदेव (पंजी क्रम में; पहचान विवादित)",
+      "type": "successor"
+    },
+    {
+      "from": "chachcha",
+      "to_name": "चण्डप (अनुमानित)",
+      "type": "son"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "मण्डनदेव / मण्डलिक",
+      "type": "father"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "मण्डनदेव / मण्डलिक (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "विजयराज (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "chamundaraja",
+      "to_name": "विजयराज",
+      "type": "son"
+    },
+    {
+      "from": "chandana-jalore",
+      "to_name": "वाक्पतिराज",
+      "type": "father"
+    },
+    {
+      "from": "chandana-jalore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandana-jalore",
+      "to_name": "वाक्पतिराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandana-jalore",
+      "to_name": "देवराज",
+      "type": "successor"
+    },
+    {
+      "from": "chandana-jalore",
+      "to_name": "देवराज",
+      "type": "son"
+    },
+    {
+      "from": "chandapa",
+      "to_name": "कंकदेव",
+      "type": "father"
+    },
+    {
+      "from": "chandapa",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandapa",
+      "to_name": "कंकदेव (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandapa",
+      "to_name": "सत्यराज (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "chandapa",
+      "to_name": "सत्यराज",
+      "type": "son"
+    },
+    {
+      "from": "dambarasimha",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "dambarasimha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dambarasimha",
+      "to_name": "कोई वागड़ पूर्ववर्ती ज्ञात नहीं",
+      "type": "predecessor"
+    },
+    {
+      "from": "dambarasimha",
+      "to_name": "धनिक (पंजी क्रम में; पहचान विवादित)",
+      "type": "successor"
+    },
+    {
+      "from": "dantivarman",
+      "to_name": "धंधुक",
+      "type": "father"
+    },
+    {
+      "from": "dantivarman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dantivarman",
+      "to_name": "पूर्णपाल (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "dantivarman",
+      "to_name": "कृष्णदेव (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "dantivarman",
+      "to_name": "योगराज",
+      "type": "son"
+    },
+    {
+      "from": "devapala",
+      "to_name": "हरिश्चन्द्र, महाकुमार शाखा के प्रमुख",
+      "type": "father"
+    },
+    {
+      "from": "devapala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "devapala",
+      "to_name": "अर्जुनवर्मन प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "devapala",
+      "to_name": "जैतुगिदेव",
+      "type": "successor"
+    },
+    {
+      "from": "devapala",
+      "to_name": "जैतुगिदेव",
+      "type": "son"
+    },
+    {
+      "from": "devapala",
+      "to_name": "जयवर्मन द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "devaraja-jalore",
+      "to_name": "चन्दन",
+      "type": "father"
+    },
+    {
+      "from": "devaraja-jalore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "devaraja-jalore",
+      "to_name": "चन्दन",
+      "type": "predecessor"
+    },
+    {
+      "from": "devaraja-jalore",
+      "to_name": "अपराजित",
+      "type": "successor"
+    },
+    {
+      "from": "devaraja-jalore",
+      "to_name": "अपराजित",
+      "type": "son"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "महीपाल",
+      "type": "father"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "महीपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "पूर्णपाल",
+      "type": "successor"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "अमृतदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "पूर्णपाल",
+      "type": "son"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "दंतिवर्मन",
+      "type": "son"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "कृष्णदेव",
+      "type": "son"
+    },
+    {
+      "from": "dhandhuka",
+      "to_name": "लाहिणी देवी",
+      "type": "daughter"
+    },
+    {
+      "from": "dhanika",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "dhanika",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dhanika",
+      "to_name": "डम्बरसिंह (पंजी क्रम में; पहचान विवादित)",
+      "type": "predecessor"
+    },
+    {
+      "from": "dhanika",
+      "to_name": "चच्च",
+      "type": "successor"
+    },
+    {
+      "from": "dharanivaraha",
+      "to_name": "कृष्णराज",
+      "type": "father"
+    },
+    {
+      "from": "dharanivaraha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dharanivaraha",
+      "to_name": "कृष्णराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "dharanivaraha",
+      "to_name": "धूर्भट",
+      "type": "successor"
+    },
+    {
+      "from": "dharanivaraha",
+      "to_name": "धूर्भट",
+      "type": "son"
+    },
+    {
+      "from": "dharanivaraha",
+      "to_name": "महीपाल",
+      "type": "son"
+    },
+    {
+      "from": "dharavarsha-jalore",
+      "to_name": "विज्जल",
+      "type": "father"
+    },
+    {
+      "from": "dharavarsha-jalore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dharavarsha-jalore",
+      "to_name": "विज्जल",
+      "type": "predecessor"
+    },
+    {
+      "from": "dharavarsha-jalore",
+      "to_name": "विशाल",
+      "type": "successor"
+    },
+    {
+      "from": "dharavarsha-jalore",
+      "to_name": "विशाल",
+      "type": "son"
+    },
+    {
+      "from": "dharavarsha",
+      "to_name": "यशोधवल",
+      "type": "father"
+    },
+    {
+      "from": "dharavarsha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dharavarsha",
+      "to_name": "यशोधवल (रणसिंह के अंतराल के साथ)",
+      "type": "predecessor"
+    },
+    {
+      "from": "dharavarsha",
+      "to_name": "सोमसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "dharavarsha",
+      "to_name": "राज्यश्री (नाम अनिश्चित; केल्हणदेव की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "dharavarsha",
+      "to_name": "सोमसिंह",
+      "type": "son"
+    },
+    {
+      "from": "dhurbhata",
+      "to_name": "धरणीवराह",
+      "type": "father"
+    },
+    {
+      "from": "dhurbhata",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "dhurbhata",
+      "to_name": "धरणीवराह",
+      "type": "predecessor"
+    },
+    {
+      "from": "dhurbhata",
+      "to_name": "महीपाल (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "jaitugideva",
+      "to_name": "देवपाल",
+      "type": "father"
+    },
+    {
+      "from": "jaitugideva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jaitugideva",
+      "to_name": "देवपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "jaitugideva",
+      "to_name": "जयवर्मन द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "jayasimha-1",
+      "to_name": "भोज, संभवतः",
+      "type": "father"
+    },
+    {
+      "from": "jayasimha-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jayasimha-1",
+      "to_name": "भोज",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayasimha-1",
+      "to_name": "उदयादित्य",
+      "type": "successor"
+    },
+    {
+      "from": "jayavarman-1",
+      "to_name": "यशोवर्मन",
+      "type": "father"
+    },
+    {
+      "from": "jayavarman-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jayavarman-1",
+      "to_name": "यशोवर्मन",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayavarman-1",
+      "to_name": "बललाल अधिकार-हरण, फिर चालुक्य प्रांत; परमार उत्तराधिकारी विन्ध्यवर्मन",
+      "type": "successor"
+    },
+    {
+      "from": "jayavarman-1",
+      "to_name": "विन्ध्यवर्मन",
+      "type": "son"
+    },
+    {
+      "from": "jayavarman-2",
+      "to_name": "देवपाल",
+      "type": "father"
+    },
+    {
+      "from": "jayavarman-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jayavarman-2",
+      "to_name": "जैतुगिदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayavarman-2",
+      "to_name": "अर्जुनवर्मन द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "jayavarman-2",
+      "to_name": "अर्जुनवर्मन द्वितीय, संभवतः",
+      "type": "son"
+    },
+    {
+      "from": "kakkaladeva",
+      "to_name": "कृष्णदेव",
+      "type": "father"
+    },
+    {
+      "from": "kakkaladeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kakkaladeva",
+      "to_name": "कृष्णदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "kakkaladeva",
+      "to_name": "विक्रमसिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "kakkaladeva",
+      "to_name": "विक्रमसिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "kankadeva",
+      "to_name": "अज्ञात (डम्बरसिंह के वंश में)",
+      "type": "father"
+    },
+    {
+      "from": "kankadeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "kankadeva",
+      "to_name": "चच्च (पंजी क्रम में; पहचान विवादित)",
+      "type": "predecessor"
+    },
+    {
+      "from": "kankadeva",
+      "to_name": "चण्डप (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "kankadeva",
+      "to_name": "चण्डप",
+      "type": "son"
+    },
+    {
+      "from": "krishnadeva-3",
+      "to_name": "सोमसिंह",
+      "type": "father"
+    },
+    {
+      "from": "krishnadeva-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "krishnadeva-3",
+      "to_name": "सोमसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishnadeva-3",
+      "to_name": "प्रतापसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "krishnadeva-3",
+      "to_name": "प्रतापसिंह",
+      "type": "son"
+    },
+    {
+      "from": "krishnadeva-abu",
+      "to_name": "धंधुक",
+      "type": "father"
+    },
+    {
+      "from": "krishnadeva-abu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "krishnadeva-abu",
+      "to_name": "दंतिवर्मन (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishnadeva-abu",
+      "to_name": "कक्कलदेव",
+      "type": "successor"
+    },
+    {
+      "from": "krishnadeva-abu",
+      "to_name": "कक्कलदेव",
+      "type": "son"
+    },
+    {
+      "from": "krishnaraja-abu",
+      "to_name": "अरण्यराज",
+      "type": "father"
+    },
+    {
+      "from": "krishnaraja-abu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "krishnaraja-abu",
+      "to_name": "अरण्यराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishnaraja-abu",
+      "to_name": "धरणीवराह",
+      "type": "successor"
+    },
+    {
+      "from": "krishnaraja-abu",
+      "to_name": "धरणीवराह",
+      "type": "son"
+    },
+    {
+      "from": "krishnaraja-kiradu",
+      "to_name": "धंधुक",
+      "type": "father"
+    },
+    {
+      "from": "krishnaraja-kiradu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "krishnaraja-kiradu",
+      "to_name": "धंधुक (आबू शाखा; भीनमाल में प्रथम अलग शासक)",
+      "type": "predecessor"
+    },
+    {
+      "from": "krishnaraja-kiradu",
+      "to_name": "सोच्छराज",
+      "type": "successor"
+    },
+    {
+      "from": "krishnaraja-kiradu",
+      "to_name": "सोच्छराज",
+      "type": "son"
+    },
+    {
+      "from": "lakshmadeva",
+      "to_name": "उदयादित्य",
+      "type": "father"
+    },
+    {
+      "from": "lakshmadeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "lakshmadeva",
+      "to_name": "उदयादित्य",
+      "type": "predecessor"
+    },
+    {
+      "from": "lakshmadeva",
+      "to_name": "नरवर्मन",
+      "type": "successor"
+    },
+    {
+      "from": "limbaraja",
+      "to_name": "सत्यराज",
+      "type": "father"
+    },
+    {
+      "from": "limbaraja",
+      "to_name": "सहजा / राजश्री (चाहमान वंश)",
+      "type": "mother"
+    },
+    {
+      "from": "limbaraja",
+      "to_name": "सत्यराज (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "limbaraja",
+      "to_name": "मण्डनदेव / मण्डलिक (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "mahalakadeva",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "mahalakadeva",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mahalakadeva",
+      "to_name": "भोज द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahalakadeva",
+      "to_name": "कोई नहीं, मालवा दिल्ली सल्तनत में मिला",
+      "type": "successor"
+    },
+    {
+      "from": "mahalakadeva",
+      "to_name": "अनाम पुत्र, 1305 ई. में मांडू युद्ध में मारे गए",
+      "type": "son"
+    },
+    {
+      "from": "mahipala-abu",
+      "to_name": "धरणीवराह",
+      "type": "father"
+    },
+    {
+      "from": "mahipala-abu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "mahipala-abu",
+      "to_name": "धूर्भट (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahipala-abu",
+      "to_name": "धंधुक",
+      "type": "successor"
+    },
+    {
+      "from": "mahipala-abu",
+      "to_name": "धंधुक",
+      "type": "son"
+    },
+    {
+      "from": "mandanadeva",
+      "to_name": "सत्यराज",
+      "type": "father"
+    },
+    {
+      "from": "mandanadeva",
+      "to_name": "सहजा / राजश्री (चाहमान वंश)",
+      "type": "mother"
+    },
+    {
+      "from": "mandanadeva",
+      "to_name": "लिम्बराज (बड़ा भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "mandanadeva",
+      "to_name": "चामुण्डराज (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "mandanadeva",
+      "to_name": "चामुण्डराज",
+      "type": "son"
+    },
+    {
+      "from": "munja",
+      "to_name": "सीयक द्वितीय (हर्ष)",
+      "type": "father"
+    },
+    {
+      "from": "munja",
+      "to_name": "वडजा",
+      "type": "mother"
+    },
+    {
+      "from": "munja",
+      "to_name": "सीयक द्वितीय (हर्ष)",
+      "type": "predecessor"
+    },
+    {
+      "from": "munja",
+      "to_name": "सिन्धुराज",
+      "type": "successor"
+    },
+    {
+      "from": "munja",
+      "to_name": "कुसुमावती, बाद के ग्रंथ के अनुसार, अनिश्चित",
+      "type": "spouse"
+    },
+    {
+      "from": "naravarman",
+      "to_name": "उदयादित्य",
+      "type": "father"
+    },
+    {
+      "from": "naravarman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "naravarman",
+      "to_name": "लक्ष्मदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "naravarman",
+      "to_name": "यशोवर्मन",
+      "type": "successor"
+    },
+    {
+      "from": "naravarman",
+      "to_name": "यशोवर्मन",
+      "type": "son"
+    },
+    {
+      "from": "pratapasimha-abu",
+      "to_name": "कृष्णदेव तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "pratapasimha-abu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "pratapasimha-abu",
+      "to_name": "कृष्णदेव तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "pratapasimha-abu",
+      "to_name": "विक्रमसिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "purnapala",
+      "to_name": "धंधुक",
+      "type": "father"
+    },
+    {
+      "from": "purnapala",
+      "to_name": "अमृतदेवी",
+      "type": "mother"
+    },
+    {
+      "from": "purnapala",
+      "to_name": "धंधुक",
+      "type": "predecessor"
+    },
+    {
+      "from": "purnapala",
+      "to_name": "दंतिवर्मन (छोटा भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "ranasimha",
+      "to_name": "विक्रमसिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "ranasimha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "ranasimha",
+      "to_name": "यशोधवल",
+      "type": "predecessor"
+    },
+    {
+      "from": "ranasimha",
+      "to_name": "धारावर्ष",
+      "type": "successor"
+    },
+    {
+      "from": "satyaraja",
+      "to_name": "चण्डप",
+      "type": "father"
+    },
+    {
+      "from": "satyaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "satyaraja",
+      "to_name": "चण्डप (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "satyaraja",
+      "to_name": "लिम्बराज (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "satyaraja",
+      "to_name": "सहजा / राजश्री (चाहमान वंश)",
+      "type": "spouse"
+    },
+    {
+      "from": "satyaraja",
+      "to_name": "लिम्बराज",
+      "type": "son"
+    },
+    {
+      "from": "satyaraja",
+      "to_name": "मण्डनदेव / मण्डलिक",
+      "type": "son"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "सीयक द्वितीय (हर्ष)",
+      "type": "father"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "वडजा",
+      "type": "mother"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "वाक्पतिराज द्वितीय (मुञ्ज)",
+      "type": "predecessor"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "भोज",
+      "type": "successor"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "शशिप्रभा, नवसाहसांकचरित के अनुसार",
+      "type": "spouse"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "सावित्री, भोजप्रबंध के अनुसार",
+      "type": "spouse"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "भोज",
+      "type": "son"
+    },
+    {
+      "from": "sindhuraja-malwa",
+      "to_name": "उदयादित्य",
+      "type": "son"
+    },
+    {
+      "from": "siyaka-1",
+      "to_name": "वैरिसिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "siyaka-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "siyaka-1",
+      "to_name": "वैरिसिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "siyaka-1",
+      "to_name": "वाक्पतिराज प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "siyaka-1",
+      "to_name": "वाक्पतिराज प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "siyaka-2",
+      "to_name": "वैरिसिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "siyaka-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "siyaka-2",
+      "to_name": "वैरिसिंह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "siyaka-2",
+      "to_name": "वाक्पतिराज द्वितीय (मुञ्ज)",
+      "type": "successor"
+    },
+    {
+      "from": "siyaka-2",
+      "to_name": "वडजा",
+      "type": "spouse"
+    },
+    {
+      "from": "siyaka-2",
+      "to_name": "वाक्पतिराज द्वितीय (मुञ्ज)",
+      "type": "son"
+    },
+    {
+      "from": "siyaka-2",
+      "to_name": "सिन्धुराज",
+      "type": "son"
+    },
+    {
+      "from": "sochcharaja",
+      "to_name": "कृष्णराज",
+      "type": "father"
+    },
+    {
+      "from": "sochcharaja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "sochcharaja",
+      "to_name": "कृष्णराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "sochcharaja",
+      "to_name": "उदयराज",
+      "type": "successor"
+    },
+    {
+      "from": "sochcharaja",
+      "to_name": "उदयराज",
+      "type": "son"
+    },
+    {
+      "from": "somasimha-abu",
+      "to_name": "धारावर्ष",
+      "type": "father"
+    },
+    {
+      "from": "somasimha-abu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "somasimha-abu",
+      "to_name": "धारावर्ष",
+      "type": "predecessor"
+    },
+    {
+      "from": "somasimha-abu",
+      "to_name": "कृष्णदेव तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "somasimha-abu",
+      "to_name": "कृष्णदेव तृतीय (कान्हड़देव)",
+      "type": "son"
+    },
+    {
+      "from": "someshvara-kiradu",
+      "to_name": "उदयराज",
+      "type": "father"
+    },
+    {
+      "from": "someshvara-kiradu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "someshvara-kiradu",
+      "to_name": "उदयराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "someshvara-kiradu",
+      "to_name": "अज्ञात",
+      "type": "successor"
+    },
+    {
+      "from": "subhatavarman",
+      "to_name": "विन्ध्यवर्मन",
+      "type": "father"
+    },
+    {
+      "from": "subhatavarman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "subhatavarman",
+      "to_name": "विन्ध्यवर्मन",
+      "type": "predecessor"
+    },
+    {
+      "from": "subhatavarman",
+      "to_name": "अर्जुनवर्मन प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "subhatavarman",
+      "to_name": "अर्जुनवर्मन प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "सिन्धुराज",
+      "type": "father"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "जयसिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "लक्ष्मदेव",
+      "type": "successor"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "चालुक्य राजकुमारी, नाम अज्ञात",
+      "type": "spouse"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "लक्ष्मदेव",
+      "type": "son"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "नरवर्मन",
+      "type": "son"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "जगदेव",
+      "type": "son"
+    },
+    {
+      "from": "udayaditya",
+      "to_name": "श्यामलादेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "udayaraja-kiradu",
+      "to_name": "सोच्छराज",
+      "type": "father"
+    },
+    {
+      "from": "udayaraja-kiradu",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "udayaraja-kiradu",
+      "to_name": "सोच्छराज",
+      "type": "predecessor"
+    },
+    {
+      "from": "udayaraja-kiradu",
+      "to_name": "सोमेश्वर",
+      "type": "successor"
+    },
+    {
+      "from": "udayaraja-kiradu",
+      "to_name": "सोमेश्वर",
+      "type": "son"
+    },
+    {
+      "from": "upendra-krishnaraja",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "upendra-krishnaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "upendra-krishnaraja",
+      "to_name": "कोई नहीं, वंश-संस्थापक माने जाते हैं",
+      "type": "predecessor"
+    },
+    {
+      "from": "upendra-krishnaraja",
+      "to_name": "वैरिसिंह प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "upendra-krishnaraja",
+      "to_name": "वैरिसिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "utpalaraja",
+      "to_name": "सिन्धुराज (मरुमण्डल)",
+      "type": "father"
+    },
+    {
+      "from": "utpalaraja",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "utpalaraja",
+      "to_name": "कोई नहीं (आबू शाखा के प्रथम ऐतिहासिक राजा; पिता सिन्धुराज मरुमण्डल में थे)",
+      "type": "predecessor"
+    },
+    {
+      "from": "utpalaraja",
+      "to_name": "अरण्यराज",
+      "type": "successor"
+    },
+    {
+      "from": "utpalaraja",
+      "to_name": "अरण्यराज",
+      "type": "son"
+    },
+    {
+      "from": "vairisimha-1",
+      "to_name": "उपेन्द्र (कृष्णराज)",
+      "type": "father"
+    },
+    {
+      "from": "vairisimha-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vairisimha-1",
+      "to_name": "उपेन्द्र (कृष्णराज)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vairisimha-1",
+      "to_name": "सीयक प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "vairisimha-1",
+      "to_name": "सीयक प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "vairisimha-2",
+      "to_name": "वाक्पतिराज प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "vairisimha-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vairisimha-2",
+      "to_name": "वाक्पतिराज प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "vairisimha-2",
+      "to_name": "सीयक द्वितीय (हर्ष)",
+      "type": "successor"
+    },
+    {
+      "from": "vairisimha-2",
+      "to_name": "सीयक द्वितीय (हर्ष)",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "सीयक प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "सीयक प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "वैरिसिंह द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "vakpatiraja-1",
+      "to_name": "वैरिसिंह द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "vakpatiraja-jalore",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vakpatiraja-jalore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vakpatiraja-jalore",
+      "to_name": "अज्ञात (जालोर वंशावली में प्रथम नामित)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vakpatiraja-jalore",
+      "to_name": "चन्दन",
+      "type": "successor"
+    },
+    {
+      "from": "vakpatiraja-jalore",
+      "to_name": "चन्दन",
+      "type": "son"
+    },
+    {
+      "from": "vijayaraja-jalore",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "vijayaraja-jalore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vijayaraja-jalore",
+      "to_name": "अज्ञात (विशाल-वंशावली में नाम नहीं)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vijayaraja-jalore",
+      "to_name": "अज्ञात (संभवतः विशाल ने 1109–1118 ई. के बीच जालोर लिया; अनुमान)",
+      "type": "successor"
+    },
+    {
+      "from": "vijayaraja-vagad",
+      "to_name": "चामुण्डराज",
+      "type": "father"
+    },
+    {
+      "from": "vijayaraja-vagad",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vijayaraja-vagad",
+      "to_name": "चामुण्डराज (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "vijayaraja-vagad",
+      "to_name": "अज्ञात (वागड़ के अंतिम ज्ञात परमार)",
+      "type": "successor"
+    },
+    {
+      "from": "vijjala",
+      "to_name": "अपराजित",
+      "type": "father"
+    },
+    {
+      "from": "vijjala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vijjala",
+      "to_name": "अपराजित",
+      "type": "predecessor"
+    },
+    {
+      "from": "vijjala",
+      "to_name": "धारावर्ष (जालोर)",
+      "type": "successor"
+    },
+    {
+      "from": "vijjala",
+      "to_name": "धारावर्ष (जालोर)",
+      "type": "son"
+    },
+    {
+      "from": "vikramasimha-1",
+      "to_name": "कक्कलदेव",
+      "type": "father"
+    },
+    {
+      "from": "vikramasimha-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vikramasimha-1",
+      "to_name": "कक्कलदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "vikramasimha-1",
+      "to_name": "यशोधवल (दंतिवर्मन-शाखा से)",
+      "type": "successor"
+    },
+    {
+      "from": "vikramasimha-1",
+      "to_name": "रणसिंह",
+      "type": "son"
+    },
+    {
+      "from": "vikramasimha-2",
+      "to_name": "अज्ञात (प्रतापसिंह के पुत्र होने का प्रमाण नहीं मिला)",
+      "type": "father"
+    },
+    {
+      "from": "vikramasimha-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vikramasimha-2",
+      "to_name": "प्रतापसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "vikramasimha-2",
+      "to_name": "कोई परमार उत्तराधिकारी प्रमाणित नहीं; चन्द्रावती देवड़ा चौहान लुम्बा के पास गई",
+      "type": "successor"
+    },
+    {
+      "from": "vindhyavarman",
+      "to_name": "जयवर्मन प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "vindhyavarman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vindhyavarman",
+      "to_name": "चालुक्य प्रांत काल के बाद",
+      "type": "predecessor"
+    },
+    {
+      "from": "vindhyavarman",
+      "to_name": "सुभटवर्मन",
+      "type": "successor"
+    },
+    {
+      "from": "vindhyavarman",
+      "to_name": "सुभटवर्मन",
+      "type": "son"
+    },
+    {
+      "from": "visala-jalore",
+      "to_name": "धारावर्ष (जालोर)",
+      "type": "father"
+    },
+    {
+      "from": "visala-jalore",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "visala-jalore",
+      "to_name": "धारावर्ष (जालोर)",
+      "type": "predecessor"
+    },
+    {
+      "from": "visala-jalore",
+      "to_name": "अज्ञात (बाद में कुन्तपाल संभवतः वंशज; तत्काल उत्तराधिकारी अज्ञात)",
+      "type": "successor"
+    },
+    {
+      "from": "visala-jalore",
+      "to_name": "मेलरादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "yashodhavala",
+      "to_name": "रामदेव",
+      "type": "father"
+    },
+    {
+      "from": "yashodhavala",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yashodhavala",
+      "to_name": "विक्रमसिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "yashodhavala",
+      "to_name": "धारावर्ष (रणसिंह के संरक्षण/अंतराल के साथ)",
+      "type": "successor"
+    },
+    {
+      "from": "yashodhavala",
+      "to_name": "धारावर्ष",
+      "type": "son"
+    },
+    {
+      "from": "yashodhavala",
+      "to_name": "प्रह्लादन",
+      "type": "son"
+    },
+    {
+      "from": "yashovarman",
+      "to_name": "नरवर्मन",
+      "type": "father"
+    },
+    {
+      "from": "yashovarman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yashovarman",
+      "to_name": "नरवर्मन",
+      "type": "predecessor"
+    },
+    {
+      "from": "yashovarman",
+      "to_name": "जयवर्मन प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "yashovarman",
+      "to_name": "जयवर्मन प्रथम",
+      "type": "son"
     },
     {
       "from": "adityavardhana",

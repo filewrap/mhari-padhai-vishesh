@@ -19,11 +19,11 @@ successor: "तुकोजी राव होलकर प्रथम"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Ahilyabai_Holkar", "https://www.royalark.net/India/indore3.htm", "https://en.numista.com/catalogue/indore_princely_state-1.html", "https://centipedia.org/articles/house-of-holkar"]
 ---
-# अहिल्याबाई होलकर
+# [अहिल](../../chauhan-ajmer/persons/ahila.md)्याबाई होलकर
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
-- जन्म: 31 मई 1725, चौंडी गांव, वर्तमान अहिल्यानगर जिला, महाराष्ट्र।
+- जन्म: 31 मई 1725, चौंडी गांव, वर्तमान [अहिल](../../chauhan-ajmer/persons/ahila.md)्यानगर जिला, महाराष्ट्र।
 - पिता: मानकोजी शिंदे, गांव के पाटील।
 - माता: सुशीला शिंदे।
 - पत्नी/पति: खंडे राव होलकर, विवाह 1733 में बाल्यावस्था में हुआ, पति 1754 में कुंभेर में मारे गए।

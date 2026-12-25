@@ -23,9 +23,10 @@
       "id": "chauhan-ajmer",
       "name_hi": "चौहान (अजमेर/सांभर)",
       "group": "inside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 59
+      "person_count": 59,
+      "person_files": 59
     },
     {
       "id": "hada-chauhan",
@@ -124,9 +125,10 @@
       "id": "parmar",
       "name_hi": "परमार (मालवा)",
       "group": "india",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 65
+      "person_count": 65,
+      "person_files": 65
     },
     {
       "id": "solanki",
