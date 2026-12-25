@@ -94,9 +94,10 @@
       "id": "mauryan",
       "name_hi": "मौर्य",
       "group": "india",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 9
+      "person_count": 9,
+      "person_files": 9
     },
     {
       "id": "gupta",
@@ -239,9 +240,10 @@
       "id": "sayyid",
       "name_hi": "सैय्यद",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 4
+      "person_count": 4,
+      "person_files": 4
     },
     {
       "id": "lodi",

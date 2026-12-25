@@ -1,6 +1,296 @@
 {
   "connections": [
     {
+      "from": "ashoka",
+      "to_name": "बिंदुसार",
+      "type": "father"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "सुभद्रांगी/धम्मा (बौद्ध परंपरा के अनुसार)",
+      "type": "mother"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "बिंदुसार",
+      "type": "predecessor"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "दशरथ मौर्य",
+      "type": "successor"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "कारुवाकी (अपने अभिलेख से सिद्ध)",
+      "type": "spouse"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "देवी/विदिशा-महादेवी (श्रीलंकाई परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "असंधिमित्रा (श्रीलंकाई परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "पद्मावती (उत्तर भारतीय परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "तिष्यरक्षिता (परंपरा)",
+      "type": "spouse"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "तीवर/तिवल (अभिलेख से सिद्ध)",
+      "type": "son"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "महेंद्र/महिंद (श्रीलंकाई परंपरा)",
+      "type": "son"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "कुणाल (उत्तर भारतीय परंपरा, शासक नहीं बना)",
+      "type": "son"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "जालौक (राजतरंगिणी परंपरा)",
+      "type": "son"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "संघमित्ता (श्रीलंकाई परंपरा)",
+      "type": "daughter"
+    },
+    {
+      "from": "ashoka",
+      "to_name": "चारुमती (राजतरंगिणी परंपरा)",
+      "type": "daughter"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "चंद्रगुप्त मौर्य",
+      "type": "father"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "दुर्धरा (जैन परंपरा के अनुसार)",
+      "type": "mother"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "चंद्रगुप्त मौर्य",
+      "type": "predecessor"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "अशोक",
+      "type": "successor"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "सुभद्रांगी/धम्मा (अशोक की माता, बौद्ध परंपरा के अनुसार)",
+      "type": "spouse"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "सुसीम/सुमन",
+      "type": "son"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "अशोक",
+      "type": "son"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "तिष्य/तिस्स",
+      "type": "son"
+    },
+    {
+      "from": "bindusara",
+      "to_name": "विगताशोक (उत्तर भारतीय परंपरा)",
+      "type": "son"
+    },
+    {
+      "from": "brihadratha-maurya",
+      "to_name": "शतधन्वन (पौराणिक सूची-परंपरा के अनुसार)",
+      "type": "father"
+    },
+    {
+      "from": "brihadratha-maurya",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "brihadratha-maurya",
+      "to_name": "शतधन्वन",
+      "type": "predecessor"
+    },
+    {
+      "from": "brihadratha-maurya",
+      "to_name": "पुष्यमित्र शुंग (शुंग वंश के संस्थापक; मौर्य नहीं)",
+      "type": "successor"
+    },
+    {
+      "from": "chandragupta-maurya",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "chandragupta-maurya",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chandragupta-maurya",
+      "to_name": "धनानंद (नंद वंश)",
+      "type": "predecessor"
+    },
+    {
+      "from": "chandragupta-maurya",
+      "to_name": "बिंदुसार",
+      "type": "successor"
+    },
+    {
+      "from": "chandragupta-maurya",
+      "to_name": "दुर्धरा (जैन परंपरा के अनुसार)",
+      "type": "spouse"
+    },
+    {
+      "from": "chandragupta-maurya",
+      "to_name": "बिंदुसार",
+      "type": "son"
+    },
+    {
+      "from": "dasharatha-maurya",
+      "to_name": "विवादित — विष्णु पुराण के अनुसार सुयशस (अशोक के पुत्र); सुयशस ही कुणाल थे या नहीं, यह सिद्ध नहीं है",
+      "type": "father"
+    },
+    {
+      "from": "dasharatha-maurya",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "mother"
+    },
+    {
+      "from": "dasharatha-maurya",
+      "to_name": "अशोक",
+      "type": "predecessor"
+    },
+    {
+      "from": "dasharatha-maurya",
+      "to_name": "संप्रति",
+      "type": "successor"
+    },
+    {
+      "from": "dasharatha-maurya",
+      "to_name": "संप्रति (विवादित — कुछ पुराण-सूचियों में पुत्र; बौद्ध-जैन परंपरा में कुणाल के पुत्र)",
+      "type": "son"
+    },
+    {
+      "from": "devavarman",
+      "to_name": "अज्ञात (कुछ पौराणिक सूचियों में शालिशूक के पुत्र बताए गए हैं, अप्रमाणित)",
+      "type": "father"
+    },
+    {
+      "from": "devavarman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "devavarman",
+      "to_name": "शालिशूक",
+      "type": "predecessor"
+    },
+    {
+      "from": "devavarman",
+      "to_name": "शतधन्वन",
+      "type": "successor"
+    },
+    {
+      "from": "devavarman",
+      "to_name": "शतधन्वन (पौराणिक सूची-परंपरा के अनुसार)",
+      "type": "son"
+    },
+    {
+      "from": "samprati",
+      "to_name": "विवादित — जैन-बौद्ध परंपरा के अनुसार कुणाल; पुराण-सूचियों के अनुसार दशरथ",
+      "type": "father"
+    },
+    {
+      "from": "samprati",
+      "to_name": "विवादित — परंपरा में कांचनमाला (कुणाल की पत्नी) कही जाती हैं; समकालीन प्रमाण नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "samprati",
+      "to_name": "दशरथ मौर्य",
+      "type": "predecessor"
+    },
+    {
+      "from": "samprati",
+      "to_name": "शालिशूक",
+      "type": "successor"
+    },
+    {
+      "from": "samprati",
+      "to_name": "शालिशूक (विवादित — पुराण-क्रम में पुत्र और उत्तराधिकारी; जैन परंपरा में संतानहीन)",
+      "type": "son"
+    },
+    {
+      "from": "shalishuka",
+      "to_name": "परंपरागत क्रम में संप्रति; समकालीन प्रमाण नहीं",
+      "type": "father"
+    },
+    {
+      "from": "shalishuka",
+      "to_name": "अज्ञात — प्रमाण नहीं मिला",
+      "type": "mother"
+    },
+    {
+      "from": "shalishuka",
+      "to_name": "संप्रति",
+      "type": "predecessor"
+    },
+    {
+      "from": "shalishuka",
+      "to_name": "देववर्मन",
+      "type": "successor"
+    },
+    {
+      "from": "shatadhanvan",
+      "to_name": "देववर्मन (पौराणिक सूची-परंपरा के अनुसार, अप्रमाणित)",
+      "type": "father"
+    },
+    {
+      "from": "shatadhanvan",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "shatadhanvan",
+      "to_name": "देववर्मन",
+      "type": "predecessor"
+    },
+    {
+      "from": "shatadhanvan",
+      "to_name": "बृहद्रथ मौर्य",
+      "type": "successor"
+    },
+    {
+      "from": "shatadhanvan",
+      "to_name": "बृहद्रथ मौर्य (पौराणिक सूची-परंपरा के अनुसार)",
+      "type": "son"
+    },
+    {
       "from": "adityavardhana",
       "to_name": "राज्यवर्धन प्रथम",
       "type": "father"
@@ -248,6 +538,131 @@
     {
       "from": "rajyavardhana-ii",
       "to_name": "कोई ज्ञात नहीं",
+      "type": "daughter"
+    },
+    {
+      "from": "alam-shah-sayyid",
+      "to_name": "मुहम्मद शाह",
+      "type": "father"
+    },
+    {
+      "from": "alam-shah-sayyid",
+      "to_name": "मख़दूमान-ए-जहान (उपाधि मात्र ज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "alam-shah-sayyid",
+      "to_name": "मुहम्मद शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "alam-shah-sayyid",
+      "to_name": "बहलोल लोदी",
+      "type": "successor"
+    },
+    {
+      "from": "alam-shah-sayyid",
+      "to_name": "नाम ज्ञात नहीं",
+      "type": "spouse"
+    },
+    {
+      "from": "alam-shah-sayyid",
+      "to_name": "नाम ज्ञात नहीं (पुत्रों का उल्लेख है)",
+      "type": "son"
+    },
+    {
+      "from": "alam-shah-sayyid",
+      "to_name": "जलीला / बीबी ख़ुंज़ा",
+      "type": "daughter"
+    },
+    {
+      "from": "khizr-khan",
+      "to_name": "मलिक सुलैमान",
+      "type": "father"
+    },
+    {
+      "from": "khizr-khan",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "khizr-khan",
+      "to_name": "दौलत ख़ान लोदी",
+      "type": "predecessor"
+    },
+    {
+      "from": "khizr-khan",
+      "to_name": "मुइज़्ज़ुद्दीन मुबारक शाह",
+      "type": "successor"
+    },
+    {
+      "from": "khizr-khan",
+      "to_name": "मख़दूमा-ए-जहान (उपाधि मात्र ज्ञात, वास्तविक नाम ज्ञात नहीं)",
+      "type": "spouse"
+    },
+    {
+      "from": "khizr-khan",
+      "to_name": "मुबारक शाह",
+      "type": "son"
+    },
+    {
+      "from": "khizr-khan",
+      "to_name": "फ़रीद शाह",
+      "type": "son"
+    },
+    {
+      "from": "mubarak-shah-sayyid",
+      "to_name": "ख़िज़्र ख़ान",
+      "type": "father"
+    },
+    {
+      "from": "mubarak-shah-sayyid",
+      "to_name": "मख़दूमा-ए-जहान (उपाधि मात्र ज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "mubarak-shah-sayyid",
+      "to_name": "ख़िज़्र ख़ान",
+      "type": "predecessor"
+    },
+    {
+      "from": "mubarak-shah-sayyid",
+      "to_name": "मुहम्मद शाह",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-shah-sayyid",
+      "to_name": "फ़रीद शाह",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-shah-sayyid",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-shah-sayyid",
+      "to_name": "मुइज़्ज़ुद्दीन मुबारक शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-shah-sayyid",
+      "to_name": "अलाउद्दीन आलम शाह",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-shah-sayyid",
+      "to_name": "अमीर मुज़फ़्फ़र की अनाम पुत्री (१४३३ का विवाह, एक संकलन के अनुसार)",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-shah-sayyid",
+      "to_name": "अलाउद्दीन आलम शाह",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-shah-sayyid",
+      "to_name": "बीबी राजी (संबंध विवादित)",
       "type": "daughter"
     }
   ]

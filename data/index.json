@@ -1,6 +1,219 @@
 {
   "persons": [
     {
+      "id": "ashoka",
+      "name_hi": "अशोक",
+      "name_en": "Ashoka",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 268 ईसा पूर्व",
+      "reign_end": "लगभग 232 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "बिंदुसार",
+      "mother": "सुभद्रांगी/धम्मा (बौद्ध परंपरा के अनुसार)",
+      "spouse": [
+        "कारुवाकी (अपने अभिलेख से सिद्ध)",
+        "देवी/विदिशा-महादेवी (श्रीलंकाई परंपरा)",
+        "असंधिमित्रा (श्रीलंकाई परंपरा)",
+        "पद्मावती (उत्तर भारतीय परंपरा)",
+        "तिष्यरक्षिता (परंपरा)"
+      ],
+      "sons": [
+        "तीवर/तिवल (अभिलेख से सिद्ध)",
+        "महेंद्र/महिंद (श्रीलंकाई परंपरा)",
+        "कुणाल (उत्तर भारतीय परंपरा, शासक नहीं बना)",
+        "जालौक (राजतरंगिणी परंपरा)"
+      ],
+      "daughters": [
+        "संघमित्ता (श्रीलंकाई परंपरा)",
+        "चारुमती (राजतरंगिणी परंपरा)"
+      ],
+      "predecessor": "बिंदुसार",
+      "successor": "दशरथ मौर्य",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/ashoka.md"
+    },
+    {
+      "id": "bindusara",
+      "name_hi": "बिंदुसार",
+      "name_en": "Bindusara",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 297 ईसा पूर्व",
+      "reign_end": "लगभग 273 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "चंद्रगुप्त मौर्य",
+      "mother": "दुर्धरा (जैन परंपरा के अनुसार)",
+      "spouse": [
+        "सुभद्रांगी/धम्मा (अशोक की माता, बौद्ध परंपरा के अनुसार)"
+      ],
+      "sons": [
+        "सुसीम/सुमन",
+        "अशोक",
+        "तिष्य/तिस्स",
+        "विगताशोक (उत्तर भारतीय परंपरा)"
+      ],
+      "daughters": [],
+      "predecessor": "चंद्रगुप्त मौर्य",
+      "successor": "अशोक",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/bindusara.md"
+    },
+    {
+      "id": "brihadratha-maurya",
+      "name_hi": "बृहद्रथ मौर्य",
+      "name_en": "Brihadratha Maurya",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 187 ईसा पूर्व",
+      "reign_end": "लगभग 185 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "शतधन्वन (पौराणिक सूची-परंपरा के अनुसार)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "शतधन्वन",
+      "successor": "पुष्यमित्र शुंग (शुंग वंश के संस्थापक; मौर्य नहीं)",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/brihadratha-maurya.md"
+    },
+    {
+      "id": "chandragupta-maurya",
+      "name_hi": "चंद्रगुप्त मौर्य",
+      "name_en": "Chandragupta Maurya",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 322 ईसा पूर्व",
+      "reign_end": "लगभग 297 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "अज्ञात",
+      "mother": "अज्ञात",
+      "spouse": [
+        "दुर्धरा (जैन परंपरा के अनुसार)"
+      ],
+      "sons": [
+        "बिंदुसार"
+      ],
+      "daughters": [],
+      "predecessor": "धनानंद (नंद वंश)",
+      "successor": "बिंदुसार",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/chandragupta-maurya.md"
+    },
+    {
+      "id": "dasharatha-maurya",
+      "name_hi": "दशरथ मौर्य",
+      "name_en": "Dasharatha Maurya",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 232 ईसा पूर्व",
+      "reign_end": "लगभग 224 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "विवादित — विष्णु पुराण के अनुसार सुयशस (अशोक के पुत्र); सुयशस ही कुणाल थे या नहीं, यह सिद्ध नहीं है",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [
+        "संप्रति (विवादित — कुछ पुराण-सूचियों में पुत्र; बौद्ध-जैन परंपरा में कुणाल के पुत्र)"
+      ],
+      "daughters": [],
+      "predecessor": "अशोक",
+      "successor": "संप्रति",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/dasharatha-maurya.md"
+    },
+    {
+      "id": "devavarman",
+      "name_hi": "देववर्मन",
+      "name_en": "Devavarman",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 202 ईसा पूर्व",
+      "reign_end": "लगभग 195 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "अज्ञात (कुछ पौराणिक सूचियों में शालिशूक के पुत्र बताए गए हैं, अप्रमाणित)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "शतधन्वन (पौराणिक सूची-परंपरा के अनुसार)"
+      ],
+      "daughters": [],
+      "predecessor": "शालिशूक",
+      "successor": "शतधन्वन",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/devavarman.md"
+    },
+    {
+      "id": "samprati",
+      "name_hi": "संप्रति",
+      "name_en": "Samprati",
+      "childhood_name_hi": "अज्ञात — अलग बचपन का नाम प्रमाणित नहीं; नाम की उत्पत्ति की कथा जैन परंपरा में है",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 224 ईसा पूर्व",
+      "reign_end": "लगभग 215 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र; जैन ग्रंथ परिशिष्टपर्वन् के अनुसार उज्जैन से भी शासन",
+      "father": "विवादित — जैन-बौद्ध परंपरा के अनुसार कुणाल; पुराण-सूचियों के अनुसार दशरथ",
+      "mother": "विवादित — परंपरा में कांचनमाला (कुणाल की पत्नी) कही जाती हैं; समकालीन प्रमाण नहीं",
+      "spouse": [],
+      "sons": [
+        "शालिशूक (विवादित — पुराण-क्रम में पुत्र और उत्तराधिकारी; जैन परंपरा में संतानहीन)"
+      ],
+      "daughters": [],
+      "predecessor": "दशरथ मौर्य",
+      "successor": "शालिशूक",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/samprati.md"
+    },
+    {
+      "id": "shalishuka",
+      "name_hi": "शालिशूक",
+      "name_en": "Shalishuka",
+      "childhood_name_hi": "अज्ञात — प्रमाण नहीं मिला",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 215 ईसा पूर्व",
+      "reign_end": "लगभग 202 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "परंपरागत क्रम में संप्रति; समकालीन प्रमाण नहीं",
+      "mother": "अज्ञात — प्रमाण नहीं मिला",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "संप्रति",
+      "successor": "देववर्मन",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/shalishuka.md"
+    },
+    {
+      "id": "shatadhanvan",
+      "name_hi": "शतधन्वन",
+      "name_en": "Shatadhanvan",
+      "childhood_name_hi": "अज्ञात",
+      "dynasty": "मौर्य",
+      "branch": "मौर्य साम्राज्य (पाटलिपुत्र)",
+      "reign_start": "लगभग 195 ईसा पूर्व",
+      "reign_end": "लगभग 187 ईसा पूर्व",
+      "capital_hi": "पाटलिपुत्र",
+      "father": "देववर्मन (पौराणिक सूची-परंपरा के अनुसार, अप्रमाणित)",
+      "mother": "अज्ञात",
+      "spouse": [],
+      "sons": [
+        "बृहद्रथ मौर्य (पौराणिक सूची-परंपरा के अनुसार)"
+      ],
+      "daughters": [],
+      "predecessor": "देववर्मन",
+      "successor": "बृहद्रथ मौर्य",
+      "verified": true,
+      "file": "data/dynasties/mauryan/persons/shatadhanvan.md"
+    },
+    {
       "id": "adityavardhana",
       "name_hi": "आदित्यवर्धन",
       "name_en": "Adityavardhana",
@@ -182,6 +395,103 @@
       "successor": "हर्षवर्धन (हर्ष)",
       "verified": true,
       "file": "data/dynasties/pushyabhuti/persons/rajyavardhana-ii.md"
+    },
+    {
+      "id": "alam-shah-sayyid",
+      "name_hi": "अलाउद्दीन आलम शाह",
+      "name_en": "Ala-ud-Din Alam Shah",
+      "childhood_name_hi": "अलाउद्दीन (जन्म-नाम)",
+      "dynasty": "sayyid",
+      "branch": "sayyid-delhi",
+      "reign_start": "1445",
+      "reign_end": "1451",
+      "capital_hi": "दिल्ली, १४४८ से बदायूं में निवास",
+      "father": "मुहम्मद शाह",
+      "mother": "मख़दूमान-ए-जहान (उपाधि मात्र ज्ञात)",
+      "spouse": [
+        "नाम ज्ञात नहीं"
+      ],
+      "sons": [
+        "नाम ज्ञात नहीं (पुत्रों का उल्लेख है)"
+      ],
+      "daughters": [
+        "जलीला / बीबी ख़ुंज़ा"
+      ],
+      "predecessor": "मुहम्मद शाह",
+      "successor": "बहलोल लोदी",
+      "verified": true,
+      "file": "data/dynasties/sayyid/persons/alam-shah-sayyid.md"
+    },
+    {
+      "id": "khizr-khan",
+      "name_hi": "ख़िज़्र ख़ान",
+      "name_en": "Khizr Khan",
+      "childhood_name_hi": "ज्ञात नहीं",
+      "dynasty": "sayyid",
+      "branch": "sayyid-delhi",
+      "reign_start": "1414",
+      "reign_end": "1421",
+      "capital_hi": "दिल्ली",
+      "father": "मलिक सुलैमान",
+      "mother": "ज्ञात नहीं",
+      "spouse": [
+        "मख़दूमा-ए-जहान (उपाधि मात्र ज्ञात, वास्तविक नाम ज्ञात नहीं)"
+      ],
+      "sons": [
+        "मुबारक शाह",
+        "फ़रीद शाह"
+      ],
+      "daughters": [],
+      "predecessor": "दौलत ख़ान लोदी",
+      "successor": "मुइज़्ज़ुद्दीन मुबारक शाह",
+      "verified": true,
+      "file": "data/dynasties/sayyid/persons/khizr-khan.md"
+    },
+    {
+      "id": "mubarak-shah-sayyid",
+      "name_hi": "मुइज़्ज़ुद्दीन मुबारक शाह",
+      "name_en": "Muizz-ud-Din Mubarak Shah",
+      "childhood_name_hi": "मुबारक ख़ान (राज्यारोहण से पहले का नाम)",
+      "dynasty": "sayyid",
+      "branch": "sayyid-delhi",
+      "reign_start": "1421",
+      "reign_end": "1434",
+      "capital_hi": "दिल्ली",
+      "father": "ख़िज़्र ख़ान",
+      "mother": "मख़दूमा-ए-जहान (उपाधि मात्र ज्ञात)",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "ख़िज़्र ख़ान",
+      "successor": "मुहम्मद शाह",
+      "verified": true,
+      "file": "data/dynasties/sayyid/persons/mubarak-shah-sayyid.md"
+    },
+    {
+      "id": "muhammad-shah-sayyid",
+      "name_hi": "मुहम्मद शाह (मुहम्मद बिन फ़रीद शाह)",
+      "name_en": "Muhammad Shah (Muhammad bin Farid Shah)",
+      "childhood_name_hi": "मुहम्मद ख़ान (राज्यारोहण से पहले का नाम)",
+      "dynasty": "sayyid",
+      "branch": "sayyid-delhi",
+      "reign_start": "1434",
+      "reign_end": "1445",
+      "capital_hi": "दिल्ली",
+      "father": "फ़रीद शाह",
+      "mother": "ज्ञात नहीं",
+      "spouse": [
+        "अमीर मुज़फ़्फ़र की अनाम पुत्री (१४३३ का विवाह, एक संकलन के अनुसार)"
+      ],
+      "sons": [
+        "अलाउद्दीन आलम शाह"
+      ],
+      "daughters": [
+        "बीबी राजी (संबंध विवादित)"
+      ],
+      "predecessor": "मुइज़्ज़ुद्दीन मुबारक शाह",
+      "successor": "अलाउद्दीन आलम शाह",
+      "verified": true,
+      "file": "data/dynasties/sayyid/persons/muhammad-shah-sayyid.md"
     }
   ]
 }
