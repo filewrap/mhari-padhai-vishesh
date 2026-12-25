@@ -511,6 +511,281 @@
       "type": "spouse"
     },
     {
+      "from": "alauddin-khalji",
+      "to_name": "शिहाबुद्दीन मसूद (जलालुद्दीन के बड़े भाई)",
+      "type": "father"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "जलालुद्दीन फ़िरोज़ खलजी (बीच में दिल्ली में रुकनुद्दीन इब्राहीम कार्यवाहक रहा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "शिहाबुद्दीन उमर (बालक पुत्र, मलिक काफ़ूर संरक्षक)",
+      "type": "successor"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "मलिका-ए-जहाँ (जलालुद्दीन की पुत्री)",
+      "type": "spouse"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "महरु (मलिक संजर अर्थात अल्प ख़ान की बहन, खिज़्र ख़ान की माता)",
+      "type": "spouse"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "कमला देवी (गुजरात के वाघेला राजा कर्ण द्वितीय की मुख्य रानी, 1299 में बंदी बनाकर हरम में ली गई)",
+      "type": "spouse"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "झत्यपाली (देवगिरि के यादव रामचंद्र की पुत्री, शिहाबुद्दीन उमर की माता)",
+      "type": "spouse"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "खिज़्र ख़ान (ज्येष्ठ पुत्र, उत्तराधिकारी-घोषित, शासक नहीं बना)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "शादी ख़ान (शासक नहीं बना)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "क़ुतुबुद्दीन मुबारक शाह (1316–1320 शासक बना)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "फ़रीद ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "शिहाबुद्दीन उमर (1316 में नाममात्र शासक बना)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "सिकंदर ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "मुहम्मद ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "उस्मान ख़ान",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "अबू बक्र ख़ान (1320 में मारा गया)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "बहाउद्दीन ख़ान (1320 में अंधा, फिर मारा गया)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "अली ख़ान (1320 में अंधा, फिर मारा गया)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "मुस्तफ़ा ख़ान (केवल एक सूची में)",
+      "type": "son"
+    },
+    {
+      "from": "alauddin-khalji",
+      "to_name": "अनाम पुत्री (ग़ियासुद्दीन तुग़लक़ से विवाह; नाम और तिथि अप्रमाणित, पुत्र मसऊद ख़ान का उल्लेख मिलता है)",
+      "type": "daughter"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "अज्ञात (नाम विवादित — योग़रेश ख़ान उपाधि का उल्लेख मिलता है, निश्चित नाम प्रमाणित नहीं)",
+      "type": "father"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "शम्सुद्दीन कयूमर्स (नाममात्र; वास्तविक पूर्ववर्ती कैक़ुबाद)",
+      "type": "predecessor"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "रुकनुद्दीन इब्राहीम (दिल्ली में कार्यवाहक) और अलाउद्दीन खलजी (कड़ा में घोषित, अक्तूबर 1296 में दिल्ली पर अधिकार)",
+      "type": "successor"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "मलिका-ए-जहाँ (मुख्य पत्नी; यह उपाधि है, व्यक्तिगत नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "ख़ान-ए-ख़ानान (ज्येष्ठ पुत्र, पिता से पहले मृत्यु)",
+      "type": "son"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "अरकली ख़ान (द्वितीय पुत्र, मुल्तान का राज्यपाल)",
+      "type": "son"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "क़द्र ख़ान (कनिष्ठ पुत्र, रुकनुद्दीन इब्राहीम के नाम से कार्यवाहक सुल्तान बना)",
+      "type": "son"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "मलिका-ए-जहाँ (उपाधि; अलाउद्दीन खलजी से विवाह)",
+      "type": "daughter"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "अनाम पुत्री (अलमास बेग अर्थात उलुग़ ख़ान से विवाह)",
+      "type": "daughter"
+    },
+    {
+      "from": "jalaluddin-khalji",
+      "to_name": "अनाम पुत्री (मंगोल धर्मांतरित नेता अल्ग़ू/उल्ग़ू ख़ान से विवाह)",
+      "type": "daughter"
+    },
+    {
+      "from": "khusrau-khan",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "khusrau-khan",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "khusrau-khan",
+      "to_name": "क़ुतुबुद्दीन मुबारक शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "khusrau-khan",
+      "to_name": "ग़ियासुद्दीन तुग़लक़ (ग़ाज़ी मलिक)",
+      "type": "successor"
+    },
+    {
+      "from": "khusrau-khan",
+      "to_name": "देवल देवी (कर्ण द्वितीय और कमला देवी की पुत्री, मुबारक शाह की विधवा)",
+      "type": "spouse"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "अलाउद्दीन खलजी",
+      "type": "father"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "विवादित (झत्यपाली होने का मत और सौतेला भाई होने का मत दोनों मिलते हैं, निश्चित नहीं)",
+      "type": "mother"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "शिहाबुद्दीन उमर",
+      "type": "predecessor"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "नासिरुद्दीन खुसरो शाह (खुसरो ख़ान, अपहर्ता)",
+      "type": "successor"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "मलिक दीनार अर्थात ज़फ़र ख़ान की पुत्री (नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "शाहीन अर्थात वफ़ा मलिक की पुत्री (नाम अज्ञात, द्वितीय पत्नी का अनुमान)",
+      "type": "spouse"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "देवल देवी (खिज़्र ख़ान को मृत्युदंड के बाद बलपूर्वक हरम में ली गई/विवाह)",
+      "type": "spouse"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "अनाम पुत्र (अस्तित्व का संकेत मिलता है, नाम और भाग्य अज्ञात, शासक नहीं बना)",
+      "type": "son"
+    },
+    {
+      "from": "qutbuddin-mubarak-shah",
+      "to_name": "अनाम पुत्री (फ़िरोज़ शाह तुग़लक़ से विवाह का दावा अप्रमाणित)",
+      "type": "daughter"
+    },
+    {
+      "from": "ruknuddin-ibrahim",
+      "to_name": "जलालुद्दीन फ़िरोज़ खलजी",
+      "type": "father"
+    },
+    {
+      "from": "ruknuddin-ibrahim",
+      "to_name": "मलिका-ए-जहाँ (मुख्य पत्नी, संरक्षिका)",
+      "type": "mother"
+    },
+    {
+      "from": "ruknuddin-ibrahim",
+      "to_name": "जलालुद्दीन फ़िरोज़ खलजी",
+      "type": "predecessor"
+    },
+    {
+      "from": "ruknuddin-ibrahim",
+      "to_name": "अलाउद्दीन खलजी (कड़ा में जुलाई 1296 में घोषित, दिल्ली में 21 अक्तूबर 1296 को घोषित)",
+      "type": "successor"
+    },
+    {
+      "from": "ruknuddin-ibrahim",
+      "to_name": "अज्ञात (एक गौण विवरण में पत्नी सहित पलायन का उल्लेख है, नाम अज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "shihabuddin-omar",
+      "to_name": "अलाउद्दीन खलजी",
+      "type": "father"
+    },
+    {
+      "from": "shihabuddin-omar",
+      "to_name": "झत्यपाली (देवगिरि के यादव रामचंद्र की पुत्री)",
+      "type": "mother"
+    },
+    {
+      "from": "shihabuddin-omar",
+      "to_name": "अलाउद्दीन खलजी",
+      "type": "predecessor"
+    },
+    {
+      "from": "shihabuddin-omar",
+      "to_name": "क़ुतुबुद्दीन मुबारक शाह",
+      "type": "successor"
+    },
+    {
       "from": "bahlul-lodi",
       "to_name": "मलिक काला ख़ान लोदी",
       "type": "father"

@@ -226,9 +226,10 @@
       "id": "khalji",
       "name_hi": "खलजी",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 6
+      "person_count": 6,
+      "person_files": 6
     },
     {
       "id": "tughlaq",
