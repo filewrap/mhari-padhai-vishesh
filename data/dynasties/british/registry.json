@@ -1,0 +1,649 @@
+{
+  "id": "british",
+  "name_hi": "ब्रिटिश",
+  "name_en": "British",
+  "group": "outside-india",
+  "origin_summary_en": "East India Company (chartered 1600) territorial power from Bengal; Governor-General of Bengal 1773, of India 1833, Crown rule 1858. Rajputana was not conquered: after Maratha/Pindari pressure and the Third Anglo-Maratha War, subordinate alliances of 1817-18 (negotiated by Charles Metcalfe, Delhi Resident) placed the states under British paramountcy; Ajmer ceded by Scindia 25 June 1818 and Merwara taken under management 1823 formed the directly ruled Ajmer-Merwara enclave. Rajputana Agency created 1832 at Ajmer, HQ Mount Abu 1845-1947. Paramountcy lapsed 15 Aug 1947 (Indian Independence Act s.7(1)(b)), not transferred; states acceded by Instrument of Accession.",
+  "origin_disputed": false,
+  "founder": "East India Company; Rajputana settlement under Lord Hastings (Moira), treaties negotiated by Charles Metcalfe",
+  "branches": [
+    {
+      "id": "governors-general-viceroys",
+      "name_hi": "गवर्नर-जनरल व वायसराय",
+      "name_en": "Governors-General and Viceroys",
+      "area": "India",
+      "period": "1773-1947",
+      "person_count": 32,
+      "persons": [
+        {
+          "id": "warren-hastings",
+          "name_hi": "वारेन हेस्टिंग्स",
+          "name_en": "Warren Hastings",
+          "reign_start": 1773,
+          "reign_end": 1785,
+          "notable": "प्रथम गवर्नर-जनरल (बंगाल)"
+        },
+        {
+          "id": "cornwallis",
+          "name_hi": "लॉर्ड कॉर्नवालिस",
+          "name_en": "Lord Cornwallis",
+          "reign_start": 1786,
+          "reign_end": 1793,
+          "notable": "अहस्तक्षेप; राजपूताना मराठा-पिंडारी दबाव में; द्वितीय कार्यकाल 1805"
+        },
+        {
+          "id": "john-shore",
+          "name_hi": "सर जॉन शोर",
+          "name_en": "Sir John Shore",
+          "reign_start": 1793,
+          "reign_end": 1798,
+          "notable": ""
+        },
+        {
+          "id": "wellesley",
+          "name_hi": "लॉर्ड वेलेज़ली",
+          "name_en": "Lord Wellesley",
+          "reign_start": 1798,
+          "reign_end": 1805,
+          "notable": "राजस्थान-संबंधित: सहायक संधि; 1803 भरतपुर/अलवर/जयपुर/जोधपुर संधियाँ"
+        },
+        {
+          "id": "minto-1",
+          "name_hi": "लॉर्ड मिंटो प्रथम",
+          "name_en": "Lord Minto I",
+          "reign_start": 1807,
+          "reign_end": 1813,
+          "notable": ""
+        },
+        {
+          "id": "lord-hastings",
+          "name_hi": "लॉर्ड हेस्टिंग्स (मोइरा)",
+          "name_en": "Lord Hastings (Moira)",
+          "reign_start": 1813,
+          "reign_end": 1823,
+          "notable": "राजस्थान-संबंधित: 1817-18 संधियाँ, अजमेर 1818, सर्वोच्च सत्ता"
+        },
+        {
+          "id": "amherst",
+          "name_hi": "लॉर्ड एमहर्स्ट",
+          "name_en": "Lord Amherst",
+          "reign_start": 1823,
+          "reign_end": 1828,
+          "notable": "राजस्थान-संबंधित: सिरोही संधि 1823, भरतपुर विजय 1826"
+        },
+        {
+          "id": "bentinck",
+          "name_hi": "लॉर्ड विलियम बेंटिक",
+          "name_en": "Lord William Bentinck",
+          "reign_start": 1828,
+          "reign_end": 1835,
+          "notable": "राजस्थान-संबंधित: अजमेर दरबार व राजपूताना एजेंसी 1832"
+        },
+        {
+          "id": "auckland",
+          "name_hi": "लॉर्ड ऑकलैंड",
+          "name_en": "Lord Auckland",
+          "reign_start": 1836,
+          "reign_end": 1842,
+          "notable": "राजस्थान-संबंधित: झालावाड़ निर्माण 1838"
+        },
+        {
+          "id": "ellenborough",
+          "name_hi": "लॉर्ड एलनबरो",
+          "name_en": "Lord Ellenborough",
+          "reign_start": 1842,
+          "reign_end": 1844,
+          "notable": ""
+        },
+        {
+          "id": "hardinge-1",
+          "name_hi": "लॉर्ड हार्डिंग प्रथम",
+          "name_en": "Lord Hardinge I",
+          "reign_start": 1844,
+          "reign_end": 1848,
+          "notable": "शिशु-हत्या रोक दबाव"
+        },
+        {
+          "id": "dalhousie",
+          "name_hi": "लॉर्ड डलहौज़ी",
+          "name_en": "Lord Dalhousie",
+          "reign_start": 1848,
+          "reign_end": 1856,
+          "notable": "हड़प नीति राजपूताना राज्यों पर लागू नहीं"
+        },
+        {
+          "id": "canning",
+          "name_hi": "लॉर्ड कैनिंग",
+          "name_en": "Lord Canning",
+          "reign_start": 1856,
+          "reign_end": 1862,
+          "notable": "राजस्थान-संबंधित: 1857, क्राउन हस्तांतरण 1858, गोद सनद 1862"
+        },
+        {
+          "id": "elgin-1",
+          "name_hi": "लॉर्ड एल्गिन प्रथम",
+          "name_en": "Lord Elgin I",
+          "reign_start": 1862,
+          "reign_end": 1863,
+          "notable": "पद पर मृत्यु"
+        },
+        {
+          "id": "john-lawrence",
+          "name_hi": "सर जॉन लॉरेंस",
+          "name_en": "Sir John Lawrence",
+          "reign_start": 1864,
+          "reign_end": 1869,
+          "notable": "राजस्थान-संबंधित: अकाल 1868-69"
+        },
+        {
+          "id": "mayo",
+          "name_hi": "लॉर्ड मेयो",
+          "name_en": "Lord Mayo",
+          "reign_start": 1869,
+          "reign_end": 1872,
+          "notable": "राजस्थान-संबंधित: अजमेर दरबार 1870, मेयो कॉलेज प्रस्ताव"
+        },
+        {
+          "id": "northbrook",
+          "name_hi": "लॉर्ड नॉर्थब्रुक",
+          "name_en": "Lord Northbrook",
+          "reign_start": 1872,
+          "reign_end": 1876,
+          "notable": "मेयो कॉलेज खुला 1875"
+        },
+        {
+          "id": "lytton",
+          "name_hi": "लॉर्ड लिटन",
+          "name_en": "Lord Lytton",
+          "reign_start": 1876,
+          "reign_end": 1880,
+          "notable": "राजस्थान-संबंधित: दिल्ली दरबार 1877"
+        },
+        {
+          "id": "ripon",
+          "name_hi": "लॉर्ड रिपन",
+          "name_en": "Lord Ripon",
+          "reign_start": 1880,
+          "reign_end": 1884,
+          "notable": ""
+        },
+        {
+          "id": "dufferin",
+          "name_hi": "लॉर्ड डफ़रिन",
+          "name_en": "Lord Dufferin",
+          "reign_start": 1884,
+          "reign_end": 1888,
+          "notable": "वाल्टरकृत सभा अजमेर 1888"
+        },
+        {
+          "id": "lansdowne",
+          "name_hi": "लॉर्ड लैंसडाउन",
+          "name_en": "Lord Lansdowne",
+          "reign_start": 1888,
+          "reign_end": 1894,
+          "notable": ""
+        },
+        {
+          "id": "elgin-2",
+          "name_hi": "लॉर्ड एल्गिन द्वितीय",
+          "name_en": "Lord Elgin II",
+          "reign_start": 1894,
+          "reign_end": 1899,
+          "notable": "अकाल 1896-97"
+        },
+        {
+          "id": "curzon",
+          "name_hi": "लॉर्ड कर्ज़न",
+          "name_en": "Lord Curzon",
+          "reign_start": 1899,
+          "reign_end": 1905,
+          "notable": "राजस्थान-संबंधित: छप्पनिया अकाल 1899-1900"
+        },
+        {
+          "id": "minto-2",
+          "name_hi": "लॉर्ड मिंटो द्वितीय",
+          "name_en": "Lord Minto II",
+          "reign_start": 1905,
+          "reign_end": 1910,
+          "notable": ""
+        },
+        {
+          "id": "hardinge-2",
+          "name_hi": "लॉर्ड हार्डिंग द्वितीय",
+          "name_en": "Lord Hardinge II",
+          "reign_start": 1910,
+          "reign_end": 1916,
+          "notable": "दिल्ली दरबार 1911"
+        },
+        {
+          "id": "chelmsford",
+          "name_hi": "लॉर्ड चेम्सफ़ोर्ड",
+          "name_en": "Lord Chelmsford",
+          "reign_start": 1916,
+          "reign_end": 1921,
+          "notable": "नरेंद्र मंडल 1921"
+        },
+        {
+          "id": "reading",
+          "name_hi": "लॉर्ड रीडिंग",
+          "name_en": "Lord Reading",
+          "reign_start": 1921,
+          "reign_end": 1926,
+          "notable": ""
+        },
+        {
+          "id": "irwin",
+          "name_hi": "लॉर्ड इरविन",
+          "name_en": "Lord Irwin",
+          "reign_start": 1926,
+          "reign_end": 1931,
+          "notable": "बटलर समिति 1927-29"
+        },
+        {
+          "id": "willingdon",
+          "name_hi": "लॉर्ड विलिंगडन",
+          "name_en": "Lord Willingdon",
+          "reign_start": 1931,
+          "reign_end": 1936,
+          "notable": ""
+        },
+        {
+          "id": "linlithgow",
+          "name_hi": "लॉर्ड लिनलिथगो",
+          "name_en": "Lord Linlithgow",
+          "reign_start": 1936,
+          "reign_end": 1943,
+          "notable": ""
+        },
+        {
+          "id": "wavell",
+          "name_hi": "लॉर्ड वेवेल",
+          "name_en": "Lord Wavell",
+          "reign_start": 1943,
+          "reign_end": 1947,
+          "notable": ""
+        },
+        {
+          "id": "mountbatten",
+          "name_hi": "लॉर्ड माउंटबेटन",
+          "name_en": "Lord Mountbatten",
+          "reign_start": 1947,
+          "reign_end": 1947,
+          "notable": "राजस्थान-संबंधित: सर्वोच्च सत्ता समाप्ति व विलय 1947"
+        }
+      ]
+    },
+    {
+      "id": "agg-rajputana",
+      "name_hi": "एजेंट टू गवर्नर-जनरल, राजपूताना (1937 से रेज़िडेंट)",
+      "name_en": "Agents to the Governor-General for Rajputana (Resident from 1937)",
+      "area": "Rajputana Agency, Ajmer/Mount Abu",
+      "period": "1832-1947",
+      "person_count": 25,
+      "persons": [
+        {
+          "id": "abraham-lockett",
+          "name_hi": "अब्राहम लॉकेट",
+          "name_en": "Abraham Lockett",
+          "reign_start": 1832,
+          "reign_end": 1833,
+          "notable": "1832 एजेंसी के प्रथम ए.जी.जी.; अंत-वर्ष 1833/1836 विवादित"
+        },
+        {
+          "id": "alexander-speirs",
+          "name_hi": "अलेक्ज़ेंडर स्पीयर्स",
+          "name_en": "Alexander Speirs",
+          "reign_start": 1833,
+          "reign_end": 1834,
+          "notable": "स्थिति विवादित: स्थायी/कार्यवाहक"
+        },
+        {
+          "id": "nathaniel-alves",
+          "name_hi": "नाथैनियल ऐल्व्स",
+          "name_en": "Nathaniel Alves",
+          "reign_start": 1834,
+          "reign_end": 1839,
+          "notable": ""
+        },
+        {
+          "id": "james-sutherland",
+          "name_hi": "जेम्स सदरलैंड",
+          "name_en": "James Sutherland",
+          "reign_start": 1839,
+          "reign_end": 1847,
+          "notable": "गज़ेटियर प्रारंभ 1841 देता है"
+        },
+        {
+          "id": "john-low",
+          "name_hi": "जॉन लो",
+          "name_en": "John Low",
+          "reign_start": 1847,
+          "reign_end": 1853,
+          "notable": "गज़ेटियर प्रारंभ 1848"
+        },
+        {
+          "id": "george-patrick-lawrence",
+          "name_hi": "जॉर्ज पैट्रिक लॉरेंस",
+          "name_en": "George St. Patrick Lawrence",
+          "reign_start": 1852,
+          "reign_end": 1864,
+          "notable": "दो कार्यकाल 1852-53 व 1857-64; 1857 के ए.जी.जी."
+        },
+        {
+          "id": "henry-montgomery-lawrence",
+          "name_hi": "हेनरी मॉन्टगोमरी लॉरेंस",
+          "name_en": "Henry Montgomery Lawrence",
+          "reign_start": 1853,
+          "reign_end": 1857,
+          "notable": ""
+        },
+        {
+          "id": "e-k-elliot",
+          "name_hi": "ई. के. इलियट",
+          "name_en": "E. K. Elliot",
+          "reign_start": 1864,
+          "reign_end": 1864,
+          "notable": "विवादित: केवल इम्पीरियल गज़ेटियर सूची में"
+        },
+        {
+          "id": "william-frederick-eden",
+          "name_hi": "विलियम फ़्रेडरिक ईडन",
+          "name_en": "William Frederick Eden",
+          "reign_start": 1864,
+          "reign_end": 1867,
+          "notable": "गज़ेटियर प्रारंभ 1865"
+        },
+        {
+          "id": "richard-harte-keatinge",
+          "name_hi": "रिचर्ड हार्ट कीटिंग",
+          "name_en": "Richard Harte Keatinge",
+          "reign_start": 1867,
+          "reign_end": 1873,
+          "notable": "1871 से प्रथम मुख्य आयुक्त अजमेर-मेरवाड़ा भी"
+        },
+        {
+          "id": "lewis-pelly",
+          "name_hi": "सर लुइस पेली",
+          "name_en": "Sir Lewis Pelly",
+          "reign_start": 1873,
+          "reign_end": 1878,
+          "notable": "तीन चरण; गज़ेटियर प्रारंभ 1874"
+        },
+        {
+          "id": "alfred-comyns-lyall",
+          "name_hi": "अल्फ़्रेड कॉमिन्स लायल",
+          "name_en": "Alfred Comyns Lyall",
+          "reign_start": 1874,
+          "reign_end": 1876,
+          "notable": "विवादित: गज़ेटियर में स्थायी, विस्तृत सूची में कार्यवाहक"
+        },
+        {
+          "id": "edward-bradford",
+          "name_hi": "एडवर्ड ब्रैडफ़ोर्ड",
+          "name_en": "Edward Ridley Colborne Bradford",
+          "reign_start": 1878,
+          "reign_end": 1887,
+          "notable": ""
+        },
+        {
+          "id": "charles-walter",
+          "name_hi": "चार्ल्स वॉल्टर",
+          "name_en": "Charles Kenneth Mackenzie Walter",
+          "reign_start": 1887,
+          "reign_end": 1890,
+          "notable": "वाल्टरकृत राजपूत हितकारिणी सभा 1888"
+        },
+        {
+          "id": "george-trevor",
+          "name_hi": "जॉर्ज ट्रेवर",
+          "name_en": "George Herbert Trevor",
+          "reign_start": 1890,
+          "reign_end": 1895,
+          "notable": "तीन चरण"
+        },
+        {
+          "id": "robert-crosthwaite",
+          "name_hi": "रॉबर्ट क्रॉस्थवेट",
+          "name_en": "Robert Joseph Crosthwaite",
+          "reign_start": 1895,
+          "reign_end": 1898,
+          "notable": ""
+        },
+        {
+          "id": "arthur-martindale",
+          "name_hi": "आर्थर मार्टिंडेल",
+          "name_en": "Arthur Henry Temple Martindale",
+          "reign_start": 1898,
+          "reign_end": 1905,
+          "notable": ""
+        },
+        {
+          "id": "elliot-colvin",
+          "name_hi": "एलियट कॉल्विन",
+          "name_en": "Elliot Graham Colvin",
+          "reign_start": 1905,
+          "reign_end": 1918,
+          "notable": ""
+        },
+        {
+          "id": "john-manners-smith",
+          "name_hi": "जॉन मैनर्स स्मिथ",
+          "name_en": "John Manners Smith",
+          "reign_start": 1918,
+          "reign_end": 1919,
+          "notable": ""
+        },
+        {
+          "id": "robert-holland",
+          "name_hi": "रॉबर्ट हॉलैंड",
+          "name_en": "Robert Erskine Holland",
+          "reign_start": 1919,
+          "reign_end": 1925,
+          "notable": ""
+        },
+        {
+          "id": "stewart-patterson",
+          "name_hi": "स्टीवर्ट पैटरसन",
+          "name_en": "Stewart Blakeley Agnew Patterson",
+          "reign_start": 1925,
+          "reign_end": 1927,
+          "notable": ""
+        },
+        {
+          "id": "leonard-reynolds",
+          "name_hi": "लियोनार्ड रेनॉल्ड्स",
+          "name_en": "Leonard William Reynolds",
+          "reign_start": 1927,
+          "reign_end": 1932,
+          "notable": ""
+        },
+        {
+          "id": "george-ogilvie",
+          "name_hi": "जॉर्ज ओगिल्वी",
+          "name_en": "George Drummond Ogilvie",
+          "reign_start": 1932,
+          "reign_end": 1937,
+          "notable": ""
+        },
+        {
+          "id": "arthur-lothian",
+          "name_hi": "आर्थर लोथियन",
+          "name_en": "Arthur Cunningham Lothian",
+          "reign_start": 1937,
+          "reign_end": 1942,
+          "notable": "1937 से पदनाम रेज़िडेंट फ़ॉर राजपूताना"
+        },
+        {
+          "id": "george-gillan",
+          "name_hi": "सर जॉर्ज गिलन",
+          "name_en": "Sir George Gillan",
+          "reign_start": 1942,
+          "reign_end": 1947,
+          "notable": "अंतिम रेज़िडेंट; 1944 से मुख्य आयुक्त पद अलग"
+        }
+      ]
+    },
+    {
+      "id": "chief-commissioners-ajmer-merwara",
+      "name_hi": "मुख्य आयुक्त, अजमेर-मेरवाड़ा",
+      "name_en": "Chief Commissioners of Ajmer-Merwara",
+      "area": "Ajmer-Merwara province",
+      "period": "1871-1947",
+      "person_count": 15,
+      "persons": [
+        {
+          "id": "richard-harte-keatinge",
+          "name_hi": "रिचर्ड हार्ट कीटिंग",
+          "name_en": "Richard Harte Keatinge",
+          "reign_start": 1871,
+          "reign_end": 1873,
+          "notable": "प्रथम मुख्य आयुक्त"
+        },
+        {
+          "id": "lewis-pelly",
+          "name_hi": "सर लुइस पेली",
+          "name_en": "Sir Lewis Pelly",
+          "reign_start": 1873,
+          "reign_end": 1878,
+          "notable": ""
+        },
+        {
+          "id": "edward-bradford",
+          "name_hi": "एडवर्ड ब्रैडफ़ोर्ड",
+          "name_en": "Edward Ridley Colborne Bradford",
+          "reign_start": 1878,
+          "reign_end": 1887,
+          "notable": ""
+        },
+        {
+          "id": "charles-walter",
+          "name_hi": "चार्ल्स वॉल्टर",
+          "name_en": "Charles Kenneth Mackenzie Walter",
+          "reign_start": 1887,
+          "reign_end": 1890,
+          "notable": ""
+        },
+        {
+          "id": "george-trevor",
+          "name_hi": "जॉर्ज ट्रेवर",
+          "name_en": "George Herbert Trevor",
+          "reign_start": 1890,
+          "reign_end": 1895,
+          "notable": ""
+        },
+        {
+          "id": "robert-crosthwaite",
+          "name_hi": "रॉबर्ट क्रॉस्थवेट",
+          "name_en": "Robert Joseph Crosthwaite",
+          "reign_start": 1895,
+          "reign_end": 1898,
+          "notable": ""
+        },
+        {
+          "id": "arthur-martindale",
+          "name_hi": "आर्थर मार्टिंडेल",
+          "name_en": "Arthur Henry Temple Martindale",
+          "reign_start": 1898,
+          "reign_end": 1905,
+          "notable": ""
+        },
+        {
+          "id": "elliot-colvin",
+          "name_hi": "एलियट कॉल्विन",
+          "name_en": "Elliot Graham Colvin",
+          "reign_start": 1905,
+          "reign_end": 1918,
+          "notable": ""
+        },
+        {
+          "id": "john-manners-smith",
+          "name_hi": "जॉन मैनर्स स्मिथ",
+          "name_en": "John Manners Smith",
+          "reign_start": 1918,
+          "reign_end": 1919,
+          "notable": ""
+        },
+        {
+          "id": "robert-holland",
+          "name_hi": "रॉबर्ट हॉलैंड",
+          "name_en": "Robert Erskine Holland",
+          "reign_start": 1919,
+          "reign_end": 1925,
+          "notable": ""
+        },
+        {
+          "id": "stewart-patterson",
+          "name_hi": "स्टीवर्ट पैटरसन",
+          "name_en": "Stewart Blakeley Agnew Patterson",
+          "reign_start": 1925,
+          "reign_end": 1927,
+          "notable": ""
+        },
+        {
+          "id": "leonard-reynolds",
+          "name_hi": "लियोनार्ड रेनॉल्ड्स",
+          "name_en": "Leonard William Reynolds",
+          "reign_start": 1927,
+          "reign_end": 1932,
+          "notable": ""
+        },
+        {
+          "id": "george-ogilvie",
+          "name_hi": "जॉर्ज ओगिल्वी",
+          "name_en": "George Drummond Ogilvie",
+          "reign_start": 1932,
+          "reign_end": 1937,
+          "notable": ""
+        },
+        {
+          "id": "arthur-lothian",
+          "name_hi": "आर्थर लोथियन",
+          "name_en": "Arthur Cunningham Lothian",
+          "reign_start": 1937,
+          "reign_end": 1942,
+          "notable": "कुछ सूचियों में 1944 तक — सत्यापक अनुसार 1942"
+        },
+        {
+          "id": "hiranand-shivdasani",
+          "name_hi": "हीरानंद रूपचंद शिवदासानी",
+          "name_en": "Hiranand Rupchand Shivdasani",
+          "reign_start": 1944,
+          "reign_end": 1947,
+          "notable": "अंतिम मुख्य आयुक्त; ए.जी.जी./रेज़िडेंट नहीं थे"
+        }
+      ]
+    }
+  ],
+  "total_person_count": 58,
+  "count_scope": "58 unique persons = 32 Governors-General/Viceroys + 25 AGG/Residents (incl. 2 disputed: Elliot, Lyall) + 1 Chief Commissioner not in AGG list (Shivdasani). Branch entries sum to 72 because 14 Chief Commissioners were simultaneously AGG. Acting holders excluded from counts and named in README. Warm-up/brief counts 22 and 27 corrected: 32 substantive persons/33 terms Warren Hastings-Mountbatten; 27 only from Lord Hastings 1813.",
+  "golden_period": "Peak of paramountcy system 1858-1911 (adoption sanads, durbars 1877/1903/1911, Mayo College, railways, salute hierarchy) — British peak, not a Rajputana golden age",
+  "connections": [
+    "Treaties: Bharatpur 29 Sep 1803 & Apr 1805; Alwar 14 Nov 1803; Dholpur 1806; Karauli 9 Nov 1817 (15 Nov variant), first of 1817-18 series; Tonk engagement 9 Nov / recognition 17 Nov 1817; Kota 26 Dec 1817 (+20 Feb 1818 supplementary, Jhala hereditary administration); Jodhpur 6 Jan 1818; Udaipur signed 13 Jan ratified 22 Jan 1818 (23 Jan textbook date wrong); Bundi 10 Feb 1818; Bikaner 9 Mar 1818 (21 Mar confirmation); Kishangarh 26 Mar 1818; Jaipur 2 Apr 1818; Pratapgarh 5 Oct, Banswara 16 Sep & 25 Dec, Dungarpur 11 Dec, Jaisalmer 12 Dec 1818; Sirohi 11 Sep 1823 last; Jhalawar created 8 Apr 1838 from Kota",
+    "No dynastic marriage system with Rajput houses (contrast Mughals); connection was regulatory: Residents/Political Agents, tribute, salutes, honours, durbars, Mayo College education",
+    "1857: Nasirabad 28 May, Neemuch 3 June, Erinpura/Auwa (Bithoda 8 Sep, Chelawas 18 Sep, Monck Mason killed, Auwa fell Jan 1858), Kota 15 Oct 1857 Burton killed, retaken Mar 1858; most rulers loyal and rewarded; no large annexation",
+    "Ajmer-Merwara direct rule: Ajmer ceded 1818, Merwara management 1823, separate Chief Commissioner province 1 Apr 1871, Mayo College opened Oct 1875, Ajmer railway workshop foundation 1876/established 1877, F-734 locomotive 1895",
+    "Integration: paramountcy lapse 15 Aug 1947; accession Aug 1947; Matsya Union 17/18 Mar 1948, Rajasthan Union 25 Mar 1948, Greater Rajasthan 30 Mar 1949, Ajmer merged 1 Nov 1956"
+  ],
+  "sources": [
+    "Aitchison, Collection of Treaties Engagements and Sanads, Rajputana volumes (archive.org)",
+    "Imperial Gazetteer of India Vol XXI (archive.org)",
+    "Vashishtha, Rajputana Agency 1832-1858 (archive.org)",
+    "Indian Independence Act 1947 s.7 (legislation.gov.uk)",
+    "Mayo College official site",
+    "Indian Railways Ajmer workshop work-study report",
+    "Rajasthan Legislative Assembly RTI Manual 2023",
+    "NCERT Class 12 Politics in India since Independence Ch.1 via SATHEE mirror (not ncert.nic.in directly); NCERT Our Pasts-III mirror only; RBSE textbook NOT accessed"
+  ],
+  "verified": true,
+  "uncertain": [
+    "GG count corrected 22/27 -> 32 persons",
+    "Treaty day variants signing vs ratification (Karauli, Tonk, Udaipur, Bikaner, Kishangarh, Jaipur, Jhalawar 1/8 Apr 1838)",
+    "Lockett end 1833 vs 1836; Speirs substantive vs acting; Elliot 1864 and Lyall substantive only in Imperial Gazetteer list",
+    "Agency HQ move 1845 conventional vs 1857 formal-transfer account",
+    "Lothian end 1942 (verifier) vs 1944 merged lists; Gillan terminal date 15 Aug 1947 presumed",
+    "Matsya Union 17 vs 18 Mar 1948",
+    "Judicial Commissioner court creation year unverified",
+    "Jaidayal execution mode variant",
+    "NCERT official site not directly accessed; RBSE not accessed"
+  ]
+}
