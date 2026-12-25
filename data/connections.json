@@ -2529,6 +2529,356 @@
       "from": "wazir-muhammad-khan-tonk",
       "to_name": "अन्य पुत्रियाँ — नाम ज्ञात नहीं",
       "type": "daughter"
+    },
+    {
+      "from": "abu-bakr-shah",
+      "to_name": "ज़फ़र ख़ान",
+      "type": "father"
+    },
+    {
+      "from": "abu-bakr-shah",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "abu-bakr-shah",
+      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "abu-bakr-shah",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "abu-bakr-shah",
+      "to_name": "फ़िरोज़ शाह (केवल सिक्कों से ज्ञात, शासक नहीं बने)",
+      "type": "son"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "सिपहसालार मलिक रजब",
+      "type": "father"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "बीबी नायला (विवाह के बाद सुल्तान बीबी कदबानू)",
+      "type": "mother"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "मुहम्मद बिन तुग़लक़",
+      "type": "predecessor"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय (तुग़लक़ खान)",
+      "type": "successor"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "गुर्जरी बेगम",
+      "type": "spouse"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "फ़िरोज़ खान",
+      "type": "son"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "ज़फ़र खान",
+      "type": "son"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "शादी खान",
+      "type": "son"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "firuz-shah-tughlaq",
+      "to_name": "एक पुत्री, कश्मीर के सुल्तान शिहाबुद्दीन शाह की पत्नी (नाम ज्ञात नहीं)",
+      "type": "daughter"
+    },
+    {
+      "from": "firuz-shah-zafar",
+      "to_name": "फ़िरोज़ शाह तुग़लक़ (सिक्कों के लेख के अनुसार)",
+      "type": "father"
+    },
+    {
+      "from": "firuz-shah-zafar",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "firuz-shah-zafar",
+      "to_name": "ग़ियासुद्दीन तुग़लक़ शाह द्वितीय (प्रस्तावित क्रम, सिद्ध नहीं)",
+      "type": "predecessor"
+    },
+    {
+      "from": "firuz-shah-zafar",
+      "to_name": "अबू बक्र शाह (प्रस्तावित क्रम, सिद्ध नहीं)",
+      "type": "successor"
+    },
+    {
+      "from": "firuz-shah-zafar",
+      "to_name": "अबू बक्र शाह (केवल यदि ये ज़फ़र ख़ान ही हों — विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "नाम ज्ञात नहीं (बाद की परंपरा में बलबन का तुर्क-मंगोल दास)",
+      "type": "father"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "नाम ज्ञात नहीं (बाद की परंपरा में पंजाबी जाट)",
+      "type": "mother"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "खुसरो खान",
+      "type": "predecessor"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "मुहम्मद बिन तुग़लक़",
+      "type": "successor"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "मख़दूमा-ए-जहान (उपाधि मात्र ज्ञात)",
+      "type": "spouse"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "अलाउद्दीन खलजी की एक पुत्री (नाम ज्ञात नहीं)",
+      "type": "spouse"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "मुहम्मद बिन तुग़लक़",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "महमूद खान",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "मुबारक खान",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "मसऊद खान",
+      "type": "son"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "फ़िरोज़ खुंदा",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "ख़ुदावंदज़ादा बेगम",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "अमीर बख़्त शरफ़-उल-मुल्क की पत्नी",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "मलिक-उल-हुकुमाह की पत्नी",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "मुग़ीस इब्न मलिक-उल-मुलूक की पत्नी",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "इमादुद्दीन सिमनानी की पत्नी",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "इब्न मलिक-उल-उलमा की पत्नी",
+      "type": "daughter"
+    },
+    {
+      "from": "ghiyath-al-din-tughluq",
+      "to_name": "बुख़ारा के इब्न सद्र-ए-जहान की पत्नी",
+      "type": "daughter"
+    },
+    {
+      "from": "mahmud-ibn-muhammad",
+      "to_name": "दावा: मुहम्मद बिन तुग़लक़ (अप्रमाणित)",
+      "type": "father"
+    },
+    {
+      "from": "mahmud-ibn-muhammad",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "mahmud-ibn-muhammad",
+      "to_name": "मुहम्मद बिन तुग़लक़",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahmud-ibn-muhammad",
+      "to_name": "फ़िरोज़ शाह तुग़लक़",
+      "type": "successor"
+    },
+    {
+      "from": "mahmud-shah",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "mahmud-shah",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "mahmud-shah",
+      "to_name": "अलाउद्दीन सिकंदर शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "mahmud-shah",
+      "to_name": "दौलत ख़ान लोदी",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-bin-tughluq",
+      "to_name": "ग़ियासुद्दीन तुग़लक़",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-bin-tughluq",
+      "to_name": "मख़दूमा-ए-जहान (उपाधि मात्र ज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-bin-tughluq",
+      "to_name": "ग़ियासुद्दीन तुग़लक़",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-bin-tughluq",
+      "to_name": "फ़िरोज़ शाह तुग़लक़ (बीच में महमूद इब्न मुहम्मद का अल्पकालीन दावा)",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-bin-tughluq",
+      "to_name": "दीपालपुर के राजा की पुत्री (नाम ज्ञात नहीं, कमज़ोर प्रमाण)",
+      "type": "spouse"
+    },
+    {
+      "from": "muhammad-bin-tughluq",
+      "to_name": "एक पुत्री (नाम ज्ञात नहीं)",
+      "type": "daughter"
+    },
+    {
+      "from": "muhammad-shah-iii",
+      "to_name": "फ़िरोज़ शाह तुग़लक़",
+      "type": "father"
+    },
+    {
+      "from": "muhammad-shah-iii",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "muhammad-shah-iii",
+      "to_name": "अबू बक्र शाह",
+      "type": "predecessor"
+    },
+    {
+      "from": "muhammad-shah-iii",
+      "to_name": "अलाउद्दीन सिकंदर शाह",
+      "type": "successor"
+    },
+    {
+      "from": "muhammad-shah-iii",
+      "to_name": "हुमायूँ ख़ान (अलाउद्दीन सिकंदर शाह)",
+      "type": "son"
+    },
+    {
+      "from": "muhammad-shah-iii",
+      "to_name": "नासिरुद्दीन महमूद शाह",
+      "type": "son"
+    },
+    {
+      "from": "nusrat-shah",
+      "to_name": "फ़तह ख़ान",
+      "type": "father"
+    },
+    {
+      "from": "nusrat-shah",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "nusrat-shah",
+      "to_name": "नासिरुद्दीन महमूद शाह (प्रतिद्वंद्वी दावा, क्रमिक उत्तराधिकार नहीं)",
+      "type": "predecessor"
+    },
+    {
+      "from": "nusrat-shah",
+      "to_name": "ज्ञात नहीं",
+      "type": "successor"
+    },
+    {
+      "from": "sikandar-shah",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
+      "type": "father"
+    },
+    {
+      "from": "sikandar-shah",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "sikandar-shah",
+      "to_name": "नासिरुद्दीन मुहम्मद शाह तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "sikandar-shah",
+      "to_name": "नासिरुद्दीन महमूद शाह",
+      "type": "successor"
+    },
+    {
+      "from": "tughluq-shah-ii",
+      "to_name": "फ़तह ख़ान",
+      "type": "father"
+    },
+    {
+      "from": "tughluq-shah-ii",
+      "to_name": "ज्ञात नहीं",
+      "type": "mother"
+    },
+    {
+      "from": "tughluq-shah-ii",
+      "to_name": "फ़िरोज़ शाह तुग़लक़",
+      "type": "predecessor"
+    },
+    {
+      "from": "tughluq-shah-ii",
+      "to_name": "अबू बक्र शाह",
+      "type": "successor"
     }
   ]
 }

@@ -235,9 +235,10 @@
       "id": "tughlaq",
       "name_hi": "तुग़लक़",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 11
+      "person_count": 11,
+      "person_files": 11
     },
     {
       "id": "sayyid",
