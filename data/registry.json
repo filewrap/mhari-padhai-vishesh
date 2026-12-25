@@ -1,0 +1,286 @@
+{
+  "total": 35,
+  "phase": "registry",
+  "dynasties": [
+    {
+      "id": "gurjara-pratihara",
+      "name_hi": "गुर्जर-प्रतिहार",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "guhila-sisodia",
+      "name_hi": "गुहिल-सिसोदिया (मेवाड़)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "chauhan-ajmer",
+      "name_hi": "चौहान (अजमेर/सांभर)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "hada-chauhan",
+      "name_hi": "हाड़ा चौहान (बूंदी-कोटा)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "deora-chauhan",
+      "name_hi": "देवड़ा चौहान (सिरोही)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "songara-chauhan",
+      "name_hi": "सोनगरा चौहान (जालोर)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "rathore",
+      "name_hi": "राठौड़ (मारवाड़/बीकानेर/किशनगढ़)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "kachhwaha",
+      "name_hi": "कछवाहा (आमेर/जयपुर)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "bhati",
+      "name_hi": "भाटी (जैसलमेर)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "jadaun",
+      "name_hi": "जादौन (करौली)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "jhala",
+      "name_hi": "झाला (झालावाड़)",
+      "group": "inside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "mauryan",
+      "name_hi": "मौर्य",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "gupta",
+      "name_hi": "गुप्त",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "pushyabhuti",
+      "name_hi": "पुष्यभूति (हर्ष)",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "parmar",
+      "name_hi": "परमार (मालवा)",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "solanki",
+      "name_hi": "सोलंकी/चालुक्य (गुजरात)",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "rashtrakuta",
+      "name_hi": "राष्ट्रकूट",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "jat-houses",
+      "name_hi": "जाट वंश (भरतपुर/धौलपुर)",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "maratha",
+      "name_hi": "मराठा (होलकर/सिंधिया)",
+      "group": "india",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "indo-greek",
+      "name_hi": "हिंद-यवन",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "shaka",
+      "name_hi": "शक/पश्चिमी क्षत्रप",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "kushan",
+      "name_hi": "कुषाण",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "huna",
+      "name_hi": "हूण",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "arab",
+      "name_hi": "अरब (उमय्यद)",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "ghaznavid",
+      "name_hi": "गज़नवी",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "ghurid",
+      "name_hi": "ग़ोरी",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "mamluk",
+      "name_hi": "ममलूक (दिल्ली सल्तनत)",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "khalji",
+      "name_hi": "खलजी",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "tughlaq",
+      "name_hi": "तुग़लक़",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "sayyid",
+      "name_hi": "सैय्यद",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "lodi",
+      "name_hi": "लोदी",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "mughal",
+      "name_hi": "मुग़ल",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "tonk",
+      "name_hi": "टोंक नवाब",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "british",
+      "name_hi": "अंग्रेज़",
+      "group": "outside",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    },
+    {
+      "id": "integration",
+      "name_hi": "रियासतें व चीफशिप एकीकरण",
+      "group": "frame",
+      "status": "queued",
+      "branches": [],
+      "person_count": null
+    }
+  ]
+}
