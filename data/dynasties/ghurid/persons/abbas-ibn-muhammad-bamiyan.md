@@ -20,13 +20,13 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Ghurid_dynasty", "https://centipedia.org/articles/baha-al-din-sam-ii", "https://shajaram.uz/en/shajara/guriylar", "https://erenow.org/postclassical/new-islamic-dynasties-chronological-genealogical-manual/160.php"]
 ---
 
-# अब्बास इब्न मुहम्मद
+# अब्बास इब्न [मुहम्मद](../../ghaznavid/persons/muhammad.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला
 - जन्म: अज्ञात
-- पिता: शम्सुद्दीन मुहम्मद
-- माता: नाम अज्ञात; तुर्क पत्नी बताई गई है। वह बहाउद्दीन साम का सौतेला बड़ा भाई था
+- पिता: [शम्सुद्दीन मुहम्मद](shams-al-din-muhammad-masud.md)
+- माता: नाम अज्ञात; तुर्क पत्नी बताई गई है। वह [बहाउद्दीन साम](baha-al-din-sam.md) का सौतेला बड़ा भाई था
 - पत्नी/पति: अज्ञात, प्रमाण नहीं मिला
 - पुत्र: अज्ञात, प्रमाण नहीं मिला; किसी पुत्र के राजा बनने का प्रमाण नहीं मिला
 - पुत्री: अज्ञात, प्रमाण नहीं मिला; विवाह और आगे की शृंखला का प्रमाण नहीं मिला

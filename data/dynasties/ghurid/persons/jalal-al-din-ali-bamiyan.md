@@ -20,17 +20,17 @@ verified: true
 sources: ["https://www.iranicaonline.org/articles/ghurids/", "https://erenow.org/postclassical/new-islamic-dynasties-chronological-genealogical-manual/160.php", "https://en.wikipedia.org/wiki/Jalal_al-Din_Ali", "https://en.wikipedia.org/wiki/Ghurid_dynasty", "https://www.numismall.com/collections/islamic-central-asia-before-c-1370-ad/products/rare-billon-jital-of-jalal-al-din-ali-1206-1215-citing-khwarezmshah-ghorids-tye-172"]
 ---
 
-# जलालुद्दीन अली
+# जलालुद्दीन [अली](../../ghaznavid/persons/ali.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला
 - जन्म: अज्ञात; बामियान से संबंध बताया जाता है, ठीक वर्ष प्रमाण नहीं मिला
-- पिता: बहाउद्दीन साम (बामियान)
+- पिता: [बहाउद्दीन साम (बामियान)](baha-al-din-sam-bamiyan.md)
 - माता: अज्ञात, प्रमाण नहीं मिला
-- पत्नी/पति: नाम अज्ञात; अलाउद्दीन अत्सिज़ की पुत्री से विवाह बताया गया है, परंतु अन्य विवरण अत्सिज़ की पुत्री का विवाह उसके भाई अलाउद्दीन मुहम्मद से कहते हैं — इसलिए यह विवादित है
+- पत्नी/पति: नाम अज्ञात; [अलाउद्दीन अत्सिज़](ala-al-din-atsiz.md) की पुत्री से विवाह बताया गया है, परंतु अन्य विवरण अत्सिज़ की पुत्री का विवाह उसके भाई अलाउद्दीन [मुहम्मद](../../ghaznavid/persons/muhammad.md) से कहते हैं — इसलिए यह विवादित है
 - पुत्र: अज्ञात, प्रमाण नहीं मिला; किसी पुत्र के राजा बनने का प्रमाण नहीं मिला
 - पुत्री: अज्ञात, प्रमाण नहीं मिला; विवाह और आगे की शृंखला का प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: पिता बहाउद्दीन साम
+- पूर्ववर्ती शासक: पिता [बहाउद्दीन साम](baha-al-din-sam.md)
 - उत्तराधिकारी: कोई ग़ोरी उत्तराधिकारी नहीं; 1215 में ख़्वारिज़्मशाह का अधिकार हो गया
 
 ## शासनकाल
