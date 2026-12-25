@@ -238,9 +238,9 @@
       "id": "sayyid",
       "name_hi": "सैय्यद",
       "group": "outside",
-      "status": "queued",
+      "status": "registry-done",
       "branches": [],
-      "person_count": null
+      "person_count": 4
     },
     {
       "id": "lodi",
