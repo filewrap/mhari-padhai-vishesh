@@ -664,6 +664,231 @@
       "from": "muhammad-shah-sayyid",
       "to_name": "बीबी राजी (संबंध विवादित)",
       "type": "daughter"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "उदयसिंह",
+      "type": "father"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "प्रह्लादनादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "उदयसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "सामंतसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "लक्ष्मीदेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "सामंतसिंह",
+      "type": "son"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "चाहड़देव",
+      "type": "son"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "चन्द्र",
+      "type": "son"
+    },
+    {
+      "from": "chachigadeva",
+      "to_name": "रूपादेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "सामंतसिंह",
+      "type": "father"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "सामंतसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "वीरमदेव",
+      "type": "successor"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "जैतलदे",
+      "type": "spouse"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "भावलदे",
+      "type": "spouse"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "उमादे",
+      "type": "spouse"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "कमलादे",
+      "type": "spouse"
+    },
+    {
+      "from": "kanhadadeva",
+      "to_name": "वीरमदेव",
+      "type": "son"
+    },
+    {
+      "from": "kirtipala",
+      "to_name": "अल्हणदेव (नाडोल के चौहान)",
+      "type": "father"
+    },
+    {
+      "from": "kirtipala",
+      "to_name": "अन्नल्लादेवी",
+      "type": "mother"
+    },
+    {
+      "from": "kirtipala",
+      "to_name": "समरसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "kirtipala",
+      "to_name": "समरसिंह",
+      "type": "son"
+    },
+    {
+      "from": "kirtipala",
+      "to_name": "लखनपाल",
+      "type": "son"
+    },
+    {
+      "from": "kirtipala",
+      "to_name": "अभयपाल",
+      "type": "son"
+    },
+    {
+      "from": "kirtipala",
+      "to_name": "रुदलादेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "samantasimha",
+      "to_name": "चाचिगदेव (संभावित, निश्चित नहीं)",
+      "type": "father"
+    },
+    {
+      "from": "samantasimha",
+      "to_name": "चाचिगदेव",
+      "type": "predecessor"
+    },
+    {
+      "from": "samantasimha",
+      "to_name": "कान्हड़देव",
+      "type": "successor"
+    },
+    {
+      "from": "samantasimha",
+      "to_name": "कान्हड़देव",
+      "type": "son"
+    },
+    {
+      "from": "samantasimha",
+      "to_name": "मालदेव",
+      "type": "son"
+    },
+    {
+      "from": "samarasimha",
+      "to_name": "कीर्तिपाल",
+      "type": "father"
+    },
+    {
+      "from": "samarasimha",
+      "to_name": "कीर्तिपाल",
+      "type": "predecessor"
+    },
+    {
+      "from": "samarasimha",
+      "to_name": "उदयसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "samarasimha",
+      "to_name": "उदयसिंह",
+      "type": "son"
+    },
+    {
+      "from": "samarasimha",
+      "to_name": "मानवसिंह",
+      "type": "son"
+    },
+    {
+      "from": "samarasimha",
+      "to_name": "लीलादेवी",
+      "type": "daughter"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "समरसिंह",
+      "type": "father"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "समरसिंह",
+      "type": "predecessor"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "चाचिगदेव",
+      "type": "successor"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "प्रह्लादनादेवी",
+      "type": "spouse"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "चाचिगदेव",
+      "type": "son"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "चामुण्डराज",
+      "type": "son"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "वाहड़सिंह",
+      "type": "son"
+    },
+    {
+      "from": "udayasimha",
+      "to_name": "नाम अज्ञात — विरम वाघेला से विवाह",
+      "type": "daughter"
+    },
+    {
+      "from": "viramadeva",
+      "to_name": "कान्हड़देव",
+      "type": "father"
+    },
+    {
+      "from": "viramadeva",
+      "to_name": "कान्हड़देव",
+      "type": "predecessor"
     }
   ]
 }

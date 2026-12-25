@@ -492,6 +492,183 @@
       "successor": "अलाउद्दीन आलम शाह",
       "verified": true,
       "file": "data/dynasties/sayyid/persons/muhammad-shah-sayyid.md"
+    },
+    {
+      "id": "chachigadeva",
+      "name_hi": "चाचिगदेव",
+      "name_en": "Chachigadeva",
+      "childhood_name_hi": "",
+      "dynasty": "songara-chauhan",
+      "branch": "jalore",
+      "reign_start": "1257",
+      "reign_end": "1282",
+      "capital_hi": "जालोर (जावालिपुर)",
+      "father": "उदयसिंह",
+      "mother": "प्रह्लादनादेवी",
+      "spouse": [
+        "लक्ष्मीदेवी"
+      ],
+      "sons": [
+        "सामंतसिंह",
+        "चाहड़देव",
+        "चन्द्र"
+      ],
+      "daughters": [
+        "रूपादेवी"
+      ],
+      "predecessor": "उदयसिंह",
+      "successor": "सामंतसिंह",
+      "verified": true,
+      "file": "data/dynasties/songara-chauhan/persons/chachigadeva.md"
+    },
+    {
+      "id": "kanhadadeva",
+      "name_hi": "कान्हड़देव",
+      "name_en": "Kanhadadeva",
+      "childhood_name_hi": "",
+      "dynasty": "songara-chauhan",
+      "branch": "jalore",
+      "reign_start": "1296",
+      "reign_end": "1311",
+      "capital_hi": "जालोर (जावालिपुर), सुवर्णगिरि दुर्ग",
+      "father": "सामंतसिंह",
+      "mother": "",
+      "spouse": [
+        "जैतलदे",
+        "भावलदे",
+        "उमादे",
+        "कमलादे"
+      ],
+      "sons": [
+        "वीरमदेव"
+      ],
+      "daughters": [],
+      "predecessor": "सामंतसिंह",
+      "successor": "वीरमदेव",
+      "verified": true,
+      "file": "data/dynasties/songara-chauhan/persons/kanhadadeva.md"
+    },
+    {
+      "id": "kirtipala",
+      "name_hi": "कीर्तिपाल",
+      "name_en": "Kirtipala",
+      "childhood_name_hi": "",
+      "dynasty": "songara-chauhan",
+      "branch": "jalore",
+      "reign_start": "1160",
+      "reign_end": "1182",
+      "capital_hi": "जालोर (जावालिपुर), सुवर्णगिरि/सोनगिरि (लगभग 1181 से; उससे पहले नाडोल जागीर/ओसियां)",
+      "father": "अल्हणदेव (नाडोल के चौहान)",
+      "mother": "अन्नल्लादेवी",
+      "spouse": [],
+      "sons": [
+        "समरसिंह",
+        "लखनपाल",
+        "अभयपाल"
+      ],
+      "daughters": [
+        "रुदलादेवी"
+      ],
+      "predecessor": "",
+      "successor": "समरसिंह",
+      "verified": true,
+      "file": "data/dynasties/songara-chauhan/persons/kirtipala.md"
+    },
+    {
+      "id": "samantasimha",
+      "name_hi": "सामंतसिंह",
+      "name_en": "Samantasimha",
+      "childhood_name_hi": "",
+      "dynasty": "songara-chauhan",
+      "branch": "jalore",
+      "reign_start": "1282",
+      "reign_end": "1305",
+      "capital_hi": "जालोर (जावालिपुर), सुवर्णगिरि दुर्ग",
+      "father": "चाचिगदेव (संभावित, निश्चित नहीं)",
+      "mother": "",
+      "spouse": [],
+      "sons": [
+        "कान्हड़देव",
+        "मालदेव"
+      ],
+      "daughters": [],
+      "predecessor": "चाचिगदेव",
+      "successor": "कान्हड़देव",
+      "verified": true,
+      "file": "data/dynasties/songara-chauhan/persons/samantasimha.md"
+    },
+    {
+      "id": "samarasimha",
+      "name_hi": "समरसिंह",
+      "name_en": "Samarasimha",
+      "childhood_name_hi": "",
+      "dynasty": "songara-chauhan",
+      "branch": "jalore",
+      "reign_start": "1182",
+      "reign_end": "1204",
+      "capital_hi": "जालोर (जावालिपुर), सुवर्णगिरि/सोनगिरि",
+      "father": "कीर्तिपाल",
+      "mother": "",
+      "spouse": [],
+      "sons": [
+        "उदयसिंह",
+        "मानवसिंह"
+      ],
+      "daughters": [
+        "लीलादेवी"
+      ],
+      "predecessor": "कीर्तिपाल",
+      "successor": "उदयसिंह",
+      "verified": true,
+      "file": "data/dynasties/songara-chauhan/persons/samarasimha.md"
+    },
+    {
+      "id": "udayasimha",
+      "name_hi": "उदयसिंह",
+      "name_en": "Udayasimha",
+      "childhood_name_hi": "",
+      "dynasty": "songara-chauhan",
+      "branch": "jalore",
+      "reign_start": "1204",
+      "reign_end": "1257",
+      "capital_hi": "जालोर (जावालिपुर)",
+      "father": "समरसिंह",
+      "mother": "",
+      "spouse": [
+        "प्रह्लादनादेवी"
+      ],
+      "sons": [
+        "चाचिगदेव",
+        "चामुण्डराज",
+        "वाहड़सिंह"
+      ],
+      "daughters": [
+        "नाम अज्ञात — विरम वाघेला से विवाह"
+      ],
+      "predecessor": "समरसिंह",
+      "successor": "चाचिगदेव",
+      "verified": true,
+      "file": "data/dynasties/songara-chauhan/persons/udayasimha.md"
+    },
+    {
+      "id": "viramadeva",
+      "name_hi": "वीरमदेव",
+      "name_en": "Viramadeva",
+      "childhood_name_hi": "",
+      "dynasty": "songara-chauhan",
+      "branch": "jalore",
+      "reign_start": "1311",
+      "reign_end": "1311",
+      "capital_hi": "जालोर दुर्ग (घेरे में)",
+      "father": "कान्हड़देव",
+      "mother": "",
+      "spouse": [],
+      "sons": [],
+      "daughters": [],
+      "predecessor": "कान्हड़देव",
+      "successor": "",
+      "verified": true,
+      "file": "data/dynasties/songara-chauhan/persons/viramadeva.md"
     }
   ]
 }
