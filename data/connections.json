@@ -3571,6 +3571,741 @@
       "type": "daughter"
     },
     {
+      "from": "abhiraka",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "abhiraka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "abhiraka",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "abhiraka",
+      "to_name": "भूमक",
+      "type": "successor"
+    },
+    {
+      "from": "bhartrdaman",
+      "to_name": "रुद्रसेन द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "bhartrdaman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhartrdaman",
+      "to_name": "विश्वसिंह (भाई)",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhartrdaman",
+      "to_name": "विश्वसेन (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "bhartrdaman",
+      "to_name": "विश्वसेन",
+      "type": "son"
+    },
+    {
+      "from": "bhumaka",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "bhumaka",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "bhumaka",
+      "to_name": "अभिरक",
+      "type": "predecessor"
+    },
+    {
+      "from": "bhumaka",
+      "to_name": "नहपान",
+      "type": "successor"
+    },
+    {
+      "from": "bhumaka",
+      "to_name": "नहपान",
+      "type": "son"
+    },
+    {
+      "from": "chashtana",
+      "to_name": "य्समोतिक",
+      "type": "father"
+    },
+    {
+      "from": "chashtana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "chashtana",
+      "to_name": "अज्ञात",
+      "type": "predecessor"
+    },
+    {
+      "from": "chashtana",
+      "to_name": "जयदामन, फिर पौत्र रुद्रदामन प्रथम के साथ सह-शासन का प्रमाण",
+      "type": "successor"
+    },
+    {
+      "from": "chashtana",
+      "to_name": "जयदामन",
+      "type": "son"
+    },
+    {
+      "from": "damajadasri-1",
+      "to_name": "रुद्रदामन प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "damajadasri-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "damajadasri-1",
+      "to_name": "रुद्रदामन प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "damajadasri-1",
+      "to_name": "जीवदामन",
+      "type": "successor"
+    },
+    {
+      "from": "damajadasri-1",
+      "to_name": "जीवदामन",
+      "type": "son"
+    },
+    {
+      "from": "damajadasri-1",
+      "to_name": "सत्यदामन",
+      "type": "son"
+    },
+    {
+      "from": "damajadasri-2",
+      "to_name": "रुद्रसेन प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "damajadasri-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "damajadasri-2",
+      "to_name": "दामसेन",
+      "type": "predecessor"
+    },
+    {
+      "from": "damajadasri-2",
+      "to_name": "वीरदामन",
+      "type": "successor"
+    },
+    {
+      "from": "damajadasri-3",
+      "to_name": "दामसेन",
+      "type": "father"
+    },
+    {
+      "from": "damajadasri-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "damajadasri-3",
+      "to_name": "विजयसेन",
+      "type": "predecessor"
+    },
+    {
+      "from": "damajadasri-3",
+      "to_name": "रुद्रसेन द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "damasena",
+      "to_name": "रुद्रसिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "damasena",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "damasena",
+      "to_name": "संघदामन",
+      "type": "predecessor"
+    },
+    {
+      "from": "damasena",
+      "to_name": "दामजदश्री द्वितीय",
+      "type": "successor"
+    },
+    {
+      "from": "damasena",
+      "to_name": "वीरदामन",
+      "type": "son"
+    },
+    {
+      "from": "damasena",
+      "to_name": "यशोदामन प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "damasena",
+      "to_name": "विजयसेन",
+      "type": "son"
+    },
+    {
+      "from": "damasena",
+      "to_name": "दामजदश्री तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "jayadaman",
+      "to_name": "चष्टन",
+      "type": "father"
+    },
+    {
+      "from": "jayadaman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jayadaman",
+      "to_name": "चष्टन",
+      "type": "predecessor"
+    },
+    {
+      "from": "jayadaman",
+      "to_name": "रुद्रदामन प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "jayadaman",
+      "to_name": "रुद्रदामन प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "jivadaman",
+      "to_name": "दामजदश्री प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "jivadaman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "jivadaman",
+      "to_name": "दामजदश्री प्रथम, दूसरे काल में रुद्रसिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "jivadaman",
+      "to_name": "रुद्रसिंह प्रथम, दूसरे काल के बाद रुद्रसेन प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "nahapana",
+      "to_name": "भूमक",
+      "type": "father"
+    },
+    {
+      "from": "nahapana",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "nahapana",
+      "to_name": "भूमक",
+      "type": "predecessor"
+    },
+    {
+      "from": "nahapana",
+      "to_name": "अज्ञात, क्षहरात वंश का अंत",
+      "type": "successor"
+    },
+    {
+      "from": "nahapana",
+      "to_name": "दक्षमित्रा",
+      "type": "daughter"
+    },
+    {
+      "from": "prthivisena",
+      "to_name": "रुद्रसेन प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "prthivisena",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "prthivisena",
+      "to_name": "रुद्रसेन प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "prthivisena",
+      "to_name": "संघदामन",
+      "type": "successor"
+    },
+    {
+      "from": "rudradaman-1",
+      "to_name": "जयदामन",
+      "type": "father"
+    },
+    {
+      "from": "rudradaman-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudradaman-1",
+      "to_name": "जयदामन और चष्टन",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudradaman-1",
+      "to_name": "दामजदश्री प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "rudradaman-1",
+      "to_name": "दामजदश्री प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "rudradaman-1",
+      "to_name": "रुद्रसिंह प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "rudradaman-1",
+      "to_name": "नाम अज्ञात",
+      "type": "daughter"
+    },
+    {
+      "from": "rudradaman-2",
+      "to_name": "अज्ञात (रुद्रसिंह द्वितीय का पुत्र होना विवादित)",
+      "type": "father"
+    },
+    {
+      "from": "rudradaman-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudradaman-2",
+      "to_name": "यशोदामन द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudradaman-2",
+      "to_name": "रुद्रसेन तृतीय (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "rudradaman-2",
+      "to_name": "रुद्रसेन तृतीय",
+      "type": "son"
+    },
+    {
+      "from": "rudrasena-1",
+      "to_name": "रुद्रसिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "rudrasena-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudrasena-1",
+      "to_name": "जीवदामन",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudrasena-1",
+      "to_name": "पृथिवीसेन",
+      "type": "successor"
+    },
+    {
+      "from": "rudrasena-1",
+      "to_name": "पृथिवीसेन",
+      "type": "son"
+    },
+    {
+      "from": "rudrasena-1",
+      "to_name": "दामजदश्री द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "rudrasena-2",
+      "to_name": "वीरदामन",
+      "type": "father"
+    },
+    {
+      "from": "rudrasena-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudrasena-2",
+      "to_name": "दामजदश्री तृतीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudrasena-2",
+      "to_name": "विश्वसिंह",
+      "type": "successor"
+    },
+    {
+      "from": "rudrasena-2",
+      "to_name": "विश्वसिंह",
+      "type": "son"
+    },
+    {
+      "from": "rudrasena-2",
+      "to_name": "भर्तृदामन",
+      "type": "son"
+    },
+    {
+      "from": "rudrasena-2",
+      "to_name": "रुद्रधर-भट्टारिका, संबंध संभावित",
+      "type": "daughter"
+    },
+    {
+      "from": "rudrasena-3",
+      "to_name": "स्वामी रुद्रदामन द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "rudrasena-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudrasena-3",
+      "to_name": "रुद्रदामन द्वितीय (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudrasena-3",
+      "to_name": "सिंहसेन (बहन का पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "rudrasena-4",
+      "to_name": "सिंहसेन",
+      "type": "father"
+    },
+    {
+      "from": "rudrasena-4",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudrasena-4",
+      "to_name": "सिंहसेन (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudrasena-4",
+      "to_name": "रुद्रसिंह तृतीय (सत्यसिंह का पुत्र; पुत्र नहीं)",
+      "type": "successor"
+    },
+    {
+      "from": "rudrasimha-1",
+      "to_name": "रुद्रदामन प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "rudrasimha-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudrasimha-1",
+      "to_name": "जीवदामन",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudrasimha-1",
+      "to_name": "जीवदामन और सत्यदामन का क्रम विवादित",
+      "type": "successor"
+    },
+    {
+      "from": "rudrasimha-1",
+      "to_name": "रुद्रसेन प्रथम",
+      "type": "son"
+    },
+    {
+      "from": "rudrasimha-1",
+      "to_name": "संघदामन",
+      "type": "son"
+    },
+    {
+      "from": "rudrasimha-1",
+      "to_name": "दामसेन",
+      "type": "son"
+    },
+    {
+      "from": "rudrasimha-2",
+      "to_name": "स्वामी जीवदामन (सिक्का-लेख के अनुसार; पहचान विवादित)",
+      "type": "father"
+    },
+    {
+      "from": "rudrasimha-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudrasimha-2",
+      "to_name": "विश्वसेन",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudrasimha-2",
+      "to_name": "यशोदामन द्वितीय (पुत्र, सह-शासक)",
+      "type": "successor"
+    },
+    {
+      "from": "rudrasimha-2",
+      "to_name": "यशोदामन द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "rudrasimha-2",
+      "to_name": "रुद्रदामन द्वितीय (पुत्र होना विवादित)",
+      "type": "son"
+    },
+    {
+      "from": "rudrasimha-3",
+      "to_name": "स्वामी सत्यसिंह",
+      "type": "father"
+    },
+    {
+      "from": "rudrasimha-3",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "rudrasimha-3",
+      "to_name": "रुद्रसेन चतुर्थ",
+      "type": "predecessor"
+    },
+    {
+      "from": "rudrasimha-3",
+      "to_name": "कोई नहीं; पश्चिमी क्षत्रप शासन समाप्त",
+      "type": "successor"
+    },
+    {
+      "from": "samghadaman",
+      "to_name": "रुद्रसिंह प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "samghadaman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "samghadaman",
+      "to_name": "पृथिवीसेन",
+      "type": "predecessor"
+    },
+    {
+      "from": "samghadaman",
+      "to_name": "दामसेन",
+      "type": "successor"
+    },
+    {
+      "from": "satyadaman",
+      "to_name": "दामजदश्री प्रथम",
+      "type": "father"
+    },
+    {
+      "from": "satyadaman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "satyadaman",
+      "to_name": "रुद्रसिंह प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "satyadaman",
+      "to_name": "रुद्रसेन प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "simhasena",
+      "to_name": "अज्ञात",
+      "type": "father"
+    },
+    {
+      "from": "simhasena",
+      "to_name": "रुद्रसेन तृतीय की बहन (नाम अज्ञात)",
+      "type": "mother"
+    },
+    {
+      "from": "simhasena",
+      "to_name": "रुद्रसेन तृतीय (मामा)",
+      "type": "predecessor"
+    },
+    {
+      "from": "simhasena",
+      "to_name": "रुद्रसेन चतुर्थ (पुत्र)",
+      "type": "successor"
+    },
+    {
+      "from": "simhasena",
+      "to_name": "रुद्रसेन चतुर्थ",
+      "type": "son"
+    },
+    {
+      "from": "vijayasena",
+      "to_name": "दामसेन",
+      "type": "father"
+    },
+    {
+      "from": "vijayasena",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "vijayasena",
+      "to_name": "यशोदामन प्रथम",
+      "type": "predecessor"
+    },
+    {
+      "from": "vijayasena",
+      "to_name": "दामजदश्री तृतीय",
+      "type": "successor"
+    },
+    {
+      "from": "viradaman",
+      "to_name": "दामसेन",
+      "type": "father"
+    },
+    {
+      "from": "viradaman",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "viradaman",
+      "to_name": "दामजदश्री द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "viradaman",
+      "to_name": "यशोदामन प्रथम",
+      "type": "successor"
+    },
+    {
+      "from": "viradaman",
+      "to_name": "रुद्रसेन द्वितीय",
+      "type": "son"
+    },
+    {
+      "from": "visvasena",
+      "to_name": "भर्तृदामन",
+      "type": "father"
+    },
+    {
+      "from": "visvasena",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "visvasena",
+      "to_name": "भर्तृदामन (पिता)",
+      "type": "predecessor"
+    },
+    {
+      "from": "visvasena",
+      "to_name": "रुद्रसिंह द्वितीय (नया परिवार)",
+      "type": "successor"
+    },
+    {
+      "from": "visvasimha",
+      "to_name": "रुद्रसेन द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "visvasimha",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "visvasimha",
+      "to_name": "रुद्रसेन द्वितीय",
+      "type": "predecessor"
+    },
+    {
+      "from": "visvasimha",
+      "to_name": "भर्तृदामन (भाई)",
+      "type": "successor"
+    },
+    {
+      "from": "yasodaman-1",
+      "to_name": "दामसेन",
+      "type": "father"
+    },
+    {
+      "from": "yasodaman-1",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yasodaman-1",
+      "to_name": "वीरदामन",
+      "type": "predecessor"
+    },
+    {
+      "from": "yasodaman-1",
+      "to_name": "विजयसेन",
+      "type": "successor"
+    },
+    {
+      "from": "yasodaman-2",
+      "to_name": "रुद्रसिंह द्वितीय",
+      "type": "father"
+    },
+    {
+      "from": "yasodaman-2",
+      "to_name": "अज्ञात",
+      "type": "mother"
+    },
+    {
+      "from": "yasodaman-2",
+      "to_name": "रुद्रसिंह द्वितीय (पिता, सह-शासन)",
+      "type": "predecessor"
+    },
+    {
+      "from": "yasodaman-2",
+      "to_name": "रुद्रदामन द्वितीय (संबंध विवादित)",
+      "type": "successor"
+    },
+    {
       "from": "ajayapala",
       "to_name": "विवादित — कुमारपाल का पुत्र (सोमेश्वर अनुसार) या कुमारपाल का भतीजा",
       "type": "father"

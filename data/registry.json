@@ -172,9 +172,10 @@
       "id": "shaka",
       "name_hi": "शक/पश्चिमी क्षत्रप",
       "group": "outside",
-      "status": "registry-done",
+      "status": "persons-done",
       "branches": [],
-      "person_count": 30
+      "person_count": 30,
+      "person_files": 30
     },
     {
       "id": "kushan",
