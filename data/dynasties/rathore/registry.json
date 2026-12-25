@@ -1,0 +1,789 @@
+{
+  "id": "rathore",
+  "name_hi": "राठौड़",
+  "name_en": "Rathore",
+  "group": "inside-rajasthan",
+  "origin_summary_en": "Two accounts, neither proven end to end. Bardic tradition: Suryavamsha descent through Gahadavalas of Kannauj; Rao Siha, descendant of Jaichand, settled at Pali in 13th century. Historian view: Rashtrakuta/Rathaura chiefs are epigraphically present in Marwar by Hathundi inscription 997 CE, and Rathore name may derive from Rashtrakuta; direct genealogy to Siha unproven. Bithu inscription fixes Siha death 1273, names father Set Kunwar, makes no Kannauj claim. Chunda got Mandore by marriage to Inda Pratihara princess 1394-95. Branches: Bika (son of Jodha) to Bikaner 1465/1488; Kishan Singh (son of Udai Singh) to Kishangarh 1609/1611. Parallel chiefs Mallinath (Mallani) and Tribhuvansi named in sources but not main-gaddi rulers of these three branches; kept for person phase.",
+  "origin_disputed": true,
+  "founder": "Rao Siha (Marwar line founder, d.1273)",
+  "branches": [
+    {
+      "id": "rathore-marwar",
+      "name_hi": "मारवाड़ (जोधपुर)",
+      "name_en": "Marwar (Jodhpur)",
+      "area": "Marwar, western Rajasthan; capitals Pali, Mandore, Jodhpur",
+      "period": "1226-1949 (start traditional)",
+      "person_count": 43,
+      "persons": [
+        {
+          "id": "rathore-marwar-rao-siha",
+          "name_hi": "राव सीहा",
+          "name_en": "Rao Siha",
+          "reign_start": 1226,
+          "reign_end": 1273,
+          "notable": true,
+          "note": "Start traditional/disputed (also c.1243 at Pali); death 1273 inscriptional."
+        },
+        {
+          "id": "rathore-marwar-rao-asthan",
+          "name_hi": "राव आस्थान",
+          "name_en": "Rao Asthan",
+          "reign_start": 1273,
+          "reign_end": 1292,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-rao-dhuhad",
+          "name_hi": "राव धूहड़",
+          "name_en": "Rao Dhuhad",
+          "reign_start": 1292,
+          "reign_end": 1309,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-rao-raipal",
+          "name_hi": "राव रायपाल",
+          "name_en": "Rao Raipal",
+          "reign_start": 1309,
+          "reign_end": 1313,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-rao-kanhapal",
+          "name_hi": "राव कन्हपाल",
+          "name_en": "Rao Kanhapal",
+          "reign_start": 1313,
+          "reign_end": 1323,
+          "notable": false,
+          "note": "Name also Karanpal."
+        },
+        {
+          "id": "rathore-marwar-rao-jalansi",
+          "name_hi": "राव जालणसी",
+          "name_en": "Rao Jalansi",
+          "reign_start": 1323,
+          "reign_end": 1328,
+          "notable": false,
+          "note": "Start approximate."
+        },
+        {
+          "id": "rathore-marwar-rao-chhada",
+          "name_hi": "राव छाडा",
+          "name_en": "Rao Chhada",
+          "reign_start": 1328,
+          "reign_end": 1344,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-rao-tida",
+          "name_hi": "राव टीडा",
+          "name_en": "Rao Tida",
+          "reign_start": 1344,
+          "reign_end": 1357,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-rao-kanhadev",
+          "name_hi": "राव कन्हदेव",
+          "name_en": "Rao Kanhadev",
+          "reign_start": 1357,
+          "reign_end": 1374,
+          "notable": false,
+          "note": "Disputed/branch rule; Reu excludes him from main count."
+        },
+        {
+          "id": "rathore-marwar-rao-salkha",
+          "name_hi": "राव सलखा",
+          "name_en": "Rao Salkha",
+          "reign_start": null,
+          "reign_end": 1374,
+          "notable": false,
+          "note": "Parallel/branch rule in Mahewa; killed c.1374."
+        },
+        {
+          "id": "rathore-marwar-rao-viramdev",
+          "name_hi": "राव वीरमदेव",
+          "name_en": "Rao Viramdev",
+          "reign_start": null,
+          "reign_end": 1383,
+          "notable": false,
+          "note": "Also Biram; father of Chunda."
+        },
+        {
+          "id": "rathore-marwar-rao-chunda",
+          "name_hi": "राव चूंडा",
+          "name_en": "Rao Chunda",
+          "reign_start": 1383,
+          "reign_end": 1424,
+          "notable": true,
+          "note": "Reu chronology; modern tables give death 1428. Got Mandore by Inda Pratihara marriage 1394-95."
+        },
+        {
+          "id": "rathore-marwar-rao-kanha",
+          "name_hi": "राव कन्हा",
+          "name_en": "Rao Kanha",
+          "reign_start": 1424,
+          "reign_end": 1425,
+          "notable": false,
+          "note": "About 11 months; modern convention 1428."
+        },
+        {
+          "id": "rathore-marwar-rao-satta",
+          "name_hi": "राव सत्ता",
+          "name_en": "Rao Satta",
+          "reign_start": 1425,
+          "reign_end": 1427,
+          "notable": false,
+          "note": "Short reign, overthrown by Ranmal; omitted in common tables."
+        },
+        {
+          "id": "rathore-marwar-rao-ranmal",
+          "name_hi": "राव रणमल",
+          "name_en": "Rao Ranmal",
+          "reign_start": 1427,
+          "reign_end": 1438,
+          "notable": true,
+          "note": "Modern convention start 1428."
+        },
+        {
+          "id": "rathore-marwar-rao-jodha",
+          "name_hi": "राव जोधा",
+          "name_en": "Rao Jodha",
+          "reign_start": 1438,
+          "reign_end": 1489,
+          "notable": true,
+          "note": "Regained Mandore 1453; founded Jodhpur 1459."
+        },
+        {
+          "id": "rathore-marwar-rao-satal",
+          "name_hi": "राव सातल",
+          "name_en": "Rao Satal",
+          "reign_start": 1489,
+          "reign_end": 1492,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-rao-suja",
+          "name_hi": "राव सूजा",
+          "name_en": "Rao Suja",
+          "reign_start": 1492,
+          "reign_end": 1515,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-rao-biram-singh",
+          "name_hi": "राव बीरम सिंह",
+          "name_en": "Rao Biram Singh",
+          "reign_start": 1515,
+          "reign_end": 1515,
+          "notable": false,
+          "note": "Disputed claimant/heir; nobles installed Ganga per Reu."
+        },
+        {
+          "id": "rathore-marwar-rao-ganga",
+          "name_hi": "राव गांगा",
+          "name_en": "Rao Ganga",
+          "reign_start": 1515,
+          "reign_end": 1532,
+          "notable": true,
+          "note": "Death/accession boundary also 1531."
+        },
+        {
+          "id": "rathore-marwar-rao-maldeo",
+          "name_hi": "राव मालदेव",
+          "name_en": "Rao Maldeo",
+          "reign_start": 1532,
+          "reign_end": 1562,
+          "notable": true,
+          "note": "Start also 1531."
+        },
+        {
+          "id": "rathore-marwar-rao-chandrasen",
+          "name_hi": "राव चंद्रसेन",
+          "name_en": "Rao Chandrasen",
+          "reign_start": 1562,
+          "reign_end": 1581,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-rao-askaran",
+          "name_hi": "राव आसकरण",
+          "name_en": "Rao Askaran",
+          "reign_start": 1581,
+          "reign_end": 1581,
+          "notable": false,
+          "note": "Parallel/limited rule at Sojat per Reu; killed 1581."
+        },
+        {
+          "id": "rathore-marwar-rao-ugrasen",
+          "name_hi": "राव उग्रसेन",
+          "name_en": "Rao Ugrasen",
+          "reign_start": 1581,
+          "reign_end": 1581,
+          "notable": false,
+          "note": "Parallel/limited rule per Reu; killed 1581."
+        },
+        {
+          "id": "rathore-marwar-rao-rayasingh",
+          "name_hi": "राव रायसिंह",
+          "name_en": "Rao Rayasingh",
+          "reign_start": 1581,
+          "reign_end": 1583,
+          "notable": false,
+          "note": "Held gaddi at Sojat per Reu; killed 1583."
+        },
+        {
+          "id": "rathore-marwar-raja-udai-singh",
+          "name_hi": "राजा उदय सिंह",
+          "name_en": "Raja Udai Singh",
+          "reign_start": 1583,
+          "reign_end": 1595,
+          "notable": true,
+          "note": "Mota Raja."
+        },
+        {
+          "id": "rathore-marwar-sawai-raja-sur-singh",
+          "name_hi": "सवाई राजा सूर सिंह",
+          "name_en": "Sawai Raja Sur Singh",
+          "reign_start": 1595,
+          "reign_end": 1619,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-maharaja-gaj-singh-i",
+          "name_hi": "महाराजा गज सिंह प्रथम",
+          "name_en": "Maharaja Gaj Singh I",
+          "reign_start": 1619,
+          "reign_end": 1638,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-maharaja-jaswant-singh-i",
+          "name_hi": "महाराजा जसवंत सिंह प्रथम",
+          "name_en": "Maharaja Jaswant Singh I",
+          "reign_start": 1638,
+          "reign_end": 1678,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-maharaja-ajit-singh",
+          "name_hi": "महाराजा अजीत सिंह",
+          "name_en": "Maharaja Ajit Singh",
+          "reign_start": 1679,
+          "reign_end": 1724,
+          "notable": true,
+          "note": "Nominal from 1679; recovered Jodhpur 1707."
+        },
+        {
+          "id": "rathore-marwar-raja-indra-singh",
+          "name_hi": "राजा इंद्र सिंह",
+          "name_en": "Raja Indra Singh",
+          "reign_start": 1679,
+          "reign_end": 1679,
+          "notable": false,
+          "note": "Parallel Mughal-installed ruler against Ajit Singh."
+        },
+        {
+          "id": "rathore-marwar-maharaja-abhai-singh",
+          "name_hi": "महाराजा अभय सिंह",
+          "name_en": "Maharaja Abhai Singh",
+          "reign_start": 1724,
+          "reign_end": 1749,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-maharaja-ram-singh",
+          "name_hi": "महाराजा राम सिंह",
+          "name_en": "Maharaja Ram Singh",
+          "reign_start": 1749,
+          "reign_end": 1772,
+          "notable": false,
+          "note": "Interrupted: 1749-1751 and 1753-1772."
+        },
+        {
+          "id": "rathore-marwar-maharaja-bakht-singh",
+          "name_hi": "महाराजा बख्त सिंह",
+          "name_en": "Maharaja Bakht Singh",
+          "reign_start": 1751,
+          "reign_end": 1752,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-maharaja-vijay-singh",
+          "name_hi": "महाराजा विजय सिंह",
+          "name_en": "Maharaja Vijay Singh",
+          "reign_start": 1752,
+          "reign_end": 1793,
+          "notable": true,
+          "note": "Interrupted: 1752-1753 and 1772-1793."
+        },
+        {
+          "id": "rathore-marwar-maharaja-bhim-singh",
+          "name_hi": "महाराजा भीम सिंह",
+          "name_en": "Maharaja Bhim Singh",
+          "reign_start": 1793,
+          "reign_end": 1803,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-maharaja-man-singh",
+          "name_hi": "महाराजा मानसिंह",
+          "name_en": "Maharaja Man Singh",
+          "reign_start": 1803,
+          "reign_end": 1843,
+          "notable": true,
+          "note": "British treaty 6 Jan 1818."
+        },
+        {
+          "id": "rathore-marwar-maharaja-takht-singh",
+          "name_hi": "महाराजा तख्त सिंह",
+          "name_en": "Maharaja Takht Singh",
+          "reign_start": 1843,
+          "reign_end": 1873,
+          "notable": false,
+          "note": "Collateral/adopted successor."
+        },
+        {
+          "id": "rathore-marwar-maharaja-jaswant-singh-ii",
+          "name_hi": "महाराजा जसवंत सिंह द्वितीय",
+          "name_en": "Maharaja Jaswant Singh II",
+          "reign_start": 1873,
+          "reign_end": 1895,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-maharaja-sardar-singh",
+          "name_hi": "महाराजा सरदार सिंह",
+          "name_en": "Maharaja Sardar Singh",
+          "reign_start": 1895,
+          "reign_end": 1911,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-maharaja-sumer-singh",
+          "name_hi": "महाराजा सुमेर सिंह",
+          "name_en": "Maharaja Sumer Singh",
+          "reign_start": 1911,
+          "reign_end": 1918,
+          "notable": false
+        },
+        {
+          "id": "rathore-marwar-maharaja-umaid-singh",
+          "name_hi": "महाराजा उम्मेद सिंह",
+          "name_en": "Maharaja Umaid Singh",
+          "reign_start": 1918,
+          "reign_end": 1947,
+          "notable": true
+        },
+        {
+          "id": "rathore-marwar-maharaja-hanwant-singh",
+          "name_hi": "महाराजा हणवंत सिंह",
+          "name_en": "Maharaja Hanwant Singh",
+          "reign_start": 1947,
+          "reign_end": 1949,
+          "notable": true,
+          "note": "Accession 11 Aug 1947; Greater Rajasthan 30 Mar 1949."
+        }
+      ]
+    },
+    {
+      "id": "rathore-bikaner",
+      "name_hi": "बीकानेर",
+      "name_en": "Bikaner",
+      "area": "Jangladesh / northern Thar; capital Bikaner",
+      "period": "1465-1949 (city 1488)",
+      "person_count": 22,
+      "persons": [
+        {
+          "id": "rathore-bikaner-rao-bika",
+          "name_hi": "राव बीका",
+          "name_en": "Rao Bika",
+          "reign_start": 1465,
+          "reign_end": 1504,
+          "notable": true,
+          "note": "Campaigns from 1465; city Bikaner founded 1488."
+        },
+        {
+          "id": "rathore-bikaner-rao-naro",
+          "name_hi": "राव नरो",
+          "name_en": "Rao Naro",
+          "reign_start": 1504,
+          "reign_end": 1505,
+          "notable": false,
+          "note": "Also Nar Singh."
+        },
+        {
+          "id": "rathore-bikaner-rao-lunkaran",
+          "name_hi": "राव लूणकरण",
+          "name_en": "Rao Lunkaran",
+          "reign_start": 1505,
+          "reign_end": 1526,
+          "notable": true
+        },
+        {
+          "id": "rathore-bikaner-rao-jait-singh",
+          "name_hi": "राव जैत सिंह",
+          "name_en": "Rao Jait Singh",
+          "reign_start": 1526,
+          "reign_end": 1542,
+          "notable": true,
+          "note": "Transition also 1541."
+        },
+        {
+          "id": "rathore-bikaner-rao-kalyan-mal",
+          "name_hi": "राव कल्याण मल",
+          "name_en": "Rao Kalyan Mal",
+          "reign_start": 1542,
+          "reign_end": 1574,
+          "notable": true,
+          "note": "End also 1571 in some lists."
+        },
+        {
+          "id": "rathore-bikaner-raja-rai-singh",
+          "name_hi": "राजा राय सिंह",
+          "name_en": "Raja Rai Singh",
+          "reign_start": 1574,
+          "reign_end": 1612,
+          "notable": true,
+          "note": "Start also 1571."
+        },
+        {
+          "id": "rathore-bikaner-raja-dalpat-singh",
+          "name_hi": "राजा दलपत सिंह",
+          "name_en": "Raja Dalpat Singh",
+          "reign_start": 1612,
+          "reign_end": 1613,
+          "notable": false
+        },
+        {
+          "id": "rathore-bikaner-raja-sur-singh",
+          "name_hi": "राजा सूर सिंह",
+          "name_en": "Raja Sur Singh",
+          "reign_start": 1613,
+          "reign_end": 1631,
+          "notable": false
+        },
+        {
+          "id": "rathore-bikaner-raja-karan-singh",
+          "name_hi": "राजा कर्ण सिंह",
+          "name_en": "Raja Karan Singh",
+          "reign_start": 1631,
+          "reign_end": 1669,
+          "notable": true,
+          "note": "Deposed 1667, died 1669."
+        },
+        {
+          "id": "rathore-bikaner-maharaja-anup-singh",
+          "name_hi": "महाराजा अनूप सिंह",
+          "name_en": "Maharaja Anup Singh",
+          "reign_start": 1669,
+          "reign_end": 1698,
+          "notable": true,
+          "note": "Conferral 1667."
+        },
+        {
+          "id": "rathore-bikaner-maharaja-swarup-singh",
+          "name_hi": "महाराजा स्वरूप सिंह",
+          "name_en": "Maharaja Swarup Singh",
+          "reign_start": 1698,
+          "reign_end": 1700,
+          "notable": false
+        },
+        {
+          "id": "rathore-bikaner-maharaja-sujan-singh",
+          "name_hi": "महाराजा सुजान सिंह",
+          "name_en": "Maharaja Sujan Singh",
+          "reign_start": 1700,
+          "reign_end": 1735,
+          "notable": false
+        },
+        {
+          "id": "rathore-bikaner-maharaja-zorawar-singh",
+          "name_hi": "महाराजा जोरावर सिंह",
+          "name_en": "Maharaja Zorawar Singh",
+          "reign_start": 1735,
+          "reign_end": 1746,
+          "notable": false
+        },
+        {
+          "id": "rathore-bikaner-maharaja-gaj-singh",
+          "name_hi": "महाराजा गज सिंह",
+          "name_en": "Maharaja Gaj Singh",
+          "reign_start": 1746,
+          "reign_end": 1787,
+          "notable": true
+        },
+        {
+          "id": "rathore-bikaner-maharaja-raj-singh-ii",
+          "name_hi": "महाराजा राज सिंह द्वितीय",
+          "name_en": "Maharaja Raj Singh II",
+          "reign_start": 1787,
+          "reign_end": 1787,
+          "notable": false,
+          "note": "About one month."
+        },
+        {
+          "id": "rathore-bikaner-maharaja-pratap-singh",
+          "name_hi": "महाराजा प्रताप सिंह",
+          "name_en": "Maharaja Pratap Singh",
+          "reign_start": 1787,
+          "reign_end": 1787,
+          "notable": false,
+          "note": "Minor, regency."
+        },
+        {
+          "id": "rathore-bikaner-maharaja-surat-singh",
+          "name_hi": "महाराजा सूरत सिंह",
+          "name_en": "Maharaja Surat Singh",
+          "reign_start": 1787,
+          "reign_end": 1828,
+          "notable": true,
+          "note": "British treaty 9 Mar 1818."
+        },
+        {
+          "id": "rathore-bikaner-maharaja-ratan-singh",
+          "name_hi": "महाराजा रतन सिंह",
+          "name_en": "Maharaja Ratan Singh",
+          "reign_start": 1828,
+          "reign_end": 1851,
+          "notable": true
+        },
+        {
+          "id": "rathore-bikaner-maharaja-sardar-singh",
+          "name_hi": "महाराजा सरदार सिंह",
+          "name_en": "Maharaja Sardar Singh",
+          "reign_start": 1851,
+          "reign_end": 1872,
+          "notable": false
+        },
+        {
+          "id": "rathore-bikaner-maharaja-dungar-singh",
+          "name_hi": "महाराजा डूंगर सिंह",
+          "name_en": "Maharaja Dungar Singh",
+          "reign_start": 1872,
+          "reign_end": 1887,
+          "notable": false,
+          "note": "Full powers 1873."
+        },
+        {
+          "id": "rathore-bikaner-maharaja-ganga-singh",
+          "name_hi": "महाराजा गंगा सिंह",
+          "name_en": "Maharaja Ganga Singh",
+          "reign_start": 1887,
+          "reign_end": 1943,
+          "notable": true,
+          "note": "Personal rule from 1898."
+        },
+        {
+          "id": "rathore-bikaner-maharaja-sadul-singh",
+          "name_hi": "महाराजा सादुल सिंह",
+          "name_en": "Maharaja Sadul Singh",
+          "reign_start": 1943,
+          "reign_end": 1949,
+          "notable": true,
+          "note": "Accession 7 Aug 1947; merger 30 Mar 1949."
+        }
+      ]
+    },
+    {
+      "id": "rathore-kishangarh",
+      "name_hi": "किशनगढ़",
+      "name_en": "Kishangarh",
+      "area": "Kishangarh, central Rajasthan",
+      "period": "1611-1948 (town 1609)",
+      "person_count": 19,
+      "persons": [
+        {
+          "id": "rathore-kishangarh-kishan-singh",
+          "name_hi": "किशन सिंह",
+          "name_en": "Kishan Singh",
+          "reign_start": 1611,
+          "reign_end": 1615,
+          "notable": true,
+          "note": "Town founding also 1609."
+        },
+        {
+          "id": "rathore-kishangarh-sahas-mal",
+          "name_hi": "सहस मल",
+          "name_en": "Sahas Mal",
+          "reign_start": 1615,
+          "reign_end": 1618,
+          "notable": false
+        },
+        {
+          "id": "rathore-kishangarh-jag-mal",
+          "name_hi": "जग मल",
+          "name_en": "Jag Mal",
+          "reign_start": 1618,
+          "reign_end": 1628,
+          "notable": false,
+          "note": "Variant 1617-1629."
+        },
+        {
+          "id": "rathore-kishangarh-hari-singh",
+          "name_hi": "हरि सिंह",
+          "name_en": "Hari Singh",
+          "reign_start": 1628,
+          "reign_end": 1644,
+          "notable": false,
+          "note": "Variants 1629-1643."
+        },
+        {
+          "id": "rathore-kishangarh-roop-singh",
+          "name_hi": "रूप सिंह",
+          "name_en": "Roop Singh",
+          "reign_start": 1643,
+          "reign_end": 1658,
+          "notable": true,
+          "note": "Start also 1644."
+        },
+        {
+          "id": "rathore-kishangarh-man-singh",
+          "name_hi": "मान सिंह",
+          "name_en": "Man Singh",
+          "reign_start": 1658,
+          "reign_end": 1706,
+          "notable": false
+        },
+        {
+          "id": "rathore-kishangarh-raj-singh",
+          "name_hi": "राज सिंह",
+          "name_en": "Raj Singh",
+          "reign_start": 1706,
+          "reign_end": 1748,
+          "notable": true
+        },
+        {
+          "id": "rathore-kishangarh-sawant-singh",
+          "name_hi": "सावंत सिंह",
+          "name_en": "Sawant Singh",
+          "reign_start": 1748,
+          "reign_end": 1757,
+          "notable": true,
+          "note": "Parallel after partition: Roopnagar; died 1764/65. Nagari Das."
+        },
+        {
+          "id": "rathore-kishangarh-sardar-singh",
+          "name_hi": "सरदार सिंह",
+          "name_en": "Sardar Singh",
+          "reign_start": 1757,
+          "reign_end": 1768,
+          "notable": false,
+          "note": "Roopnagar ruler; formal 1765-1768 in one convention."
+        },
+        {
+          "id": "rathore-kishangarh-bahadur-singh",
+          "name_hi": "बहादुर सिंह",
+          "name_en": "Bahadur Singh",
+          "reign_start": 1748,
+          "reign_end": 1781,
+          "notable": false,
+          "note": "Parallel: held Kishangarh capital from 1748, annexed Roopnagar 1768."
+        },
+        {
+          "id": "rathore-kishangarh-birad-singh",
+          "name_hi": "बिरद सिंह",
+          "name_en": "Birad Singh",
+          "reign_start": 1781,
+          "reign_end": 1788,
+          "notable": false
+        },
+        {
+          "id": "rathore-kishangarh-pratap-singh",
+          "name_hi": "प्रताप सिंह",
+          "name_en": "Pratap Singh",
+          "reign_start": 1788,
+          "reign_end": 1797,
+          "notable": false,
+          "note": "End also 1798."
+        },
+        {
+          "id": "rathore-kishangarh-kalyan-singh",
+          "name_hi": "कल्याण सिंह",
+          "name_en": "Kalyan Singh",
+          "reign_start": 1798,
+          "reign_end": 1839,
+          "notable": true,
+          "note": "Formal reign; abdicated administration 1832. British treaty 26 Mar 1818."
+        },
+        {
+          "id": "rathore-kishangarh-mohkam-singh",
+          "name_hi": "मोहकम सिंह",
+          "name_en": "Mohkam Singh",
+          "reign_start": 1839,
+          "reign_end": 1841,
+          "notable": false,
+          "note": "Administered from 1832."
+        },
+        {
+          "id": "rathore-kishangarh-prithvi-singh",
+          "name_hi": "पृथ्वी सिंह",
+          "name_en": "Prithvi Singh",
+          "reign_start": 1841,
+          "reign_end": 1879,
+          "notable": false,
+          "note": "Adopted collateral."
+        },
+        {
+          "id": "rathore-kishangarh-sadul-singh",
+          "name_hi": "सादुल सिंह",
+          "name_en": "Sadul Singh",
+          "reign_start": 1879,
+          "reign_end": 1900,
+          "notable": false,
+          "note": "Also Sardul/Shardul."
+        },
+        {
+          "id": "rathore-kishangarh-madan-singh",
+          "name_hi": "मदन सिंह",
+          "name_en": "Madan Singh",
+          "reign_start": 1900,
+          "reign_end": 1926,
+          "notable": true
+        },
+        {
+          "id": "rathore-kishangarh-yagya-narayan-singh",
+          "name_hi": "यज्ञ नारायण सिंह",
+          "name_en": "Yagya Narayan Singh",
+          "reign_start": 1926,
+          "reign_end": 1939,
+          "notable": false,
+          "note": "Adopted."
+        },
+        {
+          "id": "rathore-kishangarh-sumer-singh",
+          "name_hi": "सुमेर सिंह",
+          "name_en": "Sumer Singh",
+          "reign_start": 1939,
+          "reign_end": 1948,
+          "notable": true,
+          "note": "Accession 1947; Rajasthan Union 25 Mar 1948."
+        }
+      ]
+    }
+  ],
+  "total_person_count": 84,
+  "golden_period": {
+    "marwar": "Maldeo 1532-1562 territorial peak; prosperity in Mughal service 1583-1678",
+    "bikaner": "Rai Singh to Anup Singh 1574-1698 classical; Ganga Singh personal rule 1898-1943 modern",
+    "kishangarh": "Sawant Singh 'Nagari Das' mid-18th century, Kishangarh painting and Bani Thani"
+  },
+  "connections": [
+    "Mughal marriages: Bikaner princesses (Kalyan Mal nieces) to Akbar 1570 Nagaur; Jagat Gosain of Marwar to Jahangir 1586, mother of Shah Jahan; Rai Singh daughter to Jahangir; Indira Kanwar of Marwar to Farrukhsiyar 1715",
+    "Mansab service: Bikaner from 1570, Marwar from Udai Singh 1583 after Chandrasen resistance, Kishangarh born of Jahangir jagir/mansab",
+    "Maratha: heavy tribute/partition in Marwar 1756-1790; Bikaner largely escaped; Kishangarh paid no chauth",
+    "British treaties 1818: Jodhpur 6 Jan, Bikaner 9 Mar, Kishangarh 26 Mar",
+    "Integration: Kishangarh Rajasthan Union 25 Mar 1948; Jodhpur and Bikaner Greater Rajasthan 30 Mar 1949"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rathore_dynasty",
+    "https://en.wikipedia.org/wiki/Kingdom_of_Marwar",
+    "https://en.wikipedia.org/wiki/Bikaner_State",
+    "https://en.wikipedia.org/wiki/Kishangarh_State",
+    "https://archive.org/stream/dli.csl.6635/6635_djvu.txt",
+    "https://en.wikipedia.org/wiki/Jagat_Gosain",
+    "https://egyankosh.ac.in/bitstream/123456789/116353/3/Unit-2.pdf"
+  ],
+  "verified": true,
+  "verification_note": "Verifier corrections folded: Marwar includes Askaran/Ugrasen/Rayasingh (union count 43), Biram/Indra marked disputed/parallel, Reu chronology labelled, Kishangarh parallel partition and formal 1798-1839/1839-1841/1841-1879 dates used."
+}
