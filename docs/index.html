@@ -41,6 +41,25 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #sheet h1,#sheet h2{color:var(--accent)}
 #close{position:sticky;top:0;float:right;background:#7a1f1f;color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
 .hint{padding:0 20px 10px;color:var(--muted);font-size:13px}
+
+.toolbar{position:absolute;z-index:20;display:flex;gap:4px;padding:6px;border-radius:14px;background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);box-shadow:0 8px 28px rgba(0,0,0,.35)}
+#toolsLeft{left:12px;top:12px;flex-direction:column}
+#toolsBottom{right:12px;bottom:12px;align-items:center}
+.tbtn{width:40px;height:40px;border:0;border-radius:10px;background:transparent;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .18s}
+.tbtn:hover{background:color-mix(in srgb,var(--accent) 22%,transparent);transform:translateY(-1px)}
+.tbtn.on{background:var(--accent);color:#1a1405}
+.tbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#zoomPct{font-size:13px;min-width:48px;text-align:center;color:var(--text)}
+#minimap{position:absolute;right:12px;bottom:68px;z-index:19;width:180px;height:120px;border-radius:12px;border:1px solid var(--border);background:color-mix(in srgb,var(--panel2) 80%,transparent);backdrop-filter:blur(10px);display:none}
+.node{transition:box-shadow .2s,border-color .2s;animation:nodeIn .45s cubic-bezier(.2,.9,.3,1.2) both}
+.node:hover{border-color:var(--accent);box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.node.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),0 10px 26px rgba(0,0,0,.5)}
+.node.locked{opacity:.75}
+@keyframes nodeIn{from{opacity:0;scale:.85}to{opacity:1;scale:1}}
+#wires path{animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+#selbox{position:absolute;z-index:15;border:1.5px dashed var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);display:none;pointer-events:none;border-radius:4px}
+#graph:focus{outline:none}
 </style>
 <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
@@ -64,14 +83,14 @@ b.onclick=function(){set(!document.body.classList.contains('light'));};})();
   <select id="personSel"></select>
 </div>
 <div class="hint">बॉक्स खींचकर कहीं भी ले जाएँ — तार बॉक्स से जुड़े रहेंगे। खाली जगह खींचने से पूरा ग्राफ़ हिलेगा, पहिये/चुटकी से ज़ूम। बॉक्स पर क्लिक — पूरा विवरण।</div>
-<div id="graph"><div id="world"><svg id="wires"></svg></div></div>
+<div id="graph" tabindex="0"><div class="toolbar" id="toolsLeft"><button class="tbtn" id="tbSelect" title="चुनें (V)"><svg viewBox="0 0 24 24"><path d="M6 3l14 8-6 2-3 6z"/></svg></button><button class="tbtn" id="tbHand" title="हाथ — केवल घुमाएँ (H)"><svg viewBox="0 0 24 24"><path d="M8 12V5a1.5 1.5 0 013 0v6V4a1.5 1.5 0 013 0v7V5a1.5 1.5 0 013 0v8a7 7 0 01-7 7h-1a7 7 0 01-6-4l-2-4a1.6 1.6 0 013-1l1 2"/></svg></button><button class="tbtn" id="tbSnap" title="ग्रिड स्नैप"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/><circle cx="12" cy="12" r="2"/></svg></button><button class="tbtn" id="tbAlign" title="चुने हुए एक सीध में"><svg viewBox="0 0 24 24"><path d="M5 3v18M9 7h10M9 12h7M9 17h12"/></svg></button><button class="tbtn" id="tbTidy" title="साफ़-सुथरा क्रम"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></button><button class="tbtn" id="tbLock" title="चुने हुए लॉक करें"><svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M9 11V8a3 3 0 016 0v3"/></svg></button><button class="tbtn" id="tbLinks" title="तार दिखाएँ/छिपाएँ"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1.5 1.5M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7L12 17.2"/></svg></button><button class="tbtn" id="tbReset" title="मूल क्रम वापस"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 111 6M4 16v-6h6"/></svg></button></div><canvas id="minimap" width="180" height="120"></canvas><div class="toolbar" id="toolsBottom"><button class="tbtn" id="tbMap" title="मिनीमैप"><svg viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></button><button class="tbtn" id="tbFit" title="पूरा ग्राफ़ फ़िट (.)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button class="tbtn" id="tbZoomOut" title="ज़ूम आउट"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><span id="zoomPct">100%</span><button class="tbtn" id="tbZoomIn" title="ज़ूम इन"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button class="tbtn" id="tbFull" title="फुलस्क्रीन / फोकस"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg></button></div><div id="selbox"></div><div id="world"><svg id="wires"></svg></div></div>
 <div id="modal"><div id="sheet"><button id="close">बंद करें</button><div id="bio"></div></div></div>
 <script>
 let D=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
-let view={x:20,y:20,k:1};
-function draw(nodes,edges,onClick){
+let view={x:20,y:20,k:1};let mode='select',snapOn=false,linksOn=true;let G=null,lastDraw=null;const selected=new Set(),locked=new Set();
+function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear();
   const world=$('world'),svg=$('wires');
   world.querySelectorAll('.node').forEach(e=>e.remove());
   // generation columns by BFS
@@ -87,10 +106,15 @@ function draw(nodes,edges,onClick){
     el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
     world.appendChild(el);els[n.id]=el;
     let sx,sy,moved;
-    el.addEventListener('pointerdown',ev=>{ev.stopPropagation();sx=ev.clientX;sy=ev.clientY;moved=false;
-      const ox=pos[n.id].x,oy=pos[n.id].y;
-      const mv=e2=>{const dx=(e2.clientX-sx)/view.k,dy=(e2.clientY-sy)/view.k;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;
-        pos[n.id]={x:ox+dx,y:oy+dy};el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';wires();};
+    el.addEventListener('pointerdown',ev=>{ev.stopPropagation();if(mode==='hand')return;
+      if(ev.shiftKey){selected.has(n.id)?selected.delete(n.id):selected.add(n.id);el.classList.toggle('sel');return;}
+      if(!selected.has(n.id)){selected.clear();document.querySelectorAll('.node.sel').forEach(e=>e.classList.remove('sel'));selected.add(n.id);el.classList.add('sel');}
+      sx=ev.clientX;sy=ev.clientY;moved=false;
+      const starts={};selected.forEach(id=>{if(!locked.has(id))starts[id]={...pos[id]};});
+      const mv=e2=>{let dx=(e2.clientX-sx)/view.k,dy=(e2.clientY-sy)/view.k;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;
+        Object.keys(starts).forEach(id=>{let nx=starts[id].x+dx,ny=starts[id].y+dy;
+          if(snapOn){nx=Math.round(nx/22)*22;ny=Math.round(ny/22)*22;}
+          pos[id]={x:nx,y:ny};els[id].style.left=nx+'px';els[id].style.top=ny+'px';});wires();drawMinimap();};
       const up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);if(!moved&&onClick)onClick(n.id);};
       addEventListener('pointermove',mv);addEventListener('pointerup',up);});
   });
@@ -103,14 +127,45 @@ function draw(nodes,edges,onClick){
       return '<path d="M'+x1+' '+y1+' C '+(x1+mx)+' '+y1+', '+(x2-mx)+' '+y2+', '+x2+' '+y2+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" '+(e.dashes?'stroke-dasharray="7 5"':'')+'/>';
     }).join('');
   }
-  wires();applyView();
+  G={nodes,edges,pos,els,wires};wires();applyView();drawMinimap();
 }
-function applyView(){$('world').style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';}
+function applyView(){$('world').style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';const z=$('zoomPct');if(z)z.textContent=Math.round(view.k*100)+'%';}
+function zoomBy(f){const g=$('graph').getBoundingClientRect();const cx=g.width/2,cy=g.height/2;
+  const nk=Math.min(3,Math.max(.1,view.k*f));view.x=cx-(cx-view.x)*(nk/view.k);view.y=cy-(cy-view.y)*(nk/view.k);view.k=nk;applyView();}
+function fitView(){if(!G||!G.nodes.length)return;const ps=Object.values(G.pos);
+  const minX=Math.min(...ps.map(p=>p.x)),minY=Math.min(...ps.map(p=>p.y));
+  const maxX=Math.max(...ps.map(p=>p.x))+200,maxY=Math.max(...ps.map(p=>p.y))+90;
+  const g=$('graph').getBoundingClientRect();
+  view.k=Math.min(1.2,Math.min(g.width/(maxX-minX+40),g.height/(maxY-minY+40)));
+  view.x=(g.width-(maxX-minX)*view.k)/2-minX*view.k;view.y=(g.height-(maxY-minY)*view.k)/2-minY*view.k;applyView();}
+function drawMinimap(){const c=$('minimap');if(!c||c.style.display==='none'||!G)return;const x=c.getContext('2d');
+  x.clearRect(0,0,180,120);const ps=Object.values(G.pos);if(!ps.length)return;
+  const minX=Math.min(...ps.map(p=>p.x)),minY=Math.min(...ps.map(p=>p.y));
+  const maxX=Math.max(...ps.map(p=>p.x))+200,maxY=Math.max(...ps.map(p=>p.y))+90;
+  const s=Math.min(170/(maxX-minX),110/(maxY-minY));
+  x.fillStyle=getComputedStyle(document.body).getPropertyValue('--accent');
+  ps.forEach(p=>x.fillRect(5+(p.x-minX)*s,5+(p.y-minY)*s,Math.max(2,190*s),Math.max(2,60*s)));}
 (function(){
   const g=$('graph');let pan=null;
-  g.addEventListener('pointerdown',ev=>{if(ev.target===g||ev.target.id==='world'||ev.target.id==='wires'){pan={x:ev.clientX,y:ev.clientY,vx:view.x,vy:view.y};}});
-  addEventListener('pointermove',ev=>{if(pan){view.x=pan.vx+ev.clientX-pan.x;view.y=pan.vy+ev.clientY-pan.y;applyView();}});
-  addEventListener('pointerup',()=>pan=null);
+  let selStart=null;
+  g.addEventListener('pointerdown',ev=>{if(ev.target.closest('.toolbar'))return;
+    if(ev.target===g||ev.target.id==='world'||ev.target.id==='wires'){
+      if(mode==='select'&&ev.pointerType==='mouse'&&!ev.shiftKey){selStart={x:ev.clientX,y:ev.clientY};}
+      else pan={x:ev.clientX,y:ev.clientY,vx:view.x,vy:view.y};}});
+  addEventListener('pointermove',ev=>{
+    if(pan){view.x=pan.vx+ev.clientX-pan.x;view.y=pan.vy+ev.clientY-pan.y;applyView();}
+    if(selStart){const b=$('selbox'),r=g.getBoundingClientRect();
+      b.style.display='block';
+      b.style.left=(Math.min(selStart.x,ev.clientX)-r.left)+'px';b.style.top=(Math.min(selStart.y,ev.clientY)-r.top)+'px';
+      b.style.width=Math.abs(ev.clientX-selStart.x)+'px';b.style.height=Math.abs(ev.clientY-selStart.y)+'px';}});
+  addEventListener('pointerup',ev=>{pan=null;
+    if(selStart){const r=g.getBoundingClientRect();$('selbox').style.display='none';
+      const x1=(Math.min(selStart.x,ev.clientX)-r.left-view.x)/view.k,x2=(Math.max(selStart.x,ev.clientX)-r.left-view.x)/view.k;
+      const y1=(Math.min(selStart.y,ev.clientY)-r.top-view.y)/view.k,y2=(Math.max(selStart.y,ev.clientY)-r.top-view.y)/view.k;
+      selected.clear();document.querySelectorAll('.node.sel').forEach(e=>e.classList.remove('sel'));
+      if(G&&Math.abs(ev.clientX-selStart.x)>6)G.nodes.forEach(n=>{const p=G.pos[n.id];
+        if(p.x+190>x1&&p.x<x2&&p.y+70>y1&&p.y<y2){selected.add(n.id);G.els[n.id].classList.add('sel');}});
+      selStart=null;}});
   g.addEventListener('wheel',ev=>{ev.preventDefault();view.k=Math.min(2.5,Math.max(.15,view.k*(ev.deltaY<0?1.1:.9)));applyView();},{passive:false});
 })();
 function dynastyGraph(dyn){
@@ -146,6 +201,32 @@ function fillPersons(){
   const list=D.persons.filter(p=>(!dyn||p.dynasty===dyn)&&(!place||p.capital_hi===place)&&(!q||p.name_hi.includes(q)||(p.name_en||'').toLowerCase().includes(q.toLowerCase())));
   $('personSel').innerHTML='<option value="">व्यक्ति चुनें ('+list.length+')</option>'+list.map(p=>'<option value="'+p.dynasty+'/'+p.id+'">'+p.name_hi+' — '+(p.reign_start||'?')+'–'+(p.reign_end||'?')+'</option>').join('');
 }
+
+function setMode(m){mode=m;$('tbSelect').classList.toggle('on',m==='select');$('tbHand').classList.toggle('on',m==='hand');
+  $('graph').style.cursor=m==='hand'?'grab':'default';}
+$('tbSelect').onclick=()=>setMode('select');$('tbHand').onclick=()=>setMode('hand');setMode('select');
+$('tbZoomIn').onclick=()=>zoomBy(1.25);$('tbZoomOut').onclick=()=>zoomBy(.8);
+$('tbFit').onclick=fitView;
+$('tbSnap').onclick=e=>{snapOn=!snapOn;e.currentTarget.classList.toggle('on',snapOn);};
+$('tbLinks').onclick=e=>{linksOn=!linksOn;$('wires').style.display=linksOn?'':'none';e.currentTarget.classList.toggle('on',!linksOn);};
+$('tbMap').onclick=e=>{const c=$('minimap');const show=c.style.display==='none'||!c.style.display;
+  c.style.display=show?'block':'none';e.currentTarget.classList.toggle('on',show);drawMinimap();};
+$('tbFull').onclick=()=>{const g=$('graph');document.fullscreenElement?document.exitFullscreen():g.requestFullscreen&&g.requestFullscreen();};
+$('tbReset').onclick=()=>{if(lastDraw){locked.clear();draw(...lastDraw);fitView();}};
+$('tbLock').onclick=()=>{selected.forEach(id=>{locked.has(id)?locked.delete(id):locked.add(id);
+  if(G)G.els[id].classList.toggle('locked',locked.has(id));});};
+$('tbAlign').onclick=()=>{if(!G||selected.size<2)return;const ids=[...selected].filter(id=>!locked.has(id));
+  const minX=Math.min(...ids.map(id=>G.pos[id].x));
+  ids.forEach(id=>{G.pos[id].x=minX;G.els[id].style.left=minX+'px';});G.wires();drawMinimap();};
+$('tbTidy').onclick=()=>{if(!G)return;const ids=(selected.size?[...selected]:G.nodes.map(n=>n.id)).filter(id=>!locked.has(id));
+  ids.sort((a,b)=>G.pos[a].y-G.pos[b].y||G.pos[a].x-G.pos[b].x);
+  const cols=Math.ceil(Math.sqrt(ids.length));
+  ids.forEach((id,i)=>{G.pos[id]={x:40+(i%cols)*260,y:30+Math.floor(i/cols)*110};
+    G.els[id].style.left=G.pos[id].x+'px';G.els[id].style.top=G.pos[id].y+'px';});
+  G.wires();drawMinimap();};
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
+  if(e.key==='v'||e.key==='V')setMode('select');if(e.key==='h'||e.key==='H')setMode('hand');
+  if(e.key==='.')fitView();if(e.key==='+'||e.key==='=')zoomBy(1.25);if(e.key==='-')zoomBy(.8);});
 $('loadmsg').textContent='1,145 व्यक्ति-फ़ाइलों का डेटा आ रहा है';
 fetch('data.json').then(r=>r.json()).then(d=>{
   D=d;const t=d.totals;
@@ -165,7 +246,33 @@ fetch('data.json').then(r=>r.json()).then(d=>{
   $('dynastySel').onchange=()=>{fillPersons();const v=$('dynastySel').value;v?dynastyGraph(v):wholeGraph();};
   $('placeSel').onchange=fillPersons;
   $('personSel').onchange=()=>{const v=$('personSel').value;if(v)showByKey(v);};
-}).catch(e=>{$('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
+}).catch(e=>{
+function setMode(m){mode=m;$('tbSelect').classList.toggle('on',m==='select');$('tbHand').classList.toggle('on',m==='hand');
+  $('graph').style.cursor=m==='hand'?'grab':'default';}
+$('tbSelect').onclick=()=>setMode('select');$('tbHand').onclick=()=>setMode('hand');setMode('select');
+$('tbZoomIn').onclick=()=>zoomBy(1.25);$('tbZoomOut').onclick=()=>zoomBy(.8);
+$('tbFit').onclick=fitView;
+$('tbSnap').onclick=e=>{snapOn=!snapOn;e.currentTarget.classList.toggle('on',snapOn);};
+$('tbLinks').onclick=e=>{linksOn=!linksOn;$('wires').style.display=linksOn?'':'none';e.currentTarget.classList.toggle('on',!linksOn);};
+$('tbMap').onclick=e=>{const c=$('minimap');const show=c.style.display==='none'||!c.style.display;
+  c.style.display=show?'block':'none';e.currentTarget.classList.toggle('on',show);drawMinimap();};
+$('tbFull').onclick=()=>{const g=$('graph');document.fullscreenElement?document.exitFullscreen():g.requestFullscreen&&g.requestFullscreen();};
+$('tbReset').onclick=()=>{if(lastDraw){locked.clear();draw(...lastDraw);fitView();}};
+$('tbLock').onclick=()=>{selected.forEach(id=>{locked.has(id)?locked.delete(id):locked.add(id);
+  if(G)G.els[id].classList.toggle('locked',locked.has(id));});};
+$('tbAlign').onclick=()=>{if(!G||selected.size<2)return;const ids=[...selected].filter(id=>!locked.has(id));
+  const minX=Math.min(...ids.map(id=>G.pos[id].x));
+  ids.forEach(id=>{G.pos[id].x=minX;G.els[id].style.left=minX+'px';});G.wires();drawMinimap();};
+$('tbTidy').onclick=()=>{if(!G)return;const ids=(selected.size?[...selected]:G.nodes.map(n=>n.id)).filter(id=>!locked.has(id));
+  ids.sort((a,b)=>G.pos[a].y-G.pos[b].y||G.pos[a].x-G.pos[b].x);
+  const cols=Math.ceil(Math.sqrt(ids.length));
+  ids.forEach((id,i)=>{G.pos[id]={x:40+(i%cols)*260,y:30+Math.floor(i/cols)*110};
+    G.els[id].style.left=G.pos[id].x+'px';G.els[id].style.top=G.pos[id].y+'px';});
+  G.wires();drawMinimap();};
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
+  if(e.key==='v'||e.key==='V')setMode('select');if(e.key==='h'||e.key==='H')setMode('hand');
+  if(e.key==='.')fitView();if(e.key==='+'||e.key==='=')zoomBy(1.25);if(e.key==='-')zoomBy(.8);});
+$('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
 </body>
 </html>
