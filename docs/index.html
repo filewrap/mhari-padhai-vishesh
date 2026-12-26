@@ -5,88 +5,109 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>म्हारी पढ़ाई विशेष — राजपूताना के शासक</title>
 <style>
-body{font-family:system-ui,sans-serif;margin:0;background:#faf6ef;color:#222}
-header{background:#7a1f1f;color:#fff;padding:20px}
-header h1{margin:0;font-size:28px}
-.totals{display:flex;flex-wrap:wrap;gap:12px;padding:16px}
-.totals div{background:#fff;border:1px solid #e3d5c0;border-radius:10px;padding:12px 16px;min-width:130px}
-.totals b{font-size:22px;display:block}
-.controls{display:flex;flex-wrap:wrap;gap:10px;padding:0 16px 16px}
-select,input{padding:10px;border:1px solid #cbb;border-radius:8px;font-size:16px}
-main{padding:0 16px 40px;max-width:1000px;margin:auto}
-#graph{background:#fff;border:1px solid #e3d5c0;border-radius:10px;padding:12px;overflow:auto;max-height:70vh}
-#bio{background:#fff;border:1px solid #e3d5c0;border-radius:10px;padding:20px;margin-top:16px;line-height:1.7}
-button{padding:8px 14px;border-radius:8px;border:1px solid #7a1f1f;background:#fff;color:#7a1f1f;cursor:pointer}
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;margin:0;background:#0f0e0c;color:#f2ead9}
+header{padding:18px 20px 6px}
+header h1{margin:0;font-size:26px;color:#e8b64c}
+header p{margin:4px 0 0;color:#b8ab90;font-size:14px}
+.totals{display:flex;flex-wrap:wrap;gap:10px;padding:14px 20px}
+.totals div{background:#1b1915;border:1px solid #3a332a;border-radius:10px;padding:10px 14px}
+.totals b{font-size:19px;display:block;color:#e8b64c}
+.totals span{font-size:12px;color:#b8ab90}
+.controls{display:flex;flex-wrap:wrap;gap:10px;padding:0 20px 14px}
+select,input{padding:10px;border:1px solid #3a332a;border-radius:8px;font-size:15px;background:#1b1915;color:#f2ead9}
+#graph{height:72vh;margin:0 20px 20px;background:#14120f;border:1px solid #3a332a;border-radius:12px}
+#loading{position:fixed;inset:0;background:#0f0e0c;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;z-index:50}
+.spinner{width:44px;height:44px;border:4px solid #3a332a;border-top-color:#e8b64c;border-radius:50%;animation:spin 0.9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:40;align-items:flex-end;justify-content:center}
+#sheet{background:#1b1915;color:#f2ead9;width:min(860px,100%);max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:22px;line-height:1.75}
+#sheet h1,#sheet h2{color:#e8b64c}
+#close{position:sticky;top:0;float:right;background:#7a1f1f;color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+.hint{padding:0 20px 10px;color:#b8ab90;font-size:13px}
 </style>
-<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body>
+<div id="loading"><div class="spinner"></div><div>डेटा लोड हो रहा है…</div><div id="loadmsg" style="color:#b8ab90;font-size:13px"></div></div>
 <header><h1>म्हारी पढ़ाई विशेष</h1><p>राजपूताना के शासकों का लगभग संपूर्ण विवरण</p></header>
 <section class="totals" id="totals"></section>
 <div class="controls">
-  <input id="search" type="search" placeholder="नाम खोजें…" size="24">
-  <select id="dynastySel"><option value="">सभी वंश</option></select>
-  <select id="placeSel"><option value="">सभी स्थान (राजधानी)</option></select>
-  <select id="personSel"><option value="">व्यक्ति चुनें</option></select>
-  <select id="graphSel">
-    <option value="master-dynasties">ग्राफ: पूरा (सभी वंश)</option>
-    <option value="connections">ग्राफ: विवाह-संबंध</option>
-  </select>
+  <input id="search" type="search" placeholder="नाम खोजें…" size="22">
+  <select id="dynastySel"></select>
+  <select id="placeSel"></select>
+  <select id="personSel"></select>
 </div>
-<main>
-  <div id="graph"></div>
-  <article id="bio"><p>ऊपर से वंश, स्थान या व्यक्ति चुनें — पूरा विवरण यहाँ नीचे आएगा।</p></article>
-</main>
+<div class="hint">ग्राफ़ के बिंदु खींचकर हिलाए जा सकते हैं। किसी बिंदु पर क्लिक करें — पूरा विवरण खुलेगा। सुनहरा बिंदु = राजा बना।</div>
+<div id="graph"></div>
+<div id="modal"><div id="sheet"><button id="close">बंद करें</button><div id="bio"></div></div></div>
 <script>
-mermaid.initialize({startOnLoad:false, maxTextSize:900000, flowchart:{useMaxWidth:false}});
-let D=null;
+let D=null,network=null;
 const $=id=>document.getElementById(id);
-async function renderGraph(key){
-  const src=D.graphs[key]; if(!src){$('graph').innerHTML='<p>ग्राफ उपलब्ध नहीं</p>';return;}
-  try{const {svg}=await mermaid.render('g'+Date.now(),src);$('graph').innerHTML=svg;}
-  catch(e){$('graph').innerHTML='<p>ग्राफ नहीं बन पाया।</p><pre>'+src.slice(0,2000)+'</pre>';}
+const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
+function draw(nodes,edges,onClick){
+  const data={nodes:new vis.DataSet(nodes),edges:new vis.DataSet(edges)};
+  const options={physics:{solver:'forceAtlas2Based',forceAtlas2Based:{gravitationalConstant:-60,springLength:120},stabilization:{iterations:160}},
+    interaction:{dragNodes:true,dragView:true,zoomView:true,hover:true},
+    nodes:{shape:'dot',font:{color:'#f2ead9',size:14,face:'system-ui'}},
+    edges:{color:{color:'#6b5d45',highlight:'#e8b64c'},font:{color:'#b8ab90',size:11,strokeWidth:0},arrows:{to:{enabled:true,scaleFactor:.5}},smooth:{type:'continuous'}}};
+  if(network)network.destroy();
+  network=new vis.Network($('graph'),data,options);
+  network.on('click',params=>{if(params.nodes.length&&onClick)onClick(params.nodes[0]);});
 }
-function personGraph(p){
-  const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
-  let lines=['graph TD','  me["'+esc(p.name_hi)+'"]'];
-  const add=(label,names)=>{(names||[]).forEach((n,i)=>{if(n&&n!=='अज्ञात')lines.push('  n'+label+i+'["'+esc(n)+'"] -->|'+label+'| me');});};
-  add('पिता',[p.father]);add('माता',[p.mother]);add('पूर्ववर्ती',[p.predecessor]);
-  const addOut=(label,names)=>{(names||[]).forEach((n,i)=>{if(n&&n!=='अज्ञात')lines.push('  me -->|'+label+'| o'+label+i+'["'+esc(n)+'"]');});};
-  addOut('पत्नी/पति',Array.isArray(p.spouse)?p.spouse:[p.spouse]);
-  addOut('पुत्र',p.sons);addOut('पुत्री',p.daughters);addOut('उत्तराधिकारी',[p.successor]);
-  return lines.join('\n');
+function dynastyGraph(dyn){
+  const ps=D.persons.filter(p=>p.dynasty===dyn);
+  const byName={};ps.forEach(p=>byName[p.name_hi]=p);
+  const nodes=ps.map(p=>({id:p.dynasty+'/'+p.id,label:p.name_hi,title:(p.reign_start||'?')+'–'+(p.reign_end||'?'),
+    color:{background:'#e8b64c',border:'#7a1f1f',highlight:{background:'#ffd97a',border:'#7a1f1f'}},size:14}));
+  const edges=[];let i=0;
+  ps.forEach(p=>{
+    if(p.successor&&byName[p.successor])edges.push({id:i++,from:p.dynasty+'/'+p.id,to:dyn+'/'+byName[p.successor].id,label:'उत्तराधिकारी',width:2,color:{color:'#e8b64c'}});
+    (p.sons||[]).forEach(s=>{if(byName[s])edges.push({id:i++,from:p.dynasty+'/'+p.id,to:dyn+'/'+byName[s].id,label:'पुत्र — राजा बना',dashes:true});});
+  });
+  draw(nodes,edges,showByKey);
 }
-async function showPerson(p){
+function wholeGraph(){
+  const nodes=D.dynasties.map(d=>({id:d.id,label:d.name_hi+'\n'+d.person_count+' व्यक्ति',color:{background:'#e8b64c',border:'#7a1f1f'},size:18}));
+  draw(nodes,[],dyn=>{ $('dynastySel').value=dyn; fillPersons(); dynastyGraph(dyn); });
+}
+function showByKey(key){
+  const [dyn,id]=key.split('/');const p=D.persons.find(x=>x.dynasty===dyn&&x.id===id);
+  if(p)showPerson(p);
+}
+function showPerson(p){
   $('bio').innerHTML=marked.parse(p.body||'विवरण उपलब्ध नहीं');
-  const src=personGraph(p);
-  try{const {svg}=await mermaid.render('g'+Date.now(),src);$('graph').innerHTML=svg;}catch(e){}
-  window.scrollTo({top:$('bio').offsetTop-10,behavior:'smooth'});
+  $('modal').style.display='flex';
+  $('sheet').scrollTop=0;
 }
+$('close').onclick=()=>$('modal').style.display='none';
+$('modal').onclick=e=>{if(e.target===$('modal'))$('modal').style.display='none';};
 function fillPersons(){
-  const q=$('search').value.trim(), dyn=$('dynastySel').value, place=$('placeSel').value;
+  const q=$('search').value.trim(),dyn=$('dynastySel').value,place=$('placeSel').value;
   const list=D.persons.filter(p=>(!dyn||p.dynasty===dyn)&&(!place||p.capital_hi===place)&&(!q||p.name_hi.includes(q)||(p.name_en||'').toLowerCase().includes(q.toLowerCase())));
   $('personSel').innerHTML='<option value="">व्यक्ति चुनें ('+list.length+')</option>'+list.map(p=>'<option value="'+p.dynasty+'/'+p.id+'">'+p.name_hi+' — '+(p.reign_start||'?')+'–'+(p.reign_end||'?')+'</option>').join('');
 }
+$('loadmsg').textContent='1,145 व्यक्ति-फ़ाइलों का डेटा आ रहा है';
 fetch('data.json').then(r=>r.json()).then(d=>{
   D=d;const t=d.totals;
   $('totals').innerHTML=
-   '<div><b>'+t.span+'</b>इतिहास का विस्तार</div>'+
-   '<div><b>'+t.years+'</b>कुल वर्ष</div>'+
-   '<div><b>'+t.person_files+'</b>व्यक्ति-फ़ाइलें</div>'+
-   '<div><b>'+t.dynasties+'</b>वंश / शक्तियाँ</div>'+
-   '<div><b>'+t.data_files+'</b>डेटा फ़ाइलें</div>'+
-   '<div><b>'+(t.data_bytes/1048576).toFixed(1)+' MB</b>डेटा आकार</div>';
-  $('dynastySel').innerHTML+='<option value="">सभी वंश</option>'.slice(0,0)+d.dynasties.map(x=>'<option value="'+x.id+'">'+x.name_hi+' ('+x.person_count+')</option>').join('');
+   '<div><b>'+t.span+'</b><span>इतिहास का विस्तार</span></div>'+
+   '<div><b>'+t.years+'</b><span>कुल वर्ष</span></div>'+
+   '<div><b>'+t.person_files+'</b><span>व्यक्ति-फ़ाइलें</span></div>'+
+   '<div><b>'+t.dynasties+'</b><span>वंश / शक्तियाँ</span></div>'+
+   '<div><b>'+t.data_files+'</b><span>डेटा फ़ाइलें</span></div>'+
+   '<div><b>'+(t.data_bytes/1048576).toFixed(1)+' MB</b><span>डेटा आकार</span></div>';
+  $('dynastySel').innerHTML='<option value="">पूरा ग्राफ़ — सभी वंश</option>'+d.dynasties.map(x=>'<option value="'+x.id+'">'+x.name_hi+' ('+x.person_count+')</option>').join('');
   const places=[...new Set(d.persons.map(p=>p.capital_hi).filter(Boolean))].sort();
-  $('placeSel').innerHTML+='<option value="">सभी स्थान</option>'.slice(0,0)+places.map(x=>'<option>'+x+'</option>').join('');
-  $('graphSel').innerHTML+=d.dynasties.map(x=>'<option value="'+x.id+'">ग्राफ: '+x.name_hi+'</option>').join('');
-  fillPersons();renderGraph('master-dynasties');
-  $('search').oninput=fillPersons;$('dynastySel').onchange=()=>{fillPersons();if($('dynastySel').value)renderGraph($('dynastySel').value);};
+  $('placeSel').innerHTML='<option value="">सभी स्थान (राजधानी)</option>'+places.map(x=>'<option>'+x+'</option>').join('');
+  fillPersons();wholeGraph();
+  $('loading').style.display='none';
+  $('search').oninput=fillPersons;
+  $('dynastySel').onchange=()=>{fillPersons();const v=$('dynastySel').value;v?dynastyGraph(v):wholeGraph();};
   $('placeSel').onchange=fillPersons;
-  $('personSel').onchange=()=>{const v=$('personSel').value;if(!v)return;const[ dyn,id]=v.split('/');const p=d.persons.find(x=>x.dynasty===dyn&&x.id===id);if(p)showPerson(p);};
-  $('graphSel').onchange=()=>renderGraph($('graphSel').value);
-});
+  $('personSel').onchange=()=>{const v=$('personSel').value;if(v)showByKey(v);};
+}).catch(e=>{$('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
 </body>
 </html>
