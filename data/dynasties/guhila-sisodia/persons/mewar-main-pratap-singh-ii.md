@@ -27,12 +27,12 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 - जन्म: 27 जुलाई 1724 ई.
 - पिता: [जगत सिंह द्वितीय](mewar-main-jagat-singh-ii.md)
 - माता: अज्ञात
-- पत्नी/पति: सोहाग कंवर राठौड़ (जोधपुर, 1740 ई.); जयपुर के महाराजा [जय सिंह](banswara-jai-singh.md) की पुत्री; इंदर कंवर (सिरोही के [मानसिंह तृतीय](../../deora-chauhan/persons/man-singh-iii.md) की पुत्री)
+- पत्नी/पति: सोहाग कंवर राठौड़ (जोधपुर, 1740 ई.); जयपुर के महाराजा जय सिंह की पुत्री; इंदर कंवर (सिरोही के [मानसिंह तृतीय](../../deora-chauhan/persons/man-singh-iii.md) की पुत्री)
 - पुत्र: [राज सिंह द्वितीय](mewar-main-raj-singh-ii.md) (शासक बना)
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [जगत सिंह द्वितीय](mewar-main-jagat-singh-ii.md) (mewar-main-jagat-singh-ii)
-- उत्तराधिकारी: [राज सिंह द्वितीय](mewar-main-raj-singh-ii.md) (mewar-main-raj-singh-ii)
+- पूर्ववर्ती शासक: जगत सिंह द्वितीय (mewar-main-jagat-singh-ii)
+- उत्तराधिकारी: राज सिंह द्वितीय (mewar-main-raj-singh-ii)
 
 ## शासनकाल
 - कब से कब तक: 1751 ई. से 1754 ई. तक

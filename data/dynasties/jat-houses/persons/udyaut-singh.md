@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# उद्योत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# उद्योत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)

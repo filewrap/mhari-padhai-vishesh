@@ -20,20 +20,20 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang4.htm"]
 ---
 
-# मोहकम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# मोहकम सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 16 अगस्त 1817 ईस्वी, किशनगढ़।
-- पिता: [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md)।
+- पिता: कल्याण सिंह।
 - माता: अज्ञात।
-- पत्नी/पति: कीका बाई सिसोदिनी (उदयपुर)।
-- पुत्र: [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) (गोद लिया), अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (अन्य संबंध से)।
+- पत्नी/पति: [कीका](../../guhila-sisodia/persons/mewar-main-maharana-pratap.md) बाई सिसोदिनी (उदयपुर)।
+- पुत्र: [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) (गोद लिया), अभय सिंह (अन्य संबंध से)।
 - पुत्री: कोई ज्ञात पुत्री नहीं।
-- पूर्ववर्ती शासक: [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md)।
-- उत्तराधिकारी: [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md)।
+- पूर्ववर्ती शासक: कल्याण सिंह।
+- उत्तराधिकारी: पृथ्वी सिंह।
 
-ये [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md) के एकमात्र पुत्र थे। वैध संतान नहीं हुई; विधवा कीका बाई ने कचोलिया के [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) को गोद लिया, जो शासक हुए। अन्य संबंध से पुत्र अभय सिंह बाद में दीवान बने।
+ये [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md) के एकमात्र पुत्र थे। वैध संतान नहीं हुई; विधवा कीका बाई ने कचोलिया के पृथ्वी सिंह को गोद लिया, जो शासक हुए। अन्य संबंध से पुत्र अभय सिंह बाद में दीवान बने।
 
 ## शासनकाल
 - कब से कब तक: 1839 से 1841 ईस्वी।

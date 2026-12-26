@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: अज्ञात / प्रमाण नहीं मिला
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [करण सिंह प्रथम](dungarpur-karan-singh-i.md) (dungarpur-karan-singh-i)
+- पूर्ववर्ती शासक: करण सिंह प्रथम (dungarpur-karan-singh-i)
 - उत्तराधिकारी: [महीपाल सिंह प्रथम (अनिश्चित)](dungarpur-mahipal-singh-i-uncertain.md) (dungarpur-mahipal-singh-i-uncertain)
 
 ## शासनकाल

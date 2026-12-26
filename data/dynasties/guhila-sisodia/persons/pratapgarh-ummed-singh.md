@@ -20,17 +20,17 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# [उम्मेद सिंह](banswara-umaid-singh.md)
+# उम्मेद सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [पृथ्वी सिंह](banswara-prithvi-singh.md)
+- पिता: पृथ्वी सिंह
 - माता: अज्ञात
-- पत्नी/पति: केसर कुंवरी (ठाकुर [कुशल सिंह](banswara-kushal-singh.md) अजावत कछवाहा की पुत्री) सहित 4 पत्नियाँ
+- पत्नी/पति: केसर कुंवरी ([ठाकुर कुशल सिंह](../../kachhwaha/persons/kushal-singh-alsisar.md) अजावत कछवाहा की पुत्री) सहित 4 पत्नियाँ
 - पुत्र: [सालिम सिंह](pratapgarh-salim-singh.md) (ओझा की अनुक्रमणिका में पुत्र दर्ज हैं; वंशावली में केवल पुत्री दर्ज है) — शासक नहीं बने
 - पुत्री: अमृत कुंवरी (विवाह अज्ञात)
-- पूर्ववर्ती शासक: [संग्[राम](../../solanki/persons/rama-vaghela.md) सिंह](pratapgarh-sangram-singh.md)
+- पूर्ववर्ती शासक: [संग्राम सिंह](pratapgarh-sangram-singh.md)
 - उत्तराधिकारी: [गोपाल सिंह](pratapgarh-gopal-singh.md) (छोटा भाई)
 
 ## शासनकाल
@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- अल्पकालीन शासन; छोटा भाई गोपाल [सिंह](early-guhila-simha.md) शासक बना।
+- अल्पकालीन शासन; छोटा भाई गोपाल सिंह शासक बना।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

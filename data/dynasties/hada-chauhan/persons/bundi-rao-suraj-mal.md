@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# राव [सूरजमल](../../guhila-sisodia/persons/pratapgarh-suraj-mal.md)
+# राव सूरजमल
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
 - पिता: [राव नारायणदास](bundi-rao-narayan-das.md)
 - माता: अज्ञात
-- पत्नी/पति: महाराणा संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की पुत्री (नाम अज्ञात)
+- पत्नी/पति: महाराणा [संग्राम सिंह](../../guhila-sisodia/persons/pratapgarh-sangram-singh.md) की पुत्री (नाम अज्ञात)
 - पुत्र: [राव सुरतान सिंह](bundi-rao-surtan-singh.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव नारायणदास](bundi-rao-narayan-das.md)
-- उत्तराधिकारी: [राव सुरतान सिंह](bundi-rao-surtan-singh.md)
+- पूर्ववर्ती शासक: राव नारायणदास
+- उत्तराधिकारी: राव सुरतान सिंह
 
 ## शासनकाल
 - कब से कब तक: 1527 से 1531 तक
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला; शासनारंभ वर्ष 1527 पंजिका के अनुसार है।
 
 ## क्या किया
-- अल्पकालीन शासन रहा; पुत्र सुरतान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) शासक बने।
+- अल्पकालीन शासन रहा; पुत्र [सुरतान सिंह](bundi-rao-surtan-singh.md) शासक बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -55,7 +55,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - जीर्णोद्धार का निश्चित प्रमाण नहीं मिला।
 
 ## युद्ध
-- मेवाड़ के महाराणा रतनसिंह द्वितीय के साथ शिकार में झगड़े में दोनों की मृत्यु 1531 में बताई जाती है; यह युद्ध नहीं, शिकार-विवाद था, बाद में सुरतान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) गद्दी पर बैठे, संधि/कर का प्रश्न नहीं उठता।
+- मेवाड़ के महाराणा रतनसिंह द्वितीय के साथ शिकार में झगड़े में दोनों की मृत्यु 1531 में बताई जाती है; यह युद्ध नहीं, शिकार-विवाद था, बाद में सुरतान सिंह गद्दी पर बैठे, संधि/कर का प्रश्न नहीं उठता।
 
 ## संरक्षण
 - संरक्षण का प्रमाण नहीं मिला।

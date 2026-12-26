@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur", "https://en.wikipedia.org/wiki/Bijai_Singh"]
 ---
 
-# वि[जय सिंह](banswara-jai-singh.md)
+# विजय सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [खुमान सिंह](dungarpur-khuman-singh.md) (युवराज)
 - माता: अज्ञात
 - पत्नी/पति: देवेंद्र कंवर (सैलाना के राजा की पुत्री)
-- पुत्र: [लक्ष्मण सिंह](banswara-lakshman-singh.md), वीरभद्र [सिंह](early-guhila-simha.md), नागेंद्र [सिंह](early-guhila-simha.md), प्रद्युम्न सिंह
+- पुत्र: लक्ष्मण सिंह, वीरभद्र सिंह, नागेंद्र सिंह, प्रद्युम्न सिंह
 - पुत्री: रमा कुमारी
   - पुत्रियों के विवाह और आगे का परिणाम: रमा कुमारी के विवाह/संतान का स्पष्ट प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [उदय सिंह द्वितीय](banswara-udai-singh-ii.md) (dungarpur-udai-singh-ii)
-- उत्तराधिकारी: [लक्ष्मण सिंह](banswara-lakshman-singh.md) (dungarpur-lakshman-singh)
+- पूर्ववर्ती शासक: उदय सिंह द्वितीय (dungarpur-udai-singh-ii)
+- उत्तराधिकारी: लक्ष्मण सिंह (dungarpur-lakshman-singh)
 
 ## शासनकाल
 - कब से कब तक: 1898 ई. से 1918 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- पिता की मृत्यु के बाद दादा [उदय सिंह द्वितीय](banswara-udai-singh-ii.md) के उत्तराधिकारी बने; 27 फरवरी 1909 ई. को पूर्ण शक्तियाँ मिलीं। पुत्र लक्ष्मण सिंह शासक बना; नागेंद्र सिंह बाद में अंतरराष्ट्रीय न्यायालय के अध्यक्ष बने। पुत्री रमा कुमारी के विवाह/संतान का स्पष्ट प्रमाण नहीं मिला।
+- पिता की मृत्यु के बाद दादा उदय सिंह द्वितीय के उत्तराधिकारी बने; 27 फरवरी 1909 ई. को पूर्ण शक्तियाँ मिलीं। पुत्र लक्ष्मण सिंह शासक बना; नागेंद्र सिंह बाद में अंतरराष्ट्रीय न्यायालय के अध्यक्ष बने। पुत्री रमा कुमारी के विवाह/संतान का स्पष्ट प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

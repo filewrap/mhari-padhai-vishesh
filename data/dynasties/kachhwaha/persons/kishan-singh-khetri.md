@@ -19,18 +19,18 @@ successor: "ठाकुर भोपाल सिंह"
 verified: true
 sources: ["https://rajputs.net/view/khetri", "https://en.wikipedia.org/wiki/Shardul_Singh", "https://en.wikipedia.org/wiki/Panchpana", "https://www.scribd.com/document/758650414/Studies-in-Indian-History-R-K-Gupta-S-R-Bakshi-Rajasthan-Through-the-Ages-Rajput-Chivalry-and-Martyrdom-3-2008-Sarup-Sons"]
 ---
-# ठाकुर [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md)
+# ठाकुर किशन सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
 - जन्म: 1709 में, वंशावली के अनुसार।
-- पिता: झुंझुनूं के [महाराव शार्दूल सिंह](shardul-singh.md)।
-- माता: शार्दूल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की तीसरी पत्नी ठकुरानी बखत कंवर मेरतणी।
+- पिता: झुंझुनूं के महाराव शार्दूल सिंह।
+- माता: [शार्दूल सिंह](shardul-singh.md) की तीसरी पत्नी ठकुरानी बखत कंवर मेरतणी।
 - पत्नी/पति: 3 पत्नियाँ बताई जाती हैं, नाम अज्ञात।
-- पुत्र: 8 पुत्र — भोपाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) और [बाघ सिंह](../../guhila-sisodia/persons/pratapgarh-bagh-singh.md) खेतड़ी के शासक बने; पहाड़ सिंह अलसीसर, हीरवा, बदनगढ़ और आरूका से जुड़े और लगभग 1771 में बड़े भाई के हाथों मारे गए बताए जाते हैं; दलेल, भवानी, भाऊ, प्रताप और [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) अल्पायु में मरे बताए जाते हैं।
+- पुत्र: 8 पुत्र — [भोपाल सिंह](bhopal-singh-khetri.md) और [बाघ सिंह](../../guhila-sisodia/persons/pratapgarh-bagh-singh.md) खेतड़ी के शासक बने; [पहाड़ सिंह](../../guhila-sisodia/persons/pratapgarh-pahar-singh-ruler-status-disputed.md) अलसीसर, हीरवा, बदनगढ़ और आरूका से जुड़े और लगभग 1771 में बड़े भाई के हाथों मारे गए बताए जाते हैं; दलेल, भवानी, भाऊ, प्रताप और जसवंत सिंह अल्पायु में मरे बताए जाते हैं।
 - पुत्री: नाम अज्ञात एक पुत्री का विवाह जोधपुर के [महाराजा विजय सिंह](../../rathore/persons/rathore-marwar-maharaja-vijay-singh.md) से हुआ बताया जाता है; उनकी संतान का प्रमाण इस खोज में नहीं मिला, इसलिए आगे का वंश अज्ञात रखा गया है।
 - पूर्ववर्ती शासक: पिता [महाराव शार्दूल सिंह](shardul-singh.md), झुंझुनूं के शासक।
-- उत्तराधिकारी: पुत्र [ठाकुर भोपाल सिंह](bhopal-singh-khetri.md)।
+- उत्तराधिकारी: पुत्र ठाकुर भोपाल सिंह।
 
 ## शासनकाल
 - कब से कब तक: 1742 से 1745 तक, खेतड़ी के प्रथम ठाकुर।
@@ -73,7 +73,7 @@ sources: ["https://rajputs.net/view/khetri", "https://en.wikipedia.org/wiki/Shar
 
 ## विवादित बातें और किंवदंतियां
 - खेतड़ी की स्थापना का वर्ष 1742 दिया जाता है, परंतु नगर को राजधानी बनाने और बसाने का कार्य भोपाल सिंह के काल 1750 से 1757 के बीच बताया जाता है; दोनों बातें अलग अलग रखी गई हैं।
-- झुंझुनूं के खेतड़ी महल का निर्माता [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md) या भोपाल सिंह, इस पर स्रोत भिन्न हैं।
+- झुंझुनूं के खेतड़ी महल का निर्माता किशन सिंह या भोपाल सिंह, इस पर स्रोत भिन्न हैं।
 
 ## स्रोत
 - https://rajputs.net/view/khetri

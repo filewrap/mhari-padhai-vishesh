@@ -20,12 +20,12 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.org/wiki/Maharana_of_Mewar", "https://www.hinduhistory.in/dynasties/guhila-sisodia/"]
 ---
 
-# [शंभू सिंह](banswara-shambhu-singh.md)
+# शंभू सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
 - जन्म: 1847 ई. (परंपरागत)
-- पिता: शेर [सिंह](early-guhila-simha.md) (बागोर वंश)
+- पिता: शेर सिंह (बागोर वंश)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात/अपूर्ण
 - पुत्र: कोई नहीं

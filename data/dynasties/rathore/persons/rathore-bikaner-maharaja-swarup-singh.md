@@ -23,17 +23,17 @@ sources:
   - "https://risecivils.com/content/ras/prelims/rajasthan-history/bikaner-kishangarh-and-other-rathore-branches/en/"
 ---
 
-# महाराजा स्व[रूप सिंह](rathore-kishangarh-roop-singh.md)
+# महाराजा स्वरूप सिंह
 
 ## परिचय
-- बचपन का नाम: स[रूप सिंह](rathore-kishangarh-roop-singh.md)
+- बचपन का नाम: सरूप सिंह
 - जन्म: 23 जुलाई 1689 ईस्वी, बीकानेर में। कुछ सूत्र 2 अगस्त 1689 देते हैं।
 - पिता: [महाराजा अनूप सिंह](rathore-bikaner-maharaja-anup-singh.md)
 - माता: कल्याण कंवर
 - पत्नी/पति: अज्ञात या कोई नहीं
 - पुत्र: अज्ञात या कोई नहीं
 - पुत्री: अज्ञात या कोई नहीं
-- पूर्ववर्ती शासक: [महाराजा अनूप सिंह](rathore-bikaner-maharaja-anup-singh.md)
+- पूर्ववर्ती शासक: महाराजा अनूप सिंह
 - उत्तराधिकारी: [महाराजा सुजान सिंह](rathore-bikaner-maharaja-sujan-singh.md)
 
 ## शासनकाल

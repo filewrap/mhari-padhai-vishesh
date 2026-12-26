@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.org/wiki/Maharana_of_Mewar", "https://www.hinduhistory.in/dynasties/guhila-sisodia/"]
 ---
 
-# जवान [सिंह](early-guhila-simha.md)
+# जवान सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
 - जन्म: अज्ञात
-- पिता: [भीम सिंह](banswara-bhim-singh.md)
+- पिता: भीम सिंह
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात/अपूर्ण
 - पुत्र: कोई उत्तराधिकारी नहीं
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [भीम सिंह](banswara-bhim-singh.md) (mewar-main-bhim-singh)
+- पूर्ववर्ती शासक: भीम सिंह (mewar-main-bhim-singh)
 - उत्तराधिकारी: [सरदार सिंह](mewar-main-sardar-singh.md) (mewar-main-sardar-singh)
 
 ## शासनकाल
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.o
 
 ## क्या किया
 - शासन में रुचि कम, मद्यपान की आदत का विवरण मिलता है; मेवाड़ पर ऋण बढ़ा और दिवालियापन की स्थिति आई।
-- कोई पुत्र नहीं छोड़ा; सामंतों ने बागोर वंश के [सरदार सिंह](mewar-main-sardar-singh.md) को गद्दी दी।
+- कोई पुत्र नहीं छोड़ा; सामंतों ने बागोर वंश के सरदार सिंह को गद्दी दी।
 
 ## निर्माण कार्य
 - महल: इस शासक द्वारा बनवाए जाने का विश्वसनीय प्रमाण नहीं मिला / अज्ञात

@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang2.htm", "https://archive.org/stream/ncert-lefa1/lefa102_djvu.txt"]
 ---
 
-# मान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# मान सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: सितंबर 1655 ईस्वी, रूपनगर।
-- पिता: [रूप सिंह](rathore-kishangarh-roop-singh.md)।
+- पिता: रूप सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: अज्ञात।
-- पुत्र: [राज सिंह](rathore-kishangarh-raj-singh.md)।
+- पुत्र: राज सिंह।
 - पुत्री: आनंद कँवर (बड़ा राठौड़जी)।
-- पूर्ववर्ती शासक: [रूप सिंह](rathore-kishangarh-roop-singh.md)।
-- उत्तराधिकारी: [राज सिंह](rathore-kishangarh-raj-singh.md)।
+- पूर्ववर्ती शासक: रूप सिंह।
+- उत्तराधिकारी: राज सिंह।
 
 ये [रूप सिंह](rathore-kishangarh-roop-singh.md) के पुत्र थे और लगभग 3 वर्ष की आयु में गद्दी पर बैठे। पुत्र [राज सिंह](rathore-kishangarh-raj-singh.md) शासक हुए। पुत्री आनंद कँवर का विवाह जयपुर के [सवाई जय सिंह द्वितीय](../../kachhwaha/persons/sawai-jai-singh-2.md) से हुआ; उनकी संतान का विवरण यहाँ नहीं मिला।
 

@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 - पिता: [महाराणा प्रताप](mewar-main-maharana-pratap.md)
 - माता: अजबदे पँवार
 - पत्नी/पति: गंगा बाई राठौड़; अन्य रानियाँ
-- पुत्र: [कर्ण सिंह द्वितीय](mewar-main-karan-singh-ii.md) (शासक बना); [सूरजमल](pratapgarh-suraj-mal.md); [भीम सिंह](banswara-bhim-singh.md); अर्जुन [सिंह](early-guhila-simha.md); [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md); [बाघ सिंह](pratapgarh-bagh-singh.md) (वंशावली)
+- पुत्र: [कर्ण सिंह द्वितीय](mewar-main-karan-singh-ii.md) (शासक बना); सूरजमल; भीम सिंह; [अर्जुन सिंह](../../hada-chauhan/persons/kota-maharao-arjun-singh.md); रतन सिंह; [बाघ सिंह](pratapgarh-bagh-singh.md) (वंशावली)
 - पुत्री: केसर कंवर (सिरोही के राव सुरतान देवड़ा प्रथम से विवाह)
   - पुत्रियों के विवाह और आगे का परिणाम: केसर कंवर का विवाह सिरोही के देवड़ा घराने में हुआ; आगे का विवरण सिरोही-वंश में आता है। मेवाड़ ने मुग़लों को पुत्री नहीं दी — 1615 ई. की संधि में भी विवाह-शर्त नहीं रखी गई।
-- पूर्ववर्ती शासक: [महाराणा प्रताप](mewar-main-maharana-pratap.md) (mewar-main-maharana-pratap)
-- उत्तराधिकारी: [कर्ण सिंह द्वितीय](mewar-main-karan-singh-ii.md) (mewar-main-karan-singh-ii)
+- पूर्ववर्ती शासक: महाराणा प्रताप (mewar-main-maharana-pratap)
+- उत्तराधिकारी: कर्ण सिंह द्वितीय (mewar-main-karan-singh-ii)
 
 ## शासनकाल
 - कब से कब तक: 1597 ई. से 1620 ई. तक
@@ -42,8 +42,8 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 
 ## क्या किया
 - पिता की नीति जारी रखकर मुग़लों से लड़ता रहा; [जहाँगीर](../../mughal/persons/jahangir.md) के कई अभियान असफल रहे।
-- 1615 ई. में [जहाँगीर](../../mughal/persons/jahangir.md) से सम्मानजनक संधि की — मेवाड़-मुग़ल लंबे युद्ध का अंत।
-- संधि के बाद वह नौचौकी (राजसमंद क्षेत्र) में एकांतवास में रहा, शासन पुत्र कर्ण [सिंह](early-guhila-simha.md) ने संभाला (परंपरा)।
+- 1615 ई. में जहाँगीर से सम्मानजनक संधि की — मेवाड़-मुग़ल लंबे युद्ध का अंत।
+- संधि के बाद वह नौचौकी (राजसमंद क्षेत्र) में एकांतवास में रहा, शासन पुत्र कर्ण सिंह ने संभाला (परंपरा)।
 
 ## निर्माण कार्य
 - महल: पिचोला में जग मंदिर का आरंभिक कार्य (1615 ई. से)

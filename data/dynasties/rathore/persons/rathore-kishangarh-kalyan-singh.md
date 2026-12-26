@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang4.htm", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# कल्याण [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# कल्याण सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 4 नवंबर 1794 ईस्वी, किशनगढ़।
-- पिता: [प्रताप सिंह](rathore-kishangarh-pratap-singh.md)।
+- पिता: प्रताप सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: अज्ञात।
-- पुत्र: [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md)।
+- पुत्र: मोहकम सिंह।
 - पुत्री: कोई ज्ञात पुत्री नहीं।
-- पूर्ववर्ती शासक: [प्रताप सिंह](rathore-kishangarh-pratap-singh.md)।
-- उत्तराधिकारी: [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md)।
+- पूर्ववर्ती शासक: प्रताप सिंह।
+- उत्तराधिकारी: मोहकम सिंह।
 
 ये [प्रताप सिंह](rathore-kishangarh-pratap-singh.md) के पुत्र थे और अल्पवयस्क अवस्था में गद्दी पर बैठे। पुत्र [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md) शासक हुए।
 
@@ -45,7 +45,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - संरक्षक परिषद के अधीन रहे और 1818 ईस्वी में पूर्ण शासन अधिकार पाए।
 - 26 मार्च 1818 ईस्वी को अंग्रेजों से संधि की, जिससे किशनगढ़ अंग्रेजी संरक्षण में आया और कर नहीं देना पड़ा।
 - सरदारों से विवाद में दिल्ली भाग गए; राज्य अंग्रेजों को पट्टे पर देने का प्रस्ताव अंग्रेजों ने ठुकरा दिया।
-- 1832 ईस्वी में प्रशासन पुत्र [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md) को देकर दिल्ली में 36000 रुपये वार्षिक पेंशन पर रहे, उपाधि बनाए रखी।
+- 1832 ईस्वी में प्रशासन पुत्र मोहकम सिंह को देकर दिल्ली में 36000 रुपये वार्षिक पेंशन पर रहे, उपाधि बनाए रखी।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

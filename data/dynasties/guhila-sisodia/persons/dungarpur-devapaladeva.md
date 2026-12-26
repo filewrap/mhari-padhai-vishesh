@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# [देवपाल](../../gurjara-pratihara/persons/devapala.md)देव
+# देवपालदेव
 
 ## परिचय
 - बचपन का नाम: देदा / देदू (उपनाम)
@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [सीहड़ देव](dungarpur-sihaddev.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [वीर [सिंह](early-guhila-simha.md) देव](dungarpur-vir-singh-dev.md)
+- पुत्र: [वीर सिंह देव](dungarpur-vir-singh-dev.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [जय [सिंह](early-guhila-simha.md) देव / [विजय सिंह](dungarpur-bijai-singh.md)देव](dungarpur-jay-singh-deo-vijay-singhdev.md) (dungarpur-jay-singh-deo-vijay-singhdev)
-- उत्तराधिकारी: [वीर सिंह देव](dungarpur-vir-singh-dev.md) (dungarpur-vir-singh-dev)
+- पूर्ववर्ती शासक: [जय सिंह देव / विजय सिंहदेव](dungarpur-jay-singh-deo-vijay-singhdev.md) (dungarpur-jay-singh-deo-vijay-singhdev)
+- उत्तराधिकारी: वीर सिंह देव (dungarpur-vir-singh-dev)
 
 ## शासनकाल
 - कब से कब तक: 1251 ई. से 1278 ई. तक
@@ -63,7 +63,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 
 ## अन्य संबंधित बातें
 - सिक्के: प्रमाण नहीं मिला।
-- शिलालेख: वीर सिंह देव के 1287 ई. के शिलालेख में पूर्ववर्ती [देवपाल](../../gurjara-pratihara/persons/devapala.md)देव के कल्याण हेतु भूमि-दान का उल्लेख है।
+- शिलालेख: वीर सिंह देव के 1287 ई. के शिलालेख में पूर्ववर्ती देवपालदेव के कल्याण हेतु भूमि-दान का उल्लेख है।
 - प्रशासनिक परिवर्तन: महारावल उपाधि का आरंभिक प्रयोग।
 - दान: भूमि-दान का उल्लेख ऊपर दर्ज है।
 

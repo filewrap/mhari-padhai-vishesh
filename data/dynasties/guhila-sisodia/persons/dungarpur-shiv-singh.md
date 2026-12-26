@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur", "https://en.wikipedia.org/wiki/Udai_Bilas_Palace", "https://connectrajasthan.com/tourist-places-of-dungarpur/"]
 ---
 
-# शिव [सिंह](early-guhila-simha.md)
+# शिव सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [राम सिंह](dungarpur-ram-singh.md)
+- पिता: राम सिंह
 - माता: अज्ञात (प्रिय रानी, नाम अज्ञात)
 - पत्नी/पति: ज्ञान कंवर (स्मृति-निर्माण से जुड़ी)
 - पुत्र: [बैरीसाल](dungarpur-bairisal.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [राम](../../solanki/persons/rama-vaghela.md) [सिंह](early-guhila-simha.md) (dungarpur-ram-singh)
-- उत्तराधिकारी: [बैरीसाल](dungarpur-bairisal.md) (dungarpur-bairisal)
+- पूर्ववर्ती शासक: राम सिंह (dungarpur-ram-singh)
+- उत्तराधिकारी: बैरीसाल (dungarpur-bairisal)
 
 ## शासनकाल
 - कब से कब तक: 1728 ई. से 1783 ई. तक

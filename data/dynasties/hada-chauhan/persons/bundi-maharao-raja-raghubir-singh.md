@@ -20,17 +20,17 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# महाराव राजा रघुबीर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराव राजा रघुबीर सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: 21 सितंबर 1869 (जन्म)
-- पिता: [महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)सिंह](bundi-maharao-raja-ram-singh.md) (दत्तक पिता बताए जाते हैं)
+- पिता: [महाराव राजा रामसिंह](bundi-maharao-raja-ram-singh.md) (दत्तक पिता बताए जाते हैं)
 - माता: अज्ञात
 - पत्नी/पति: जोधपुर की राजकुमारी (नाम अज्ञात), अज्ञात नाम की अन्य महारानियाँ
-- पुत्र: महाराजकुमार रघु इंदर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+- पुत्र: महाराजकुमार रघु इंदर सिंह
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: महाराव राजा [राम](../../solanki/persons/rama-vaghela.md)सिंह
+- पूर्ववर्ती शासक: महाराव राजा रामसिंह
 - उत्तराधिकारी: [महाराव राजा ईश्वरी सिंह](bundi-maharao-raja-ishwari-singh.md) (भतीजा-वंश से)
 
 ## शासनकाल
@@ -43,7 +43,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - दत्तक उत्तराधिकारी के रूप में गद्दी पर बैठे।
 - बाल-विवाह व नाता प्रथा रोकने के प्रयास किए, एलोपैथिक चिकित्सा व रेल लाइन का आरंभ इनके काल में हुआ।
 - दो भयंकर अकाल झेले; 1901 तक जनसंख्या लगभग 258000 से घटकर 171000 रह गई बताई जाती है।
-- पुत्र रघु इंदर सिंह अल्पायु में मर गए, अतः [राम](../../solanki/persons/rama-vaghela.md)सिंह के पोते [ईश्वरी सिंह](../../kachhwaha/persons/ishwari-singh.md) उत्तराधिकारी बने।
+- पुत्र रघु इंदर सिंह अल्पायु में मर गए, अतः [रामसिंह](bundi-maharao-raja-ram-singh.md) के पोते [ईश्वरी सिंह](../../kachhwaha/persons/ishwari-singh.md) उत्तराधिकारी बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

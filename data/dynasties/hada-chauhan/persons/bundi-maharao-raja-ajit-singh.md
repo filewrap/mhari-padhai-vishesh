@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# महाराव राजा अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराव राजा अजीत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: [महाराव राजा बिशन सिंह](bundi-maharao-raja-bishan-singh.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [महाराव राजा उम्मेद सिंह](bundi-maharao-raja-umaid-singh.md) (पिता, पहली बार)
-- उत्तराधिकारी: [महाराव राजा उम्मेद सिंह](bundi-maharao-raja-umaid-singh.md) (पिता, दूसरी बार)
+- पूर्ववर्ती शासक: महाराव राजा उम्मेद सिंह (पिता, पहली बार)
+- उत्तराधिकारी: महाराव राजा उम्मेद सिंह (पिता, दूसरी बार)
 
 ## शासनकाल
 - कब से कब तक: 1770 से 1773 तक
@@ -40,9 +40,9 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला; शासनारंभ वर्ष 1770 पंजिका के अनुसार है।
 
 ## क्या किया
-- पिता [उम्मेद सिंह](../../guhila-sisodia/persons/banswara-umaid-singh.md) के गद्दी छोड़ने पर शासक बने।
-- पुत्र [बिशन सिंह](../../kachhwaha/persons/bishan-singh.md) आगे चलकर (दादा [उम्मेद सिंह](../../guhila-sisodia/persons/banswara-umaid-singh.md) के बाद) शासक बने।
-- पिता ने दो बार शासन किया: 1749-1770 और 1773-1804; बीच में अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) 1770-1773 रहे। पंजिका में उम्मेद सिंह एक ही बार 1749-1804 दर्ज हैं और अजीत सिंह बीच में दर्ज हैं।
+- पिता उम्मेद सिंह के गद्दी छोड़ने पर शासक बने।
+- पुत्र बिशन सिंह आगे चलकर (दादा उम्मेद सिंह के बाद) शासक बने।
+- पिता ने दो बार शासन किया: 1749-1770 और 1773-1804; बीच में अजीत सिंह 1770-1773 रहे। पंजिका में उम्मेद सिंह एक ही बार 1749-1804 दर्ज हैं और अजीत सिंह बीच में दर्ज हैं।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

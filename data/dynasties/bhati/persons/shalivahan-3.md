@@ -20,14 +20,14 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Shalivahan_Singh", "https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheImperialGazetteerOfIndia-Volume14/TheImperialGazetteerOfIndia-Volume14_djvu.txt", "https://en.wikisource.org/wiki/Page:The_Imperial_Durbar_Album_of_the_Indian_princes,_chiefs_and_zamindars.djvu/103"]
 ---
 
-# महारावल सर [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) सिंह तृतीय
+# महारावल सर शालिवाहन सिंह तृतीय
 
 ## परिचय
-- बचपन का नाम: श्याम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
-- जन्म: 12 जून 1887, जन्म नाम श्याम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
-- पिता: खुशाल सिंह (लाठी के ठाकुर; बैरी साल की विधवाओं द्वारा गोद)
+- बचपन का नाम: श्याम सिंह
+- जन्म: 12 जून 1887, जन्म नाम श्याम सिंह।
+- पिता: खुशाल सिंह (लाठी के ठाकुर; [बैरी साल](bairi-sal.md) की विधवाओं द्वारा गोद)
 - माता: अज्ञात
-- पत्नी/पति: हेत कंवर (सिरोही के महाराव केसरी सिंह की पुत्री, विवाह 16 फरवरी 1907); गुलाब कंवर (ध्रांगध्रा के महाराणा [मानसिंह द्वितीय](../../deora-chauhan/persons/man-singh-ii.md) की पुत्री, विवाह 25 नवंबर 1913)
+- पत्नी/पति: हेत कंवर (सिरोही के महाराव [केसरी सिंह](../../kachhwaha/persons/kesari-singh.md) की पुत्री, विवाह 16 फरवरी 1907); गुलाब कंवर (ध्रांगध्रा के महाराणा [मानसिंह द्वितीय](../../deora-chauhan/persons/man-singh-ii.md) की पुत्री, विवाह 25 नवंबर 1913)
 - पुत्र: कोई प्रमाणित पुत्र नहीं
 - पुत्री: कोई प्रमाणित पुत्री नहीं
 - पूर्ववर्ती शासक: [महारावल सर बैरी साल](bairi-sal.md) (गोद पिता)

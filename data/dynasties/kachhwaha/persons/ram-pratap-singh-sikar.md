@@ -19,7 +19,7 @@ successor: "राव राजा भैरों सिंह (सौतेल
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Rampratap_Singh", "https://rajputs.net/view/sikar", "https://www.sikaronline.in/guide/history-of-sikar"]
 ---
-# राव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) [प्रताप सिंह](pratap-singh-alwar.md)
+# राव राजा राम प्रताप सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -29,7 +29,7 @@ sources: ["https://en.wikipedia.org/wiki/Rampratap_Singh", "https://rajputs.net/
 - पत्नी/पति: शाहपुरा की रणावतजी और भटियाणीजी
 - पुत्र: कोई संतान नहीं; निःसंतान मृत्यु
 - पुत्री: कोई संतान नहीं
-- पूर्ववर्ती शासक: [राव राजा लक्ष्मण सिंह](lakshman-singh-sikar.md)
+- पूर्ववर्ती शासक: राव राजा लक्ष्मण सिंह
 - उत्तराधिकारी: [राव राजा भैरों सिंह](bhairon-singh-sikar.md) (सौतेले भाई)
 
 ## शासनकाल
@@ -67,7 +67,7 @@ sources: ["https://en.wikipedia.org/wiki/Rampratap_Singh", "https://rajputs.net/
 - शिलालेख: अज्ञात; प्रमाण नहीं मिला।
 - प्रशासनिक परिवर्तन: संरक्षिका शासन से वयस्क शासन में परिवर्तन।
 - दान: अज्ञात।
-- पुत्रों में से राजा या ठिकानेदार: पुत्र नहीं हुए; सौतेले भाई भैरों [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) उत्तराधिकारी बने।
+- पुत्रों में से राजा या ठिकानेदार: पुत्र नहीं हुए; सौतेले भाई [भैरों सिंह](bhairon-singh-sikar.md) उत्तराधिकारी बने।
 - पुत्रियों का विवाह और आगे की कड़ी: पुत्री नहीं हुई।
 
 ## मृत्यु

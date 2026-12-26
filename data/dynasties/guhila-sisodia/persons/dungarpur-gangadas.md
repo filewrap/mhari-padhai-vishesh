@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [सोमदास](dungarpur-somdas.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [उदय सिंह प्रथम](banswara-udai-singh-i.md)
+- पुत्र: उदय सिंह प्रथम
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [सोमदास](dungarpur-somdas.md) (dungarpur-somdas)
-- उत्तराधिकारी: [उदय सिंह प्रथम](banswara-udai-singh-i.md) (dungarpur-udai-singh-i)
+- पूर्ववर्ती शासक: सोमदास (dungarpur-somdas)
+- उत्तराधिकारी: उदय सिंह प्रथम (dungarpur-udai-singh-i)
 
 ## शासनकाल
 - कब से कब तक: 1479 ई. से 1497 ई. तक

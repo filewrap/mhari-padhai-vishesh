@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.m.wikipedia.org/wiki/Vijay_Singh_of_Marwar", "https://en.wikipedia.org/wiki/Jodhpur_State", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# महाराजा वि[जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md)
+# महाराजा विजय सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 6 नवंबर 1729, जोधपुर।
-- पिता: [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md)।
+- पिता: महाराजा बख्त सिंह।
 - माता: चंद्र कुंवर (ओसियां के [दौलत सिंह](../../guhila-sisodia/persons/shahpura-daulat-singh.md) की पुत्री)।
 - पत्नी/पति: जनक कुंवर, जतन कुंवर, सूरज कुंवर, रतन कुंवर, अन्य रानियां।
-- पुत्र: [फतेह सिंह](../../guhila-sisodia/persons/dungarpur-fateh-singh.md), भोम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), गु[मान सिंह](rathore-kishangarh-man-singh.md), अन्य पुत्र।
+- पुत्र: फतेह सिंह, भोम सिंह, [गुमान सिंह](../../hada-chauhan/persons/kota-maharao-guman-singh.md), अन्य पुत्र।
 - पुत्री: कोई नहीं/अज्ञात।
-- पूर्ववर्ती शासक: [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md)।
-- उत्तराधिकारी: [महा[राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) सिंह](rathore-marwar-maharaja-ram-singh.md), फिर दूसरे चरण के बाद [महाराजा भीम सिंह](rathore-marwar-maharaja-bhim-singh.md)।
-- पुत्र स्वयं राजा नहीं बने; पोते [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md) और मान[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
+- पूर्ववर्ती शासक: महाराजा बख्त सिंह।
+- उत्तराधिकारी: [महाराजा राम सिंह](rathore-marwar-maharaja-ram-singh.md), फिर दूसरे चरण के बाद महाराजा भीम सिंह।
+- पुत्र स्वयं राजा नहीं बने; पोते भीम सिंह और मानसिंह राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
 
 ## शासनकाल
 - कब से कब तक: 1752-1793 ईस्वी।
@@ -41,9 +41,9 @@ sources: ["https://en.m.wikipedia.org/wiki/Vijay_Singh_of_Marwar", "https://en.w
 - राज्याभिषेक: 21 सितंबर 1752 और पुनः सितंबर 1772।
 
 ## क्या किया
-- [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) से लंबे संघर्ष के बाद मारवाड़ पुनः एक किया।
+- राम सिंह से लंबे संघर्ष के बाद मारवाड़ पुनः एक किया।
 - प्रिय गुलाब राय के नाम से गुलाब सागर जुड़ा है।
-- पोते मानसिंह को उत्तराधिकारी बनाना चाहते थे, परंतु मृत्यु के बाद [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md) ने गद्दी ली।
+- पोते मानसिंह को उत्तराधिकारी बनाना चाहते थे, परंतु मृत्यु के बाद भीम सिंह ने गद्दी ली।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -58,7 +58,7 @@ sources: ["https://en.m.wikipedia.org/wiki/Vijay_Singh_of_Marwar", "https://en.w
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-1. नागौर/मराठा संघर्ष, 1755-1756: [जयप्पा सिंधिया](../../maratha/persons/jayappa-scindia.md) की हत्या उनके भेजे व्यक्तियों से जुड़ी बताई जाती है; फिर संधि हुई। युद्ध के बाद: जोधपुर, नागौर, मेड़ता वि[जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) के पास रहे, राज्य बंटा।
+1. नागौर/मराठा संघर्ष, 1755-1756: [जयप्पा सिंधिया](../../maratha/persons/jayappa-scindia.md) की हत्या उनके भेजे व्यक्तियों से जुड़ी बताई जाती है; फिर संधि हुई। युद्ध के बाद: जोधपुर, नागौर, मेड़ता [विजय सिंह](../../guhila-sisodia/persons/dungarpur-bijai-singh.md) के पास रहे, राज्य बंटा।
 2. तुंगा/लालसोट, 28 जुलाई 1787: जयपुर के साथ [महादजी सिंधिया](../../maratha/persons/mahadji-scindia.md) को पीछे हटाया। युद्ध के बाद: अजमेर लिया।
 3. पाटण, 20 जून 1790 और मेड़ता, 10 सितंबर 1790: द बोइन के नेतृत्व वाली मराठा सेना से हार। युद्ध के बाद: अजमेर और क्षेत्र मराठों को देना पड़ा, भारी क्षति हुई।
 

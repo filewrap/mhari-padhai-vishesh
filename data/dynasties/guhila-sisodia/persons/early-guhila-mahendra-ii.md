@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - पिता: [अपराजित](early-guhila-aparajita.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: काल[भोज](early-guhila-bhoja.md) — इनमें उत्तराधिकारी ने शासन किया।
+- पुत्र: कालभोज — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
-- पूर्ववर्ती शासक: [अपराजित](early-guhila-aparajita.md)
-- उत्तराधिकारी: [काल[भोज](early-guhila-bhoja.md) / बप्पा रावल (पहचान विवादित)](early-guhila-kalabhoja-bappa-rawal-identity-disputed.md)
+- पूर्ववर्ती शासक: अपराजित
+- उत्तराधिकारी: [कालभोज / बप्पा रावल (पहचान विवादित)](early-guhila-kalabhoja-bappa-rawal-identity-disputed.md)
 
 ## शासनकाल
 - कब से कब तक: 688 ई. से 716 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)

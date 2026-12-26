@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पुत्र: [बलिराज](baliraja.md)
 - पुत्री: प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: लक्ष्मण
-- उत्तराधिकारी: [बलिराज](baliraja.md)
+- उत्तराधिकारी: बलिराज
 
 ## शासनकाल
 - कब से कब तक: लगभग 982 से 986 ई.
@@ -65,7 +65,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - शिलालेख: सुंधा पहाड़ी प्रशस्ति और नाडोल ताम्रपत्र वंशावली में नाम।
 - प्रशासनिक परिवर्तन: विवरण नहीं मिला।
 - दान: विवरण नहीं मिला।
-- पुत्रों में से राजा या प्रांत-शासक: [बलिराज](baliraja.md)
+- पुत्रों में से राजा या प्रांत-शासक: बलिराज
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला
 
 ## मृत्यु
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

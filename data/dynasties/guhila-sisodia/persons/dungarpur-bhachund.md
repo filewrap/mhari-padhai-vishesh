@@ -25,14 +25,14 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [वीर [सिंह](early-guhila-simha.md) देव](dungarpur-vir-singh-dev.md)
+- पिता: [वीर सिंह देव](dungarpur-vir-singh-dev.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: [डूंगर सिंह](dungarpur-dungar-singh.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [वीर [सिंह](early-guhila-simha.md) देव](dungarpur-vir-singh-dev.md) (dungarpur-vir-singh-dev)
-- उत्तराधिकारी: [डूंगर सिंह](dungarpur-dungar-singh.md) (dungarpur-dungar-singh)
+- पूर्ववर्ती शासक: वीर सिंह देव (dungarpur-vir-singh-dev)
+- उत्तराधिकारी: डूंगर सिंह (dungarpur-dungar-singh)
 
 ## शासनकाल
 - कब से कब तक: 1303 ई. से 1331 ई. तक

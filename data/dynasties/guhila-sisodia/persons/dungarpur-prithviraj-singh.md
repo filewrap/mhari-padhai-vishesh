@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# [पृथ्वीराज](../../deora-chauhan/persons/prithviraj.md) [सिंह](early-guhila-simha.md)
+# पृथ्वीराज सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [उदय सिंह प्रथम](banswara-udai-singh-i.md)
+- पिता: उदय सिंह प्रथम
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: [आसकरण सिंह](dungarpur-askaran-singh.md), अखराज
 - पुत्री: लक्ष्मी बाई
   - पुत्रियों के विवाह और आगे का परिणाम: लक्ष्मी बाई का विवाह जोधपुर के [राव मालदेव](../../rathore/persons/rathore-marwar-rao-maldeo.md) से हुआ; उनसे 2 पुत्र हुए, आगे का विवरण जोधपुर-वंश में आता है।
-- पूर्ववर्ती शासक: [उदय सिंह प्रथम](banswara-udai-singh-i.md) (dungarpur-udai-singh-i)
-- उत्तराधिकारी: [आसकरण](../../kachhwaha/persons/askaran.md) [सिंह](early-guhila-simha.md) (dungarpur-askaran-singh)
+- पूर्ववर्ती शासक: उदय सिंह प्रथम (dungarpur-udai-singh-i)
+- उत्तराधिकारी: आसकरण सिंह (dungarpur-askaran-singh)
 
 ## शासनकाल
 - कब से कब तक: 1527 ई. से 1549 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- भाई जगमाल से लंबे विवाद के बाद 1529 ई. में वागड़ बँटा; डूंगरपुर इनके पास रहा। पुत्र [आसकरण](../../kachhwaha/persons/askaran.md) शासक बना। पुत्री लक्ष्मी बाई का विवाह जोधपुर के [राव मालदेव](../../rathore/persons/rathore-marwar-rao-maldeo.md) से हुआ; उनसे 2 पुत्र हुए, जिनका आगे का विवरण जोधपुर-वंश में आता है।
+- भाई [जगमाल](../../deora-chauhan/persons/jagmal-i.md) से लंबे विवाद के बाद 1529 ई. में वागड़ बँटा; डूंगरपुर इनके पास रहा। पुत्र [आसकरण](../../kachhwaha/persons/askaran.md) शासक बना। पुत्री लक्ष्मी बाई का विवाह जोधपुर के राव मालदेव से हुआ; उनसे 2 पुत्र हुए, जिनका आगे का विवरण जोधपुर-वंश में आता है।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

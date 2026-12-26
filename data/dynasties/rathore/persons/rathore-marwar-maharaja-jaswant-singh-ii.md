@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jaswant_Singh_II", "https://www.rajasthanluxurytours.com/destinations/jodhpur/jaswant-thada/", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# महाराजा [जसवंत सिंह द्वितीय](../../guhila-sisodia/persons/dungarpur-jaswant-singh-ii.md)
+# महाराजा जसवंत सिंह द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 6 जून 1838।
-- पिता: [महाराजा तख्त सिंह](rathore-marwar-maharaja-takht-singh.md)।
+- पिता: महाराजा तख्त सिंह।
 - माता: अज्ञात (माता का नाम निश्चित नहीं)।
 - पत्नी/पति: बिजय कुंवर (मुख्य रानी, [सरदार सिंह](rathore-kishangarh-sardar-singh.md) की माता), अन्य रानियां।
-- पुत्र: [महाराजा सरदार सिंह](rathore-marwar-maharaja-sardar-singh.md), अन्य पुत्र।
+- पुत्र: महाराजा सरदार सिंह, अन्य पुत्र।
 - पुत्री: कोई नहीं/अज्ञात।
-- पूर्ववर्ती शासक: [महाराजा तख्त सिंह](rathore-marwar-maharaja-takht-singh.md)।
-- उत्तराधिकारी: [महाराजा सरदार सिंह](rathore-marwar-maharaja-sardar-singh.md)।
-- पुत्र [सरदार सिंह](rathore-kishangarh-sardar-singh.md) राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
+- पूर्ववर्ती शासक: महाराजा तख्त सिंह।
+- उत्तराधिकारी: महाराजा सरदार सिंह।
+- पुत्र सरदार सिंह राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
 
 ## शासनकाल
 - कब से कब तक: 1873-1895 ईस्वी।
@@ -71,7 +71,7 @@ sources: ["https://en.wikipedia.org/wiki/Jaswant_Singh_II", "https://www.rajasth
 
 ## मृत्यु
 - कब, कहां, कैसे: 11 अक्टूबर 1895, जोधपुर; कारण अज्ञात।
-- समाधि/छतरी: जसवंत थड़ा, जो पुत्र [सरदार सिंह](rathore-kishangarh-sardar-singh.md) ने 1899 में बनवाया; वहीं से राजपरिवार का दाह-स्थल बना।
+- समाधि/छतरी: जसवंत थड़ा, जो पुत्र सरदार सिंह ने 1899 में बनवाया; वहीं से राजपरिवार का दाह-स्थल बना।
 
 ## विवादित बातें और किंवदंतियां
 - दयानंद सरस्वती को विष देने की कथा परंपरा में है, सिद्ध तथ्य नहीं।

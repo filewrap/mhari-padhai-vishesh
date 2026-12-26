@@ -27,12 +27,12 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - जन्म: अज्ञात
 - पिता: [सहसमल](dungarpur-sahasmal.md)
 - माता: अज्ञात
-- पत्नी/पति: प्राणमती (जोधपुर के [राजा उदय सिंह](../../rathore/persons/rathore-marwar-raja-udai-singh.md) की पुत्री)
+- पत्नी/पति: प्राणमती (जोधपुर के राजा [उदय सिंह](pratapgarh-udai-singh.md) की पुत्री)
 - पुत्र: [पुंजराज](dungarpur-punja-punjaraj.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [सहसमल](dungarpur-sahasmal.md) (dungarpur-sahasmal)
-- उत्तराधिकारी: [पुंजराज](dungarpur-punja-punjaraj.md) (dungarpur-punja-punjaraj)
+- पूर्ववर्ती शासक: सहसमल (dungarpur-sahasmal)
+- उत्तराधिकारी: पुंजराज (dungarpur-punja-punjaraj)
 
 ## शासनकाल
 - कब से कब तक: 1604 ई. से 1609 ई. तक
@@ -56,7 +56,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-बाँसवाड़ा के उग्रसेन से [माही](../../kushan/persons/mahi.md) नदी के किनारे युद्ध (वंशावली); वर्ष/परिणाम का स्पष्ट प्रमाण नहीं मिला।
+बाँसवाड़ा के [उग्रसेन](../../rathore/persons/rathore-marwar-rao-ugrasen.md) से [माही](../../kushan/persons/mahi.md) नदी के किनारे युद्ध (वंशावली); वर्ष/परिणाम का स्पष्ट प्रमाण नहीं मिला।
 
 ## संरक्षण
 संरक्षण का प्रमाण नहीं मिला।

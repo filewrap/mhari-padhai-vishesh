@@ -20,19 +20,19 @@ verified: true
 sources: ["https://www.wikiwand.com/en/articles/Bakhat_Singh", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/", "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"]
 ---
 
-# महाराजा बख्त [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराजा बख्त सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 16 अगस्त 1706, मेहरानगढ़, जोधपुर।
-- पिता: [महाराजा अजीत सिंह](rathore-marwar-maharaja-ajit-singh.md)।
+- पिता: महाराजा अजीत सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: अनेक रानियां (निश्चित सूची अज्ञात)।
 - पुत्र: [महाराजा विजय सिंह](rathore-marwar-maharaja-vijay-singh.md), अन्य पुत्र।
 - पुत्री: कोई नहीं/अज्ञात।
-- पूर्ववर्ती शासक: [महा[राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) सिंह](rathore-marwar-maharaja-ram-singh.md)।
-- उत्तराधिकारी: [महाराजा विजय सिंह](rathore-marwar-maharaja-vijay-singh.md)।
-- पुत्र वि[जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
+- पूर्ववर्ती शासक: महाराजा राम सिंह।
+- उत्तराधिकारी: महाराजा विजय सिंह।
+- पुत्र [विजय सिंह](../../guhila-sisodia/persons/dungarpur-bijai-singh.md) राजा बने। पुत्रियों की निश्चित सूची नहीं मिली।
 
 ## शासनकाल
 - कब से कब तक: 1751-1752 ईस्वी।
@@ -41,7 +41,7 @@ sources: ["https://www.wikiwand.com/en/articles/Bakhat_Singh", "https://circular
 - राज्याभिषेक: जुलाई 1751।
 
 ## क्या किया
-- नागौर से शक्ति बढ़ाई, भाई अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के सेनापति रहे और भतीजे [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) को हटाकर राजा बने।
+- नागौर से शक्ति बढ़ाई, भाई अभय सिंह के सेनापति रहे और भतीजे राम सिंह को हटाकर राजा बने।
 - अजमेर की रक्षा और किलेबंदी का प्रयास किया।
 
 ## निर्माण कार्य
@@ -59,8 +59,8 @@ sources: ["https://www.wikiwand.com/en/articles/Bakhat_Singh", "https://circular
 ## युद्ध
 1. अहमदाबाद, 1730: भाई अभय सिंह की ओर से सरबुलंद खां के विरुद्ध आक्रमण का नेतृत्व किया। युद्ध के बाद: सरबुलंद ने समर्पण किया।
 2. गंगवाणा, 1741: जयपुर सेना को भारी क्षति पहुंचाई। युद्ध के बाद: स्थायी लाभ अज्ञात।
-3. लूणियावास, 1750: [राम](../../solanki/persons/rama-vaghela.md) सिंह को हराया। युद्ध के बाद: जोधपुर के राजा बने, [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) जयपुर गए।
-4. अजमेर, 1752: [जयप्पा सिंधिया](../../maratha/persons/jayappa-scindia.md) और [राम](../../solanki/persons/rama-vaghela.md) सिंह को तोपों से पीछे हटाया। युद्ध के बाद: अजमेर बचा, परंतु शीघ्र मृत्यु हो गई।
+3. लूणियावास, 1750: राम सिंह को हराया। युद्ध के बाद: जोधपुर के राजा बने, राम सिंह जयपुर गए।
+4. अजमेर, 1752: [जयप्पा सिंधिया](../../maratha/persons/jayappa-scindia.md) और राम सिंह को तोपों से पीछे हटाया। युद्ध के बाद: अजमेर बचा, परंतु शीघ्र मृत्यु हो गई।
 
 ## संरक्षण
 - संरक्षण का स्पष्ट प्रमाण नहीं मिला।

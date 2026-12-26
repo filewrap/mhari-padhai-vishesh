@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पुत्र: [महिन्द्र (महिन्दु)](mahindra-mahindu.md)
 - पुत्री: प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [बलिराज](baliraja.md) (भतीजा)
-- उत्तराधिकारी: [महिन्द्र (महिन्दु)](mahindra-mahindu.md)
+- उत्तराधिकारी: महिन्द्र (महिन्दु)
 
 ## शासनकाल
 - कब से कब तक: लगभग 990 से 994 ई.
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - राज्याभिषेक: वर्ष और विधि अज्ञात
 
 ## क्या किया
-- भतीजे [बलिराज](baliraja.md) के निःसंतान मरने पर राजा बने।
+- भतीजे बलिराज के निःसंतान मरने पर राजा बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला
@@ -65,7 +65,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - शिलालेख: कुछ वंशावलियों में नाम छूटा है, नाडोल ताम्रपत्र में है।
 - प्रशासनिक परिवर्तन: अज्ञात।
 - दान: अज्ञात।
-- पुत्रों में से राजा या प्रांत-शासक: [महिन्द्र (महिन्दु)](mahindra-mahindu.md)
+- पुत्रों में से राजा या प्रांत-शासक: महिन्द्र (महिन्दु)
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला
 
 ## मृत्यु
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

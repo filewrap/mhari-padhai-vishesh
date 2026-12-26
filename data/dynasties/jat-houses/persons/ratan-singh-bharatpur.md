@@ -20,18 +20,18 @@ verified: true
 sources: ["https://royalark.net/India/bharat3.htm", "https://www.bharatpuronline.com/rulers_bharatpur.html", "https://www.chiefacoins.com/Database/Countries/Bharatpur.htm"]
 ---
 
-# रतन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# रतन सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: डीग; वर्ष अज्ञात।
-- पिता: [सूरज मल](suraj-mal.md)।
+- पिता: सूरज मल।
 - माता: गंगा रानी; कुछ स्रोत गौरी रानी कहते हैं।
 - पत्नी/पति: कई रानियां बताई जाती हैं, नाम अज्ञात।
 - पुत्र: [केहरी सिंह](kehri-singh.md), जो बालक अवस्था में उत्तराधिकारी बने।
 - पुत्री: अज्ञात; विवाह-श्रृंखला का प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [जवाहर सिंह](jawahar-singh.md) (बड़े भाई)।
-- उत्तराधिकारी: [केहरी सिंह](kehri-singh.md) (पुत्र)।
+- उत्तराधिकारी: केहरी सिंह (पुत्र)।
 
 ## शासनकाल
 - कब से कब तक: 1768 – 1769; एक वंशावली में 27/28 अगस्त 1768 से 11 अप्रैल 1769।

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://risecivils.com/content/ras/prelims/rajasthan-history/the-bhatis-jats-yadavs-and-other-states/en/", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल [करण सिंह प्रथम](../../guhila-sisodia/persons/dungarpur-karan-singh-i.md)
+# रावल करण सिंह प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,7 +31,7 @@ sources: ["https://risecivils.com/content/ras/prelims/rajasthan-history/the-bhat
 - पुत्र: [रावल लाखन सेन](lakhan-sen.md)
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [रावल चाचक देव सिंह प्रथम](chachak-dev-1.md)
-- उत्तराधिकारी: [रावल लाखन सेन](lakhan-sen.md)
+- उत्तराधिकारी: रावल लाखन सेन
 
 ## शासनकाल
 - कब से कब तक: 1241 से 1271 ई.
@@ -41,8 +41,8 @@ sources: ["https://risecivils.com/content/ras/prelims/rajasthan-history/the-bhat
 
 ## क्या किया
 - दादा चाचक देव की इच्छा से बड़े भाई जेठसी से पहले शासक बने; जेठसी देश छोड़कर गुजरात में मुस्लिम शासकों की सेवा में गए।
-- नागौर के शासक/[राज्यपाल](../../gurjara-pratihara/persons/rajyapala.md) के विरुद्ध अभियान किया।
-- पुत्र लाखन सेन शासक बने। पुत्रियों के विवाह और संतान का विवरण नहीं मिला।
+- नागौर के शासक/राज्यपाल के विरुद्ध अभियान किया।
+- पुत्र [लाखन सेन](lakhan-sen.md) शासक बने। पुत्रियों के विवाह और संतान का विवरण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# राव राजा भाव[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राव राजा भावसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: अज्ञात
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव राजा [छत्रसाल](../../deora-chauhan/persons/chattarsal.md)
+- पूर्ववर्ती शासक: राव राजा छत्रसाल
 - उत्तराधिकारी: [राव राजा अनिरुद्ध सिंह](bundi-rao-raja-anirudh-singh.md) (भतीजा-वंश से)
 
 ## शासनकाल
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - पिता के बाद शासक बने, दक्कन के मुगल अभियानों में भाग लिया।
-- संतानहीन मृत्यु बताई जाती है, अतः भतीजे [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md) के पुत्र अनिरुद्ध [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) शासक बने।
+- संतानहीन मृत्यु बताई जाती है, अतः भतीजे भीम सिंह के पुत्र [अनिरुद्ध सिंह](bundi-rao-raja-anirudh-singh.md) शासक बने।
 
 ## निर्माण कार्य
 - महल: भाव महल/महल भाग का उल्लेख मिलता है, निश्चित वर्ष अज्ञात।

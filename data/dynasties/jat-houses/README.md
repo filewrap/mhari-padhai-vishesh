@@ -21,7 +21,7 @@
 - [बदन सिंह](persons/badan-singh.md) — Badan Singh (1722 – 1755/56)
 - [सूरज मल](persons/suraj-mal.md) — Suraj Mal (1755/56 – 1763)
 - [जवाहर सिंह](persons/jawahar-singh.md) — Jawahar Singh (1763 – 1768)
-- [रतन सिंह](persons/ratan-singh-bharatpur.md) — Ratan Singh (1768 – 1769)
+- रतन सिंह — Ratan Singh (1768 – 1769)
 - [केहरी सिंह](persons/kehri-singh.md) — Kehri Singh (1769 – 1771/76/77/78 (disputed))
 - [नवल सिंह](persons/nawal-singh.md) — Nawal Singh (regent; counted as ruler in 14-count lists) (c.1769 (regent) – 1775/76)
 - [रणजीत सिंह](persons/ranjit-singh-bharatpur.md) — Ranjit Singh (1776/77/78 (disputed) – 1805)
@@ -29,8 +29,8 @@
 - [बलदेव सिंह](persons/baldeo-singh.md) — Baldeo Singh (1823 – 1825)
 - [बलवंत सिंह](persons/balwant-singh.md) — Balwant Singh (1825 – 1853)
 - [दुर्जन साल](persons/durjan-sal.md) — Durjan Sal (usurper) (1825 – 1826)
-- [जसवंत सिंह](persons/jaswant-singh-bharatpur.md) — Jaswant Singh (1853 – 1893)
-- [राम सिंह](persons/ram-singh-bharatpur.md) — Ram Singh (1893 – 1900)
+- जसवंत सिंह — Jaswant Singh (1853 – 1893)
+- राम सिंह — Ram Singh (1893 – 1900)
 - [गिर्राज कौर](persons/girraj-kaur.md) — Girraj Kaur (regent) (1900 (regent) – 1918)
 - [किशन सिंह](persons/kishan-singh-bharatpur.md) — Kishan Singh (1900 – 1929)
 - [ब्रजेन्द्र सिंह](persons/brijendra-singh.md) — Brijendra Singh (1929 – 1947)
@@ -46,11 +46,11 @@
 - [शंभू सिंह](persons/sambhu-singh-gohad.md) — Sambhu Singh (अज्ञात – अज्ञात)
 - [अभय चंद्र](persons/abhay-chander.md) — Abhay Chander (1604 – 1628)
 - [राम चंद्र](persons/ram-chander-gohad.md) — Ram Chander (1628 – 1647)
-- [रतन सिंह](persons/ratan-singh-bharatpur.md) — Ratan Singh (1647 – 1664)
+- रतन सिंह — Ratan Singh (1647 – 1664)
 - [उदय सिंह](persons/uday-singh-gohad.md) — Uday Singh (1664 – 1685)
 - [बाघ राज](persons/bagh-raj.md) — Bagh Raj (1685 – 1699)
 - [गज सिंह](persons/gaj-singh-gohad.md) — Gaj Singh (1699 – 1704)
-- [जसवंत सिंह](persons/jaswant-singh-bharatpur.md) — Jaswant Singh (1704 – 1707)
+- जसवंत सिंह — Jaswant Singh (1704 – 1707)
 - [भीम सिंह](persons/bhim-singh-gohad.md) — Bhim Singh (1707/09 – 1756)
 - [गिरधर प्रताप सिंह](persons/girdhar-pratap-singh.md) — Girdhar Pratap Singh (1756 – 1757)
 - [छत्र सिंह](persons/chhatar-singh.md) — Chhatar Singh / Lokendra Singh (1757 – 1785 (death 1785/88 disputed))
@@ -58,7 +58,7 @@
 - [पोहप सिंह](persons/pohap-singh.md) — Pohap Singh (1835/36 – 1836)
 - [भगवंत सिंह](persons/bhagwant-singh.md) — Bhagwant Singh (1836 – 1873)
 - [निहाल सिंह](persons/nihal-singh-dholpur.md) — Nihal Singh (1873 – 1901)
-- [राम सिंह](persons/ram-singh-bharatpur.md) — Ram Singh (1901 – 1911)
+- राम सिंह — Ram Singh (1901 – 1911)
 - [उदयभान सिंह](persons/udai-bhan-singh.md) — Udai Bhan Singh (1911 – 1947/49 (died 1954, titular))
 
 कुल व्यक्ति: 42
@@ -69,7 +69,7 @@
 ## संबंध
 - भरतपुर–जयपुर: थून के घेरे, बगरू में सहायता, और 29 फरवरी 1768 को कामा में [जवाहर सिंह](persons/jawahar-singh.md) की जयपुर से हार।
 - भरतपुर–अंग्रेज़: 29 सितंबर 1803 की संधि, 1805 का भरतपुर घेरा जिसमें चार आक्रमण विफल हुए, 17 अप्रैल 1805 की संधि, और 18 जनवरी 1826 को लोहागढ़ पर अधिकार।
-- भरतपुर–पटियाला विवाह: [जसवंत सिंह](persons/jaswant-singh-bharatpur.md) का विवाह बिशन कौर से, दिसंबर 1859।
+- भरतपुर–पटियाला विवाह: जसवंत सिंह का विवाह बिशन कौर से, दिसंबर 1859।
 - धौलपुर–सिंधिया/अंग्रेज़: 22 नवंबर 1805 की संशोधित संधि से गोहद सिंधिया को गया; 1806 में धौलपुर, बाड़ी, राजाखेड़ा और सरमथुरा [कीरत सिंह](persons/kirat-singh.md) को मिले।
 - धौलपुर 1857: [भगवंत सिंह](persons/bhagwant-singh.md) अंग्रेज़ों के प्रति निष्ठावान रहे और आगरा की रक्षा हेतु 1500 सैनिक भेजे; विद्रोहियों ने लगभग दो माह राज्य पर अधिकार रखा।
 - धौलपुर–पंजाब विवाह: [निहाल सिंह](persons/nihal-singh-dholpur.md) का विवाह हरबंस कौर से 30 अप्रैल 1879, जो महाराजा [रणजीत सिंह](persons/ranjit-singh-bharatpur.md) की वंशज थीं।

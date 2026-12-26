@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Vikramaditya_Singh_of_Mewar", "https://en.wikipedia.org/wiki/Rani_Karnavati", "https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhistory.in/dynasties/guhila-sisodia/"]
 ---
 
-# [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) [सिंह](early-guhila-simha.md)
+# विक्रमादित्य सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
@@ -32,7 +32,7 @@ sources: ["https://en.wikipedia.org/wiki/Vikramaditya_Singh_of_Mewar", "https://
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
 - पूर्ववर्ती शासक: [रतन सिंह द्वितीय](mewar-main-ratan-singh-ii.md) (mewar-main-ratan-singh-ii)
-- उत्तराधिकारी: [बनवीर [सिंह](early-guhila-simha.md) (अपहर्ता)](mewar-main-banvir-singh-usurper.md) (mewar-main-banvir-singh-usurper)
+- उत्तराधिकारी: [बनवीर सिंह (अपहर्ता)](mewar-main-banvir-singh-usurper.md) (mewar-main-banvir-singh-usurper)
 
 ## शासनकाल
 - कब से कब तक: 1531 ई. से 1536 ई. तक
@@ -57,7 +57,7 @@ sources: ["https://en.wikipedia.org/wiki/Vikramaditya_Singh_of_Mewar", "https://
 - जीर्णोद्धार का कोई विशिष्ट विश्वसनीय प्रमाण नहीं मिला।
 
 ## युद्ध
-- गुजरात के बहादुर शाह का पहला आक्रमण, दिसंबर 1532-1533 ई.: कर्णावती ने मालवा के जिले, महमूद द्वितीय का मुकुट-पेटी, 10 हाथी, 100 घोड़े और धन देकर संधि की; बहादुर शाह लौट गया।
+- गुजरात के [बहादुर शाह](../../mughal/persons/bahadur-shah-i.md) का पहला आक्रमण, दिसंबर 1532-1533 ई.: कर्णावती ने मालवा के जिले, महमूद द्वितीय का मुकुट-पेटी, 10 हाथी, 100 घोड़े और धन देकर संधि की; बहादुर शाह लौट गया।
 - चित्तौड़ का दूसरा साका, 1534-8 मार्च 1535 ई.: बहादुर शाह की तोपों (रूमी ख़ान) ने प्राचीर तोड़ी; [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) और उदय को बूंदी भेजा गया, कर्णावती ने महिलाओं के साथ जौहर किया, रावत [बाघ सिंह](pratapgarh-bagh-singh.md) आदि ने साका किया। युद्ध के बाद बहादुर शाह ने किला लूटा, परंतु [हुमायूँ](../../mughal/persons/humayun.md) के बढ़ने पर अप्रैल 1535 ई. में किला छोड़ गया; मेवाड़ फिर विक्रमादित्य के पास आया।
 
 ## संरक्षण
@@ -75,7 +75,7 @@ sources: ["https://en.wikipedia.org/wiki/Vikramaditya_Singh_of_Mewar", "https://
 
 ## विवादित बातें और किंवदंतियां
 - मीराबाई को विष/साँप से मारने के प्रयत्न और कृष्ण द्वारा रक्षा — भक्ति-कथाएँ हैं, समकालीन प्रमाण नहीं।
-- कर्णावती ने [हुमायूँ](../../mughal/persons/humayun.md) को राखी भेजी — यह कथा समकालीन स्रोतों में नहीं मिलती, जेम्स टॉड (1829-1832 ई.) से प्रसिद्ध हुई; आधुनिक इतिहासकार इसे कथा मानते हैं।
+- कर्णावती ने हुमायूँ को राखी भेजी — यह कथा समकालीन स्रोतों में नहीं मिलती, जेम्स टॉड (1829-1832 ई.) से प्रसिद्ध हुई; आधुनिक इतिहासकार इसे कथा मानते हैं।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Vikramaditya_Singh_of_Mewar

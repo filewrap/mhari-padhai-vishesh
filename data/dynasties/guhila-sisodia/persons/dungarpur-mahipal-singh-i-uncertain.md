@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# [महीपाल](../../parmar/persons/mahipala-abu.md) सिंह प्रथम (अनिश्चित)
+# महीपाल सिंह प्रथम (अनिश्चित)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- भाई जयकृष्ण के बाद शासक माने जाते हैं। संतान/पुत्री-विवाह का प्रमाण नहीं मिला। छोटी सूची में नाम नहीं है।
+- भाई [जयकृष्ण](dungarpur-jaykrishna-uncertain.md) के बाद शासक माने जाते हैं। संतान/पुत्री-विवाह का प्रमाण नहीं मिला। छोटी सूची में नाम नहीं है।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

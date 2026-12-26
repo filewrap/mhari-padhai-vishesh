@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [पुंजराज](dungarpur-punja-punjaraj.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [जसवंत सिंह प्रथम](dungarpur-jaswant-singh-i.md), केशरी [सिंह](early-guhila-simha.md) (साबली)
+- पुत्र: [जसवंत सिंह प्रथम](dungarpur-jaswant-singh-i.md), केशरी सिंह (साबली)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [पुंजराज](dungarpur-punja-punjaraj.md) (dungarpur-punja-punjaraj)
-- उत्तराधिकारी: [जसवंत सिंह प्रथम](dungarpur-jaswant-singh-i.md) (dungarpur-jaswant-singh-i)
+- पूर्ववर्ती शासक: पुंजराज (dungarpur-punja-punjaraj)
+- उत्तराधिकारी: जसवंत सिंह प्रथम (dungarpur-jaswant-singh-i)
 
 ## शासनकाल
 - कब से कब तक: 1657 ई. से 1659 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- पुत्र जसवंत सिंह प्रथम शासक बना; कनिष्ठ पुत्र केशरी [सिंह](early-guhila-simha.md) की साबली शाखा से बाद में [उदय सिंह द्वितीय](banswara-udai-singh-ii.md) आए। पुत्री-विवाह अज्ञात।
+- पुत्र जसवंत सिंह प्रथम शासक बना; कनिष्ठ पुत्र केशरी सिंह की साबली शाखा से बाद में उदय सिंह द्वितीय आए। पुत्री-विवाह अज्ञात।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

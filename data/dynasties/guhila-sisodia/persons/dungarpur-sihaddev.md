@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [सामंत सिंह](dungarpur-samant-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [जय [सिंह](early-guhila-simha.md) देव / [विजय सिंह](dungarpur-bijai-singh.md)देव](dungarpur-jay-singh-deo-vijay-singhdev.md), [देवपालदेव](dungarpur-devapaladeva.md)
+- पुत्र: [जय सिंह देव / विजय सिंहदेव](dungarpur-jay-singh-deo-vijay-singhdev.md), [देवपालदेव](dungarpur-devapaladeva.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [जयत सिंह](dungarpur-jayat-singh.md) (dungarpur-jayat-singh)
-- उत्तराधिकारी: [जय सिंह](banswara-jai-singh.md) देव / [विजय सिंह](dungarpur-bijai-singh.md)देव (dungarpur-jay-singh-deo-vijay-singhdev)
+- उत्तराधिकारी: जय सिंह देव / विजय सिंहदेव (dungarpur-jay-singh-deo-vijay-singhdev)
 
 ## शासनकाल
 - कब से कब तक: 1218 ई. से 1248 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- भाई [जयत सिंह](dungarpur-jayat-singh.md) के बाद शासक बने। दोनों पुत्र क्रमशः शासक बने। पुत्री-विवाह का प्रमाण नहीं मिला।
+- भाई जयत सिंह के बाद शासक बने। दोनों पुत्र क्रमशः शासक बने। पुत्री-विवाह का प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -72,7 +72,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - समाधि/छतरी: अज्ञात / प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-नाम के रूप सीहड़/[सिंह](early-guhila-simha.md)द/सेहरदाई मिलते हैं। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
+नाम के रूप सीहड़/सिंहद/सेहरदाई मिलते हैं। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Dungarpur_state

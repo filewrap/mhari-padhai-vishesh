@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Marwar", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/", "https://rajras.in/?p=157852"]
 ---
 
-# राजा इंद्र [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राजा इंद्र सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Marwar", "https://circularle
 - राज्याभिषेक: 1679 में औरंगजेब ने जोधपुर का टीका दिया; मारवाड़ की जनता और सरदारों ने स्वीकार नहीं किया।
 
 ## क्या किया
-- औरंगजेब ने 36 लाख रुपये के बदले जोधपुर का अधिकार दिया, परंतु राठौड़ सरदारों ने अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) को ही उत्तराधिकारी माना।
+- औरंगजेब ने 36 लाख रुपये के बदले जोधपुर का अधिकार दिया, परंतु राठौड़ सरदारों ने अजीत सिंह को ही उत्तराधिकारी माना।
 - कुछ माह में अधिकार समाप्त हो गया और मारवाड़ मुगल खालसा/अधिकारियों के अधीन चला गया।
 
 ## निर्माण कार्य

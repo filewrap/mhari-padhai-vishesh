@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पुत्र: [पृथ्वीपाल](prithvipala-nadol.md), [जोजल्लदेव](jojalladeva.md), [आशाराज](asharaja.md)
 - पुत्री: प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [बालप्रसाद](balaprasada.md) (बड़ा भाई)
-- उत्तराधिकारी: [पृथ्वीपाल](prithvipala-nadol.md)
+- उत्तराधिकारी: पृथ्वीपाल
 
 ## शासनकाल
 - कब से कब तक: लगभग 1070 से 1080 ई.
@@ -65,7 +65,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - शिलालेख: सेवाड़ी ताम्रपत्रों में दान-प्रशंसा, सुंधा प्रशस्ति।
 - प्रशासनिक परिवर्तन: अज्ञात।
 - दान: घोड़े और स्वर्ण।
-- पुत्रों में से राजा या प्रांत-शासक: [पृथ्वीपाल](prithvipala-nadol.md), [जोजल्लदेव](jojalladeva.md), [आशाराज](asharaja.md)
+- पुत्रों में से राजा या प्रांत-शासक: पृथ्वीपाल, जोजल्लदेव, आशाराज
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला
 
 ## मृत्यु
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

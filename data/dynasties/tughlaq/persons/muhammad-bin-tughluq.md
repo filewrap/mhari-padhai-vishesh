@@ -20,17 +20,17 @@ verified: true
 sources: ["https://www.britannica.com/biography/Muhammad-ibn-Tughluq", "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq", "https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/", "https://en.wikipedia.org/wiki/Battle_of_Singoli", "https://en.wikipedia.org/wiki/Hammir_Singh", "https://en.wikipedia.org/wiki/Jahanpanah"]
 ---
 
-# [मुहम्मद](../../ghaznavid/persons/muhammad.md) बिन तुग़लक़
+# मुहम्मद बिन तुग़लक़
 
 ## परिचय
-- बचपन का नाम: फ़ख़रुद्दीन [मुहम्मद](../../ghaznavid/persons/muhammad.md) जौना खान; पिता के काल में उपाधि उलुग़ खान मिली। “जौना” ही राज्यारोहण से पहले का प्रचलित नाम था।
+- बचपन का नाम: फ़ख़रुद्दीन मुहम्मद जौना खान; पिता के काल में उपाधि उलुग़ खान मिली। “जौना” ही राज्यारोहण से पहले का प्रचलित नाम था।
 - जन्म: लगभग 1290; स्थान दिल्ली बताया जाता है, कुछ विवरणों में मुल्तान — निश्चित प्रमाण नहीं मिला।
 - पिता: [ग़ियासुद्दीन तुग़लक़](ghiyath-al-din-tughluq.md), वंश-संस्थापक।
 - माता: मख़दूमा-ए-जहान (उपाधि मात्र ज्ञात, वास्तविक नाम ज्ञात नहीं); अस्पताल आदि बनवाने वाली दानशील महिला बताई जाती हैं।
 - पत्नी/पति: दीपालपुर के राजा की पुत्री से विवाह का उल्लेख मिलता है; नाम ज्ञात नहीं और प्रमाण कमज़ोर है।
-- पुत्र: किसी पुत्र का प्रमाण नहीं मिला। 1351 में दिल्ली में बिठाया गया महमूद उसका पुत्र होने का दावा था, परंतु फ़िरोज़ के सरदारों का मत था कि [मुहम्मद](../../ghaznavid/persons/muhammad.md) की केवल एक पुत्री थी; महमूद को अपहर्ता/झूठा दावेदार माना गया।
+- पुत्र: किसी पुत्र का प्रमाण नहीं मिला। 1351 में दिल्ली में बिठाया गया महमूद उसका पुत्र होने का दावा था, परंतु फ़िरोज़ के सरदारों का मत था कि मुहम्मद की केवल एक पुत्री थी; महमूद को अपहर्ता/झूठा दावेदार माना गया।
 - पुत्री: एक पुत्री का उल्लेख मिलता है; नाम, विवाह, बच्चे और आगे क्या हुआ — प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: पिता [ग़ियासुद्दीन तुग़लक़](ghiyath-al-din-tughluq.md)।
+- पूर्ववर्ती शासक: पिता ग़ियासुद्दीन तुग़लक़।
 - उत्तराधिकारी: चचेरा भाई [फ़िरोज़ शाह तुग़लक़](firuz-shah-tughlaq.md); बीच में दिल्ली में [महमूद इब्न मुहम्मद](mahmud-ibn-muhammad.md) का एक माह से कम का दावा रहा।
 
 ## शासनकाल
@@ -80,7 +80,7 @@ sources: ["https://www.britannica.com/biography/Muhammad-ibn-Tughluq", "https://
 ## संरक्षण
 - ज़ियाउद्दीन बरनी 17 वर्ष उसका साथी और सलाहकार रहा; बरनी की “तारीख़-ए-फ़िरोज़शाही” उसके काल का मुख्य स्रोत है।
 - इब्न बतूता को दिल्ली में क़ाज़ी नियुक्त किया और उपहार दिए; बाद में संबंध बिगड़े।
-- इसामी उसके दरबार का कवि-इतिहासकार नहीं था; वह दौलताबाद जाकर बहमनी दरबार से जुड़ा और [मुहम्मद](../../ghaznavid/persons/muhammad.md) का आलोचक रहा — उसे संरक्षण दिया गया, यह प्रमाण नहीं मिला।
+- इसामी उसके दरबार का कवि-इतिहासकार नहीं था; वह दौलताबाद जाकर बहमनी दरबार से जुड़ा और मुहम्मद का आलोचक रहा — उसे संरक्षण दिया गया, यह प्रमाण नहीं मिला।
 - विद्वानों, विदेशियों और निम्न कुल के योग्य लोगों को पद दिए; उलेमा और सूफ़ियों को अधीन करने का प्रयास संरक्षण नहीं, नियंत्रण था और विरोध हुआ।
 - किसी शरणागत राजा को शरण देकर राज्य लौटाने का प्रमाण नहीं मिला।
 
@@ -104,8 +104,8 @@ sources: ["https://www.britannica.com/biography/Muhammad-ibn-Tughluq", "https://
 
 ## स्रोत
 - एनसीईआरटी, कक्षा 7, अवर पास्ट्स-2, अध्याय 3 (आधिकारिक एनसीईआरटी साइट नहीं; आईआईटी कानपुर की दर्पण प्रति से पढ़ा गया): https://sathee.iitk.ac.in/ncert-books/class-07/social-science/history-our-past-2/chapter-03-delhi-12th-to-15th-century/
-- [मुहम्मद](../../ghaznavid/persons/muhammad.md) बिन तुग़लक़: https://www.britannica.com/biography/Muhammad-ibn-Tughluq
-- [मुहम्मद](../../ghaznavid/persons/muhammad.md) बिन तुग़लक़: https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq
+- मुहम्मद बिन तुग़लक़: https://www.britannica.com/biography/Muhammad-ibn-Tughluq
+- मुहम्मद बिन तुग़लक़: https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq
 - सिंगोली का युद्ध: https://en.wikipedia.org/wiki/Battle_of_Singoli
 - [हम्मीर सिंह](../../guhila-sisodia/persons/mewar-main-hammir-singh.md): https://en.wikipedia.org/wiki/Hammir_Singh
 - जहाँपनाह: https://en.wikipedia.org/wiki/Jahanpanah

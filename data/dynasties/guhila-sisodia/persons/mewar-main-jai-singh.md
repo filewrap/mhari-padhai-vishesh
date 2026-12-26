@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.ibiblio.org/britishraj/Tod1/bk04ch14.html", "https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhistory.in/dynasties/guhila-sisodia/", "https://en.wikipedia.org/wiki/Tourist_attractions_in_Udaipur"]
 ---
 
-# [जय सिंह](banswara-jai-singh.md)
+# जय सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
@@ -28,10 +28,10 @@ sources: ["https://www.ibiblio.org/britishraj/Tod1/bk04ch14.html", "https://en.w
 - पिता: [राज सिंह प्रथम](mewar-main-raj-singh-i.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात/अपूर्ण (बूंदी वंश की रानी से [अमर सिंह द्वितीय](mewar-main-amar-singh-ii.md)); प्रिय रानी, जिसके लिए जयसमंद किनारे महल बनाया
-- पुत्र: [अमर सिंह द्वितीय](mewar-main-amar-singh-ii.md) (शासक बना)
+- पुत्र: अमर सिंह द्वितीय (शासक बना)
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [राज सिंह प्रथम](mewar-main-raj-singh-i.md) (mewar-main-raj-singh-i)
+- पूर्ववर्ती शासक: राज सिंह प्रथम (mewar-main-raj-singh-i)
 - उत्तराधिकारी: अमर सिंह द्वितीय (mewar-main-amar-singh-ii)
 
 ## शासनकाल
@@ -41,7 +41,7 @@ sources: ["https://www.ibiblio.org/britishraj/Tod1/bk04ch14.html", "https://en.w
 - राज्याभिषेक: 1680/1681 ई., कुरज गाँव में राज्याभिषेक का विवरण
 
 ## क्या किया
-- औरंगज़ेब से संधि कर मेवाड़ में शांति लाया।
+- [औरंगज़ेब](../../mughal/persons/aurangzeb.md) से संधि कर मेवाड़ में शांति लाया।
 - जयसमंद झील बनवाई — उस समय की सबसे बड़ी कृत्रिम झीलों में से एक।
 - पुत्र [अमर सिंह](shahpura-amar-singh.md) से मतभेद के कारण शासन से दूर रहा (परंपरा)।
 

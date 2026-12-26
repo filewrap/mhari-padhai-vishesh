@@ -20,7 +20,7 @@ verified: true
 sources: ["https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-36/", "https://archive.org/stream/in.ernet.dli.2015.460171/2015.460171.District-Gazetteer_djvu.txt", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल घड़सी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# रावल घड़सी सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-
 - पत्नी/पति: बिमलादेवी (राठौड़)
 - पुत्र: कोई संतान नहीं; गोद लिए पुत्र [रावल केहर सिंह द्वितीय](kehar-2.md)
 - पुत्री: कोई संतान नहीं कही जाती है
-- पूर्ववर्ती शासक: [रावल [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) ([दूदा](../../deora-chauhan/persons/dudaji.md))](durjan-sal.md)
-- उत्तराधिकारी: [रावल केहर सिंह द्वितीय](kehar-2.md)
+- पूर्ववर्ती शासक: [रावल दुर्जन साल (दूदा)](durjan-sal.md)
+- उत्तराधिकारी: रावल केहर सिंह द्वितीय
 
 ## शासनकाल
 - कब से कब तक: 1306 से 1335 ई.

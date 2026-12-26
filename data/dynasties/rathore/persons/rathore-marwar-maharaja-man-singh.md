@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Man_Singh_of_Marwar", "https://www.sahapedia.org/the-urban-history-of-jodhpur", "https://en.wikipedia.org/wiki/Krishna_Kumari_(princess)"]
 ---
 
-# महाराजा मान[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराजा मानसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 3 फरवरी 1783।
-- पिता: कुंवर गु[मान सिंह](rathore-kishangarh-man-singh.md)।
+- पिता: कुंवर गुमान सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: अनेक रानियां (निश्चित सूची अज्ञात)।
 - पुत्र: [छत्र सिंह](../../jat-houses/persons/chhatar-singh.md), अन्य पुत्र (सब पहले मरे)।
 - पुत्री: कोई नहीं/अज्ञात।
-- पूर्ववर्ती शासक: [महाराजा भीम सिंह](rathore-marwar-maharaja-bhim-singh.md)।
-- उत्तराधिकारी: [महाराजा तख्त सिंह](rathore-marwar-maharaja-takht-singh.md)।
+- पूर्ववर्ती शासक: महाराजा भीम सिंह।
+- उत्तराधिकारी: महाराजा तख्त सिंह।
 - कोई पुत्र जीवित उत्तराधिकारी नहीं रहा; पुत्रियों की निश्चित सूची नहीं मिली।
 
 ## शासनकाल
@@ -43,7 +43,7 @@ sources: ["https://en.wikipedia.org/wiki/Man_Singh_of_Marwar", "https://www.saha
 ## क्या किया
 - नाथ संप्रदाय के भक्त रहे, महामंदिर और नाथ परंपरा को बढ़ावा दिया, स्वयं कवि/विद्वान थे।
 - 6 जनवरी 1818 को अंग्रेजों से संधि की, जिससे जोधपुर अंग्रेजी संरक्षण में आया।
-- पुत्र [छत्र सिंह](../../jat-houses/persons/chhatar-singh.md) को कुछ समय शासन सौंपा; उनकी मृत्यु 1818 में हुई और मान[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) पुनः शासन में लौटे।
+- पुत्र छत्र सिंह को कुछ समय शासन सौंपा; उनकी मृत्यु 1818 में हुई और मानसिंह पुनः शासन में लौटे।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

@@ -19,7 +19,7 @@ successor: "राव कन्हपाल"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Rathore_dynasty", "https://en.wikipedia.org/wiki/Kingdom_of_Marwar", "https://archive.org/stream/in.ernet.dli.2015.127241/2015.127241.Clories-Of-Marwar-Amp-The-Glorious-Rathors_djvu.txt", "https://aryanculture.org/records/2629"]
 ---
-# राव [रायपाल](../../chauhan-ajmer/persons/rayapala.md)
+# राव रायपाल
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -29,10 +29,10 @@ sources: ["https://en.wikipedia.org/wiki/Rathore_dynasty", "https://en.wikipedia
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव कन्हपाल](rathore-marwar-rao-kanhapal.md), अन्य पुत्र (कुल 13 पुत्रों की परंपरा)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव धूहड़](rathore-marwar-rao-dhuhad.md)
-- उत्तराधिकारी: [राव कन्हपाल](rathore-marwar-rao-kanhapal.md)
+- पूर्ववर्ती शासक: राव धूहड़
+- उत्तराधिकारी: राव कन्हपाल
 
-[राव धूहड़](rathore-marwar-rao-dhuhad.md) के ज्येष्ठ पुत्र। पिता की मृत्यु का प्रतिशोध लिया और अकाल में प्रजा को अपना अन्न बांटने की परंपरा से प्रसिद्ध हैं।
+राव धूहड़ के ज्येष्ठ पुत्र। पिता की मृत्यु का प्रतिशोध लिया और अकाल में प्रजा को अपना अन्न बांटने की परंपरा से प्रसिद्ध हैं।
 
 ## शासनकाल
 - कब से कब तक: 1309 से 1313 ईस्वी

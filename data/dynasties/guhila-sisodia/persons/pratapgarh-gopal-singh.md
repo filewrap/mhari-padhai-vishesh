@@ -20,18 +20,18 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt", "https://familypedia.fandom.com/wiki/Pratapgarh_district_(Rajasthan)"]
 ---
 
-# गोपाल [सिंह](early-guhila-simha.md)
+# गोपाल सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [पृथ्वी सिंह](banswara-prithvi-singh.md)
+- पिता: पृथ्वी सिंह
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात (11 पत्नियाँ बताई गई हैं)
-- पुत्र: [बख्तावर सिंह](../../kachhwaha/persons/bakhtawar-singh-alwar.md); [सालिम सिंह](pratapgarh-salim-singh.md); [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md); जैत [सिंह](early-guhila-simha.md)
+- पुत्र: [बख्तावर सिंह](../../kachhwaha/persons/bakhtawar-singh-alwar.md); [सालिम सिंह](pratapgarh-salim-singh.md); रतन सिंह; [जैत सिंह](../../jat-houses/persons/jai-singh-bairat.md)
 - पुत्री: सूरज कुंवरी (विवाह अज्ञात); अजान कुंवरी (विवाह अज्ञात); अज्ञात नाम — विवाह चड़ावड़ के राजा से बताया गया है, आगे का विवरण अज्ञात
-- पूर्ववर्ती शासक: [उम्मेद सिंह](banswara-umaid-singh.md)
-- उत्तराधिकारी: [सालिम सिंह](pratapgarh-salim-singh.md)
+- पूर्ववर्ती शासक: उम्मेद सिंह
+- उत्तराधिकारी: सालिम सिंह
 
 ## शासनकाल
 - कब से कब तक: 1721 ई. से 1756 ई. तक

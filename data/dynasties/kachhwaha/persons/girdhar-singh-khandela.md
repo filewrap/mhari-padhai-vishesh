@@ -19,7 +19,7 @@ successor: "राजा द्वारकादास"
 verified: true
 sources: ["https://rajputs.net/view/khandela", "https://www.scribd.com/document/715581566/Khandela-Raj-FINAL-pdf", "https://archive.org/stream/in.ernet.dli.2015.24220/2015.24220.Annals-And-Antiquities-Of-Rajasthan--Vol3_djvu.txt"]
 ---
-# राजा गिरधर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राजा गिरधर सिंह
 
 ## परिचय
 - बचपन का नाम: [गिरधरदास](../../guhila-sisodia/persons/dungarpur-girdhardas.md) नाम भी मिलता है
@@ -27,10 +27,10 @@ sources: ["https://rajputs.net/view/khandela", "https://www.scribd.com/document/
 - पिता: [राजा रायसल दरबारी](raja-raisal.md)
 - माता: रानी मेड़तणीजी (परंपरा अनुसार)
 - पत्नी/पति: श्याम कंवर बीकावतजी, किशनावती मेड़तणीजी और अग्रदेई बीदावतजी
-- पुत्र: द्वारकादास, सालेढ़ी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md), सूर सिंह और संग्[राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md)
+- पुत्र: द्वारकादास, सालेढ़ी सिंह, किशन सिंह, सूर सिंह और [संग्राम सिंह](../../guhila-sisodia/persons/pratapgarh-sangram-singh.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राजा रायसल दरबारी](raja-raisal.md)
-- उत्तराधिकारी: राजा द्वारकादास
+- पूर्ववर्ती शासक: राजा रायसल दरबारी
+- उत्तराधिकारी: [राजा द्वारकादास](dwarkadas-khandela.md)
 
 ## शासनकाल
 - कब से कब तक: 1614 से 1623 ई.
@@ -40,8 +40,8 @@ sources: ["https://rajputs.net/view/khandela", "https://www.scribd.com/document/
 
 ## क्या किया
 - जहांगीर की सेवा में मनसब बढ़ता गया — 1615 ई. में 800, 1618 ई. में 1000, 1621 ई. में 1200 और 1622 ई. में 2000 जात कहा जाता है।
-- भाइयों तिरमल को कांसली और [भोज](../../parmar/persons/bhoja.md)राज को उदयपुरवाटी जागीर देने की बात मिलती है।
-- अकबर के काल में अमरचंपू पर विजय में भूमिका की परंपरा है।
+- भाइयों [तिरमल](rao-tirmal.md) को कांसली और भोजराज को उदयपुरवाटी जागीर देने की बात मिलती है।
+- [अकबर](../../mughal/persons/akbar.md) के काल में अमरचंपू पर विजय में भूमिका की परंपरा है।
 
 ## निर्माण कार्य
 - महल: अज्ञात; प्रमाण नहीं मिला।
@@ -66,7 +66,7 @@ sources: ["https://rajputs.net/view/khandela", "https://www.scribd.com/document/
 - शिलालेख: अज्ञात; प्रमाण नहीं मिला।
 - प्रशासनिक परिवर्तन: खंडेला और रेवासा परगने मुगल जागीर के रूप में रहे।
 - दान: अज्ञात।
-- पुत्रों में से राजा या ठिकानेदार: द्वारकादास खंडेला के राजा बने; सालेढ़ी सिंह सालेढ़ीपुरा, [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md) पलसाना-बावड़ी, सूर सिंह मंदोता और संग्[राम](../../solanki/persons/rama-vaghela.md) सिंह दाड़िया से जुड़े।
+- पुत्रों में से राजा या ठिकानेदार: द्वारकादास खंडेला के राजा बने; सालेढ़ी सिंह सालेढ़ीपुरा, किशन सिंह पलसाना-बावड़ी, सूर सिंह मंदोता और संग्राम सिंह दाड़िया से जुड़े।
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला।
 
 ## मृत्यु

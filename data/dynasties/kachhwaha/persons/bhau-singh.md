@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.org/wiki/Jai_Singh_I"]
 ---
 
-# भाऊ [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# भाऊ सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.or
 - पत्नी/पति: अज्ञात
 - पुत्र: कोई उत्तराधिकारी पुत्र नहीं रहा
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [मान सिंह प्रथम](man-singh-1.md)
+- पूर्ववर्ती शासक: मान सिंह प्रथम
 - उत्तराधिकारी: [मिर्ज़ा राजा जय सिंह प्रथम](jai-singh-1.md)
 
 ## शासनकाल
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.or
 - राज्याभिषेक: 1614 में गद्दी पर बैठे; ठीक तिथि जहाँ अज्ञात है वहाँ प्रमाण नहीं मिला।
 
 ## क्या किया
-- [मान सिंह प्रथम](man-singh-1.md) के छोटे पुत्र के रूप में आमेर के राजा बने।
+- मान सिंह प्रथम के छोटे पुत्र के रूप में आमेर के राजा बने।
 - [जहाँगीर](../../mughal/persons/jahangir.md) की सेवा में रहे।
 - संतानहीन मृत्यु से भतीजे जय सिंह प्रथम गद्दी पर आए।
 

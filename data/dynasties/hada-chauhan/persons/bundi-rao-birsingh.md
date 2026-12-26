@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# राव वीर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राव वीरसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव बीरू](bundi-rao-biru.md), राव नीमा, राव जुब्दू
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव हामूजी](bundi-rao-hamuji.md)
-- उत्तराधिकारी: [राव बीरू](bundi-rao-biru.md)
+- पूर्ववर्ती शासक: राव हामूजी
+- उत्तराधिकारी: राव बीरू
 
 ## शासनकाल
 - कब से कब तक: 1400 से 1415 तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - बूँदी के चौथे राव रहे; विस्तृत कार्यों का प्रमाण नहीं मिला।
-- पुत्र बीरू शासक बने; अन्य वंशजों से मेवावत व सावंत हाड़ा शाखाएँ जुड़ती हैं।
+- पुत्र [बीरू](bundi-rao-biru.md) शासक बने; अन्य वंशजों से मेवावत व सावंत हाड़ा शाखाएँ जुड़ती हैं।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -56,7 +56,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - जीर्णोद्धार का निश्चित प्रमाण नहीं मिला।
 
 ## युद्ध
-- किसी युद्ध का निश्चित प्रमाण नहीं मिला। तारागढ़ 1354 का श्रेय राव बर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) को दिया जाता है, इन्हें नहीं; दोनों को एक मानने का प्रमाण नहीं मिला।
+- किसी युद्ध का निश्चित प्रमाण नहीं मिला। तारागढ़ 1354 का श्रेय [राव बरसिंह](../../bhati/persons/bhati-pugal-barsingh.md) को दिया जाता है, इन्हें नहीं; दोनों को एक मानने का प्रमाण नहीं मिला।
 
 ## संरक्षण
 - संरक्षण का प्रमाण नहीं मिला।

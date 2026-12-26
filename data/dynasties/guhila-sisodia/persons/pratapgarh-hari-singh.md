@@ -20,7 +20,7 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# हरि [सिंह](early-guhila-simha.md)
+# हरि सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - पिता: [जसवंत सिंह](pratapgarh-jaswant-singh.md)
 - माता: चंपा कुंवरी चौहान
 - पत्नी/पति: मनभावनदे हाड़ी; जस कुंवरी झाली; अनूप कुंवरी राठौड़ (मेड़ता); अजब कुंवरी गोद; आनंद कुंवरी राठौड़; सहित 10 पत्नियाँ बताई गई हैं
-- पुत्र: [प्रताप सिंह](banswara-pratap-singh.md); [अमर सिंह](shahpura-amar-singh.md) (सकथली जागीर); मोखम [सिंह](early-guhila-simha.md) (सालिमगढ़ जागीर); माधव सिंह (अचलावदा जागीर); आनंद सिंह
+- पुत्र: प्रताप सिंह; [अमर सिंह](shahpura-amar-singh.md) (सकथली जागीर); मोखम सिंह (सालिमगढ़ जागीर); माधव सिंह (अचलावदा जागीर); आनंद सिंह
 - पुत्री: कल्याण कुंवरी — विवाह बीकानेर के कुंवर (बाद में महाराजा) [अनूप सिंह](../../jat-houses/persons/anup-singh-gohad.md) राठौड़ से; संतान व आगे का विवरण प्रमाण सहित नहीं मिला; सोभाया कुंवरी (विवाह अज्ञात)
-- पूर्ववर्ती शासक: [जसवंत सिंह](pratapgarh-jaswant-singh.md)
-- उत्तराधिकारी: [प्रताप सिंह](banswara-pratap-singh.md)
+- पूर्ववर्ती शासक: जसवंत सिंह
+- उत्तराधिकारी: प्रताप सिंह
 
 ## शासनकाल
 - कब से कब तक: 1628 ई. से 1673 ई. तक

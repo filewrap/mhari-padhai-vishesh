@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [गिरधरदास](dungarpur-girdhardas.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [खुमान सिंह](dungarpur-khuman-singh.md), [फतेह सिंह](dungarpur-fateh-singh.md) (नांदली)
+- पुत्र: [खुमान सिंह](dungarpur-khuman-singh.md), फतेह सिंह (नांदली)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [गिरधरदास](dungarpur-girdhardas.md) (dungarpur-girdhardas)
-- उत्तराधिकारी: खु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) (dungarpur-khuman-singh)
+- पूर्ववर्ती शासक: गिरधरदास (dungarpur-girdhardas)
+- उत्तराधिकारी: खुमान सिंह (dungarpur-khuman-singh)
 
 ## शासनकाल
 - कब से कब तक: 1659 ई. से 1691 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- उदयपुर से सौहार्दपूर्ण संबंध रखे। पुत्र खुमान [सिंह](early-guhila-simha.md) शासक बना। पुत्री-विवाह अज्ञात।
+- उदयपुर से सौहार्दपूर्ण संबंध रखे। पुत्र खुमान सिंह शासक बना। पुत्री-विवाह अज्ञात।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -56,7 +56,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-किसी युद्ध का स्पष्ट प्रमाण नहीं मिला। 1681 ई. में औरंगज़ेब से विद्रोह के बाद शाहज़ादा अकबर ने डूंगरपुर में शरण ली।
+किसी युद्ध का स्पष्ट प्रमाण नहीं मिला। 1681 ई. में [औरंगज़ेब](../../mughal/persons/aurangzeb.md) से विद्रोह के बाद शाहज़ादा [अकबर](../../mughal/persons/akbar.md) ने डूंगरपुर में शरण ली।
 
 ## संरक्षण
 शाहज़ादा अकबर को शरण मिली (वंशावली)।

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# [राम](../../solanki/persons/rama-vaghela.md) चंद्र
+# राम चंद्र
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net
 - पुत्र: अज्ञात अथवा प्रमाण नहीं मिला
 - पुत्री: अज्ञात अथवा प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [अभय चंद्र](abhay-chander.md)
-- उत्तराधिकारी: [रतन सिंह](ratan-singh-bharatpur.md)
+- उत्तराधिकारी: रतन सिंह
 
 ## शासनकाल
 - कब से कब तक: 1628 से 1647 तक

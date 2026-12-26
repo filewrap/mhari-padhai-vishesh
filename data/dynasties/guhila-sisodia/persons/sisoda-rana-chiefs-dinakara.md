@@ -30,8 +30,8 @@ sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/
 - पत्नी/पति: अज्ञात
 - पुत्र: [जसकर्ण](sisoda-rana-chiefs-jasakarna.md)
 - पुत्री: अज्ञात (प्रमाण नहीं मिला)
-- पूर्ववर्ती शासक: [नरपति](sisoda-rana-chiefs-narapati.md)
-- उत्तराधिकारी: [जसकर्ण](sisoda-rana-chiefs-jasakarna.md)
+- पूर्ववर्ती शासक: नरपति
+- उत्तराधिकारी: जसकर्ण
 
 नरपति के पुत्र और सिसोदा राणा शाखा के प्रमुख। नाम ख्यातों और जगन्नाथराय मंदिर प्रशस्ति में मिलता है।
 

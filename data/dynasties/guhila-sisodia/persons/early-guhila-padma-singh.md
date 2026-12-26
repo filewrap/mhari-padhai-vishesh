@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 ---
 
-# पद्म [सिंह](early-guhila-simha.md)
+# पद्म सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - पत्नी/पति: अज्ञात
 - पुत्र: [जैत्र सिंह](early-guhila-jaitra-singh.md) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
-- पूर्ववर्ती शासक: [मथन सिंह](early-guhila-mathana-singh.md)
-- उत्तराधिकारी: [जैत्र सिंह](early-guhila-jaitra-singh.md)
+- पूर्ववर्ती शासक: मथन सिंह
+- उत्तराधिकारी: जैत्र सिंह
 
 ## शासनकाल
 - कब से कब तक: 1211 ई. से 1213 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)

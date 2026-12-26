@@ -20,20 +20,20 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# बहादुर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# बहादुर सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: अज्ञात।
-- पिता: [राज सिंह](rathore-kishangarh-raj-singh.md)।
+- पिता: राज सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: अज्ञात।
-- पुत्र: [बिरद सिंह](rathore-kishangarh-birad-singh.md), बाग [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), कल्पा सिंह।
+- पुत्र: [बिरद सिंह](rathore-kishangarh-birad-singh.md), बाग सिंह, कल्पा सिंह।
 - पुत्री: राठौड़जी महारानी (जयपुर)।
-- पूर्ववर्ती शासक: [राज सिंह](rathore-kishangarh-raj-singh.md)।
-- उत्तराधिकारी: [बिरद सिंह](rathore-kishangarh-birad-singh.md)।
+- पूर्ववर्ती शासक: राज सिंह।
+- उत्तराधिकारी: बिरद सिंह।
 
-ये [राज सिंह](rathore-kishangarh-raj-singh.md) के छोटे पुत्र थे और बड़े भाई [सावंत सिंह](rathore-kishangarh-sawant-singh.md) के दिल्ली में रहते हुए 1748 ईस्वी में किशनगढ़ गद्दी पर बैठ गए, इसलिए समानांतर शासन चला। पुत्र [बिरद सिंह](rathore-kishangarh-birad-singh.md) शासक हुए; बाग सिंह से फतेहगढ़ वंश चला, जिससे आगे गोद द्वारा [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) और [सुमेर सिंह](rathore-kishangarh-sumer-singh.md) की शाखाएँ जुड़ती हैं। पुत्री का विवाह जयपुर के [पृथ्वी सिंह द्वितीय](../../kachhwaha/persons/prithvi-singh-2.md) से हुआ और एक पुत्र बताया गया है।
+ये [राज सिंह](rathore-kishangarh-raj-singh.md) के छोटे पुत्र थे और बड़े भाई [सावंत सिंह](rathore-kishangarh-sawant-singh.md) के दिल्ली में रहते हुए 1748 ईस्वी में किशनगढ़ गद्दी पर बैठ गए, इसलिए समानांतर शासन चला। पुत्र बिरद सिंह शासक हुए; बाग सिंह से फतेहगढ़ वंश चला, जिससे आगे गोद द्वारा [पृथ्वी सिंह](rathore-kishangarh-prithvi-singh.md) और [सुमेर सिंह](rathore-kishangarh-sumer-singh.md) की शाखाएँ जुड़ती हैं। पुत्री का विवाह जयपुर के पृथ्वी सिंह द्वितीय से हुआ और एक पुत्र बताया गया है।
 
 ## शासनकाल
 - कब से कब तक: 1748 से 1781 ईस्वी।
@@ -45,7 +45,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 - 1748 ईस्वी में स्वयं को किशनगढ़ का शासक घोषित किया।
 - 1756 या 1758 ईस्वी के बँटवारे में किशनगढ़ अपने पास रखा।
 - 1768 ईस्वी में [सरदार सिंह](rathore-kishangarh-sardar-singh.md) की संतानहीन मृत्यु पर रूपनगर मिलाकर राज्य फिर एक किया।
-- अंतिम वर्षों में कार्यभार पुत्र [बिरद सिंह](rathore-kishangarh-birad-singh.md) को देकर सेवानिवृत्त रहे, परंतु उपाधि बनाए रखी।
+- अंतिम वर्षों में कार्यभार पुत्र बिरद सिंह को देकर सेवानिवृत्त रहे, परंतु उपाधि बनाए रखी।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -60,7 +60,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-भाई [सावंत सिंह](rathore-kishangarh-sawant-singh.md) से लगभग 8 वर्ष उत्तराधिकार का संघर्ष चला और मराठों ने भी किशनगढ़ पर नियंत्रण का प्रयत्न किया, परंतु सफल नहीं हुए। युद्ध के बाद राज्य बँटा, फिर 1768 ईस्वी में रूपनगर मिलाकर एक हुआ। एक पुराने विवरण में 1790 और 1791 ईस्वी के पाटन और मेड़ता युद्धों में इनके वंश के [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md) के साथ मराठा पक्ष का उल्लेख है, जो तिथि से इनके बाद का है और नाम में भ्रम संभव है।
+भाई सावंत सिंह से लगभग 8 वर्ष उत्तराधिकार का संघर्ष चला और मराठों ने भी किशनगढ़ पर नियंत्रण का प्रयत्न किया, परंतु सफल नहीं हुए। युद्ध के बाद राज्य बँटा, फिर 1768 ईस्वी में रूपनगर मिलाकर एक हुआ। एक पुराने विवरण में 1790 और 1791 ईस्वी के पाटन और मेड़ता युद्धों में इनके वंश के [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md) के साथ मराठा पक्ष का उल्लेख है, जो तिथि से इनके बाद का है और नाम में भ्रम संभव है।
 
 ## संरक्षण
 किशनगढ़ चित्रकला में वीर रस के विषयों को बढ़ावा दिया बताया गया है।

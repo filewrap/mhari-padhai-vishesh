@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata", "https://en.wikipedia.org/wiki/Ranasimha"]
 ---
 
-# [रणसिंह](../../parmar/persons/ranasimha.md) / कर्ण
+# रणसिंह / कर्ण
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata", "https://en.wikip
 - पिता: [विक्रम सिंह](early-guhila-vikrama-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [क्षेम सिंह](early-guhila-kshema-singh.md), [राहप](sisoda-rana-chiefs-rahapa.md) (सिसोदा राणा शाखा के संस्थापक), महान[सिंह](early-guhila-simha.md) (पिता से पहले मृत्यु मानी जाती है) — इनमें उत्तराधिकारी ने शासन किया।
+- पुत्र: [क्षेम सिंह](early-guhila-kshema-singh.md), [राहप](sisoda-rana-chiefs-rahapa.md) (सिसोदा राणा शाखा के संस्थापक), महानसिंह (पिता से पहले मृत्यु मानी जाती है) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
-- पूर्ववर्ती शासक: [विक्रम सिंह](early-guhila-vikrama-singh.md)
-- उत्तराधिकारी: [क्षेम सिंह](early-guhila-kshema-singh.md)
+- पूर्ववर्ती शासक: विक्रम सिंह
+- उत्तराधिकारी: क्षेम सिंह
 
 ## शासनकाल
 - कब से कब तक: 1158 ई. से 1168 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata", "https://en.wikip
 - राज्याभिषेक: अज्ञात
 
 ## क्या किया
-- उनके काल में वंश दो शाखाओं में बँटा: ज्येष्ठ रावल शाखा और कनिष्ठ राणा (सिसोदा) शाखा, जो पुत्र [राहप](sisoda-rana-chiefs-rahapa.md) से चली। 1151 ई. तक चित्तौड़ चौलुक्य [कुमारपाल](../../solanki/persons/kumarapala.md) के अधिकार में था।
+- उनके काल में वंश दो शाखाओं में बँटा: ज्येष्ठ रावल शाखा और कनिष्ठ राणा (सिसोदा) शाखा, जो पुत्र राहप से चली। 1151 ई. तक चित्तौड़ चौलुक्य [कुमारपाल](../../solanki/persons/kumarapala.md) के अधिकार में था।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

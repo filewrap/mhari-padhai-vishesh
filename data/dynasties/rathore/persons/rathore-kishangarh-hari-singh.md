@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang2.htm"]
 ---
 
-# हरि [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# हरि सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: अज्ञात।
-- पिता: [किशन सिंह](rathore-kishangarh-kishan-singh.md)।
+- पिता: किशन सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: अज्ञात।
 - पुत्र: कोई ज्ञात पुत्र नहीं।
 - पुत्री: कोई ज्ञात पुत्री नहीं।
-- पूर्ववर्ती शासक: [जग मल](rathore-kishangarh-jag-mal.md)।
-- उत्तराधिकारी: [रूप सिंह](rathore-kishangarh-roop-singh.md)।
+- पूर्ववर्ती शासक: जग मल।
+- उत्तराधिकारी: रूप सिंह।
 
 ये [किशन सिंह](rathore-kishangarh-kishan-singh.md) के सबसे छोटे पुत्र थे और भाई [जग मल](rathore-kishangarh-jag-mal.md) के बाद गद्दी पर बैठे। इन्होंने भतीजे [रूप सिंह](rathore-kishangarh-roop-singh.md) को गोद लिया।
 
@@ -58,7 +58,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-कंधार के अभियानों में मुगल सेना के साथ लड़े और 1643 ईस्वी में कंधार में मारे गए। इसके बाद गोद लिए भतीजे [रूप सिंह](rathore-kishangarh-roop-singh.md) गद्दी पर बैठे; संधि या कर का कोई उल्लेख नहीं है।
+कंधार के अभियानों में मुगल सेना के साथ लड़े और 1643 ईस्वी में कंधार में मारे गए। इसके बाद गोद लिए भतीजे रूप सिंह गद्दी पर बैठे; संधि या कर का कोई उल्लेख नहीं है।
 
 ## संरक्षण
 संरक्षण का प्रमाण नहीं मिला।

@@ -20,17 +20,17 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# [पृथ्वी सिंह](banswara-prithvi-singh.md)
+# पृथ्वी सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [प्रताप सिंह](banswara-pratap-singh.md)
+- पिता: प्रताप सिंह
 - माता: अज्ञात
-- पत्नी/पति: विजय कुंवरी (बीकानेर के कुंवर पदम [सिंह](early-guhila-simha.md) की पुत्री) सहित 9 पत्नियाँ
-- पुत्र: पहाड़ [सिंह](early-guhila-simha.md); [उम्मेद सिंह](banswara-umaid-singh.md); पदम सिंह; [कल्याण सिंह](../../rathore/persons/rathore-kishangarh-kalyan-singh.md); [गोपाल सिंह](pratapgarh-gopal-singh.md); गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md)
+- पत्नी/पति: विजय कुंवरी (बीकानेर के कुंवर पदम सिंह की पुत्री) सहित 9 पत्नियाँ
+- पुत्र: [पहाड़ सिंह](pratapgarh-pahar-singh-ruler-status-disputed.md); उम्मेद सिंह; पदम सिंह; [कल्याण सिंह](../../rathore/persons/rathore-kishangarh-kalyan-singh.md); [गोपाल सिंह](pratapgarh-gopal-singh.md); [गुमान सिंह](../../hada-chauhan/persons/kota-maharao-guman-singh.md)
 - पुत्री: कल्याण कुंवरी (विवाह अज्ञात); अनूप कुंवरी — विवाह जोधपुर के [महाराजा अजीत सिंह](../../rathore/persons/rathore-marwar-maharaja-ajit-singh.md) से; संतान व आगे का विवरण प्रमाण सहित नहीं मिला; पदम कुंवरी (विवाह अज्ञात); रतन कुंवरी (विवाह अज्ञात); सूरज कुंवरी (विवाह अज्ञात)
-- पूर्ववर्ती शासक: [प्रताप सिंह](banswara-pratap-singh.md)
+- पूर्ववर्ती शासक: प्रताप सिंह
 - उत्तराधिकारी: पहाड़ सिंह
 
 ## शासनकाल
@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- तीन पुत्र पहाड़ सिंह, [उम्मेद सिंह](banswara-umaid-singh.md) व [गोपाल सिंह](pratapgarh-gopal-singh.md) क्रमशः शासक बने। बहादुर शाह प्रथम (शाह आलम बहादुर शाह) के 1709 ई. के शाही फरमान से बसाड़ परगने की आय मिली; मनसब-वृद्धि और बाद के बादशाहों के फरमान भी मिले। अपने सिक्के ढालने के अधिकार का दावा असत्यापित है।
+- तीन पुत्र पहाड़ सिंह, उम्मेद सिंह व गोपाल सिंह क्रमशः शासक बने। [बहादुर शाह प्रथम](../../mughal/persons/bahadur-shah-i.md) ([शाह आलम](../../mughal/persons/shah-alam-ii.md) [बहादुर शाह](../../mughal/persons/bahadur-shah-i.md)) के 1709 ई. के शाही फरमान से बसाड़ परगने की आय मिली; मनसब-वृद्धि और बाद के बादशाहों के फरमान भी मिले। अपने सिक्के ढालने के अधिकार का दावा असत्यापित है।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

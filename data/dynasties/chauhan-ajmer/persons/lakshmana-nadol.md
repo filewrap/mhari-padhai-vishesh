@@ -20,10 +20,10 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wikipedia.org/wiki/Battle_of_Kasahrada", "https://en.wikipedia.org/wiki/Kelhanadeva", "https://en.wikipedia.org/wiki/Alhanadeva_Chahamana"]
 ---
 
-# लक्ष्मण ([राव लाखा](../../deora-chauhan/persons/lakha.md))
+# लक्ष्मण (राव लाखा)
 
 ## परिचय
-- बचपन का नाम: लाखा / लाखण
+- बचपन का नाम: [लाखा](../../deora-chauhan/persons/lakha.md) / लाखण
 - जन्म: अज्ञात
 - पिता: [वाक्पतिराज प्रथम](vakpatiraja-1.md) (शाकम्भरी)
 - माता: अज्ञात
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पुत्र: [शोभित](shobhita.md), [विग्रहपाल](vigrahapala.md)
 - पुत्री: प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: कोई नहीं, शाखा के संस्थापक
-- उत्तराधिकारी: [शोभित](shobhita.md)
+- उत्तराधिकारी: शोभित
 
 ## शासनकाल
 - कब से कब तक: लगभग 950 से 982 ई.
@@ -65,7 +65,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - शिलालेख: इनका पुत्र होना नाडोल अभिलेखों से ज्ञात है, शाकम्भरी अभिलेखों में उल्लेख नहीं।
 - प्रशासनिक परिवर्तन: नया राज्य गढ़ा।
 - दान: प्रमाण नहीं मिला।
-- पुत्रों में से राजा या प्रांत-शासक: [शोभित](shobhita.md), [विग्रहपाल](vigrahapala.md)
+- पुत्रों में से राजा या प्रांत-शासक: शोभित, विग्रहपाल
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला
 
 ## मृत्यु
@@ -73,7 +73,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - समाधि/छतरी: अज्ञात
 
 ## विवादित बातें और किंवदंतियां
-कुछ बाद के ग्रंथ पिता [सिंहराज](simharaja.md) बताते हैं, जो शिलालेख-वंशावली से मेल नहीं खाता। 12000 घोड़ों और केसर-जल की कथा तथा आशापुरा देवी की कथा किंवदंती है। सभी शासन-वर्ष लगभग के अनुमान हैं। सीधा एनसीईआरटी या राजस्थान बोर्ड पाठ इस व्यक्ति के लिए नहीं मिला, यह बात ईमानदारी से दर्ज है।
+कुछ बाद के ग्रंथ पिता सिंहराज बताते हैं, जो शिलालेख-वंशावली से मेल नहीं खाता। 12000 घोड़ों और केसर-जल की कथा तथा आशापुरा देवी की कथा किंवदंती है। सभी शासन-वर्ष लगभग के अनुमान हैं। सीधा एनसीईआरटी या राजस्थान बोर्ड पाठ इस व्यक्ति के लिए नहीं मिला, यह बात ईमानदारी से दर्ज है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Chahamanas_of_Naddula
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

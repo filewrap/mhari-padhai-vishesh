@@ -20,18 +20,18 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# [सिंह](early-guhila-simha.md)ा [सिंह](early-guhila-simha.md)
+# सिंहा सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [तेज सिंह](early-guhila-teja-singh.md)
+- पिता: तेज सिंह
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात (13 पत्नियाँ बताई गई हैं)
 - पुत्र: [जसवंत सिंह](pratapgarh-jaswant-singh.md); जगन्नाथ सिंह; महाव सिंह
 - पुत्री: सदा कुंवरी (विवाह अज्ञात); राज कुंवरी (विवाह अज्ञात)
 - पूर्ववर्ती शासक: [भानु सिंह](pratapgarh-bhanu-singh.md) (बड़ा भाई)
-- उत्तराधिकारी: [जसवंत सिंह](pratapgarh-jaswant-singh.md)
+- उत्तराधिकारी: जसवंत सिंह
 
 ## शासनकाल
 - कब से कब तक: 1597 ई. से 1628 ई. तक

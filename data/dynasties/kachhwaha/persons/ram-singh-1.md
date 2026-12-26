@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.org/wiki/Jai_Singh_I"]
 ---
 
-# [राम](../../solanki/persons/rama-vaghela.md) सिंह प्रथम
+# राम सिंह प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.or
 - पिता: [मिर्ज़ा राजा जय सिंह प्रथम](jai-singh-1.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md) (पिता से पहले मृत्यु; [बिशन सिंह](bishan-singh.md) के पिता)
+- पुत्र: किशन सिंह (पिता से पहले मृत्यु; [बिशन सिंह](bishan-singh.md) के पिता)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [मिर्ज़ा राजा जय सिंह प्रथम](jai-singh-1.md)
-- उत्तराधिकारी: [बिशन सिंह](bishan-singh.md) (पौत्र)
+- पूर्ववर्ती शासक: मिर्ज़ा राजा जय सिंह प्रथम
+- उत्तराधिकारी: बिशन सिंह (पौत्र)
 
 ## शासनकाल
 - कब से कब तक: 1667 से 1688 तक
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Jaipur_State", "https://en.wikipedia.or
 ## क्या किया
 - पिता के बाद राजा बने, परंतु शिवाजी के भागने के आरोप से औरंगजेब ने जागीर छीनी।
 - क्षमा के बाद असम अभियान पर भेजे गए।
-- पुत्र [किशन सिंह](../../jat-houses/persons/kishan-singh-bharatpur.md) शासक नहीं बने; पौत्र [बिशन सिंह](bishan-singh.md) शासक बने।
+- पुत्र किशन सिंह शासक नहीं बने; पौत्र बिशन सिंह शासक बने।
 
 ## निर्माण कार्य
 - महल: निश्चित निर्माण प्रमाण नहीं मिला

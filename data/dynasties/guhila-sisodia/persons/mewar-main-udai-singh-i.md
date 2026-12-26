@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Rana_Kumbha", "https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhistory.in/dynasties/guhila-sisodia/"]
 ---
 
-# [उदय सिंह प्रथम](banswara-udai-singh-i.md)
+# उदय सिंह प्रथम
 
 ## परिचय
 - बचपन का नाम: ऊदा — प्रचलित नाम ऊदा; 'हत्यारा' उपनाम पिता-हत्या के कारण
 - जन्म: अज्ञात
 - पिता: [राणा कुंभा](mewar-main-rana-kumbha.md)
-- माता: अज्ञात (कुंभा की रानियों में से एक)
+- माता: अज्ञात ([कुंभा](mewar-main-rana-kumbha.md) की रानियों में से एक)
 - पत्नी/पति: अज्ञात
 - पुत्र: अज्ञात
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [राणा कुंभा](mewar-main-rana-kumbha.md) (mewar-main-rana-kumbha)
+- पूर्ववर्ती शासक: राणा कुंभा (mewar-main-rana-kumbha)
 - उत्तराधिकारी: [राणा रायमल](mewar-main-rana-raimal.md) (mewar-main-rana-raimal)
 
 ## शासनकाल

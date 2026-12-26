@@ -20,7 +20,7 @@ verified: true
 sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/inscriptions/epigraphica_indica/vol30_1953-1954/appendix28.html"]
 ---
 
-# जय[सिंह](early-guhila-simha.md)
+# जयसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,12 +28,12 @@ sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/
 - पिता: [भीमसिंह](sisoda-rana-chiefs-bhimasimha.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [लक्ष्मण [सिंह](early-guhila-simha.md) (सिसोदा)](sisoda-rana-chiefs-lakshman-singh-of-sisoda.md)
+- पुत्र: [लक्ष्मण सिंह (सिसोदा)](sisoda-rana-chiefs-lakshman-singh-of-sisoda.md)
 - पुत्री: अज्ञात (प्रमाण नहीं मिला)
-- पूर्ववर्ती शासक: [भीमसिंह](sisoda-rana-chiefs-bhimasimha.md)
-- उत्तराधिकारी: [लक्ष्मण सिंह](banswara-lakshman-singh.md) (सिसोदा)
+- पूर्ववर्ती शासक: भीमसिंह
+- उत्तराधिकारी: लक्ष्मण सिंह (सिसोदा)
 
-भीमसिंह के पुत्र (सदड़ी क्रम में [भुवनसिंह](sisoda-rana-chiefs-bhuvanasimha.md) के पुत्र) और सिसोदा राणा शाखा के प्रमुख। [लक्ष्मण सिंह](banswara-lakshman-singh.md) के पिता हैं।
+भीमसिंह के पुत्र (सदड़ी क्रम में [भुवनसिंह](sisoda-rana-chiefs-bhuvanasimha.md) के पुत्र) और सिसोदा राणा शाखा के प्रमुख। लक्ष्मण सिंह के पिता हैं।
 
 ## शासनकाल
 - कब से कब तक: अज्ञात (सिसोदा राणा प्रमुखों के शासन-वर्ष विश्वसनीय रूप से ज्ञात नहीं हैं; शाखा का काल लगभग 1158-1303 ई. माना जाता है)
@@ -75,7 +75,7 @@ sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/
 - समाधि/छतरी: प्रमाण नहीं मिला
 
 ## विवादित बातें और किंवदंतियां
-पिता के विषय में मतभेद है: राजप्रशस्ति-क्रम में भीमसिंह, सदड़ी शिलालेख में [भुवनसिंह](sisoda-rana-chiefs-bhuvanasimha.md)।
+पिता के विषय में मतभेद है: राजप्रशस्ति-क्रम में भीमसिंह, सदड़ी शिलालेख में भुवनसिंह।
 
 ## स्रोत
 - https://jainqq.org/explore/032584/441

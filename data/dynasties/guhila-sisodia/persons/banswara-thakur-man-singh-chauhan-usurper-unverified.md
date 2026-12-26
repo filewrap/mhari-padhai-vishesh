@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Banswara_State", "https://rajputs.net/view/banswara", "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BD%D1%81%D0%B2%D0%B0%D1%80%D0%B0_(%D0%BA%D0%BD%D1%8F%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%BE)"]
 ---
 
-# ठाकुर [मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) चौहान (अपहर्ता, असत्यापित)
+# ठाकुर मान सिंह चौहान (अपहर्ता, असत्यापित)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Banswara_State", "https://rajputs.net/v
 - पत्नी/पति: अज्ञात
 - पुत्र: अज्ञात — इनमें शासक बनने वाले उत्तराधिकारी खंड में दिए हैं, शेष का शासक बनना प्रमाणित नहीं।
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: मान [सिंह](early-guhila-simha.md) (विवादित)
-- उत्तराधिकारी: [अगर [सिंह](early-guhila-simha.md) / उग्रसेन](banswara-agar-singh-ugra-sen.md)
+- पूर्ववर्ती शासक: [मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) (विवादित)
+- उत्तराधिकारी: [अगर सिंह / उग्रसेन](banswara-agar-singh-ugra-sen.md)
 - टिप्पणी: ओझा का बाँसवाड़ा राज्य का इतिहास मूल पाठ से पढ़ा गया (archive.org DLI 2015.545655): मान सिंह (1579–1583) व ठाकुर मान सिंह चौहान वास्तविक, खानदेव व कल्याण वास्तविक परंतु शासक नहीं; आधिकारिक सूची में लोप दर्ज है। बाँसवाड़ा 24 प्रविष्टियाँ / 22 गद्दीधारी। एनसीईआरटी/राजस्थान बोर्ड का मूल पाठ खुला उपलब्ध नहीं हुआ, इसलिए उपलब्ध न होना दर्ज है।
 
 ## शासनकाल

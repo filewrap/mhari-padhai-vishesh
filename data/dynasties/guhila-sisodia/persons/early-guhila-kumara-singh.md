@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 ---
 
-# कुमार [सिंह](early-guhila-simha.md)
+# कुमार सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - पुत्र: [मथन सिंह](early-guhila-mathana-singh.md) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
 - पूर्ववर्ती शासक: [सामन्त सिंह](early-guhila-samanta-singh.md)
-- उत्तराधिकारी: [मथन सिंह](early-guhila-mathana-singh.md)
+- उत्तराधिकारी: मथन सिंह
 
 ## शासनकाल
 - कब से कब तक: 1179 ई. से 1191 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - राज्याभिषेक: अज्ञात
 
 ## क्या किया
-- बड़े भाई [सामन्त सिंह](early-guhila-samanta-singh.md) के निष्कासन के बाद लगभग 1182 ई. तक पैतृक राज्य वापस पाया।
+- बड़े भाई सामन्त सिंह के निष्कासन के बाद लगभग 1182 ई. तक पैतृक राज्य वापस पाया।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

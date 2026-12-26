@@ -31,8 +31,8 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 - पुत्र: [जगत सिंह प्रथम](mewar-main-jagat-singh-i.md) (शासक बना); गरिब दास; अन्य पुत्र
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [अमर सिंह प्रथम](mewar-main-amar-singh-i.md) (mewar-main-amar-singh-i)
-- उत्तराधिकारी: [जगत सिंह प्रथम](mewar-main-jagat-singh-i.md) (mewar-main-jagat-singh-i)
+- पूर्ववर्ती शासक: अमर सिंह प्रथम (mewar-main-amar-singh-i)
+- उत्तराधिकारी: जगत सिंह प्रथम (mewar-main-jagat-singh-i)
 
 ## शासनकाल
 - कब से कब तक: 1620 ई. से 1628 ई. तक

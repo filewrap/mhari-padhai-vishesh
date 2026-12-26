@@ -20,20 +20,20 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm", "https://rajputs.net/view/kishangarh"]
 ---
 
-# बिरद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# बिरद सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: जून 1727 ईस्वी, रूपनगर; 1737 ईस्वी भी मिलता है।
-- पिता: [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md)।
+- पिता: बहादुर सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: रतन कँवर सिसोदिनी (शाहपुरा)।
-- पुत्र: [प्रताप सिंह](rathore-kishangarh-pratap-singh.md)।
+- पुत्र: प्रताप सिंह।
 - पुत्री: अज्ञात नाम की पुत्री (मेवाड़), अज्ञात नाम की पुत्री (बूंदी), स्वरूप कँवर।
-- पूर्ववर्ती शासक: [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md)।
-- उत्तराधिकारी: [प्रताप सिंह](rathore-kishangarh-pratap-singh.md)।
+- पूर्ववर्ती शासक: बहादुर सिंह।
+- उत्तराधिकारी: प्रताप सिंह।
 
-ये [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) के ज्येष्ठ पुत्र थे। पुत्र [प्रताप सिंह](rathore-kishangarh-pratap-singh.md) शासक हुए। एक पुत्री का विवाह 1777 ईस्वी में मेवाड़ के [हमीर सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-hamir-singh-ii.md) से हुआ और संतान नहीं हुई; दूसरी का विवाह 1773 ईस्वी में बूंदी के अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) से हुआ और संतान हुई; स्वरूप कँवर का विवाह प्रतापगढ़ के [सावंत सिंह](rathore-kishangarh-sawant-singh.md) से हुआ और संतान हुई, जिनके नाम यहाँ नहीं मिले।
+ये [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) के ज्येष्ठ पुत्र थे। पुत्र [प्रताप सिंह](rathore-kishangarh-pratap-singh.md) शासक हुए। एक पुत्री का विवाह 1777 ईस्वी में मेवाड़ के [हमीर सिंह द्वितीय](../../guhila-sisodia/persons/mewar-main-hamir-singh-ii.md) से हुआ और संतान नहीं हुई; दूसरी का विवाह 1773 ईस्वी में बूंदी के अजीत सिंह से हुआ और संतान हुई; स्वरूप कँवर का विवाह प्रतापगढ़ के [सावंत सिंह](rathore-kishangarh-sawant-singh.md) से हुआ और संतान हुई, जिनके नाम यहाँ नहीं मिले।
 
 ## शासनकाल
 - कब से कब तक: 1781 से 1788 ईस्वी।
@@ -44,7 +44,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 ## क्या किया
 - पिता के अंतिम वर्षों में संरक्षक और प्रशासक रहे।
 - 1781 ईस्वी में गद्दी पर बैठकर राज्य की स्थिति स्थिर की बताई गई है।
-- 1786 ईस्वी में कार्यभार पुत्र [प्रताप सिंह](rathore-kishangarh-pratap-singh.md) को देकर वृंदावन चले गए, उपाधि बनाए रखी।
+- 1786 ईस्वी में कार्यभार पुत्र प्रताप सिंह को देकर वृंदावन चले गए, उपाधि बनाए रखी।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

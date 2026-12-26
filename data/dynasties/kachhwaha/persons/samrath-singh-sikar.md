@@ -19,7 +19,7 @@ successor: "राव नाहर सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Samrath_Singh_of_Sikar", "https://rajputs.net/view/sikar", "https://www.sikaronline.in/guide/history-of-sikar"]
 ---
-# राव समरथ [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राव समरथ सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -27,20 +27,20 @@ sources: ["https://en.wikipedia.org/wiki/Samrath_Singh_of_Sikar", "https://rajpu
 - पिता: [राव शिव सिंह](shiv-singh-sikar.md)
 - माता: रानी मेड़तणीजी (मारोठ)
 - पत्नी/पति: विवाह का प्रमाण है, नाम अज्ञात
-- पुत्र: [नाहर सिंह](../../guhila-sisodia/persons/shahpura-nahar-singh.md), गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) और [बाघ सिंह](../../guhila-sisodia/persons/pratapgarh-bagh-singh.md)
+- पुत्र: [नाहर सिंह](../../guhila-sisodia/persons/shahpura-nahar-singh.md), [गुमान सिंह](../../hada-chauhan/persons/kota-maharao-guman-singh.md) और [बाघ सिंह](../../guhila-sisodia/persons/pratapgarh-bagh-singh.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव शिव सिंह](shiv-singh-sikar.md)
+- पूर्ववर्ती शासक: राव शिव सिंह
 - उत्तराधिकारी: [राव नाहर सिंह](nahar-singh-sikar.md)
 
 ## शासनकाल
 - कब से कब तक: 1748 से 1754 ई.
 - कुल कितने वर्ष: लगभग 6 वर्ष
 - राजधानी: सीकर
-- राज्याभिषेक: 1748 ई. में स्वयं को सीकर का राव घोषित किया; पिता ने [ईश्वरी सिंह](ishwari-singh.md) की उपस्थिति में इन्हें उत्तराधिकार से वंचित कर चांद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) को उत्तराधिकारी बनाया कहा जाता है, इसलिए अधिकार विवादित रहा
+- राज्याभिषेक: 1748 ई. में स्वयं को सीकर का राव घोषित किया; पिता ने [ईश्वरी सिंह](ishwari-singh.md) की उपस्थिति में इन्हें उत्तराधिकार से वंचित कर चांद सिंह को उत्तराधिकारी बनाया कहा जाता है, इसलिए अधिकार विवादित रहा
 
 ## क्या किया
 - विवादित उत्तराधिकार के बीच सीकर पर अधिकार बनाए रखा।
-- [ईश्वरी सिंह](ishwari-singh.md) के साथ मेड़ता अभियान में सेना लेकर गए कहा जाता है।
+- ईश्वरी सिंह के साथ मेड़ता अभियान में सेना लेकर गए कहा जाता है।
 - इनके विषय में विवरण कम है, यह स्पष्ट दर्ज है।
 
 ## निर्माण कार्य
@@ -66,7 +66,7 @@ sources: ["https://en.wikipedia.org/wiki/Samrath_Singh_of_Sikar", "https://rajpu
 - शिलालेख: अज्ञात; प्रमाण नहीं मिला।
 - प्रशासनिक परिवर्तन: उत्तराधिकार विवाद से प्रशासन अस्थिर रहा।
 - दान: अज्ञात।
-- पुत्रों में से राजा या ठिकानेदार: [नाहर सिंह](../../guhila-sisodia/persons/shahpura-nahar-singh.md) सीकर के राव बने; गु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) मुगलूणा और [बाघ सिंह](../../guhila-sisodia/persons/pratapgarh-bagh-singh.md) कूदण से जुड़े।
+- पुत्रों में से राजा या ठिकानेदार: नाहर सिंह सीकर के राव बने; गुमान सिंह मुगलूणा और बाघ सिंह कूदण से जुड़े।
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला।
 
 ## मृत्यु

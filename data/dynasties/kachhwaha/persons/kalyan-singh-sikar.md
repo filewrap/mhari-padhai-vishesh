@@ -19,17 +19,17 @@ successor: "राव राजा बिक्रम सिंह (दत्त
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Kalyan_Singh_of_Sikar", "https://rajputs.net/view/sikar", "https://api.parliament.uk/historic-hansard/commons/1938/jul/07/india-dispute-sikar-and-jaipur"]
 ---
-# राव राजा [कल्याण सिंह](../../rathore/persons/rathore-kishangarh-kalyan-singh.md)
+# राव राजा कल्याण सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: 20 जून 1886 ई., दीपपुरा; कुछ विवरण 1880 ई. देते हैं
-- पिता: ठाकुर दलीप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (दीपपुरा)
+- पिता: ठाकुर [दलीप](../../rathore/persons/rathore-bikaner-raja-dalpat-singh.md) सिंह (दीपपुरा)
 - माता: अज्ञात
 - पत्नी/पति: सिराणा के ठाकुर [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) की पुत्री, नाम अज्ञात
-- पुत्र: नारायण [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) बचपन में मरे, हरदयाल सिंह पिता से पहले मरे, बिक्रम सिंह दत्तक पुत्र बने
+- पुत्र: नारायण सिंह बचपन में मरे, हरदयाल सिंह पिता से पहले मरे, बिक्रम सिंह दत्तक पुत्र बने
 - पुत्री: फूल कंवर और नाम अज्ञात कंवर
-- पूर्ववर्ती शासक: [राव राजा सर [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) बहादुर](madho-singh-sikar.md) (चाचा)
+- पूर्ववर्ती शासक: [राव राजा सर माधो सिंह बहादुर](madho-singh-sikar.md) (चाचा)
 - उत्तराधिकारी: राव राजा बिक्रम सिंह (दत्तक पुत्र, उपाधि में)
 
 ## शासनकाल

@@ -19,7 +19,7 @@ successor: "राव चूंडा"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Rathore_dynasty", "https://archive.org/stream/in.ernet.dli.2015.127241/2015.127241.Clories-Of-Marwar-Amp-The-Glorious-Rathors_djvu.txt", "https://www.royalark.net/India/jodhpur2.htm", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
-# राव [वीरमदेव](../../songara-chauhan/persons/viramadeva.md)
+# राव वीरमदेव
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -27,12 +27,12 @@ sources: ["https://en.wikipedia.org/wiki/Rathore_dynasty", "https://archive.org/
 - पिता: [राव सलखा](rathore-marwar-rao-salkha.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) (विजय), [राव चूंडा](rathore-marwar-rao-chunda.md)
+- पुत्र: जय सिंह (विजय), [राव चूंडा](rathore-marwar-rao-chunda.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव सलखा](rathore-marwar-rao-salkha.md)
-- उत्तराधिकारी: [राव चूंडा](rathore-marwar-rao-chunda.md)
+- पूर्ववर्ती शासक: राव सलखा
+- उत्तराधिकारी: राव चूंडा
 
-[राव सलखा](rathore-marwar-rao-salkha.md) के तृतीय पुत्र, बीरम भी कहलाते हैं। बड़े भाई मल्लिनाथ से मतभेद के कारण जोहियावाटी जाना पड़ा और जोहियों से लड़ते हुए मारे गए। पुत्र चूंडा ने आगे मंडोर पाकर राठौड़ शक्ति दृढ़ की।
+राव सलखा के तृतीय पुत्र, बीरम भी कहलाते हैं। बड़े भाई मल्लिनाथ से मतभेद के कारण जोहियावाटी जाना पड़ा और जोहियों से लड़ते हुए मारे गए। पुत्र [चूंडा](rathore-marwar-rao-chunda.md) ने आगे मंडोर पाकर राठौड़ शक्ति दृढ़ की।
 
 ## शासनकाल
 - कब से कब तक: अज्ञात से 1383 ईस्वी
@@ -58,7 +58,7 @@ sources: ["https://en.wikipedia.org/wiki/Rathore_dynasty", "https://archive.org/
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-- जोहियों से, जोहियावाटी में, 1383 ईस्वी — लड़ते हुए मृत्यु हुई; युद्ध के बाद इनकी जागीर छिन गई और छोटे पुत्र [राव चूंडा](rathore-marwar-rao-chunda.md) को चाचा मल्लिनाथ/चारण अल्हाजी के आश्रय में रहना पड़ा।
+- जोहियों से, जोहियावाटी में, 1383 ईस्वी — लड़ते हुए मृत्यु हुई; युद्ध के बाद इनकी जागीर छिन गई और छोटे पुत्र राव चूंडा को चाचा मल्लिनाथ/चारण अल्हाजी के आश्रय में रहना पड़ा।
 - भाई मल्लिनाथ से मतभेद/संघर्ष, खेड़ क्षेत्र में, वर्ष अज्ञात — परंपरा में भाई से रक्तपात और अधिकार-त्याग की कथाएं मिलती हैं; संधि का प्रमाण नहीं मिला और [वीरमदेव](../../songara-chauhan/persons/viramadeva.md) को क्षेत्र छोड़ना पड़ा।
 
 ## संरक्षण
@@ -75,8 +75,8 @@ sources: ["https://en.wikipedia.org/wiki/Rathore_dynasty", "https://archive.org/
 - समाधि/छतरी: ऊपर मृत्यु-विवरण में दिया गया है; जहां प्रमाण नहीं मिला, वहां स्पष्ट लिखा गया है।
 
 ## विवादित बातें और किंवदंतियां
-- नाम [वीरमदेव](../../songara-chauhan/persons/viramadeva.md), बीरम और विक्रमदेव रूपों में मिलता है।
-- चूंडा ज्येष्ठ पुत्र थे या द्वितीय पुत्र, और भाई का नाम [जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) था या विजय, इस पर भेद है।
+- नाम वीरमदेव, बीरम और विक्रमदेव रूपों में मिलता है।
+- चूंडा ज्येष्ठ पुत्र थे या द्वितीय पुत्र, और भाई का नाम जय सिंह था या विजय, इस पर भेद है।
 - शासन-आरंभ अज्ञात है।
 
 ## स्रोत

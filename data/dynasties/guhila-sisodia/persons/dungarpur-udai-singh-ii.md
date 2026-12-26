@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur", "https://en.wikipedia.org/wiki/Udai_Singh_II_of_Dungarpur", "https://en.wikipedia.org/wiki/Udai_Bilas_Palace", "https://censusindia.gov.in/nada/index.php/catalog/1047/download/3202/DH_2011_0826_PART_B_DCHB_DUNGARPUR.pdf"]
 ---
 
-# [उदय सिंह द्वितीय](banswara-udai-singh-ii.md)
+# उदय सिंह द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: 22 मई 1839 ई., साबली
 - पिता: [जसवंत सिंह](pratapgarh-jaswant-singh.md) (साबली, जैविक पिता); [दलपत सिंह](pratapgarh-dalpat-singh.md) (दत्तक पिता)
 - माता: अज्ञात
-- पत्नी/पति: उम्मेद कंवर (सिरोही के महा[राव शिव सिंह](../../kachhwaha/persons/shiv-singh-sikar.md) की पुत्री), शिव कंवर (मोटागांव, बाँसवाड़ा)
+- पत्नी/पति: उम्मेद कंवर (सिरोही के महाराव [शिव सिंह](dungarpur-shiv-singh.md) की पुत्री), शिव कंवर (मोटागांव, बाँसवाड़ा)
 - पुत्र: [खुमान सिंह](dungarpur-khuman-singh.md) (युवराज, पिता से पहले मृत्यु)
 - पुत्री: शृंगार कंवर
   - पुत्रियों के विवाह और आगे का परिणाम: शृंगार कंवर का विवाह जैसलमेर के महारावल [बैरीसाल](dungarpur-bairisal.md) से हुआ; संतान का स्पष्ट प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [जसवंत सिंह द्वितीय](dungarpur-jaswant-singh-ii.md) (dungarpur-jaswant-singh-ii; बीच में दलपत [सिंह](early-guhila-simha.md) संरक्षक, 1825-1852 ई.)
+- पूर्ववर्ती शासक: [जसवंत सिंह द्वितीय](dungarpur-jaswant-singh-ii.md) (dungarpur-jaswant-singh-ii; बीच में दलपत सिंह संरक्षक, 1825-1852 ई.)
 - उत्तराधिकारी: [विजय सिंह](dungarpur-bijai-singh.md) (dungarpur-bijai-singh)
 
 ## शासनकाल
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- साबली शाखा से दत्तक उत्तराधिकारी चुने गए; अल्पवयस्कता में संरक्षक रहे, 1857 ई. के आसपास पूर्ण शक्तियाँ मिलीं। कला-साहित्य के संरक्षक कहे जाते हैं। पुत्र खु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) शासक नहीं बन सके; पौत्र वि[जय सिंह](banswara-jai-singh.md) उत्तराधिकारी बने। पुत्री शृंगार कंवर का विवाह जैसलमेर के महारावल [बैरीसाल](dungarpur-bairisal.md) से हुआ; संतान का स्पष्ट प्रमाण नहीं मिला।
+- साबली शाखा से दत्तक उत्तराधिकारी चुने गए; अल्पवयस्कता में संरक्षक रहे, 1857 ई. के आसपास पूर्ण शक्तियाँ मिलीं। कला-साहित्य के संरक्षक कहे जाते हैं। पुत्र खुमान सिंह शासक नहीं बन सके; पौत्र विजय सिंह उत्तराधिकारी बने। पुत्री शृंगार कंवर का विवाह जैसलमेर के महारावल बैरीसाल से हुआ; संतान का स्पष्ट प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: उदय बिलास महल, 19वीं शताब्दी के मध्य में, गैब सागर किनारे; परेवा पत्थर का भाग प्रसिद्ध है।

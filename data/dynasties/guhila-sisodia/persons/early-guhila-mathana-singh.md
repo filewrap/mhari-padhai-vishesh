@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 ---
 
-# मथन [सिंह](early-guhila-simha.md)
+# मथन सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - पत्नी/पति: अज्ञात
 - पुत्र: [पद्म सिंह](early-guhila-padma-singh.md) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
-- पूर्ववर्ती शासक: [कुमार सिंह](early-guhila-kumara-singh.md)
-- उत्तराधिकारी: [पद्म सिंह](early-guhila-padma-singh.md)
+- पूर्ववर्ती शासक: कुमार सिंह
+- उत्तराधिकारी: पद्म सिंह
 
 ## शासनकाल
 - कब से कब तक: 1191 ई. से 1211 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)
@@ -71,7 +71,7 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - समाधि/छतरी: प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-कुंभलगढ़ शिलालेख में नाम महान[सिंह](early-guhila-simha.md) मिलता है।
+कुंभलगढ़ शिलालेख में नाम महानसिंह मिलता है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Guhilas_of_Medapata

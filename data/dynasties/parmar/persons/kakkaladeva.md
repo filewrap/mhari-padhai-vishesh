@@ -19,7 +19,7 @@ successor: "विक्रमसिंह प्रथम"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://indike.org/pramana/inp.epigraphy.central.paramara.fragmentary-grant-of-paramaras-of-abu"]
 ---
-# [कक्क](../../gurjara-pratihara/persons/kakka.md)लदेव
+# कक्कलदेव
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -29,8 +29,8 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 - पत्नी/पति: अज्ञात
 - पुत्र: [विक्रमसिंह प्रथम](vikramasimha-1.md)
 - पुत्री: अज्ञात (विवाह का प्रमाण नहीं मिला)
-- पूर्ववर्ती शासक: [कृष्णदेव](krishnadeva-abu.md)
-- उत्तराधिकारी: [विक्रमसिंह प्रथम](vikramasimha-1.md)
+- पूर्ववर्ती शासक: कृष्णदेव
+- उत्तराधिकारी: विक्रमसिंह प्रथम
 
 ## शासनकाल
 - कब से कब तक: लगभग 1090 से लगभग 1115 ई. तक
@@ -39,7 +39,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 - राज्याभिषेक: ठीक वर्ष और विधि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- [कृष्णदेव](krishnadeva-abu.md) के पुत्र। पुत्र [विक्रमसिंह प्रथम](vikramasimha-1.md) राजा बना। पुत्रियों के विवाह का प्रमाण नहीं मिला।
+- कृष्णदेव के पुत्र। पुत्र विक्रमसिंह प्रथम राजा बना। पुत्रियों के विवाह का प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -61,7 +61,7 @@ sources: ["https://en.wikipedia.org/wiki/Paramaras_of_Chandravati", "https://ind
 
 ## अन्य संबंधित बातें
 - सिक्के: इनके नाम के सिक्कों का प्रमाण नहीं मिला।
-- शिलालेख: रोहेड़ा वंशावली में काकलदेव/[कक्क](../../gurjara-pratihara/persons/kakka.md)लदेव नाम; समकालीन अभिलेख नहीं मिला।
+- शिलालेख: रोहेड़ा वंशावली में काकलदेव/कक्कलदेव नाम; समकालीन अभिलेख नहीं मिला।
 - प्रशासनिक परिवर्तन: प्रमाण नहीं मिला।
 - दान: ऊपर शिलालेख/संरक्षण में दर्ज दान के अलावा अलग प्रमाण नहीं मिला।
 

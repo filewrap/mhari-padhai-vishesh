@@ -25,13 +25,13 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalar
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: अज्ञात।
-- पिता: [किशन सिंह](rathore-kishangarh-kishan-singh.md)।
+- पिता: किशन सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: भावला देई, सुहागा देई सिसोदिनी, नारुकी महारानी।
 - पुत्र: कोई ज्ञात पुत्र नहीं।
 - पुत्री: कोई ज्ञात पुत्री नहीं।
-- पूर्ववर्ती शासक: [सहस मल](rathore-kishangarh-sahas-mal.md)।
-- उत्तराधिकारी: [हरि सिंह](rathore-kishangarh-hari-singh.md)।
+- पूर्ववर्ती शासक: सहस मल।
+- उत्तराधिकारी: हरि सिंह।
 
 ये [किशन सिंह](rathore-kishangarh-kishan-singh.md) के दूसरे पुत्र थे और बड़े भाई [सहस मल](rathore-kishangarh-sahas-mal.md) के बाद गद्दी पर बैठे।
 

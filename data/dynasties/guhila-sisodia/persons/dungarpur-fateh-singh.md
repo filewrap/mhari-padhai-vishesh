@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# फतेह [सिंह](early-guhila-simha.md)
+# फतेह सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,8 +31,8 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: [जसवंत सिंह द्वितीय](dungarpur-jaswant-singh-ii.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [बैरीसाल](dungarpur-bairisal.md) (dungarpur-bairisal)
-- उत्तराधिकारी: [जसवंत सिंह द्वितीय](dungarpur-jaswant-singh-ii.md) (dungarpur-jaswant-singh-ii)
+- पूर्ववर्ती शासक: बैरीसाल (dungarpur-bairisal)
+- उत्तराधिकारी: जसवंत सिंह द्वितीय (dungarpur-jaswant-singh-ii)
 
 ## शासनकाल
 - कब से कब तक: 1789 ई. से 1808 ई. तक

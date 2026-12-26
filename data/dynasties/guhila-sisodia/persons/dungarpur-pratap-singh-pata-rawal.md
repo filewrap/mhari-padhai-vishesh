@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# [प्रताप सिंह](banswara-pratap-singh.md) (पाता रावल)
+# प्रताप सिंह (पाता रावल)
 
 ## परिचय
 - बचपन का नाम: पाता रावल (उपनाम)
@@ -31,8 +31,8 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: [गोपीनाथ](dungarpur-gopinath.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [कान्हड़देव](dungarpur-kanhad-deo.md) (dungarpur-kanhad-deo)
-- उत्तराधिकारी: [गोपीनाथ](dungarpur-gopinath.md) (dungarpur-gopinath)
+- पूर्ववर्ती शासक: कान्हड़देव (dungarpur-kanhad-deo)
+- उत्तराधिकारी: गोपीनाथ (dungarpur-gopinath)
 
 ## शासनकाल
 - कब से कब तक: 1403 ई. से 1423 ई. तक

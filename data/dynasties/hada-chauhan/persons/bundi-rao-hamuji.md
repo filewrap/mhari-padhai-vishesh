@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव वीरसिंह](bundi-rao-birsingh.md), राव लल्ला
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव नापूजी](bundi-rao-napuji.md)
-- उत्तराधिकारी: [राव वीरसिंह](bundi-rao-birsingh.md)
+- पूर्ववर्ती शासक: राव नापूजी
+- उत्तराधिकारी: राव वीरसिंह
 
 ## शासनकाल
 - कब से कब तक: 1384 से 1400 तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - बूँदी के तीसरे राव रहे; विस्तृत कार्यों का प्रमाण नहीं मिला।
-- पुत्र वीर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) शासक बने।
+- पुत्र वीरसिंह शासक बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

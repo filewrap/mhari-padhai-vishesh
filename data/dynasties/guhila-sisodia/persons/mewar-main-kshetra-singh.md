@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhistory.in/dynasties/guhila-sisodia/", "https://www.bharatsangraha.com/regions/mewar/history"]
 ---
 
-# क्षेत्र [सिंह](early-guhila-simha.md)
+# क्षेत्र सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
@@ -31,8 +31,8 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 - पुत्र: [लाखा सिंह](mewar-main-lakha-singh.md) (शासक बना)
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [हम्मीर सिंह](mewar-main-hammir-singh.md) (mewar-main-hammir-singh)
-- उत्तराधिकारी: [लाखा सिंह](mewar-main-lakha-singh.md) (mewar-main-lakha-singh)
+- पूर्ववर्ती शासक: हम्मीर सिंह (mewar-main-hammir-singh)
+- उत्तराधिकारी: लाखा सिंह (mewar-main-lakha-singh)
 
 ## शासनकाल
 - कब से कब तक: 1364 ई. से 1382 ई. तक

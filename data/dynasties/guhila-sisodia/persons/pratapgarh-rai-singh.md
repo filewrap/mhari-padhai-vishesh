@@ -20,7 +20,7 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# राय [सिंह](early-guhila-simha.md)
+# राय सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - पिता: [बाघ सिंह](pratapgarh-bagh-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [विक्रम [सिंह](early-guhila-simha.md) बीका](pratapgarh-vikram-singh-bika.md); [उदयकरण](../../kachhwaha/persons/udaikaran.md) सिंह; [आसकरण सिंह](dungarpur-askaran-singh.md); पूर्णमल सिंह
+- पुत्र: [विक्रम सिंह बीका](pratapgarh-vikram-singh-bika.md); [उदयकरण](../../kachhwaha/persons/udaikaran.md) सिंह; [आसकरण सिंह](dungarpur-askaran-singh.md); पूर्णमल सिंह
 - पुत्री: किशन कुंवरी (विवाह अज्ञात)
-- पूर्ववर्ती शासक: [बाघ सिंह](pratapgarh-bagh-singh.md)
-- उत्तराधिकारी: [विक्रम सिंह](early-guhila-vikrama-singh.md) बीका
+- पूर्ववर्ती शासक: बाघ सिंह
+- उत्तराधिकारी: विक्रम सिंह बीका
 
 ## शासनकाल
 - कब से कब तक: 1535 ई. से 1552 ई. तक
@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- पुत्र [विक्रम सिंह बीका](pratapgarh-vikram-singh-bika.md) शासक बना। अन्य कार्यों का विस्तृत प्रमाण नहीं मिला।
+- पुत्र विक्रम सिंह बीका शासक बना। अन्य कार्यों का विस्तृत प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

@@ -19,18 +19,18 @@ successor: "राजा बख्तावर सिंह"
 verified: true
 sources: ["https://rajputs.net/view/khetri", "https://www.scribd.com/document/758650414/Studies-in-Indian-History-R-K-Gupta-S-R-Bakshi-Rajasthan-Through-the-Ages-Rajput-Chivalry-and-Martyrdom-3-2008-Sarup-Sons", "https://archive.org/stream/in.ernet.dli.2015.16991/2015.16991.The-Imperial-Gazetteer-Of-India-Vol-xvi_djvu.txt", "https://archive.org/stream/in.ernet.dli.2015.274690/2015.274690.A-Collection_djvu.txt", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-3-of-3-or-the-central/chapter-9/"]
 ---
-# राजा अभय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राजा अभय सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला।
 - जन्म: 1769 में, वंशावली के अनुसार।
-- पिता: [राजा बाघ सिंह](bagh-singh-khetri.md)।
+- पिता: राजा बाघ सिंह।
 - माता: रानी मेरतणीजी, वंशावली क्रम से।
-- पत्नी/पति: पोखरण के ठाकुर सवाई [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पुत्री रानी गुलाब कंवर और आववा के ठाकुर [शिव सिंह](../../guhila-sisodia/persons/dungarpur-shiv-singh.md) की पुत्री रानी स्वरूप कंवर।
+- पत्नी/पति: पोखरण के ठाकुर [सवाई सिंह](../../bhati/persons/bhati-sawai-singh.md) की पुत्री रानी गुलाब कंवर और आववा के [ठाकुर शिव सिंह](shiv-singh-dundlod.md) की पुत्री रानी स्वरूप कंवर।
 - पुत्र: [बख्तावर सिंह](bakhtawar-singh-alwar.md), पहली पत्नी से, जो शासक बने।
 - पुत्री: अज्ञात, प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: पिता [राजा बाघ सिंह](bagh-singh-khetri.md)।
-- उत्तराधिकारी: पुत्र [राजा बख्तावर सिंह](bakhtawar-singh-khetri.md)।
+- पूर्ववर्ती शासक: पिता राजा बाघ सिंह।
+- उत्तराधिकारी: पुत्र राजा बख्तावर सिंह।
 
 ## शासनकाल
 - कब से कब तक: 1800 से 1826 तक, खेतड़ी के चौथे राजा।

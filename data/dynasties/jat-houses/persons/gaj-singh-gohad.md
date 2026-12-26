@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# गज [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# गज सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net
 - पुत्र: अज्ञात अथवा प्रमाण नहीं मिला
 - पुत्री: अज्ञात अथवा प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [बाघ राज](bagh-raj.md)
-- उत्तराधिकारी: [जसवंत सिंह](jaswant-singh-bharatpur.md)
+- उत्तराधिकारी: जसवंत सिंह
 
 ## शासनकाल
 - कब से कब तक: 1699 से 1704 तक

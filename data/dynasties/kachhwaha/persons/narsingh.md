@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net/view/jaipur", "https://en.wikipedia.org/wiki/State_of_Alwar"]
 ---
 
-# नर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# नरसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला
@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net
 - पत्नी/पति: अज्ञात — प्रमाण नहीं मिला
 - पुत्र: [बनबीर](banbir.md) (वंशावली क्रम)
 - पुत्री: अज्ञात — प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [उदयकरण](udaikaran.md)
-- उत्तराधिकारी: [बनबीर](banbir.md)
+- पूर्ववर्ती शासक: उदयकरण
+- उत्तराधिकारी: बनबीर
 
 ## शासनकाल
 - कब से कब तक: 1388 से 1428 तक (वंशावली-क्रम; प्रारंभिक तिथियाँ विवादित हो सकती हैं)
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net
 - राज्याभिषेक: अज्ञात — प्रमाण नहीं मिला
 
 ## क्या किया
-- बर[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) के त्याग के बाद आमेर की गद्दी मिली (परंपरा)।
+- बरसिंह के त्याग के बाद आमेर की गद्दी मिली (परंपरा)।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

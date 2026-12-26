@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - पुत्र: [योगराज](early-guhila-yogaraja.md) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
 - पूर्ववर्ती शासक: [नरावर्मन](early-guhila-naravarman.md)
-- उत्तराधिकारी: [योगराज](early-guhila-yogaraja.md)
+- उत्तराधिकारी: योगराज
 
 ## शासनकाल
 - कब से कब तक: 1035 ई. से 1051 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)
@@ -71,7 +71,7 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - समाधि/छतरी: प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-कुंभलगढ़ सूची में [यशोवर्मन](../../parmar/persons/yashovarman.md) नाम आता है; क्रम विवादित है।
+कुंभलगढ़ सूची में यशोवर्मन नाम आता है; क्रम विवादित है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Guhilas_of_Medapata

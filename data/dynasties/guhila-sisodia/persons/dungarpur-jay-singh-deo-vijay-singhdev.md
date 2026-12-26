@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# [जय सिंह](banswara-jai-singh.md) देव / [विजय सिंह](dungarpur-bijai-singh.md)देव
+# जय सिंह देव / विजय सिंहदेव
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: अज्ञात / प्रमाण नहीं मिला
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [सीहड़ देव](dungarpur-sihaddev.md) (dungarpur-sihaddev)
+- पूर्ववर्ती शासक: सीहड़ देव (dungarpur-sihaddev)
 - उत्तराधिकारी: [देवपालदेव](dungarpur-devapaladeva.md) (dungarpur-devapaladeva)
 
 ## शासनकाल
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- सीहड़ देव के ज्येष्ठ पुत्र; निःसंतान मृत्यु के बाद छोटे भाई [देवपाल](../../gurjara-pratihara/persons/devapala.md)देव शासक बने।
+- सीहड़ देव के ज्येष्ठ पुत्र; निःसंतान मृत्यु के बाद छोटे भाई देवपालदेव शासक बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -72,7 +72,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - समाधि/छतरी: अज्ञात / प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-जय [सिंह](early-guhila-simha.md) देव और [विजय सिंह](dungarpur-bijai-singh.md)देव एक ही व्यक्ति के नाम-रूप माने जाते हैं। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
+जय सिंह देव और विजय सिंहदेव एक ही व्यक्ति के नाम-रूप माने जाते हैं। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Dungarpur_state

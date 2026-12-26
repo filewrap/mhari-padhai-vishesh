@@ -19,7 +19,7 @@ successor: "कृष्णदेव तृतीय"
 verified: true
 sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/inscriptionsoftheparamarasofchandravati48.html", "https://jainqq.org/explore/520768/51", "https://en.wikipedia.org/wiki/dilwara", "https://rajras.in/ras/pre/rajasthan/history/medieval/parmar-dynasty/"]
 ---
-# सोम[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# सोमसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -27,10 +27,10 @@ sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/in
 - पिता: [धारावर्ष](dharavarsha.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [कृष्णदेव तृतीय](krishnadeva-3.md) ([कान्हड़देव](../../songara-chauhan/persons/kanhadadeva.md))
+- पुत्र: [कृष्णदेव तृतीय](krishnadeva-3.md) (कान्हड़देव)
 - पुत्री: अज्ञात (विवाह का प्रमाण नहीं मिला)
-- पूर्ववर्ती शासक: [धारावर्ष](dharavarsha.md)
-- उत्तराधिकारी: [कृष्णदेव तृतीय](krishnadeva-3.md)
+- पूर्ववर्ती शासक: धारावर्ष
+- उत्तराधिकारी: कृष्णदेव तृतीय
 
 ## शासनकाल
 - कब से कब तक: लगभग 1220 से लगभग 1236 ई. तक
@@ -39,7 +39,7 @@ sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/in
 - राज्याभिषेक: ठीक वर्ष और विधि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- [धारावर्ष](dharavarsha.md) के पुत्र और उत्तराधिकारी; [प्रह्लादन](../../chauhan-ajmer/persons/prahladana.md) राजा नहीं बना, यह 1220 ई. के प्रमाणों से स्पष्ट होता है। पुत्र [कान्हड़देव](../../songara-chauhan/persons/kanhadadeva.md)/[कृष्णदेव तृतीय](krishnadeva-3.md) युवराज रहा (1233 ई. का नाणा शिलालेख) और बाद में राजा बना। पुत्रियों के विवाह का प्रमाण नहीं मिला।
+- धारावर्ष के पुत्र और उत्तराधिकारी; [प्रह्लादन](../../chauhan-ajmer/persons/prahladana.md) राजा नहीं बना, यह 1220 ई. के प्रमाणों से स्पष्ट होता है। पुत्र कान्हड़देव/कृष्णदेव तृतीय युवराज रहा (1233 ई. का नाणा शिलालेख) और बाद में राजा बना। पुत्रियों के विवाह का प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
@@ -54,7 +54,7 @@ sources: ["https://www.whatisindia.com/inscriptions/paramaras/paramaras-part2/in
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-किसी निश्चित युद्ध का प्रमाण नहीं मिला। उनके अंतिम वर्ष 1236 ई. के चन्द्रावती स्मारक-शिलालेख युद्ध-मृत्यु दर्ज करते हैं, पर वह सोम[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की अपनी मृत्यु का प्रमाण नहीं है।
+किसी निश्चित युद्ध का प्रमाण नहीं मिला। उनके अंतिम वर्ष 1236 ई. के चन्द्रावती स्मारक-शिलालेख युद्ध-मृत्यु दर्ज करते हैं, पर वह सोमसिंह की अपनी मृत्यु का प्रमाण नहीं है।
 
 ## संरक्षण
 जैन धर्म के प्रति उदारता का संकेत लूण वसही प्रतिष्ठा से मिलता है, पर मंदिर उनके बनवाए नहीं थे; कवि-संरक्षण का निश्चित प्रमाण नहीं मिला।

@@ -19,18 +19,18 @@ successor: "महाराजा रतन सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Surat_Singh_of_Bikaner", "https://www.royalark.net/India/bikaner7.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bikanir"]
 ---
-# महाराजा सूरत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराजा सूरत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 18 दिसंबर 1765 ईस्वी, जूनागढ़ दुर्ग, बीकानेर।
-- पिता: [महाराजा गज सिंह](rathore-bikaner-maharaja-gaj-singh.md)।
-- माता: महारानी फूल कँवर, झलाई के राजा कुशाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पौत्री।
+- पिता: महाराजा गज सिंह।
+- माता: महारानी फूल कँवर, झलाई के राजा कुशाल सिंह की पौत्री।
 - पत्नी/पति: महारानी सरदार कँवर, श्याम कँवर, अभय कँवर और श्रृंगार कँवर सहित कई पत्नियां।
-- पुत्र: [महाराजा रतन सिंह](rathore-bikaner-maharaja-ratan-singh.md), जो शासक बने; मोती सिंह, [लक्ष्मण सिंह](../../guhila-sisodia/persons/banswara-lakshman-singh.md), [भारत सिंह](../../guhila-sisodia/persons/shahpura-bharat-singh.md), कुमन सिंह, टीकम सिंह और तिलक सिंह शासक नहीं बने।
+- पुत्र: [महाराजा रतन सिंह](rathore-bikaner-maharaja-ratan-singh.md), जो शासक बने; मोती सिंह, लक्ष्मण सिंह, [भारत सिंह](../../guhila-sisodia/persons/shahpura-bharat-singh.md), कुमन सिंह, टीकम सिंह और तिलक सिंह शासक नहीं बने।
 - पुत्री: एक पुत्री का विवाह 1839 ईस्वी में उदयपुर के महाराणा [सरदार सिंह](rathore-kishangarh-sardar-singh.md) से बताया जाता है, नाम अज्ञात और संतान का प्रमाण नहीं मिला; यह विवाह इनकी मृत्यु के बाद हुआ।
 - पूर्ववर्ती शासक: भतीजे [महाराजा प्रताप सिंह](rathore-bikaner-maharaja-pratap-singh.md), जिनके संरक्षक भी थे।
-- उत्तराधिकारी: पुत्र [महाराजा रतन सिंह](rathore-bikaner-maharaja-ratan-singh.md)।
+- उत्तराधिकारी: पुत्र महाराजा रतन सिंह।
 
 ## शासनकाल
 - कब से कब तक: संरक्षक 25 अप्रैल से 9 अक्टूबर 1787 ईस्वी, शासक 9 अक्टूबर 1787 से 25 मार्च 1828 ईस्वी तक।
@@ -73,7 +73,7 @@ sources: ["https://en.wikipedia.org/wiki/Surat_Singh_of_Bikaner", "https://www.r
 - दान: प्रमाण नहीं मिला।
 
 ## मृत्यु
-- कब, कहां, कैसे: 25 मार्च 1828 ईस्वी, जूनागढ़, बीकानेर; पुत्र [रतन सिंह](../../jat-houses/persons/ratan-singh-bharatpur.md) ने अंतिम संस्कार किया।
+- कब, कहां, कैसे: 25 मार्च 1828 ईस्वी, जूनागढ़, बीकानेर; पुत्र रतन सिंह ने अंतिम संस्कार किया।
 - समाधि/छतरी: देवी कुंड सागर में इनकी छतरी की भित्तिचित्र सज्जा प्रसिद्ध बताई जाती है।
 
 ## विवादित बातें और किंवदंतियां

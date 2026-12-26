@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [करण सिंह प्रथम](dungarpur-karan-singh-i.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [प्रताप [सिंह](early-guhila-simha.md) (पाता रावल)](dungarpur-pratap-singh-pata-rawal.md)
+- पुत्र: [प्रताप सिंह (पाता रावल)](dungarpur-pratap-singh-pata-rawal.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
 - पूर्ववर्ती शासक: [महीपाल सिंह प्रथम (अनिश्चित)](dungarpur-mahipal-singh-i-uncertain.md) (dungarpur-mahipal-singh-i-uncertain)
-- उत्तराधिकारी: [प्रताप सिंह](banswara-pratap-singh.md) (पाता रावल) (dungarpur-pratap-singh-pata-rawal)
+- उत्तराधिकारी: प्रताप सिंह (पाता रावल) (dungarpur-pratap-singh-pata-rawal)
 
 ## शासनकाल
 - कब से कब तक: 1398 ई. से 1403 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- [करण सिंह प्रथम](dungarpur-karan-singh-i.md) के कनिष्ठ पुत्र। पुत्र [प्रताप सिंह](banswara-pratap-singh.md) शासक बना। पुत्री-विवाह अज्ञात।
+- करण सिंह प्रथम के कनिष्ठ पुत्र। पुत्र प्रताप सिंह शासक बना। पुत्री-विवाह अज्ञात।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

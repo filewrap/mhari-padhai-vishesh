@@ -20,7 +20,7 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# जसवंत [सिंह](early-guhila-simha.md)
+# जसवंत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - पिता: [सिंहा सिंह](pratapgarh-singha-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: चंदा कुंवरी सहित 8 पत्नियाँ बताई गई हैं
-- पुत्र: [हरि सिंह](pratapgarh-hari-singh.md); महा [सिंह](early-guhila-simha.md); [मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) (अरनोद जागीर); केसरी सिंह (झांतला जागीर); [उदय सिंह](pratapgarh-udai-singh.md)
+- पुत्र: [हरि सिंह](pratapgarh-hari-singh.md); महा सिंह; [मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) (अरनोद जागीर); [केसरी सिंह](../../kachhwaha/persons/kesari-singh.md) (झांतला जागीर); [उदय सिंह](pratapgarh-udai-singh.md)
 - पुत्री: रूप कुंवरी (विवाह अज्ञात); सूरज कुंवरी (विवाह अज्ञात)
-- पूर्ववर्ती शासक: [सिंहा सिंह](pratapgarh-singha-singh.md)
-- उत्तराधिकारी: [हरि सिंह](pratapgarh-hari-singh.md)
+- पूर्ववर्ती शासक: सिंहा सिंह
+- उत्तराधिकारी: हरि सिंह
 
 ## शासनकाल
 - कब से कब तक: 1628 ई. से 1628 ई. तक

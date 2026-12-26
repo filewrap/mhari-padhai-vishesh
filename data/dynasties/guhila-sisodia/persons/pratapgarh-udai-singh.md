@@ -20,18 +20,18 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt", "https://mewarblog.com/stories/history-of-pratapgarh"]
 ---
 
-# उदय [सिंह](early-guhila-simha.md)
+# उदय सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: 29 जून 1848 ई.
 - पिता: [दलपत सिंह](pratapgarh-dalpat-singh.md)
 - माता: अज्ञात
-- पत्नी/पति: स्वरूप कुंवरी (नामली के ठाकुर तख्त [सिंह](early-guhila-simha.md) की पुत्री); जुहार कुंवरी (सैलाना के राजा दुलह सिंह की पुत्री); फूल कुंवरी (सैलाना के राजा दुलह सिंह की पुत्री)
-- पुत्र: हमीर सिंह (1865-1869); अर्जुन सिंह (1887, अल्पायु में मृत्यु); [रघुनाथ सिंह](pratapgarh-raghunath-singh.md) (गोद लिए पुत्र)
+- पत्नी/पति: स्वरूप कुंवरी (नामली के ठाकुर तख्त सिंह की पुत्री); जुहार कुंवरी (सैलाना के राजा दुलह सिंह की पुत्री); फूल कुंवरी (सैलाना के राजा दुलह सिंह की पुत्री)
+- पुत्र: [हमीर सिंह](mewar-main-hamir-singh-ii.md) (1865-1869); [अर्जुन सिंह](../../hada-chauhan/persons/kota-maharao-arjun-singh.md) (1887, अल्पायु में मृत्यु); [रघुनाथ सिंह](pratapgarh-raghunath-singh.md) (गोद लिए पुत्र)
 - पुत्री: प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [दलपत सिंह](pratapgarh-dalpat-singh.md)
-- उत्तराधिकारी: [रघुनाथ सिंह](pratapgarh-raghunath-singh.md) (गोद लिए पुत्र)
+- पूर्ववर्ती शासक: दलपत सिंह
+- उत्तराधिकारी: रघुनाथ सिंह (गोद लिए पुत्र)
 
 ## शासनकाल
 - कब से कब तक: 1864 ई. से 1890 ई. तक

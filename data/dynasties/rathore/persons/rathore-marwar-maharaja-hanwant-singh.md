@@ -20,17 +20,17 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Hanwant_Singh", "https://www.edgepedia.org/hanwant-singh-of-jodhpur", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# महाराजा हणवंत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराजा हणवंत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 16 जून 1923, जोधपुर।
-- पिता: [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md)।
+- पिता: महाराजा उम्मेद सिंह।
 - माता: बदन कुंवर (ओसियां)।
 - पत्नी/पति: कृष्णा कुमारी (ध्रांगध्रा), जुबैदा बेगम (विद्या रानी)।
-- पुत्र: गज सिंह द्वितीय (नाममात्र उत्तराधिकारी), हुकुम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
+- पुत्र: गज सिंह द्वितीय (नाममात्र उत्तराधिकारी), हुकुम सिंह।
 - पुत्री: चंद्रेश्वरी कुमारी, शैलेश कुमारी।
-- पूर्ववर्ती शासक: [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md)।
+- पूर्ववर्ती शासक: महाराजा उम्मेद सिंह।
 - उत्तराधिकारी: गज सिंह द्वितीय (नाममात्र)।
 - पुत्र गज सिंह द्वितीय नाममात्र उत्तराधिकारी बने; हुकुम सिंह राजा नहीं बने।
 

@@ -30,8 +30,8 @@ sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/
 - पत्नी/पति: अज्ञात
 - पुत्र: [नागपाल](sisoda-rana-chiefs-nagapala.md)
 - पुत्री: अज्ञात (प्रमाण नहीं मिला)
-- पूर्ववर्ती शासक: [दिनकर](sisoda-rana-chiefs-dinakara.md)
-- उत्तराधिकारी: [नागपाल](sisoda-rana-chiefs-nagapala.md)
+- पूर्ववर्ती शासक: दिनकर
+- उत्तराधिकारी: नागपाल
 
 दिनकर के पुत्र और सिसोदा राणा शाखा के प्रमुख। नाम यशःकर्ण रूप में भी मिलता है।
 

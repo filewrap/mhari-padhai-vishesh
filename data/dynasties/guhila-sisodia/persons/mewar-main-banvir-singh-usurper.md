@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udai_Singh_II", "https://en.wikipedia.org/wiki/Vikramaditya_Singh_of_Mewar", "https://en.wikipedia.org/wiki/Udaipur_State", "https://topkaro.com/notes/mewar-guhil-sisodia"]
 ---
 
-# बनवीर [सिंह](early-guhila-simha.md) (अपहर्ता)
+# बनवीर सिंह (अपहर्ता)
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
@@ -32,7 +32,7 @@ sources: ["https://en.wikipedia.org/wiki/Udai_Singh_II", "https://en.wikipedia.o
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
 - पूर्ववर्ती शासक: [विक्रमादित्य सिंह](mewar-main-vikramaditya-singh.md) (mewar-main-vikramaditya-singh)
-- उत्तराधिकारी: [उदय सिंह द्वितीय](banswara-udai-singh-ii.md) (mewar-main-udai-singh-ii)
+- उत्तराधिकारी: उदय सिंह द्वितीय (mewar-main-udai-singh-ii)
 
 ## शासनकाल
 - कब से कब तक: 1536 ई. से 1540 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Udai_Singh_II", "https://en.wikipedia.o
 - राज्याभिषेक: वर्ष शासन-आरंभ से जुड़ा है; ठीक तिथि/विधि का विश्वसनीय विवरण अज्ञात
 
 ## क्या किया
-- [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) की हत्या कर गद्दी छीनी; वैध उत्तराधिकारी [उदय सिंह द्वितीय](banswara-udai-singh-ii.md) को भी मारने का प्रयत्न किया।
+- [विक्रमादित्य](../../jadaun/persons/vikramaditya-jadaun.md) की हत्या कर गद्दी छीनी; वैध उत्तराधिकारी उदय सिंह द्वितीय को भी मारने का प्रयत्न किया।
 - सामंतों का समर्थन नहीं मिला; उदय के पक्ष में सामंत एकत्र हुए।
 
 ## निर्माण कार्य

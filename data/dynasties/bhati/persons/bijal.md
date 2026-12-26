@@ -20,17 +20,17 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल बीजल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# रावल बीजल सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [रावल [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) सिंह द्वितीय](shalivahan-2.md)
+- पिता: [रावल शालिवाहन सिंह द्वितीय](shalivahan-2.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: अज्ञात
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [रावल [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) सिंह द्वितीय](shalivahan-2.md)
+- पूर्ववर्ती शासक: रावल शालिवाहन सिंह द्वितीय
 - उत्तराधिकारी: [रावल कैलन सिंह](kailan.md)
 
 ## शासनकाल

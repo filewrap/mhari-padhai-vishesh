@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.org/wiki/Maharana_of_Mewar", "https://en.wikipedia.org/wiki/Tourist_attractions_in_Udaipur", "https://www.hinduhistory.in/dynasties/guhila-sisodia/"]
 ---
 
-# [फतेह सिंह](dungarpur-fateh-singh.md)
+# फतेह सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
 - जन्म: 1849 ई. (परंपरागत)
-- पिता: दल [सिंह](early-guhila-simha.md) (शिवरती वंश)
+- पिता: दल सिंह (शिवरती वंश)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात/अपूर्ण
 - पुत्र: [भूपाल सिंह](mewar-main-bhupal-singh.md) (जैविक पुत्र/उत्तराधिकारी; शासक बना)
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
 - पूर्ववर्ती शासक: [सज्जन सिंह](mewar-main-sajjan-singh.md) (mewar-main-sajjan-singh)
-- उत्तराधिकारी: [भूपाल सिंह](mewar-main-bhupal-singh.md) (mewar-main-bhupal-singh)
+- उत्तराधिकारी: भूपाल सिंह (mewar-main-bhupal-singh)
 
 ## शासनकाल
 - कब से कब तक: 1884 ई. से 1930 ई. तक

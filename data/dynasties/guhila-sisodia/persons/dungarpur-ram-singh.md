@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# [राम](../../solanki/persons/rama-vaghela.md) [सिंह](early-guhila-simha.md)
+# राम सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,8 +31,8 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: अज्ञात नाम के 3 ज्येष्ठ पुत्र, [शिव सिंह](dungarpur-shiv-singh.md)
 - पुत्री: अज्ञात नाम
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्री का विवाह लगभग 1720 ई. में बीकानेर के [महाराजा सुजान सिंह](../../rathore/persons/rathore-bikaner-maharaja-sujan-singh.md) से हुआ; संतान हुई, आगे का विवरण बीकानेर-वंश में आता है।
-- पूर्ववर्ती शासक: खु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) (dungarpur-khuman-singh)
-- उत्तराधिकारी: [शिव सिंह](dungarpur-shiv-singh.md) (dungarpur-shiv-singh)
+- पूर्ववर्ती शासक: खुमान सिंह (dungarpur-khuman-singh)
+- उत्तराधिकारी: शिव सिंह (dungarpur-shiv-singh)
 
 ## शासनकाल
 - कब से कब तक: 1700 ई. से 1728 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- चतुर्थ पुत्र शिव [सिंह](early-guhila-simha.md) उत्तराधिकारी चुना गया और शासक बना। पुत्री का विवाह लगभग 1720 ई. में बीकानेर के महाराजा [सुजान सिंह](shahpura-sujan-singh.md) से हुआ; संतान हुई (विवरण बीकानेर-वंश में), दिसंबर 1735 ई. में सती हुईं (वंशावली)।
+- चतुर्थ पुत्र शिव सिंह उत्तराधिकारी चुना गया और शासक बना। पुत्री का विवाह लगभग 1720 ई. में बीकानेर के महाराजा सुजान सिंह से हुआ; संतान हुई (विवरण बीकानेर-वंश में), दिसंबर 1735 ई. में सती हुईं (वंशावली)।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

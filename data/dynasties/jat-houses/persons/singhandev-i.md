@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)नदेव प्रथम
+# सिंहनदेव प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net
 - राज्याभिषेक: प्रमाण नहीं मिला
 
 ## क्या किया
-- पारंपरिक गोहद-सूची में [सिंहनदेव द्वितीय](singhandev-ii.md) से पूर्व का नाम है। पंद्रहवीं शताब्दी से जोड़ने की परंपरा है, परंतु तिथि प्रमाणित नहीं है।
+- पारंपरिक गोहद-सूची में सिंहनदेव द्वितीय से पूर्व का नाम है। पंद्रहवीं शताब्दी से जोड़ने की परंपरा है, परंतु तिथि प्रमाणित नहीं है।
 - बमरौलिया जाट वंश की बमरौली से मूल-परंपरा इस घराने से जुड़ी है।
 
 ## निर्माण कार्य

@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Ajit_Singh_of_Marwar", "https://www.sahapedia.org/the-urban-history-of-jodhpur", "https://www.rbsesolutions.com/class-7-social-science-chapter-20-english-medium/"]
 ---
 
-# महाराजा अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराजा अजीत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 19 फरवरी 1679, लाहौर; पिता की मृत्यु के बाद जन्म।
-- पिता: [महाराजा जसवंत सिंह प्रथम](rathore-marwar-maharaja-jaswant-singh-i.md)।
+- पिता: महाराजा जसवंत सिंह प्रथम।
 - माता: जादमजी (नाम के रूपों में अंतर मिलता है)।
 - पत्नी/पति: कल्याण कुंवर, अनूप कुंवर, अन्य रानियां (पूरी सूची विवादित)।
-- पुत्र: [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md), [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md), आनंद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), अन्य पुत्र।
+- पुत्र: [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md), [महाराजा बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md), आनंद सिंह, अन्य पुत्र।
 - पुत्री: इंदिरा कुंवर, अन्य पुत्रियां (पूरी सूची अज्ञात)।
-- पूर्ववर्ती शासक: [महाराजा जसवंत सिंह प्रथम](rathore-marwar-maharaja-jaswant-singh-i.md)।
-- उत्तराधिकारी: [महाराजा अभय सिंह](rathore-marwar-maharaja-abhai-singh.md)।
-- पुत्रों में अभय सिंह और बख्त सिंह मारवाड़ के राजा बने; आनंद सिंह से ईडर शाखा आगे बढ़ी।
+- पूर्ववर्ती शासक: महाराजा जसवंत सिंह प्रथम।
+- उत्तराधिकारी: महाराजा अभय सिंह।
+- पुत्रों में अभय सिंह और [बख्त सिंह](rathore-marwar-maharaja-bakht-singh.md) मारवाड़ के राजा बने; आनंद सिंह से ईडर शाखा आगे बढ़ी।
 
 ## शासनकाल
 - कब से कब तक: 1679-1724 ईस्वी।

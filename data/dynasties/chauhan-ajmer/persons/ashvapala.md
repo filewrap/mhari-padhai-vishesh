@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पत्नी/पति: अज्ञात
 - पुत्र: [अहिल](ahila.md)
 - पुत्री: प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [महिन्द्र (महिन्दु)](mahindra-mahindu.md)
-- उत्तराधिकारी: [अहिल](ahila.md)
+- पूर्ववर्ती शासक: महिन्द्र (महिन्दु)
+- उत्तराधिकारी: अहिल
 
 ## शासनकाल
 - कब से कब तक: लगभग 1015 से 1019 ई.
@@ -65,7 +65,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - शिलालेख: कुछ ताम्रपत्र वंशावलियों में नाम छूटा है, सुंधा प्रशस्ति में है।
 - प्रशासनिक परिवर्तन: अज्ञात।
 - दान: अज्ञात।
-- पुत्रों में से राजा या प्रांत-शासक: [अहिल](ahila.md)
+- पुत्रों में से राजा या प्रांत-शासक: अहिल
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला
 
 ## मृत्यु
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

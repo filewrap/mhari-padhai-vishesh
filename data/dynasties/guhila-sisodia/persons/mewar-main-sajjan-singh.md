@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.org/wiki/Maharana_of_Mewar", "https://en.wikipedia.org/wiki/Tourist_attractions_in_Udaipur", "https://agridots.com/courses/exam-rpsc-fso/rajasthan-history/04-06-raj-singh-to-bhim-singh"]
 ---
 
-# सज्जन [सिंह](early-guhila-simha.md)
+# सज्जन सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
 - जन्म: 1859 ई. (परंपरागत)
-- पिता: शक्ति [सिंह](early-guhila-simha.md) (बागोर वंश)
+- पिता: शक्ति सिंह (बागोर वंश)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात/अपूर्ण
 - पुत्र: कोई नहीं
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [शंभू सिंह](banswara-shambhu-singh.md) (mewar-main-shambhu-singh)
-- उत्तराधिकारी: [फतेह सिंह](dungarpur-fateh-singh.md) (mewar-main-fateh-singh)
+- पूर्ववर्ती शासक: शंभू सिंह (mewar-main-shambhu-singh)
+- उत्तराधिकारी: फतेह सिंह (mewar-main-fateh-singh)
 
 ## शासनकाल
 - कब से कब तक: 1874 ई. से 1884 ई. तक

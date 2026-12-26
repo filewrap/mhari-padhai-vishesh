@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udai_Singh_II", "https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhistory.in/dynasties/guhila-sisodia/", "https://www.bharatsangraha.com/regions/mewar/history"]
 ---
 
-# [उदय सिंह द्वितीय](banswara-udai-singh-ii.md)
+# उदय सिंह द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात — बचपन की प्रसिद्ध घटना: बनवीर से बचाने के लिए धाय पन्ना ने अपने पुत्र चंदन का बलिदान दिया और उदय को कुंभलगढ़ ले गईं, जहाँ आशा शाह देवपुरा ने आश्रय दिया
@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Udai_Singh_II", "https://en.wikipedia.o
 - पिता: [राणा सांगा](mewar-main-rana-sanga.md)
 - माता: कर्णावती हाड़ा (बूंदी)
 - पत्नी/पति: जयवंता बाई सोनगरा (पाली के अखैराज की पुत्री; प्रताप की माता); सज्जा बाई सोलंकिनी; वीर बाई झाला; लक्ष्मी बाई झाला; अन्य रानियाँ
-- पुत्र: [महाराणा प्रताप](mewar-main-maharana-pratap.md) (ज्येष्ठ; शासक बना); शक्ति [सिंह](early-guhila-simha.md); जगमाल; सागर [सिंह](early-guhila-simha.md); अन्य पुत्र (कुल अनेक)
+- पुत्र: [महाराणा प्रताप](mewar-main-maharana-pratap.md) (ज्येष्ठ; शासक बना); शक्ति सिंह; [जगमाल](../../deora-chauhan/persons/jagmal-i.md); सागर सिंह; अन्य पुत्र (कुल अनेक)
 - पुत्री: अज्ञात/अपूर्ण विवरण
-  - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को कभी पुत्री नहीं दी — उदय ने अकबर से विवाह-संबंध नहीं किया।
+  - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को कभी पुत्री नहीं दी — उदय ने [अकबर](../../mughal/persons/akbar.md) से विवाह-संबंध नहीं किया।
 - पूर्ववर्ती शासक: [बनवीर सिंह (अपहर्ता)](mewar-main-banvir-singh-usurper.md) (mewar-main-banvir-singh-usurper)
-- उत्तराधिकारी: [महाराणा प्रताप](mewar-main-maharana-pratap.md) (mewar-main-maharana-pratap)
+- उत्तराधिकारी: महाराणा प्रताप (mewar-main-maharana-pratap)
 
 ## शासनकाल
 - कब से कब तक: 1540 ई. से 1572 ई. तक

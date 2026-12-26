@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पत्नी/पति: अज्ञात
 - पुत्र: [राव हामूजी](bundi-rao-hamuji.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव देवा](bundi-rao-deva.md)
-- उत्तराधिकारी: [राव हामूजी](bundi-rao-hamuji.md)
+- पूर्ववर्ती शासक: राव देवा
+- उत्तराधिकारी: राव हामूजी
 
 ## शासनकाल
 - कब से कब तक: 1343 से 1384 तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 
 ## क्या किया
 - पिता के बाद बूँदी की गद्दी संभाली; विस्तृत कार्यों का प्रमाण नहीं मिला।
-- पुत्र हामूजी शासक बने।
+- पुत्र [हामूजी](bundi-rao-hamuji.md) शासक बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

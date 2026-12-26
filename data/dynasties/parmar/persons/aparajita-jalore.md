@@ -19,7 +19,7 @@ successor: "विज्जल"
 verified: true
 sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninscriptionoftheparamarasofjalor2.html"]
 ---
-# [अपराजित](../../guhila-sisodia/persons/early-guhila-aparajita.md) (जालोर)
+# अपराजित (जालोर)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -27,19 +27,19 @@ sources: ["https://whatisindia.com/inscriptions/paramaras/paramaras-part2/aninsc
 - पिता: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: विज्जल
+- पुत्र: [विज्जल](vijjala.md)
 - पुत्री: अज्ञात; विवाह, संतान और आगे की कड़ी का प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
+- पूर्ववर्ती शासक: देवराज
 - उत्तराधिकारी: विज्जल
 
 ## शासनकाल
-- कब से कब तक: अज्ञात; [देवराज](../../gurjara-pratihara/persons/devaraja.md) के बाद और विज्जल से पहले
+- कब से कब तक: अज्ञात; देवराज के बाद और विज्जल से पहले
 - कुल कितने वर्ष: अज्ञात
 - राजधानी: जालोर
 - राज्याभिषेक: अज्ञात; अभिलेख में तिथि नहीं मिली
 
 ## क्या किया
-- [देवराज](../../gurjara-pratihara/persons/devaraja.md) के पुत्र और विज्जल के पिता के रूप में वंशावली में नामित हैं; पुत्र विज्जल शासक बना।
+- देवराज के पुत्र और विज्जल के पिता के रूप में वंशावली में नामित हैं; पुत्र विज्जल शासक बना।
 - नाम के अर्थ से कोई विजय नहीं जोड़ी गई है; उपलब्धि का अभिलेख नहीं है।
 
 ## निर्माण कार्य

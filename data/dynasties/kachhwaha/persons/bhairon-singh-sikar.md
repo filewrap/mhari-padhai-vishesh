@@ -19,7 +19,7 @@ successor: "राव राजा सर माधो सिंह बहाद
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Bhairon_Singh_of_Sikar", "https://rajputs.net/view/sikar"]
 ---
-# राव राजा भैरों [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राव राजा भैरों सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -29,18 +29,18 @@ sources: ["https://en.wikipedia.org/wiki/Bhairon_Singh_of_Sikar", "https://rajpu
 - पत्नी/पति: विवाह का प्रमाण है, नाम अज्ञात
 - पुत्र: 1 जैविक पुत्र बचपन में मरा; [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) को दत्तक लिया
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md) प्रताप सिंह](ram-pratap-singh-sikar.md) (सौतेले भाई)
-- उत्तराधिकारी: [राव राजा सर [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) बहादुर](madho-singh-sikar.md) (दत्तक पुत्र)
+- पूर्ववर्ती शासक: [राव राजा राम प्रताप सिंह](ram-pratap-singh-sikar.md) (सौतेले भाई)
+- उत्तराधिकारी: [राव राजा सर माधो सिंह बहादुर](madho-singh-sikar.md) (दत्तक पुत्र)
 
 ## शासनकाल
 - कब से कब तक: 1851 से 1865 ई.
 - कुल कितने वर्ष: लगभग 14 वर्ष
 - राजधानी: सीकर
-- राज्याभिषेक: [राम](../../solanki/persons/rama-vaghela.md) प्रताप की विधवा ने दत्तक लिया; जयपुर की स्वीकृति में 1 वर्ष लगा और 1851 ई. में गद्दी पर बैठे
+- राज्याभिषेक: राम प्रताप की विधवा ने दत्तक लिया; जयपुर की स्वीकृति में 1 वर्ष लगा और 1851 ई. में गद्दी पर बैठे
 
 ## क्या किया
 - सीमलाला जागीर से उठकर सीकर की गद्दी पाई।
-- सौतेले भाई मुकुंद [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) को मुख्यमंत्री बनाया।
+- सौतेले भाई [मुकुंद सिंह](../../hada-chauhan/persons/kota-rao-mukund-singh.md) को मुख्यमंत्री बनाया।
 - 1857 ई. के विद्रोह काल में सीकर जयपुर और अंग्रेजों के प्रभुत्व में शांत रहा; इनकी सीधी भूमिका का ठीक प्रमाण सीमित है।
 - इनके विषय में विवरण कम है, यह स्पष्ट दर्ज है।
 

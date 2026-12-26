@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.royalark.net/India/tonk4.htm", "https://www.royalark.net/India/tonk.htm", "https://en.wikipedia.org/wiki/Tonk_State", "https://bharatnotes.com/ras/history-art-culture-rajasthan/integration-of-rajasthan/"]
 ---
 
-# नवाब [मुहम्मद](../../ghaznavid/persons/muhammad.md) [इस्माइल](../../ghaznavid/persons/ismail.md) [अली](../../ghaznavid/persons/ali.md) ख़ान
+# नवाब मुहम्मद इस्माइल अली ख़ान
 
 ## परिचय
 - बचपन का नाम: नन्हे मियाँ (वंशावली में यही घरेलू नाम दर्ज है)

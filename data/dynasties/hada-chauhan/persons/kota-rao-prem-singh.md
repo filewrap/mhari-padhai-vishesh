@@ -24,12 +24,12 @@ sources:
   - "https://infolog.in/provinces/kotah"
 ---
 
-# राव प्रेम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राव प्रेम सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: कन्ही [राम](../../solanki/persons/rama-vaghela.md) (कोयला)
+- पिता: कन्ही राम (कोयला)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: अज्ञात
@@ -44,7 +44,7 @@ sources:
 - राज्याभिषेक: चचेरे भाई [जगत सिंह](../../guhila-sisodia/persons/shahpura-jagat-singh.md) की निःसंतान मृत्यु पर 1683 में गद्दी
 
 ## क्या किया
-- [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) के पुत्र कन्ही [राम](../../solanki/persons/rama-vaghela.md) के पुत्र थे।
+- [माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) के पुत्र कन्ही राम के पुत्र थे।
 - अयोग्य सिद्ध हुए और सरदारों की परिषद ने लगभग 6 महीने में उन्हें गद्दी से हटा दिया।
 - संतान होने की बात है, पर नामों का प्रमाण नहीं मिला; कोई पुत्र गद्दी पर नहीं बैठा।
 

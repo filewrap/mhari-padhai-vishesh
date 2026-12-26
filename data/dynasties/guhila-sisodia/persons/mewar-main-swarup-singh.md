@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.org/wiki/Maharana_of_Mewar", "https://agridots.com/courses/exam-rpsc-fso/rajasthan-history/04-06-raj-singh-to-bhim-singh"]
 ---
 
-# स्व[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md)
+# स्वरूप सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
@@ -32,7 +32,7 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.o
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
 - पूर्ववर्ती शासक: [सरदार सिंह](mewar-main-sardar-singh.md) (mewar-main-sardar-singh)
-- उत्तराधिकारी: [शंभू सिंह](banswara-shambhu-singh.md) (mewar-main-shambhu-singh)
+- उत्तराधिकारी: शंभू सिंह (mewar-main-shambhu-singh)
 
 ## शासनकाल
 - कब से कब तक: 1842 ई. से 1861 ई. तक
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.o
 
 ## क्या किया
 - 1857 ई. के विद्रोह के समय शासक रहा; मेवाड़ अंग्रेज़ों के साथ रहा।
-- 1861 ई. में सती प्रथा पर रोक का प्रयत्न किया (पूर्ण रोक शंभू [सिंह](early-guhila-simha.md) के काल में हुई)।
+- 1861 ई. में सती प्रथा पर रोक का प्रयत्न किया (पूर्ण रोक शंभू सिंह के काल में हुई)।
 
 ## निर्माण कार्य
 - महल: इस शासक द्वारा बनवाए जाने का विश्वसनीय प्रमाण नहीं मिला / अज्ञात

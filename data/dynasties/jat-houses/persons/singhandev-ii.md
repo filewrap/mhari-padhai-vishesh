@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)नदेव द्वितीय
+# सिंहनदेव द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net
 
 ## क्या किया
 - परंपरा है कि ग्वालियर के तोमर राजा [मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md) से 1505 ईस्वी में गोहद प्राप्त हुआ और बाद में [सिकंदर लोदी](../../lodi/persons/sikandar-lodi.md) ने अधिकार मान्यता दी। यह अनुदान दस्तावेज़ से प्रमाणित नहीं है।
-- कुछ परंपराओं में इन्हें सुजान देव कहा गया है; गोहद किले का निर्माण सोलहवीं शताब्दी में राणा [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) देव से जोड़ा जाता है।
+- कुछ परंपराओं में इन्हें सुजान देव कहा गया है; गोहद किले का निर्माण सोलहवीं शताब्दी में राणा सिंह देव से जोड़ा जाता है।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

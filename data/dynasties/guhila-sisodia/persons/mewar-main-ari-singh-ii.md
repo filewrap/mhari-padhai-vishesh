@@ -25,14 +25,14 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
 - जन्म: अज्ञात
-- पिता: [संग्[राम](../../solanki/persons/rama-vaghela.md) सिंह द्वितीय](mewar-main-sangram-singh-ii.md)
+- पिता: [संग्राम सिंह द्वितीय](mewar-main-sangram-singh-ii.md)
 - माता: अज्ञात
-- पत्नी/पति: झाली सरदार कंवर (गोगुंदा के कान्हा [सिंह](early-guhila-simha.md) की पुत्री)
-- पुत्र: [हमीर सिंह द्वितीय](mewar-main-hamir-singh-ii.md) (शासक बना); [भीम सिंह](banswara-bhim-singh.md) (शासक बना)
+- पत्नी/पति: झाली सरदार कंवर (गोगुंदा के कान्हा सिंह की पुत्री)
+- पुत्र: [हमीर सिंह द्वितीय](mewar-main-hamir-singh-ii.md) (शासक बना); भीम सिंह (शासक बना)
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
 - पूर्ववर्ती शासक: [राज सिंह द्वितीय](mewar-main-raj-singh-ii.md) (mewar-main-raj-singh-ii)
-- उत्तराधिकारी: [हमीर सिंह द्वितीय](mewar-main-hamir-singh-ii.md) (mewar-main-hamir-singh-ii)
+- उत्तराधिकारी: हमीर सिंह द्वितीय (mewar-main-hamir-singh-ii)
 
 ## शासनकाल
 - कब से कब तक: 1762 ई. से 1772 ई. तक

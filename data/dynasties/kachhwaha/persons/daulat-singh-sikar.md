@@ -19,17 +19,17 @@ successor: "राव शिव सिंह"
 verified: true
 sources: ["https://en.wikipedia.org/wiki/Dowlat_Singh", "https://rajputs.net/view/sikar", "https://www.sikaronline.in/guide/history-of-sikar"]
 ---
-# राव [दौलत सिंह](../../guhila-sisodia/persons/shahpura-daulat-singh.md)
+# राव दौलत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात; 14 वर्ष की आयु में पिता के उत्तराधिकारी कहे जाते हैं
-- पिता: राव [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) (कांसली)
+- पिता: राव जसवंत सिंह (कांसली)
 - माता: अज्ञात
 - पत्नी/पति: 2 पत्नियाँ, नाम अज्ञात
-- पुत्र: [शिव सिंह](../../guhila-sisodia/persons/dungarpur-shiv-singh.md), स्व[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) और विष्णु [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+- पुत्र: [शिव सिंह](../../guhila-sisodia/persons/dungarpur-shiv-singh.md), [स्वरूप सिंह](../../guhila-sisodia/persons/mewar-main-swarup-singh.md) और विष्णु सिंह
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: राव [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) (पिता)
+- पूर्ववर्ती शासक: राव जसवंत सिंह (पिता)
 - उत्तराधिकारी: [राव शिव सिंह](shiv-singh-sikar.md)
 
 ## शासनकाल
@@ -39,14 +39,14 @@ sources: ["https://en.wikipedia.org/wiki/Dowlat_Singh", "https://rajputs.net/vie
 - राज्याभिषेक: 1687 ई. में वीरभान का बास जागीर पाकर सीकर ठिकाने की नींव रखी
 
 ## क्या किया
-- सीकर ठिकाने के संस्थापक बने; वीरभान का बास का नाम पूर्वज शेखा की स्मृति में सीकर रखा कहा जाता है।
-- खंडेला के राजा [बहादुर सिंह](../../rathore/persons/rathore-kishangarh-bahadur-singh.md) ने पिता [जसवंत सिंह](../../jat-houses/persons/jaswant-singh-bharatpur.md) की हत्या के प्रायश्चित या शत्रुता मिटाने के लिए यह गांव दिया कहा जाता है।
-- दुजोद के [फतेह सिंह](../../guhila-sisodia/persons/dungarpur-fateh-singh.md) और कांसली के दीप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) का समर्थन मिला कहा जाता है।
+- सीकर ठिकाने के संस्थापक बने; वीरभान का बास का नाम पूर्वज [शेखा](rao-shekha.md) की स्मृति में सीकर रखा कहा जाता है।
+- खंडेला के [राजा बहादुर सिंह](bahadur-singh-khandela.md) ने पिता जसवंत सिंह की हत्या के प्रायश्चित या शत्रुता मिटाने के लिए यह गांव दिया कहा जाता है।
+- दुजोद के फतेह सिंह और कांसली के दीप सिंह का समर्थन मिला कहा जाता है।
 
 ## निर्माण कार्य
 - महल: सीकर में निवास आरंभ किया।
 - हवेली: अज्ञात; प्रमाण नहीं मिला।
-- मंदिर: ज्येष्ठ पुत्र [शिव सिंह](../../guhila-sisodia/persons/dungarpur-shiv-singh.md) के जन्म पर हर्ष पहाड़ी पर शिव मंदिर बनवाना कहा जाता है।
+- मंदिर: ज्येष्ठ पुत्र शिव सिंह के जन्म पर हर्ष पहाड़ी पर शिव मंदिर बनवाना कहा जाता है।
 - किला/दुर्ग: 1687 ई. में सीकर किले की नींव रखी।
 - झील/तालाब/बावड़ी/कुआं: अज्ञात; प्रमाण नहीं मिला।
 - नगर/स्थान बसाया: सीकर नगर और ठिकाना बसाया।
@@ -66,7 +66,7 @@ sources: ["https://en.wikipedia.org/wiki/Dowlat_Singh", "https://rajputs.net/vie
 - शिलालेख: अज्ञात; प्रमाण नहीं मिला।
 - प्रशासनिक परिवर्तन: सीकर नया ठिकाना बना।
 - दान: अज्ञात।
-- पुत्रों में से राजा या ठिकानेदार: शिव सिंह सीकर के राव बने; स्व[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) शेखसर-सीवड़ और विष्णु सिंह सीवड़-पाईवा-रोरू से जुड़े।
+- पुत्रों में से राजा या ठिकानेदार: शिव सिंह सीकर के राव बने; स्वरूप सिंह शेखसर-सीवड़ और विष्णु सिंह सीवड़-पाईवा-रोरू से जुड़े।
 - पुत्रियों का विवाह और आगे की कड़ी: प्रमाण नहीं मिला।
 
 ## मृत्यु

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# [रतन सिंह](ratan-singh-bharatpur.md)
+# रतन सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)

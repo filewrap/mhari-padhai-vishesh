@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.iranicaonline.org/articles/ghurids/", "https://erenow.org/postclassical/new-islamic-dynasties-chronological-genealogical-manual/160.php", "https://en.wikipedia.org/wiki/Ghurid_dynasty", "https://centipedia.org/articles/baha-al-din-sam-ii", "https://shajaram.uz/en/shajara/guriylar", "https://en.wikipedia.org/wiki/Ala_al-Din_Atsiz"]
 ---
 
-# [बहाउद्दीन साम](baha-al-din-sam.md) (बामियान)
+# बहाउद्दीन साम (बामियान)
 
 ## परिचय
 - बचपन का नाम: अज्ञात, प्रमाण नहीं मिला; अबुल-मुअय्यिद उपाधि मिलती है
@@ -28,10 +28,10 @@ sources: ["https://www.iranicaonline.org/articles/ghurids/", "https://erenow.org
 - पिता: [शम्सुद्दीन मुहम्मद](shams-al-din-muhammad-masud.md)
 - माता: हुर्रा-ए-जलाली, [बहाउद्दीन साम प्रथम](baha-al-din-sam-i.md) की पुत्री और सुल्तानों ग़ियासुद्दीन व मुइज़्ज़ुद्दीन की बहन; इस प्रकार वह दोनों सुल्तानों का भांजा भी था और चचेरे संबंध से भतीजा भी
 - पत्नी/पति: नाम अज्ञात; वख़्श के मलिकशाह की पुत्री बताई गई है। उसके बाद उसी स्त्री का विवाह बहाउद्दीन के भाई अलाउद्दीन मसूद से बताया गया है — यह विवरण सीमित स्रोत पर है
-- पुत्र: [जलालुद्दीन अली](jalal-al-din-ali-bamiyan.md) (1206–1215 बामियान का शासक), अलाउद्दीन [मुहम्मद](../../ghaznavid/persons/muhammad.md) (1206 में कुछ समय ग़ज़नी का दावेदार/शासक बनाया गया, फिर ताजुद्दीन यल्दूज़ ने ग़ज़नी छीन लिया)
+- पुत्र: [जलालुद्दीन अली](jalal-al-din-ali-bamiyan.md) (1206–1215 बामियान का शासक), अलाउद्दीन मुहम्मद (1206 में कुछ समय ग़ज़नी का दावेदार/शासक बनाया गया, फिर ताजुद्दीन यल्दूज़ ने ग़ज़नी छीन लिया)
 - पुत्री: नाम अज्ञात; [अलाउद्दीन अत्सिज़](ala-al-din-atsiz.md) से विवाह बताया गया है। उसकी संतान और आगे की शृंखला का प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: सौतेला भाई [अब्बास इब्न मुहम्मद](abbas-ibn-muhammad-bamiyan.md)
-- उत्तराधिकारी: पुत्र जलालुद्दीन [अली](../../ghaznavid/persons/ali.md)
+- उत्तराधिकारी: पुत्र जलालुद्दीन अली
 
 ## शासनकाल
 - कब से कब तक: 1192–1206

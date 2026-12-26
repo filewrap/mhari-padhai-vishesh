@@ -20,18 +20,18 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# संग्[राम सिंह](dungarpur-ram-singh.md)
+# संग्राम सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: पहाड़ [सिंह](early-guhila-simha.md)
+- पिता: [पहाड़ सिंह](pratapgarh-pahar-singh-ruler-status-disputed.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: कोई पुत्र नहीं (निःसंतान मृत्यु)
 - पुत्री: प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: पहाड़ [सिंह](early-guhila-simha.md)
-- उत्तराधिकारी: [उम्मेद सिंह](banswara-umaid-singh.md) (चाचा)
+- पूर्ववर्ती शासक: पहाड़ सिंह
+- उत्तराधिकारी: उम्मेद सिंह (चाचा)
 
 ## शासनकाल
 - कब से कब तक: 1718 ई. से 1719 ई. तक
@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- [राम](../../solanki/persons/rama-vaghela.md) सिंह नाम से भी उल्लेख है। निःसंतान मृत्यु के बाद चाचा [उम्मेद सिंह](banswara-umaid-singh.md) शासक बने।
+- राम सिंह नाम से भी उल्लेख है। निःसंतान मृत्यु के बाद चाचा उम्मेद सिंह शासक बने।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

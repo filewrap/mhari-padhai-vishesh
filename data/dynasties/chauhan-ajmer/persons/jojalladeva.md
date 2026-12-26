@@ -55,7 +55,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-चालुक्य राजधानी [अणहिल्ल](anahilla.md)पुर बलपूर्वक लिया, वर्ष लगभग 1090 से 1110 ई., कर्ण या अल्पवयस्क [जय[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) सिद्धराज](../../solanki/persons/jayasimha-siddharaja.md) के समय सम्भव, परिणाम अल्पकालिक अधिकार या धावा, उसके बाद राज्य वापसी हुई, स्थायी कर का प्रमाण नहीं। दावा विवादित है क्योंकि कर्ण शक्तिशाली थे।
+चालुक्य राजधानी अणहिल्लपुर बलपूर्वक लिया, वर्ष लगभग 1090 से 1110 ई., कर्ण या अल्पवयस्क [जयसिंह सिद्धराज](../../solanki/persons/jayasimha-siddharaja.md) के समय सम्भव, परिणाम अल्पकालिक अधिकार या धावा, उसके बाद राज्य वापसी हुई, स्थायी कर का प्रमाण नहीं। दावा विवादित है क्योंकि कर्ण शक्तिशाली थे।
 
 ## संरक्षण
 संरक्षण का प्रमाण नहीं मिला, उत्सव-अनुमति प्रशासनिक आदेश है।
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

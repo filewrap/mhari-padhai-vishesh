@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Sardar_Singh_of_Jodhpur", "https://www.rajasthanluxurytours.com/destinations/jodhpur/jaswant-thada/", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# [महाराजा सरदार सिंह](rathore-bikaner-maharaja-sardar-singh.md)
+# महाराजा [सरदार सिंह](rathore-kishangarh-sardar-singh.md)
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 11 फरवरी 1880।
-- पिता: [महाराजा जसवंत सिंह द्वितीय](rathore-marwar-maharaja-jaswant-singh-ii.md)।
+- पिता: महाराजा जसवंत सिंह द्वितीय।
 - माता: बिजय कुंवर।
 - पत्नी/पति: लक्ष्मण कुंवर (बूंदी), किशोर कुंवर (मेवाड़)।
-- पुत्र: [महाराजा सुमेर सिंह](rathore-marwar-maharaja-sumer-singh.md), [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md), अजीत [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)।
+- पुत्र: [महाराजा सुमेर सिंह](rathore-marwar-maharaja-sumer-singh.md), [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md), अजीत सिंह।
 - पुत्री: मरुधर कुंवर, सूरज कुंवर।
-- पूर्ववर्ती शासक: [महाराजा जसवंत सिंह द्वितीय](rathore-marwar-maharaja-jaswant-singh-ii.md)।
-- उत्तराधिकारी: [महाराजा सुमेर सिंह](rathore-marwar-maharaja-sumer-singh.md)।
-- पुत्र [सुमेर सिंह](rathore-kishangarh-sumer-singh.md) और [उम्मेद सिंह](../../guhila-sisodia/persons/banswara-umaid-singh.md) दोनों राजा बने।
+- पूर्ववर्ती शासक: महाराजा जसवंत सिंह द्वितीय।
+- उत्तराधिकारी: महाराजा सुमेर सिंह।
+- पुत्र [सुमेर सिंह](rathore-kishangarh-sumer-singh.md) और उम्मेद सिंह दोनों राजा बने।
 
 ## शासनकाल
 - कब से कब तक: 1895-1911 ईस्वी।

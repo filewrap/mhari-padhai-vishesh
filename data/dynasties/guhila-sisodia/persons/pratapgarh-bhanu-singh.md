@@ -20,17 +20,17 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# भानु [सिंह](early-guhila-simha.md)
+# भानु सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [तेज सिंह](early-guhila-teja-singh.md)
+- पिता: तेज सिंह
 - माता: अज्ञात
 - पत्नी/पति: भगवती कुंवरी (ईडर के [राव नारायणदास](../../hada-chauhan/persons/bundi-rao-narayan-das.md) की पुत्री)
 - पुत्र: कोई पुत्र नहीं (निःसंतान मृत्यु)
 - पुत्री: प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [तेज सिंह](early-guhila-teja-singh.md)
+- पूर्ववर्ती शासक: तेज सिंह
 - उत्तराधिकारी: [सिंहा सिंह](pratapgarh-singha-singh.md) (छोटा भाई)
 
 ## शासनकाल
@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- निःसंतान मृत्यु के कारण छोटा भाई [सिंहा सिंह](pratapgarh-singha-singh.md) शासक बना।
+- निःसंतान मृत्यु के कारण छोटा भाई सिंहा सिंह शासक बना।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

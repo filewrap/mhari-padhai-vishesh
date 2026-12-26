@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wikipedia.org/wiki/Battle_of_Kasahrada", "https://en.wikipedia.org/wiki/Kelhanadeva", "https://en.wikipedia.org/wiki/Alhanadeva_Chahamana"]
 ---
 
-# जयत[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# जयतसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - पत्नी/पति: अज्ञात
 - पुत्र: प्रमाण नहीं मिला
 - पुत्री: प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [केल्हणदेव](kelhanadeva.md)
+- पूर्ववर्ती शासक: केल्हणदेव
 - उत्तराधिकारी: [सामन्तसिंह](samantasimha-nadol.md) (सम्भावित)
 
 ## शासनकाल
@@ -55,7 +55,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-[कुतुबुद्दीन ऐबक](../../mamluk/persons/qutb-ud-din-aibak.md) का आक्रमण 1197 ई., नाडोल और पाली के दुर्ग छोड़कर आबू के पास [धारावर्ष](../../parmar/persons/dharavarsha.md) और [प्रह्लादन](prahladana.md) आदि के संघ में लड़े, स्थान कायादरा क्षेत्र, परिणाम हार, उसके बाद नाडोल राज्य टूट गया और [अणहिल्ल](anahilla.md)वाड़ा लूटा गया। मृत्यु युद्ध में हुई या नहीं यह सम्भावित है, निश्चित नहीं।
+[कुतुबुद्दीन ऐबक](../../mamluk/persons/qutb-ud-din-aibak.md) का आक्रमण 1197 ई., नाडोल और पाली के दुर्ग छोड़कर आबू के पास [धारावर्ष](../../parmar/persons/dharavarsha.md) और [प्रह्लादन](prahladana.md) आदि के संघ में लड़े, स्थान कायादरा क्षेत्र, परिणाम हार, उसके बाद नाडोल राज्य टूट गया और अणहिल्लवाड़ा लूटा गया। मृत्यु युद्ध में हुई या नहीं यह सम्भावित है, निश्चित नहीं।
 
 ## संरक्षण
 संरक्षण का प्रमाण नहीं मिला।
@@ -81,4 +81,4 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - https://en.wikipedia.org/wiki/Kelhanadeva
 - https://en.wikipedia.org/wiki/Alhanadeva_Chahamana
 - दशरथ शर्मा, अर्ली चौहान डाइनेस्टीज, 1959 ई.
-- आर. बी. [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), हिस्ट्री ऑफ द चाहमानाज, 1964 ई.
+- आर. बी. सिंह, हिस्ट्री ऑफ द चाहमानाज, 1964 ई.

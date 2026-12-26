@@ -20,7 +20,7 @@ verified: true
 sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/inscriptions/epigraphica_indica/vol30_1953-1954/appendix28.html", "https://jainqq.org/explore/001744/209"]
 ---
 
-# भीम[सिंह](early-guhila-simha.md)
+# भीमसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,10 +30,10 @@ sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/
 - पत्नी/पति: अज्ञात
 - पुत्र: [जयसिंह](sisoda-rana-chiefs-jayasimha.md)
 - पुत्री: अज्ञात (प्रमाण नहीं मिला)
-- पूर्ववर्ती शासक: [भुवनसिंह](sisoda-rana-chiefs-bhuvanasimha.md)
-- उत्तराधिकारी: [जयसिंह](sisoda-rana-chiefs-jayasimha.md)
+- पूर्ववर्ती शासक: भुवनसिंह
+- उत्तराधिकारी: जयसिंह
 
-भुवन[सिंह](early-guhila-simha.md) के पुत्र और सिसोदा राणा शाखा के प्रमुख (ओझा-क्रम के अनुसार)।
+भुवनसिंह के पुत्र और सिसोदा राणा शाखा के प्रमुख (ओझा-क्रम के अनुसार)।
 
 ## शासनकाल
 - कब से कब तक: अज्ञात (सिसोदा राणा प्रमुखों के शासन-वर्ष विश्वसनीय रूप से ज्ञात नहीं हैं; शाखा का काल लगभग 1158-1303 ई. माना जाता है)

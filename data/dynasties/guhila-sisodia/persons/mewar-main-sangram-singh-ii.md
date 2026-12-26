@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Tourist_attractions_in_Udaipur", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/rajput-western-central-and-hill-painting", "https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhistory.in/dynasties/guhila-sisodia/"]
 ---
 
-# संग्[राम सिंह द्वितीय](pratapgarh-ram-singh-ii.md)
+# संग्राम सिंह द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
@@ -28,17 +28,17 @@ sources: ["https://en.wikipedia.org/wiki/Tourist_attractions_in_Udaipur", "https
 - पिता: [अमर सिंह द्वितीय](mewar-main-amar-singh-ii.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात/अपूर्ण
-- पुत्र: [जगत सिंह द्वितीय](mewar-main-jagat-singh-ii.md) (शासक बना); नाथ [सिंह](early-guhila-simha.md) (बागोर); अन्य पुत्र
+- पुत्र: [जगत सिंह द्वितीय](mewar-main-jagat-singh-ii.md) (शासक बना); नाथ सिंह (बागोर); अन्य पुत्र
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [अमर सिंह द्वितीय](mewar-main-amar-singh-ii.md) (mewar-main-amar-singh-ii)
-- उत्तराधिकारी: [जगत सिंह द्वितीय](mewar-main-jagat-singh-ii.md) (mewar-main-jagat-singh-ii)
+- पूर्ववर्ती शासक: अमर सिंह द्वितीय (mewar-main-amar-singh-ii)
+- उत्तराधिकारी: जगत सिंह द्वितीय (mewar-main-jagat-singh-ii)
 
 ## शासनकाल
 - कब से कब तक: 1710 ई. से 1734 ई. तक
 - कुल कितने वर्ष: 24 वर्ष
 - राजधानी: उदयपुर
-- राज्याभिषेक: 26 अप्रैल 1711 ई.; सवाई [जय सिंह](banswara-jai-singh.md) भी आए थे (विवरण)
+- राज्याभिषेक: 26 अप्रैल 1711 ई.; सवाई जय सिंह भी आए थे (विवरण)
 
 ## क्या किया
 - मेवाड़ की प्रतिष्ठा बनाए रखी; मराठा दबाव बढ़ने लगा था।

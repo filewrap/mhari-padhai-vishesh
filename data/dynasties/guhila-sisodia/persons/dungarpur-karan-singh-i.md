@@ -31,8 +31,8 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: [जयकृष्ण (अनिश्चित)](dungarpur-jaykrishna-uncertain.md), [महीपाल सिंह प्रथम (अनिश्चित)](dungarpur-mahipal-singh-i-uncertain.md), [कान्हड़देव](dungarpur-kanhad-deo.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: डूंगर [सिंह](early-guhila-simha.md) (dungarpur-dungar-singh)
-- उत्तराधिकारी: [जयकृष्ण (अनिश्चित)](dungarpur-jaykrishna-uncertain.md) (dungarpur-jaykrishna-uncertain)
+- पूर्ववर्ती शासक: डूंगर सिंह (dungarpur-dungar-singh)
+- उत्तराधिकारी: जयकृष्ण (अनिश्चित) (dungarpur-jaykrishna-uncertain)
 
 ## शासनकाल
 - कब से कब तक: 1361 ई. से 1384 ई. तक
@@ -72,7 +72,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - समाधि/छतरी: अज्ञात / प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-पुत्रों जयकृष्ण और महीपाल प्रथम की स्थिति अनिश्चित है। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
+पुत्रों [जयकृष्ण](dungarpur-jaykrishna-uncertain.md) और महीपाल प्रथम की स्थिति अनिश्चित है। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Dungarpur_state

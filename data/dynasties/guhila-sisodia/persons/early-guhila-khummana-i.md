@@ -25,13 +25,13 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [काल[भोज](early-guhila-bhoja.md) / बप्पा रावल (पहचान विवादित)](early-guhila-kalabhoja-bappa-rawal-identity-disputed.md)
+- पिता: [कालभोज / बप्पा रावल (पहचान विवादित)](early-guhila-kalabhoja-bappa-rawal-identity-disputed.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: [मट्टट](early-guhila-mattata.md) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
-- पूर्ववर्ती शासक: [काल[भोज](early-guhila-bhoja.md) / बप्पा रावल (पहचान विवादित)](early-guhila-kalabhoja-bappa-rawal-identity-disputed.md)
-- उत्तराधिकारी: [मट्टट](early-guhila-mattata.md)
+- पूर्ववर्ती शासक: कालभोज / बप्पा रावल (पहचान विवादित)
+- उत्तराधिकारी: मट्टट
 
 ## शासनकाल
 - कब से कब तक: 753 ई. से 773 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)
@@ -71,7 +71,7 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - समाधि/छतरी: प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-अरब-युद्ध का श्रेय खुम्माण प्रथम या [खुम्माण द्वितीय](early-guhila-khummana-ii.md) — मतभेद है। बप्पा रावल की पहचान कुछ ने खुम्माण प्रथम से भी की है; निश्चित नहीं।
+अरब-युद्ध का श्रेय खुम्माण प्रथम या [खुम्माण द्वितीय](early-guhila-khummana-ii.md) — मतभेद है। [बप्पा रावल](early-guhila-kalabhoja-bappa-rawal-identity-disputed.md) की पहचान कुछ ने खुम्माण प्रथम से भी की है; निश्चित नहीं।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Guhilas_of_Medapata

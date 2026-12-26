@@ -20,20 +20,20 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm", "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/miniatures-kishangarh"]
 ---
 
-# सरदार [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# सरदार सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: अगस्त 1730 ईस्वी, रूपनगर।
-- पिता: [सावंत सिंह](rathore-kishangarh-sawant-singh.md)।
+- पिता: सावंत सिंह।
 - माता: अज्ञात।
 - पत्नी/पति: अज्ञात।
 - पुत्र: कोई ज्ञात पुत्र नहीं।
 - पुत्री: कोई ज्ञात पुत्री नहीं।
-- पूर्ववर्ती शासक: [सावंत सिंह](rathore-kishangarh-sawant-singh.md)।
+- पूर्ववर्ती शासक: सावंत सिंह।
 - उत्तराधिकारी: [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) (रूपनगर मिलाकर)।
 
-ये [सावंत सिंह](rathore-kishangarh-sawant-singh.md) के एकमात्र पुत्र थे और बँटे हुए राज्य के रूपनगर भाग के शासक रहे, जबकि [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) किशनगढ़ में समानांतर शासक थे।
+ये [सावंत सिंह](rathore-kishangarh-sawant-singh.md) के एकमात्र पुत्र थे और बँटे हुए राज्य के रूपनगर भाग के शासक रहे, जबकि बहादुर सिंह किशनगढ़ में समानांतर शासक थे।
 
 ## शासनकाल
 - कब से कब तक: 1757 से 1768 ईस्वी।
@@ -58,7 +58,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-इनके समय किसी बड़े युद्ध का प्रमाण नहीं मिला। इनकी संतानहीन मृत्यु के बाद [बहादुर सिंह](rathore-kishangarh-bahadur-singh.md) ने रूपनगर पर अधिकार करके राज्य फिर एक कर दिया।
+इनके समय किसी बड़े युद्ध का प्रमाण नहीं मिला। इनकी संतानहीन मृत्यु के बाद बहादुर सिंह ने रूपनगर पर अधिकार करके राज्य फिर एक कर दिया।
 
 ## संरक्षण
 पिता की तरह चित्रकला के संरक्षक बताए गए हैं; नामित कलाकार का प्रमाण नहीं मिला।

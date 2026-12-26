@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/", "https://en.wikipedia.org/wiki/History_of_Bundi"]
 ---
 
-# महाराव राजा [बिशन सिंह](../../kachhwaha/persons/bishan-singh.md)
+# महाराव राजा बिशन सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [महाराव राजा अजीत सिंह](bundi-maharao-raja-ajit-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: किशनगढ़ की राजकुमारी (नाम अज्ञात), अज्ञात नाम की अन्य रानियाँ
-- पुत्र: [महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)सिंह](bundi-maharao-raja-ram-singh.md), महाराज [गोपाल सिंह](../../jadaun/persons/gopal-singh-karauli.md)
+- पुत्र: [महाराव राजा रामसिंह](bundi-maharao-raja-ram-singh.md), महाराज गोपाल सिंह
 - पुत्री: अज्ञात
 - पूर्ववर्ती शासक: [महाराव राजा उम्मेद सिंह](bundi-maharao-raja-umaid-singh.md) (दादा)
-- उत्तराधिकारी: महाराव राजा [राम](../../solanki/persons/rama-vaghela.md)[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+- उत्तराधिकारी: महाराव राजा रामसिंह
 
 ## शासनकाल
 - कब से कब तक: 1804 से 1821 तक
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 ## क्या किया
 - 1804 में कर्नल मॉनसन की होलकर से पीछे हटती सेना की सहायता की।
 - 10 फरवरी 1818 को अंग्रेजों से सहायक संधि की, बूँदी ब्रिटिश संरक्षण में आया।
-- पुत्र [राम](../../solanki/persons/rama-vaghela.md)[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) शासक बने; मृत्यु समय लगभग 10 वर्ष के [राम](../../solanki/persons/rama-vaghela.md)सिंह की देखरेख जेम्स टॉड को सौंपने की परंपरा है।
+- पुत्र [रामसिंह](bundi-maharao-raja-ram-singh.md) शासक बने; मृत्यु समय लगभग 10 वर्ष के रामसिंह की देखरेख जेम्स टॉड को सौंपने की परंपरा है।
 
 ## निर्माण कार्य
 - महल: सुख निवास/सुख महल बूँदी के बाहर बनवाने का श्रेय इन्हें दिया जाता है।

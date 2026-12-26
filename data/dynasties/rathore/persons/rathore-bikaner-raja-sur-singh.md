@@ -23,7 +23,7 @@ sources:
   - "https://en.wikipedia.org/wiki/History_of_Bikaner"
 ---
 
-# राजा सूर [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राजा सूर सिंह
 
 ## परिचय
 - बचपन का नाम: सूरजी
@@ -31,10 +31,10 @@ sources:
 - पिता: [राजा राय सिंह](rathore-bikaner-raja-rai-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राजा कर्ण सिंह](rathore-bikaner-raja-karan-singh.md), छत्र साल, अर्जुन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+- पुत्र: [राजा कर्ण सिंह](rathore-bikaner-raja-karan-singh.md), छत्र साल, [अर्जुन सिंह](../../hada-chauhan/persons/kota-maharao-arjun-singh.md)
 - पुत्री: अज्ञात या कोई नहीं
 - पूर्ववर्ती शासक: [राजा दलपत सिंह](rathore-bikaner-raja-dalpat-singh.md)
-- उत्तराधिकारी: [राजा कर्ण सिंह](rathore-bikaner-raja-karan-singh.md)
+- उत्तराधिकारी: राजा कर्ण सिंह
 
 ## शासनकाल
 - कब से कब तक: 1613 से 1631 ईस्वी तक
@@ -44,7 +44,7 @@ sources:
 
 ## क्या किया
 - पिता द्वारा उत्तराधिकारी चुने गए और भाई [दलपत सिंह](../../guhila-sisodia/persons/pratapgarh-dalpat-singh.md) को हटाकर शासक बने।
-- [जहाँगीर](../../mughal/persons/jahangir.md) और शाहजहां की सेवा में मनसबदार रहे।
+- जहाँगीर और शाहजहां की सेवा में मनसबदार रहे।
 - उनके समय राज्य का आकार घटने की बात मिलती है।
 - पुत्र कर्ण सिंह शासक बने।
 
@@ -61,7 +61,7 @@ sources:
 - प्रमाण नहीं मिला।
 
 ## युद्ध
-- भाई [दलपत सिंह](../../guhila-sisodia/persons/pratapgarh-dalpat-singh.md) से युद्ध, 1613 ईस्वी — विजय हुई, दलपत बंदी बने और सूर सिंह शासक हुए।
+- भाई दलपत सिंह से युद्ध, 1613 ईस्वी — विजय हुई, दलपत बंदी बने और सूर सिंह शासक हुए।
 - मुगल अभियानों में दक्कन सेवा — बुरहानपुर क्षेत्र में रहे।
 
 ## संरक्षण

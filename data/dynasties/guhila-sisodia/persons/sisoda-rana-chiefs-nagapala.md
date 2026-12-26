@@ -30,8 +30,8 @@ sources: ["https://jainqq.org/explore/032584/441", "https://www.whatisindia.com/
 - पत्नी/पति: अज्ञात
 - पुत्र: [कर्णपाल / पुण्यपाल](sisoda-rana-chiefs-karnapala-punyapala.md)
 - पुत्री: अज्ञात (प्रमाण नहीं मिला)
-- पूर्ववर्ती शासक: [जसकर्ण](sisoda-rana-chiefs-jasakarna.md)
-- उत्तराधिकारी: [कर्णपाल / पुण्यपाल](sisoda-rana-chiefs-karnapala-punyapala.md)
+- पूर्ववर्ती शासक: जसकर्ण
+- उत्तराधिकारी: कर्णपाल / पुण्यपाल
 
 जसकर्ण के पुत्र और सिसोदा राणा शाखा के प्रमुख।
 

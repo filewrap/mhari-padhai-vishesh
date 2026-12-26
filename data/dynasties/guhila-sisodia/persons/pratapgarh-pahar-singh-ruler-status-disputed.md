@@ -20,18 +20,18 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# पहाड़ [सिंह](early-guhila-simha.md) (शासक-स्थिति विवादित)
+# पहाड़ सिंह (शासक-स्थिति विवादित)
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [पृथ्वी सिंह](banswara-prithvi-singh.md)
+- पिता: पृथ्वी सिंह
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [संग्[राम](../../solanki/persons/rama-vaghela.md) सिंह](pratapgarh-sangram-singh.md)
+- पुत्र: [संग्राम सिंह](pratapgarh-sangram-singh.md)
 - पुत्री: प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [पृथ्वी सिंह](banswara-prithvi-singh.md)
-- उत्तराधिकारी: संग्[राम सिंह](dungarpur-ram-singh.md)
+- पूर्ववर्ती शासक: पृथ्वी सिंह
+- उत्तराधिकारी: संग्राम सिंह
 
 ## शासनकाल
 - कब से कब तक: 1718 ई. से 1718 ई. तक
@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- शासक होना विवादित है; इन्हें छोड़ने पर प्रतापगढ़ के 21 और रखने पर 22 नाम होते हैं। पुत्र [संग्[राम](../../solanki/persons/rama-vaghela.md) सिंह](pratapgarh-sangram-singh.md) उत्तराधिकारी बताया गया है।
+- शासक होना विवादित है; इन्हें छोड़ने पर प्रतापगढ़ के 21 और रखने पर 22 नाम होते हैं। पुत्र संग्राम सिंह उत्तराधिकारी बताया गया है।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

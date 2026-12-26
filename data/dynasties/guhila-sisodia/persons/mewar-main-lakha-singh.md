@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhistory.in/dynasties/guhila-sisodia/", "https://topkaro.com/notes/mewar-guhil-sisodia", "https://www.bharatsangraha.com/regions/mewar/history"]
 ---
 
-# लाखा [सिंह](early-guhila-simha.md)
+# लाखा सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 - पिता: [क्षेत्र सिंह](mewar-main-kshetra-singh.md)
 - माता: अज्ञात
 - पत्नी/पति: हंसा बाई राठौड़ (मंडोर के [राव चूंडा](../../rathore/persons/rathore-marwar-rao-chunda.md) की पुत्री); अन्य रानियाँ (नाम अज्ञात/अपूर्ण)
-- पुत्र: चूंडा (ज्येष्ठ; [सिंह](early-guhila-simha.md)ासन त्यागा, शासक नहीं बना); [मोकल सिंह](mewar-main-mokal-singh.md) (हंसा बाई से; शासक बना)
+- पुत्र: [चूंडा](../../rathore/persons/rathore-marwar-rao-chunda.md) (ज्येष्ठ; सिंहासन त्यागा, शासक नहीं बना); [मोकल सिंह](mewar-main-mokal-singh.md) (हंसा बाई से; शासक बना)
 - पुत्री: अज्ञात
-  - पुत्रियों के विवाह और आगे का परिणाम: मेवाड़ ने मुग़लों को कभी पुत्री नहीं दी — यह नीति बाद में भी कायम रही; लाखा की पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात।
-- पूर्ववर्ती शासक: [क्षेत्र सिंह](mewar-main-kshetra-singh.md) (mewar-main-kshetra-singh)
-- उत्तराधिकारी: [मोकल सिंह](mewar-main-mokal-singh.md) (mewar-main-mokal-singh)
+  - पुत्रियों के विवाह और आगे का परिणाम: मेवाड़ ने मुग़लों को कभी पुत्री नहीं दी — यह नीति बाद में भी कायम रही; [लाखा](../../deora-chauhan/persons/lakha.md) की पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात।
+- पूर्ववर्ती शासक: क्षेत्र सिंह (mewar-main-kshetra-singh)
+- उत्तराधिकारी: मोकल सिंह (mewar-main-mokal-singh)
 
 ## शासनकाल
 - कब से कब तक: 1382 ई. से 1421 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 - राज्याभिषेक: वर्ष शासन-आरंभ से जुड़ा है; ठीक तिथि/विधि का विश्वसनीय विवरण अज्ञात
 
 ## क्या किया
-- मेरवाड़ा जीता; मारवाड़ के [राव रणमल](../../deora-chauhan/persons/ranmal.md) राठौड़ को गद्दी पाने में सहायता कर मारवाड़ पर मेवाड़ का प्रभाव बढ़ाया।
+- मेरवाड़ा जीता; मारवाड़ के राव रणमल राठौड़ को गद्दी पाने में सहायता कर मारवाड़ पर मेवाड़ का प्रभाव बढ़ाया।
 - अलाउद्दीन के आक्रमण से नष्ट मेवाड़ की बुनियादी व्यवस्था फिर बनवाई।
 - हंसा बाई से विवाह पर ज्येष्ठ पुत्र चूंडा ने प्रतिज्ञा कर सिंहासन का अधिकार छोड़ा, जिससे हंसा बाई का पुत्र मोकल उत्तराधिकारी बना — चूंडा के वंशज चूंडावत कहलाए।
 - उसके काल में जावर की चाँदी की खानों का काम प्रसिद्ध हुआ।

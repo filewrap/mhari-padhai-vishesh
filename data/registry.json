@@ -17,8 +17,8 @@
       "group": "inside",
       "status": "persons-done",
       "branches": [],
-      "person_count": 182,
-      "person_files": 182
+      "person_count": 183,
+      "person_files": 183
     },
     {
       "id": "chauhan-ajmer",
@@ -71,7 +71,7 @@
       "group": "inside",
       "status": "persons-done",
       "branches": [],
-      "person_count": 79,
+      "person_count": 304,
       "person_files": 79
     },
     {
@@ -80,8 +80,8 @@
       "group": "inside",
       "status": "persons-done",
       "branches": [],
-      "person_count": 38,
-      "person_files": 38
+      "person_count": 66,
+      "person_files": 66
     },
     {
       "id": "jadaun",
@@ -89,8 +89,8 @@
       "group": "inside",
       "status": "persons-done",
       "branches": [],
-      "person_count": 46,
-      "person_files": 46
+      "person_count": 50,
+      "person_files": 50
     },
     {
       "id": "jhala",
@@ -134,8 +134,8 @@
       "group": "india",
       "status": "persons-done",
       "branches": [],
-      "person_count": 65,
-      "person_files": 65
+      "person_count": 68,
+      "person_files": 68
     },
     {
       "id": "solanki",
@@ -161,8 +161,8 @@
       "group": "india",
       "status": "persons-done",
       "branches": [],
-      "person_count": 42,
-      "person_files": 42
+      "person_count": 46,
+      "person_files": 46
     },
     {
       "id": "maratha",

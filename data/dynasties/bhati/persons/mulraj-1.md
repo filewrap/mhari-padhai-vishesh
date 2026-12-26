@@ -20,7 +20,7 @@ verified: true
 sources: ["https://www.edgepedia.org/siege-of-jaisalmer-1295", "https://en.wikipedia.org/wiki/Jaisalmer_Fort", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल मूल[राज सिंह प्रथम](../../guhila-sisodia/persons/mewar-main-raj-singh-i.md)
+# रावल मूलराज सिंह प्रथम
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://www.edgepedia.org/siege-of-jaisalmer-1295", "https://en.wikip
 - पत्नी/पति: सोडा रानी (नाम अज्ञात)
 - पुत्र: [देवराज](../../gurjara-pratihara/persons/devaraja.md)
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [रावल जैत सिंह प्रथम (जेठसी)](jait-1.md)
-- उत्तराधिकारी: [रावल [दुर्जन साल](../../jat-houses/persons/durjan-sal.md) ([दूदा](../../deora-chauhan/persons/dudaji.md))](durjan-sal.md)
+- पूर्ववर्ती शासक: रावल जैत सिंह प्रथम (जेठसी)
+- उत्तराधिकारी: [रावल दुर्जन साल (दूदा)](durjan-sal.md)
 
 ## शासनकाल
 - कब से कब तक: 1294 से 1295 ई.
@@ -42,7 +42,7 @@ sources: ["https://www.edgepedia.org/siege-of-jaisalmer-1295", "https://en.wikip
 ## क्या किया
 - घेरे के बीच गद्दी संभाली।
 - भाई रतनसी के साथ अंतिम रक्षा, जौहर और साके का निर्णय लिया कहा जाता है।
-- पुत्र [देवराज](../../gurjara-pratihara/persons/devaraja.md) शासक नहीं बने; बाहर की सेना का नेतृत्व करते हुए ज्वर से मृत्यु कही जाती है। [देवराज](../../gurjara-pratihara/persons/devaraja.md) की पत्नी जालोर के सोनिगिरा प्रमुख की पुत्री थीं; उनके पुत्र जांगण, सरवान और हमीर कहे जाते हैं।
+- पुत्र देवराज शासक नहीं बने; बाहर की सेना का नेतृत्व करते हुए ज्वर से मृत्यु कही जाती है। देवराज की पत्नी जालोर के सोनिगिरा प्रमुख की पुत्री थीं; उनके पुत्र जांगण, सरवान और हमीर कहे जाते हैं।
 - पुत्रियों के विवाह और संतान का विवरण नहीं मिला।
 
 ## निर्माण कार्य

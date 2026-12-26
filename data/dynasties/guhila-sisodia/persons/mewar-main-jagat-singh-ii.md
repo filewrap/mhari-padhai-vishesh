@@ -25,14 +25,14 @@ sources: ["https://en.wikipedia.org/wiki/Tourist_attractions_in_Udaipur", "https
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
 - जन्म: 17 सितंबर 1709 ई.
-- पिता: [संग्[राम](../../solanki/persons/rama-vaghela.md) सिंह द्वितीय](mewar-main-sangram-singh-ii.md)
+- पिता: [संग्राम सिंह द्वितीय](mewar-main-sangram-singh-ii.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात/अपूर्ण
 - पुत्र: [प्रताप सिंह द्वितीय](mewar-main-pratap-singh-ii.md) (शासक बना)
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: संग्[राम सिंह द्वितीय](pratapgarh-ram-singh-ii.md) (mewar-main-sangram-singh-ii)
-- उत्तराधिकारी: [प्रताप सिंह द्वितीय](mewar-main-pratap-singh-ii.md) (mewar-main-pratap-singh-ii)
+- पूर्ववर्ती शासक: संग्राम सिंह द्वितीय (mewar-main-sangram-singh-ii)
+- उत्तराधिकारी: प्रताप सिंह द्वितीय (mewar-main-pratap-singh-ii)
 
 ## शासनकाल
 - कब से कब तक: 1734 ई. से 1751 ई. तक

@@ -20,19 +20,19 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Sumer_Singh_of_Jodhpur", "https://www.wellingtoncollegeeducation.com/hh-maharaja-sir-sumer-singh/", "https://circularlearnings.com/ras_content/rathore-dynasty-rajasthan/"]
 ---
 
-# महाराजा [सुमेर सिंह](rathore-kishangarh-sumer-singh.md)
+# महाराजा सुमेर सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 14 जनवरी 1898, मेहरानगढ़, जोधपुर।
-- पिता: [महाराजा सरदार सिंह](rathore-marwar-maharaja-sardar-singh.md)।
-- माता: लक्ष्मण कुंवर (बूंदी के [राम सिंह](../../jat-houses/persons/ram-singh-bharatpur.md) की पुत्री)।
+- पिता: महाराजा सरदार सिंह।
+- माता: लक्ष्मण कुंवर (बूंदी के राम सिंह की पुत्री)।
 - पत्नी/पति: प्रताप कुंवर (नवानगर शाखा), उमराव कुंवर।
 - पुत्र: कोई नहीं/अज्ञात।
 - पुत्री: किशोर कुंवर।
-- पूर्ववर्ती शासक: [महाराजा सरदार सिंह](rathore-marwar-maharaja-sardar-singh.md)।
-- उत्तराधिकारी: [महाराजा उम्मेद सिंह](rathore-marwar-maharaja-umaid-singh.md)।
-- कोई पुत्र नहीं था; भाई [उम्मेद सिंह](../../guhila-sisodia/persons/banswara-umaid-singh.md) राजा बने।
+- पूर्ववर्ती शासक: महाराजा सरदार सिंह।
+- उत्तराधिकारी: महाराजा उम्मेद सिंह।
+- कोई पुत्र नहीं था; भाई उम्मेद सिंह राजा बने।
 
 ## शासनकाल
 - कब से कब तक: 1911-1918 ईस्वी।

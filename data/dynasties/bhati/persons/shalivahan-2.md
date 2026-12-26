@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/jaisal", "https://en.wikipedia.org/wiki/Jaisalmer_State", "https://novel.plus/book/annals-and-antiquities-of-rajasthan-v-2-of-3-or-the-central/chapter-35/", "https://www.historyfiles.co.uk/KingListsFarEast/IndiaRajputanaJaisalmer.htm"]
 ---
 
-# रावल [शालिवाहन](../../guhila-sisodia/persons/early-guhila-shalivahana.md) सिंह द्वितीय
+# रावल शालिवाहन सिंह द्वितीय
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -30,8 +30,8 @@ sources: ["https://en.wikipedia.org/wiki/jaisal", "https://en.wikipedia.org/wiki
 - पत्नी/पति: अज्ञात
 - पुत्र: [रावल बीजल सिंह](bijal.md); बनार; हासो
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [रावल जैसल सिंह](jaisal.md)
-- उत्तराधिकारी: [रावल बीजल सिंह](bijal.md)
+- पूर्ववर्ती शासक: रावल जैसल सिंह
+- उत्तराधिकारी: रावल बीजल सिंह
 
 ## शासनकाल
 - कब से कब तक: 1168 से 1200 ई.

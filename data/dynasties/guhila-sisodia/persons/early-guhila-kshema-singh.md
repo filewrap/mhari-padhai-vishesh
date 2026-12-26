@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 ---
 
-# क्षेम [सिंह](early-guhila-simha.md)
+# क्षेम सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [रण[सिंह](early-guhila-simha.md) / कर्ण](early-guhila-ranasimha-karna.md)
+- पिता: [रणसिंह / कर्ण](early-guhila-ranasimha-karna.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: [सामन्त सिंह](early-guhila-samanta-singh.md), [कुमार सिंह](early-guhila-kumara-singh.md) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
-- पूर्ववर्ती शासक: [रणसिंह](../../parmar/persons/ranasimha.md) / कर्ण
-- उत्तराधिकारी: [सामन्त सिंह](early-guhila-samanta-singh.md)
+- पूर्ववर्ती शासक: रणसिंह / कर्ण
+- उत्तराधिकारी: सामन्त सिंह
 
 ## शासनकाल
 - कब से कब तक: 1168 ई. से 1172 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)

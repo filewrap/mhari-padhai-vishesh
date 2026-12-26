@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# खु[मान सिंह](../../rathore/persons/rathore-kishangarh-man-singh.md)
+# खुमान सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,11 +28,11 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पिता: [जसवंत सिंह प्रथम](dungarpur-jaswant-singh-i.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [राम सिंह](dungarpur-ram-singh.md)
+- पुत्र: राम सिंह
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [जसवंत सिंह प्रथम](dungarpur-jaswant-singh-i.md) (dungarpur-jaswant-singh-i)
-- उत्तराधिकारी: [राम](../../solanki/persons/rama-vaghela.md) [सिंह](early-guhila-simha.md) (dungarpur-ram-singh)
+- पूर्ववर्ती शासक: जसवंत सिंह प्रथम (dungarpur-jaswant-singh-i)
+- उत्तराधिकारी: राम सिंह (dungarpur-ram-singh)
 
 ## शासनकाल
 - कब से कब तक: 1691 ई. से 1700 ई. तक
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- पुत्र [राम सिंह](dungarpur-ram-singh.md) शासक बना। पुत्री-विवाह अज्ञात।
+- पुत्र राम सिंह शासक बना। पुत्री-विवाह अज्ञात।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

@@ -20,15 +20,15 @@ verified: true
 sources: ["https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheImperialGazetteerOfIndia-Volume14/TheImperialGazetteerOfIndia-Volume14_djvu.txt", "https://en.wikisource.org/wiki/Page:The_Imperial_Durbar_Album_of_the_Indian_princes,_chiefs_and_zamindars.djvu/103", "https://archive.org/stream/in.ernet.dli.2015.211091/2015.211091.The-Western_djvu.txt"]
 ---
 
-# महारावल [रणजीत सिंह](../../jat-houses/persons/ranjit-singh-bharatpur.md)
+# महारावल रणजीत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात; गद्दी के समय अल्पवयस्क बताए जाते हैं।
-- पिता: केसरी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (नाचना के ठाकुर; [गज सिंह](../../jat-houses/persons/gaj-singh-gohad.md) द्वारा गोद लिए गए)
+- पिता: [केसरी सिंह](../../kachhwaha/persons/kesari-singh.md) (नाचना के ठाकुर; [गज सिंह](../../jat-houses/persons/gaj-singh-gohad.md) द्वारा गोद लिए गए)
 - माता: अज्ञात
 - पत्नी/पति: नाम अज्ञात
-- पुत्र: [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md) (एक वंशावली में; अन्य स्रोत निःसंतान बताते हैं); लाल [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (एक वंशावली में; विवादित)
+- पुत्र: हरि सिंह (एक वंशावली में; अन्य स्रोत निःसंतान बताते हैं); लाल सिंह (एक वंशावली में; विवादित)
 - पुत्री: कोई प्रमाणित पुत्री नहीं
 - पूर्ववर्ती शासक: [महारावल गज सिंह](gaj.md) (गोद पिता)
 - उत्तराधिकारी: [महारावल सर बैरी साल](bairi-sal.md) (छोटा भाई)
@@ -47,7 +47,7 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheI
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।
-- हवेली: स्वयं बनवाई हवेली का प्रमाण नहीं मिला; नाचना हवेली पिता केसरी सिंह ने छोटे भाई बैरी साल के लिए बनवाई बताई जाती है।
+- हवेली: स्वयं बनवाई हवेली का प्रमाण नहीं मिला; नाचना हवेली पिता केसरी सिंह ने छोटे भाई [बैरी साल](bairi-sal.md) के लिए बनवाई बताई जाती है।
 - मंदिर: प्रमाण नहीं मिला।
 - किला/दुर्ग: प्रमाण नहीं मिला।
 - झील/तालाब/बावड़ी/कुआं: प्रमाण नहीं मिला।
@@ -74,7 +74,7 @@ sources: ["https://rajputs.net/view/jaisalmer", "https://archive.org/stream/TheI
 - समाधि/छतरी: पक्का प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-संतान विवादित: राजपत्र/दरबार विवरण निःसंतान बताते हैं, एक वंशावली [हरि सिंह](../../rathore/persons/rathore-kishangarh-hari-singh.md) और लाल सिंह पुत्र बताती है। कोई पुत्र शासक नहीं बना; छोटा भाई बैरी साल विधवाओं द्वारा गोद लेकर उत्तराधिकारी हुआ। बहन का विवाह जोधपुर के [महाराजा तख्त सिंह](../../rathore/persons/rathore-marwar-maharaja-takht-singh.md) से बताया जाता है, नाम/संतान अज्ञात।
+संतान विवादित: राजपत्र/दरबार विवरण निःसंतान बताते हैं, एक वंशावली हरि सिंह और लाल सिंह पुत्र बताती है। कोई पुत्र शासक नहीं बना; छोटा भाई बैरी साल विधवाओं द्वारा गोद लेकर उत्तराधिकारी हुआ। बहन का विवाह जोधपुर के [महाराजा तख्त सिंह](../../rathore/persons/rathore-marwar-maharaja-takht-singh.md) से बताया जाता है, नाम/संतान अज्ञात।
  किंवदंती को तथ्य नहीं लिखा गया है।
 
 ## स्रोत

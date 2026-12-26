@@ -20,18 +20,18 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark.net/India/kishang3.htm"]
 ---
 
-# प्रताप [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# प्रताप सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात।
 - जन्म: 17 सितंबर 1763 ईस्वी।
-- पिता: [बिरद सिंह](rathore-kishangarh-birad-singh.md)।
+- पिता: बिरद सिंह।
 - माता: अज्ञात।
-- पत्नी/पति: [राम](../../solanki/persons/rama-vaghela.md) कँवर कछवाही राजावत।
-- पुत्र: [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md)।
+- पत्नी/पति: राम कँवर कछवाही राजावत।
+- पुत्र: कल्याण सिंह।
 - पुत्री: फतेह कुमारी।
-- पूर्ववर्ती शासक: [बिरद सिंह](rathore-kishangarh-birad-singh.md)।
-- उत्तराधिकारी: [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md)।
+- पूर्ववर्ती शासक: बिरद सिंह।
+- उत्तराधिकारी: कल्याण सिंह।
 
 ये [बिरद सिंह](rathore-kishangarh-birad-singh.md) के पुत्र थे। पुत्र [कल्याण सिंह](rathore-kishangarh-kalyan-singh.md) शासक हुए। पुत्री फतेह कुमारी का विवाह देवगढ़ के राघो दास से हुआ और संतान नहीं हुई।
 
@@ -43,7 +43,7 @@ sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "http://www.royalark
 
 ## क्या किया
 - 1786 ईस्वी में पिता के वृंदावन जाने पर प्रशासक बने।
-- जयपुर गद्दी के विवाद में मान[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) का साथ दिया और जोधपुर के वि[जय सिंह](../../kachhwaha/persons/jai-singh-alwar.md) से टकराव हुआ।
+- जयपुर गद्दी के विवाद में मानसिंह का साथ दिया और जोधपुर के [विजय सिंह](../../guhila-sisodia/persons/dungarpur-bijai-singh.md) से टकराव हुआ।
 - बाद में जोधपुर से मेल करके मराठा सेना को हराया।
 
 ## निर्माण कार्य

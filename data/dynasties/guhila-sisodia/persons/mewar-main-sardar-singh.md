@@ -20,12 +20,12 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.org/wiki/Maharana_of_Mewar", "https://www.hinduhistory.in/dynasties/guhila-sisodia/"]
 ---
 
-# सरदार [सिंह](early-guhila-simha.md)
+# सरदार सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (कोई विश्वसनीय बचपन का नाम नहीं मिला)
 - जन्म: अज्ञात
-- पिता: [शिवदान सिंह](../../kachhwaha/persons/shivdan-singh-alwar.md) (बागोर वंश; [संग्[राम](../../solanki/persons/rama-vaghela.md) सिंह द्वितीय](mewar-main-sangram-singh-ii.md) के पुत्र नाथ [सिंह](early-guhila-simha.md) के वंशज)
+- पिता: [शिवदान सिंह](../../kachhwaha/persons/shivdan-singh-alwar.md) (बागोर वंश; [संग्राम सिंह द्वितीय](mewar-main-sangram-singh-ii.md) के पुत्र नाथ सिंह के वंशज)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
 - पुत्र: कोई नहीं
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://en.wikipedia.o
 
 ## क्या किया
 - सामंतों के निर्णय से गद्दी मिली; अल्पकालीन शासन में प्रशासन संभाला।
-- उसके बाद भाई स्व[रूप सिंह](../../rathore/persons/rathore-kishangarh-roop-singh.md) शासक बना।
+- उसके बाद भाई स्वरूप सिंह शासक बना।
 
 ## निर्माण कार्य
 - महल: इस शासक द्वारा बनवाए जाने का विश्वसनीय प्रमाण नहीं मिला / अज्ञात

@@ -20,18 +20,18 @@ verified: true
 sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net/India/partabgarh.htm", "https://en.wikipedia.org/wiki/Pratapgarh_State", "https://archive.org/stream/in.ernet.dli.2015.545844/2015.545844.Pratapgarh-Rajya_djvu.txt"]
 ---
 
-# [तेज सिंह](early-guhila-teja-singh.md)
+# तेज सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
-- पिता: [विक्रम [सिंह](early-guhila-simha.md) बीका](pratapgarh-vikram-singh-bika.md)
+- पिता: [विक्रम सिंह बीका](pratapgarh-vikram-singh-bika.md)
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात (6 पत्नियाँ बताई गई हैं)
 - पुत्र: [भानु सिंह](pratapgarh-bhanu-singh.md); [सिंहा सिंह](pratapgarh-singha-singh.md)
 - पुत्री: प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [विक्रम सिंह](early-guhila-vikrama-singh.md) बीका
-- उत्तराधिकारी: [भानु सिंह](pratapgarh-bhanu-singh.md)
+- पूर्ववर्ती शासक: विक्रम सिंह बीका
+- उत्तराधिकारी: भानु सिंह
 
 ## शासनकाल
 - कब से कब तक: 1563 ई. से 1593 ई. तक
@@ -40,7 +40,7 @@ sources: ["https://rajputs.net/view/pratapgarh_state", "https://www.royalark.net
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला।
 
 ## क्या किया
-- दोनों पुत्र भानु [सिंह](early-guhila-simha.md) व [सिंहा सिंह](pratapgarh-singha-singh.md) क्रमशः शासक बने। अन्य कार्यों का विस्तृत प्रमाण नहीं मिला।
+- दोनों पुत्र भानु सिंह व सिंहा सिंह क्रमशः शासक बने। अन्य कार्यों का विस्तृत प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net/India/dholpur.htm", "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dholpur"]
 ---
 
-# उदय [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# उदय सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात (प्रमाण नहीं मिला)
@@ -30,7 +30,7 @@ sources: ["https://en.wikipedia.org/wiki/Gohad_State", "https://www.royalark.net
 - पत्नी/पति: अज्ञात (प्रमाण नहीं मिला)
 - पुत्र: अज्ञात अथवा प्रमाण नहीं मिला
 - पुत्री: अज्ञात अथवा प्रमाण नहीं मिला
-- पूर्ववर्ती शासक: [रतन सिंह](ratan-singh-bharatpur.md)
+- पूर्ववर्ती शासक: रतन सिंह
 - उत्तराधिकारी: [बाघ राज](bagh-raj.md)
 
 ## शासनकाल

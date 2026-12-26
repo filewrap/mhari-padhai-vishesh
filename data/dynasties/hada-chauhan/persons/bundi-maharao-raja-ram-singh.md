@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/", "https://en.wikipedia.org/wiki/Surajmal_Misrana"]
 ---
 
-# महाराव [राजा राम](../../jat-houses/persons/raja-ram-sinsini.md)[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# महाराव राजा रामसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - पिता: [महाराव राजा बिशन सिंह](bundi-maharao-raja-bishan-singh.md)
 - माता: किशनगढ़ की रानी (नाम अज्ञात)
 - पत्नी/पति: महारानी गुलाब कँवर, महारानी चंद्रभान कँवरी (नागोद की), नागोद की एक अन्य महारानी
-- पुत्र: [महाराव राजा रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md) (दत्तक/उत्तराधिकारी बताए जाते हैं), महाराज रंग[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md), महाराज रघु[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md), महाराज अर्जुन [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md), महाराज गोरधन सिंह, महाराज जगन्नाथ सिंह
+- पुत्र: [महाराव राजा रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md) (दत्तक/उत्तराधिकारी बताए जाते हैं), महाराज रंगराज सिंह, महाराज रघुराज सिंह, महाराज [अर्जुन सिंह](kota-maharao-arjun-singh.md), महाराज गोरधन सिंह, महाराज जगन्नाथ सिंह
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [महाराव राजा बिशन सिंह](bundi-maharao-raja-bishan-singh.md)
-- उत्तराधिकारी: [महाराव राजा रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md)
+- पूर्ववर्ती शासक: महाराव राजा बिशन सिंह
+- उत्तराधिकारी: महाराव राजा रघुबीर सिंह
 
 ## शासनकाल
 - कब से कब तक: 1821 से 1889 तक
@@ -43,7 +43,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - बालक अवस्था में गद्दी पर बैठे, जेम्स टॉड स्थापना में जुड़े बताए जाते हैं; 68 वर्ष का सबसे लंबा शासन रहा।
 - आर्थिक व प्रशासनिक सुधार किए, संस्कृत विद्यालय खोले, सती व कन्या-हत्या रोकने के नियम बनाए।
 - 1857 में अंग्रेजों को सक्रिय सहायता नहीं दी, रुख संदिग्ध/तटस्थ बताया जाता है; फिर भी 1877 में सम्मान व 1878 में अन्य सम्मान मिला।
-- पुत्र रघु[राज सिंह](../../rathore/persons/rathore-kishangarh-raj-singh.md) के पुत्र [ईश्वरी सिंह](../../kachhwaha/persons/ishwari-singh.md) आगे शासक बने; उत्तराधिकारी रघुबीर सिंह हुए।
+- पुत्र रघुराज सिंह के पुत्र [ईश्वरी सिंह](../../kachhwaha/persons/ishwari-singh.md) आगे शासक बने; उत्तराधिकारी [रघुबीर सिंह](bundi-maharao-raja-raghubir-singh.md) हुए।
 
 ## निर्माण कार्य
 - महल: चित्रशाला की भित्ति-चित्र सज्जा इनके काल से जोड़ी जाती है।

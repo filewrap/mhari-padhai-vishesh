@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wikipedia.org/wiki/Battle_of_Kasahrada", "https://en.wikipedia.org/wiki/Kelhanadeva", "https://en.wikipedia.org/wiki/Alhanadeva_Chahamana"]
 ---
 
-# सामन्त[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# सामन्तसिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Chahamanas_of_Naddula", "https://en.wik
 - राज्याभिषेक: वर्ष और विधि अज्ञात
 
 ## क्या किया
-- सम्भावित उत्तराधिकारी मात्र हैं, निश्चित राजा के रूप में प्रमाणित नहीं। 1199 से 1201 ई. के 5 शिलालेखों में महाराजा सामन्त[सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) मिलते हैं।
+- सम्भावित उत्तराधिकारी मात्र हैं, निश्चित राजा के रूप में प्रमाणित नहीं। 1199 से 1201 ई. के 5 शिलालेखों में महाराजा सामन्तसिंह मिलते हैं।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला

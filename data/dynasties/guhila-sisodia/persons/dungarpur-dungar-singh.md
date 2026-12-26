@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# डूंगर [सिंह](early-guhila-simha.md)
+# डूंगर सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,8 +31,8 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: [करण सिंह प्रथम](dungarpur-karan-singh-i.md)
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [भूचण्ड](dungarpur-bhachund.md) (dungarpur-bhachund)
-- उत्तराधिकारी: [करण सिंह प्रथम](dungarpur-karan-singh-i.md) (dungarpur-karan-singh-i)
+- पूर्ववर्ती शासक: भूचण्ड (dungarpur-bhachund)
+- उत्तराधिकारी: करण सिंह प्रथम (dungarpur-karan-singh-i)
 
 ## शासनकाल
 - कब से कब तक: 1331 ई. से 1361 ई. तक
@@ -72,7 +72,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - समाधि/छतरी: अज्ञात / प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-नगर-संस्थापक का विवाद [वीर [सिंह](early-guhila-simha.md) देव](dungarpur-vir-singh-dev.md) की प्रविष्टि में दर्ज है। शासन-आरंभ 1331 ई. और पिता-मृत्यु के बाद उत्तराधिकार-वर्ष में वंशावली-अंतर है। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
+नगर-संस्थापक का विवाद [वीर सिंह देव](dungarpur-vir-singh-dev.md) की प्रविष्टि में दर्ज है। शासन-आरंभ 1331 ई. और पिता-मृत्यु के बाद उत्तराधिकार-वर्ष में वंशावली-अंतर है। एनसीईआरटी/आरबीएसई पाठ्यपुस्तक का मूल पाठ खुला उपलब्ध नहीं हुआ, अतः नहीं पढ़ा गया — यह सीमा स्पष्ट दर्ज है।
 
 ## स्रोत
 - https://en.wikipedia.org/wiki/Dungarpur_state

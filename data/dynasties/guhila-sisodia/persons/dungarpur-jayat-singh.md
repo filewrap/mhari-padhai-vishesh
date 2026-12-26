@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur"]
 ---
 
-# जयत [सिंह](early-guhila-simha.md)
+# जयत सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - पुत्र: अज्ञात / प्रमाण नहीं मिला
 - पुत्री: अज्ञात / प्रमाण नहीं मिला
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात / प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [सामंत सिंह](dungarpur-samant-singh.md) (dungarpur-samant-singh)
+- पूर्ववर्ती शासक: सामंत सिंह (dungarpur-samant-singh)
 - उत्तराधिकारी: [सीहड़ देव](dungarpur-sihaddev.md) (dungarpur-sihaddev)
 
 ## शासनकाल
@@ -41,7 +41,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - राज्याभिषेक: अज्ञात (स्पष्ट प्रमाण नहीं मिला)
 
 ## क्या किया
-- सामंत [सिंह](early-guhila-simha.md) के ज्येष्ठ पुत्र। निःसंतान मृत्यु के बाद छोटे भाई [सीहड़ देव](dungarpur-sihaddev.md) शासक बने — अर्थात् पुत्र शासक नहीं बना। पुत्री-विवाह का प्रमाण नहीं मिला।
+- सामंत सिंह के ज्येष्ठ पुत्र। निःसंतान मृत्यु के बाद छोटे भाई सीहड़ देव शासक बने — अर्थात् पुत्र शासक नहीं बना। पुत्री-विवाह का प्रमाण नहीं मिला।
 
 ## निर्माण कार्य
 - महल: प्रमाण नहीं मिला।

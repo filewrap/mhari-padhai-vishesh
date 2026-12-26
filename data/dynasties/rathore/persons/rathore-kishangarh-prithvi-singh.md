@@ -20,20 +20,20 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kishangarh_State", "https://www.royalark.net/India/kishang4.htm"]
 ---
 
-# पृथ्वी [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# पृथ्वी सिंह
 
 ## परिचय
-- बचपन का नाम: सुल्तान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) (जन्म का नाम; गोद के बाद पृथ्वी सिंह)।
+- बचपन का नाम: सुल्तान सिंह (जन्म का नाम; गोद के बाद पृथ्वी सिंह)।
 - जन्म: 14 मई 1838 ईस्वी, कचोलिया; जन्म का नाम सुल्तान सिंह था।
-- पिता: [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md), कचोलिया (जन्म से); [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md) (गोद से)।
-- माता: अज्ञात (जन्म से); कीका बाई (गोद से)।
+- पिता: भीम सिंह, कचोलिया (जन्म से); [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md) (गोद से)।
+- माता: अज्ञात (जन्म से); [कीका](../../guhila-sisodia/persons/mewar-main-maharana-pratap.md) बाई (गोद से)।
 - पत्नी/पति: शाहपुरावाला महारानी ([माधो सिंह](../../guhila-sisodia/persons/shahpura-madho-singh.md) की पुत्री)।
-- पुत्र: [सादुल सिंह](rathore-kishangarh-sadul-singh.md), [जवान सिंह](../../guhila-sisodia/persons/mewar-main-jawan-singh.md), [रघुनाथ सिंह](../../guhila-sisodia/persons/pratapgarh-raghunath-singh.md)।
+- पुत्र: [सादुल सिंह](rathore-kishangarh-sadul-singh.md), [जवान सिंह](../../guhila-sisodia/persons/mewar-main-jawan-singh.md), रघुनाथ सिंह।
 - पुत्री: अज्ञात नाम की पुत्री (उदयपुर), जवाहर कुँवरी, सौभाग्य कुँवरी, किशन कुँवरी।
-- पूर्ववर्ती शासक: [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md)।
-- उत्तराधिकारी: [सादुल सिंह](rathore-kishangarh-sadul-singh.md)।
+- पूर्ववर्ती शासक: मोहकम सिंह।
+- उत्तराधिकारी: सादुल सिंह।
 
-ये कचोलिया के [भीम सिंह](../../jat-houses/persons/bhim-singh-gohad.md) के पाँचवें पुत्र थे और [मोहकम सिंह](rathore-kishangarh-mohkam-singh.md) की विधवा द्वारा गोद लिए गए। पुत्र [सादुल सिंह](rathore-kishangarh-sadul-singh.md) शासक हुए; [जवान सिंह](../../guhila-sisodia/persons/mewar-main-jawan-singh.md) के पुत्र [यज्ञ नारायण सिंह](rathore-kishangarh-yagya-narayan-singh.md) बाद में गोद द्वारा शासक हुए। पुत्रियों में एक का विवाह उदयपुर के [सज्जन सिंह](../../guhila-sisodia/persons/mewar-main-sajjan-singh.md) से हुआ और संतान नहीं हुई; जवाहर कुँवरी का विवाह अलवर के [मंगल सिंह](../../kachhwaha/persons/mangal-singh-alwar.md) से हुआ और उनसे संतान का प्रमाण नहीं मिला ([मंगल सिंह](../../kachhwaha/persons/mangal-singh-alwar.md) का एकमात्र पुत्र रतलाम की पत्नी से था; कुछ सूचियों में उदयपुर के [सज्जन सिंह](../../guhila-sisodia/persons/mewar-main-sajjan-singh.md) की किशनगढ़ पत्नी का नाम भी जवाहर कुँवरी दिया है, यह मतभेद है); सौभाग्य कुँवरी का विवाह जयपुर के [माधो सिंह द्वितीय](../../jhala/persons/madho-singh-ii.md) से हुआ और एक पुत्री हुई; किशन कुँवरी का विवाह झालावाड़ के जालिम सिंह द्वितीय से हुआ और संतान नहीं हुई।
+ये कचोलिया के भीम सिंह के पाँचवें पुत्र थे और मोहकम सिंह की विधवा द्वारा गोद लिए गए। पुत्र सादुल सिंह शासक हुए; जवान सिंह के पुत्र [यज्ञ नारायण सिंह](rathore-kishangarh-yagya-narayan-singh.md) बाद में गोद द्वारा शासक हुए। पुत्रियों में एक का विवाह उदयपुर के [सज्जन सिंह](../../guhila-sisodia/persons/mewar-main-sajjan-singh.md) से हुआ और संतान नहीं हुई; जवाहर कुँवरी का विवाह अलवर के [मंगल सिंह](../../kachhwaha/persons/mangal-singh-alwar.md) से हुआ और उनसे संतान का प्रमाण नहीं मिला (मंगल सिंह का एकमात्र पुत्र रतलाम की पत्नी से था; कुछ सूचियों में उदयपुर के सज्जन सिंह की किशनगढ़ पत्नी का नाम भी जवाहर कुँवरी दिया है, यह मतभेद है); सौभाग्य कुँवरी का विवाह जयपुर के माधो सिंह द्वितीय से हुआ और एक पुत्री हुई; किशन कुँवरी का विवाह झालावाड़ के जालिम सिंह द्वितीय से हुआ और संतान नहीं हुई।
 
 ## शासनकाल
 - कब से कब तक: 1841 से 1879 ईस्वी।

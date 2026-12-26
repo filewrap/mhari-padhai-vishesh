@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 - पुत्र: कोई जीवित पुत्र नहीं/अज्ञात
 - पुत्री: अज्ञात
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्रियों के विवाह का विश्वसनीय विवरण अज्ञात। मेवाड़ ने मुग़लों को पुत्री नहीं दी।
-- पूर्ववर्ती शासक: [प्रताप सिंह द्वितीय](mewar-main-pratap-singh-ii.md) (mewar-main-pratap-singh-ii)
+- पूर्ववर्ती शासक: प्रताप सिंह द्वितीय (mewar-main-pratap-singh-ii)
 - उत्तराधिकारी: [अरि सिंह द्वितीय](mewar-main-ari-singh-ii.md) (mewar-main-ari-singh-ii)
 
 ## शासनकाल
@@ -42,7 +42,7 @@ sources: ["https://en.wikipedia.org/wiki/Udaipur_State", "https://www.hinduhisto
 
 ## क्या किया
 - कम आयु में गद्दी; मराठा और सामंत दबाव में शासन।
-- उसकी मृत्यु के बाद चाचा अरि [सिंह](early-guhila-simha.md) गद्दी पर बैठा।
+- उसकी मृत्यु के बाद चाचा [अरि सिंह](mewar-main-ari-singh-ii.md) गद्दी पर बैठा।
 
 ## निर्माण कार्य
 - महल: इस शासक द्वारा बनवाए जाने का विश्वसनीय प्रमाण नहीं मिला / अज्ञात

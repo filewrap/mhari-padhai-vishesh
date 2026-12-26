@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark.net/India/dungarpur2.htm", "https://www.royalark.net/India/dungarpur3.htm", "https://rajputs.net/view/dungarpur", "https://aspirant.academy/en/rajasthan/districts/dungarpur"]
 ---
 
-# [आसकरण](../../kachhwaha/persons/askaran.md) [सिंह](early-guhila-simha.md)
+# आसकरण सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -29,10 +29,10 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 - माता: अज्ञात
 - पत्नी/पति: पोहपमवती बाई (जोधपुर के [राव मालदेव](../../rathore/persons/rathore-marwar-rao-maldeo.md) की पुत्री)
 - पुत्र: [सहसमल](dungarpur-sahasmal.md)
-- पुत्री: अज्ञात नाम (अकबर से विवाह का वंशावली-मत)
+- पुत्री: अज्ञात नाम ([अकबर](../../mughal/persons/akbar.md) से विवाह का वंशावली-मत)
   - पुत्रियों के विवाह और आगे का परिणाम: पुत्री का अकबर से विवाह वंशावली/कुछ इतिहास-ग्रंथों में है, नाम अज्ञात; संतान का प्रमाण नहीं मिला।
-- पूर्ववर्ती शासक: [पृथ्वीराज](../../deora-chauhan/persons/prithviraj.md) [सिंह](early-guhila-simha.md) (dungarpur-prithviraj-singh)
-- उत्तराधिकारी: [सहसमल](dungarpur-sahasmal.md) (dungarpur-sahasmal)
+- पूर्ववर्ती शासक: पृथ्वीराज सिंह (dungarpur-prithviraj-singh)
+- उत्तराधिकारी: सहसमल (dungarpur-sahasmal)
 
 ## शासनकाल
 - कब से कब तक: 1549 ई. से 1580 ई. तक
@@ -59,7 +59,7 @@ sources: ["https://en.wikipedia.org/wiki/Dungarpur_state", "https://www.royalark
 मुग़ल-विरोधी [चंद्रसेन](../../kachhwaha/persons/chandra-sen.md) (मारवाड़) और बाज़ बहादुर को शरण दी। 1573 ई. में आमेर के मानसिंह के नेतृत्व में शाही सेना आई तो पहाड़ियों में हट गए। 1577 ई. में औपचारिक रूप से मुग़ल अधीनता स्वीकार की; खिलअत और 2500 सवार का मनसब मिला (वंशावली)। युद्ध के बाद मुग़ल अधीनता बनी रही।
 
 ## संरक्षण
-[चंद्रसेन](../../kachhwaha/persons/chandra-sen.md) और बाज़ बहादुर को शरण दी।
+चंद्रसेन और बाज़ बहादुर को शरण दी।
 
 ## अन्य संबंधित बातें
 - सिक्के: प्रमाण नहीं मिला।

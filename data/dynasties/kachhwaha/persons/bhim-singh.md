@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net/view/jaipur", "https://en.wikipedia.org/wiki/Raja_Bharmal"]
 ---
 
-# भीम [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# भीम सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात — प्रमाण नहीं मिला
@@ -31,7 +31,7 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net
 - पुत्र: [रतन सिंह](ratan-singh.md) (आमेर राजा); [आसकरण](askaran.md) (आमेर राजा, अल्पकाल)
 - पुत्री: अज्ञात — प्रमाण नहीं मिला
 - पूर्ववर्ती शासक: [पूरणमल](puranmal.md)
-- उत्तराधिकारी: [रतन सिंह](ratan-singh.md)
+- उत्तराधिकारी: रतन सिंह
 
 ## शासनकाल
 - कब से कब तक: 1534 से 1537 तक (वंशावली-क्रम; प्रारंभिक तिथियाँ विवादित हो सकती हैं)
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net
 - राज्याभिषेक: अज्ञात — प्रमाण नहीं मिला
 
 ## क्या किया
-- भाई [पूरणमल](puranmal.md) के बाद गद्दी मिली; भतीजे सुजामल अल्पवयस्क थे।
+- भाई पूरणमल के बाद गद्दी मिली; भतीजे सुजामल अल्पवयस्क थे।
 - दोनों पुत्र क्रमशः आमेर के राजा बने।
 
 ## निर्माण कार्य
@@ -72,7 +72,7 @@ sources: ["https://en.wikipedia.org/wiki/Kingdom_of_Amber", "https://rajputs.net
 - समाधि/छतरी: अज्ञात — प्रमाण नहीं मिला।
 
 ## विवादित बातें और किंवदंतियां
-- [पूरणमल](puranmal.md) के पतन में इनकी भूमिका विवादित है।
+- पूरणमल के पतन में इनकी भूमिका विवादित है।
 - कुश-सूर्यवंश उत्पत्ति परंपरा है।
 
 ## स्रोत

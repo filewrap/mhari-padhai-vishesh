@@ -20,17 +20,17 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view/bundi", "https://hadauti.org/boondi-history/"]
 ---
 
-# राव सुरतान [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md)
+# राव सुरतान सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
 - जन्म: अज्ञात
 - पिता: [राव सूरजमल](bundi-rao-suraj-mal.md)
 - माता: अज्ञात
-- पत्नी/पति: रानी सिसोदणी (कुंवर शक्त [सिंह](../../guhila-sisodia/persons/early-guhila-simha.md) की पुत्री बताई जाती हैं)
+- पत्नी/पति: रानी सिसोदणी (कुंवर शक्त सिंह की पुत्री बताई जाती हैं)
 - पुत्र: अज्ञात
 - पुत्री: अज्ञात
-- पूर्ववर्ती शासक: [राव सूरजमल](bundi-rao-suraj-mal.md)
+- पूर्ववर्ती शासक: राव सूरजमल
 - उत्तराधिकारी: [राव राजा सुर्जन सिंह](bundi-rao-raja-surjan-singh.md)
 
 ## शासनकाल
@@ -40,7 +40,7 @@ sources: ["https://en.wikipedia.org/wiki/Bundi_State", "https://rajputs.net/view
 - राज्याभिषेक: निश्चित तिथि का प्रमाण नहीं मिला; शासनारंभ वर्ष 1531 पंजिका के अनुसार है।
 
 ## क्या किया
-- सरदारों ने जन-विरोधी आचरण के आरोप में इन्हें हटाया और सुर्जन सिंह को चुना।
+- सरदारों ने जन-विरोधी आचरण के आरोप में इन्हें हटाया और [सुर्जन सिंह](bundi-rao-raja-surjan-singh.md) को चुना।
 - संतानहीन मृत्यु बताई जाती है, अतः कोई पुत्र शासक नहीं बना।
 
 ## निर्माण कार्य

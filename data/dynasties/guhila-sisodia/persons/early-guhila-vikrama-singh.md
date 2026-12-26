@@ -20,7 +20,7 @@ verified: true
 sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 ---
 
-# विक्रम [सिंह](early-guhila-simha.md)
+# विक्रम सिंह
 
 ## परिचय
 - बचपन का नाम: अज्ञात
@@ -28,10 +28,10 @@ sources: ["https://en.wikipedia.org/wiki/Guhilas_of_Medapata"]
 - पिता: चोड़ (अबू शिलेख) या चोड़ के बड़े भाई (कुंभलगढ़ शिलेख) — विवादित
 - माता: अज्ञात
 - पत्नी/पति: अज्ञात
-- पुत्र: [रण[सिंह](early-guhila-simha.md) / कर्ण](early-guhila-ranasimha-karna.md) — इनमें उत्तराधिकारी ने शासन किया।
+- पुत्र: [रणसिंह / कर्ण](early-guhila-ranasimha-karna.md) — इनमें उत्तराधिकारी ने शासन किया।
 - पुत्री: अज्ञात — विवाह, संतान और आगे का संबंध प्रमाण से नहीं मिला।
 - पूर्ववर्ती शासक: [चोड़ / चौड़ सिंह](early-guhila-choda-chaudh-singh.md)
-- उत्तराधिकारी: [रणसिंह](../../parmar/persons/ranasimha.md) / कर्ण
+- उत्तराधिकारी: रणसिंह / कर्ण
 
 ## शासनकाल
 - कब से कब तक: 1148 ई. से 1158 ई. तक (पंजी की पारंपरिक तिथियाँ; प्रारंभिक तिथियाँ योजनाबद्ध/लगभग हैं)
