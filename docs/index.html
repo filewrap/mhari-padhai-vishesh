@@ -16,7 +16,16 @@ header p{margin:4px 0 0;color:#b8ab90;font-size:14px}
 .totals span{font-size:12px;color:#b8ab90}
 .controls{display:flex;flex-wrap:wrap;gap:10px;padding:0 20px 14px}
 select,input{padding:10px;border:1px solid #3a332a;border-radius:8px;font-size:15px;background:#1b1915;color:#f2ead9}
-#graph{height:72vh;margin:0 20px 20px;background:#14120f;border:1px solid #3a332a;border-radius:12px}
+#graph{height:72vh;margin:0 20px 20px;background:#1a1a1a;background-image:radial-gradient(#333 1px,transparent 1px);background-size:22px 22px;border:1px solid #3a332a;border-radius:12px;overflow:hidden;position:relative;touch-action:none}
+#world{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0}
+#wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.node{position:absolute;width:190px;background:#2b2b2b;border:1px solid #555;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
+.node:active{cursor:grabbing}
+.node .title{background:#3d3d3d;color:#fff;font-size:13px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.node.king .title{background:#7a5a12}
+.node .body{padding:7px 10px;font-size:12px;color:#bbb}
+.port{position:absolute;width:11px;height:11px;border-radius:50%;background:#e8b64c;border:2px solid #111;top:50%;margin-top:-6px}
+.port.in{left:-7px}.port.out{right:-7px}
 #loading{position:fixed;inset:0;background:#0f0e0c;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;z-index:50}
 .spinner{width:44px;height:44px;border:4px solid #3a332a;border-top-color:#e8b64c;border-radius:50%;animation:spin 0.9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -39,23 +48,56 @@ select,input{padding:10px;border:1px solid #3a332a;border-radius:8px;font-size:1
   <select id="placeSel"></select>
   <select id="personSel"></select>
 </div>
-<div class="hint">ग्राफ़ के बिंदु खींचकर हिलाए जा सकते हैं। किसी बिंदु पर क्लिक करें — पूरा विवरण खुलेगा। सुनहरा बिंदु = राजा बना।</div>
-<div id="graph"></div>
+<div class="hint">बॉक्स खींचकर कहीं भी ले जाएँ — तार बॉक्स से जुड़े रहेंगे। खाली जगह खींचने से पूरा ग्राफ़ हिलेगा, पहिये/चुटकी से ज़ूम। बॉक्स पर क्लिक — पूरा विवरण।</div>
+<div id="graph"><div id="world"><svg id="wires"></svg></div></div>
 <div id="modal"><div id="sheet"><button id="close">बंद करें</button><div id="bio"></div></div></div>
 <script>
-let D=null,network=null;
+let D=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
+let view={x:20,y:20,k:1};
 function draw(nodes,edges,onClick){
-  const data={nodes:new vis.DataSet(nodes),edges:new vis.DataSet(edges)};
-  const options={physics:{solver:'forceAtlas2Based',forceAtlas2Based:{gravitationalConstant:-60,springLength:120},stabilization:{iterations:160}},
-    interaction:{dragNodes:true,dragView:true,zoomView:true,hover:true},
-    nodes:{shape:'dot',font:{color:'#f2ead9',size:14,face:'system-ui'}},
-    edges:{color:{color:'#6b5d45',highlight:'#e8b64c'},font:{color:'#b8ab90',size:11,strokeWidth:0},arrows:{to:{enabled:true,scaleFactor:.5}},smooth:{type:'continuous'}}};
-  if(network)network.destroy();
-  network=new vis.Network($('graph'),data,options);
-  network.on('click',params=>{if(params.nodes.length&&onClick)onClick(params.nodes[0]);});
+  const world=$('world'),svg=$('wires');
+  world.querySelectorAll('.node').forEach(e=>e.remove());
+  // generation columns by BFS
+  const depth={};nodes.forEach(n=>depth[n.id]=0);
+  for(let pass=0;pass<40;pass++){let ch=false;edges.forEach(e=>{if(depth[e.to]<=depth[e.from]){depth[e.to]=depth[e.from]+1;ch=true;}});if(!ch)break;}
+  const colCount={};
+  const pos={};
+  nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;pos[n.id]={x:40+d*260,y:30+(colCount[d]-1)*110};});
+  const els={};
+  nodes.forEach(n=>{
+    const el=document.createElement('div');el.className='node king';
+    el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.title||'')+'</div>';
+    el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
+    world.appendChild(el);els[n.id]=el;
+    let sx,sy,moved;
+    el.addEventListener('pointerdown',ev=>{ev.stopPropagation();sx=ev.clientX;sy=ev.clientY;moved=false;
+      const ox=pos[n.id].x,oy=pos[n.id].y;
+      const mv=e2=>{const dx=(e2.clientX-sx)/view.k,dy=(e2.clientY-sy)/view.k;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;
+        pos[n.id]={x:ox+dx,y:oy+dy};el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';wires();};
+      const up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);if(!moved&&onClick)onClick(n.id);};
+      addEventListener('pointermove',mv);addEventListener('pointerup',up);});
+  });
+  function wires(){
+    svg.setAttribute('width','6000');svg.setAttribute('height','6000');
+    svg.innerHTML=edges.map(e=>{
+      const a=pos[e.from],b=pos[e.to];if(!a||!b)return '';
+      const x1=a.x+190,y1=a.y+34,x2=b.x,y2=b.y+34,mx=Math.max(60,Math.abs(x2-x1)/2);
+      const col=e.dashes?'#8a7a55':'#e8b64c',w=e.dashes?2:3;
+      return '<path d="M'+x1+' '+y1+' C '+(x1+mx)+' '+y1+', '+(x2-mx)+' '+y2+', '+x2+' '+y2+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" '+(e.dashes?'stroke-dasharray="7 5"':'')+'/>';
+    }).join('');
+  }
+  wires();applyView();
 }
+function applyView(){$('world').style.transform='translate('+view.x+'px,'+view.y+'px) scale('+view.k+')';}
+(function(){
+  const g=$('graph');let pan=null;
+  g.addEventListener('pointerdown',ev=>{if(ev.target===g||ev.target.id==='world'||ev.target.id==='wires'){pan={x:ev.clientX,y:ev.clientY,vx:view.x,vy:view.y};}});
+  addEventListener('pointermove',ev=>{if(pan){view.x=pan.vx+ev.clientX-pan.x;view.y=pan.vy+ev.clientY-pan.y;applyView();}});
+  addEventListener('pointerup',()=>pan=null);
+  g.addEventListener('wheel',ev=>{ev.preventDefault();view.k=Math.min(2.5,Math.max(.15,view.k*(ev.deltaY<0?1.1:.9)));applyView();},{passive:false});
+})();
 function dynastyGraph(dyn){
   const ps=D.persons.filter(p=>p.dynasty===dyn);
   const byName={};ps.forEach(p=>byName[p.name_hi]=p);
