@@ -1,7 +1,7 @@
 ---
-id: "lawa-head-unverified"
-name_hi: "लावा के अंतिम प्रमुख (नाम असत्यापित)"
-name_en: "Lawa last head (name unverified)"
+id: "lawa-bans-pradeep-singh"
+name_hi: "बंस प्रदीप सिंह (लावा)"
+name_en: "Bans Pradeep Singh of Lawa"
 childhood_name_hi: "अज्ञात"
 dynasty: "integration"
 branch: "rajasthan-union"
@@ -87,3 +87,6 @@ sources: ["https://en.wikipedia.org/wiki/Lawa_Thikana", "https://bharatnotes.com
 - लावा ठिकाना: https://en.wikipedia.org/wiki/Lawa_Thikana
 - एकीकरण व प्रिवी पर्स (श्वेत-पत्र 1950 आधारित): https://bharatnotes.com/ras/history-art-culture-rajasthan/integration-of-rajasthan/
 - एनसीईआरटी/आरबीएसई का मूल पाठ इस चरण में प्रत्यक्ष नहीं देखा गया; कोई दावा उनके नाम पर नहीं है।
+
+
+- नाम-पुष्टि (2026-12-26): बंस प्रदीप सिंह — हिंदी एकीकरण तालिकाएँ व लोकसभा अतारांकित प्रश्न 5379 (20 दिसंबर 1968) "Ruler of Lawa"। उत्तराधिकार-वर्ष व मंगल सिंह से संबंध अब भी अज्ञात।

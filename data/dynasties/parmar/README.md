@@ -76,7 +76,7 @@
 5. विज्जल
 6. [धारावर्ष (जालोर)](persons/dharavarsha-jalore.md)
 7. विशाल — 1118 (attested)
-8. [विजयराज](persons/vijayaraja-vagad.md) — 1103–1109 ★
+8. [विजयराज](persons/vijayaraja-jalore.md) — 1103–1109 ★
 
 ### भीनमाल-किरीडू शाखा — 4 व्यक्ति
 
