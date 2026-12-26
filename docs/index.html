@@ -77,7 +77,8 @@ function showByKey(key){
   if(p)showPerson(p);
 }
 function showPerson(p){
-  $('bio').innerHTML=marked.parse(p.body||'विवरण उपलब्ध नहीं');
+  const gh='https://github.com/filewrap/mhari-padhai-vishesh/blob/main/data/dynasties/'+p.dynasty+'/persons/'+p.id+'.md';
+  $('bio').innerHTML='<p><a href="'+gh+'" target="_blank" rel="noopener" style="color:#e8b64c;font-weight:bold">Read in full — GitHub पर पूरी फ़ाइल खोलें ↗</a></p>'+marked.parse(p.body||'विवरण उपलब्ध नहीं');
   $('modal').style.display='flex';
   $('sheet').scrollTop=0;
 }
