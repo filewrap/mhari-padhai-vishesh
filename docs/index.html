@@ -4,42 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>म्हारी पढ़ाई विशेष — राजपूताना के शासक</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
+:root{--bg:#232323;--panel:#2b2b2b;--panel2:#1a1a1a;--text:#f2ead9;--muted:#b8ab90;--border:#444;--accent:#e8b64c;--node:#2b2b2b;--nodeTitle:#3d3d3d;--nodeText:#bbb;--dot:#333}
+body.light{--bg:#d9d9d9;--panel:#e6e6e6;--panel2:#cfcfcf;--text:#222;--muted:#555;--border:#aaa;--accent:#8a5a00;--node:#f0f0f0;--nodeTitle:#c9c9c9;--nodeText:#444;--dot:#b5b5b5}
+body{font-family:'Tiro Devanagari Hindi',serif}
+header h1,.node .title,.totals b{font-family:'Baloo 2','Tiro Devanagari Hindi',sans-serif}
+#themeBtn{position:fixed;top:14px;right:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--panel);color:var(--accent);font-size:20px;cursor:pointer}
 *{box-sizing:border-box}
-body{font-family:system-ui,sans-serif;margin:0;background:#0f0e0c;color:#f2ead9}
+body{font-family:system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text)}
 header{padding:18px 20px 6px}
-header h1{margin:0;font-size:26px;color:#e8b64c}
-header p{margin:4px 0 0;color:#b8ab90;font-size:14px}
+header h1{margin:0;font-size:26px;color:var(--accent)}
+header p{margin:4px 0 0;color:var(--muted);font-size:14px}
 .totals{display:flex;flex-wrap:wrap;gap:10px;padding:14px 20px}
-.totals div{background:#1b1915;border:1px solid #3a332a;border-radius:10px;padding:10px 14px}
-.totals b{font-size:19px;display:block;color:#e8b64c}
-.totals span{font-size:12px;color:#b8ab90}
+.totals div{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:10px 14px}
+.totals b{font-size:19px;display:block;color:var(--accent)}
+.totals span{font-size:12px;color:var(--muted)}
 .controls{display:flex;flex-wrap:wrap;gap:10px;padding:0 20px 14px}
-select,input{padding:10px;border:1px solid #3a332a;border-radius:8px;font-size:15px;background:#1b1915;color:#f2ead9}
-#graph{height:72vh;margin:0 20px 20px;background:#1a1a1a;background-image:radial-gradient(#333 1px,transparent 1px);background-size:22px 22px;border:1px solid #3a332a;border-radius:12px;overflow:hidden;position:relative;touch-action:none}
+select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--panel);color:var(--text)}
+#graph{height:72vh;margin:0 20px 20px;background:var(--panel2);background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:22px 22px;border:1px solid var(--border);border-radius:12px;overflow:hidden;position:relative;touch-action:none}
 #world{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0}
 #wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-.node{position:absolute;width:190px;background:#2b2b2b;border:1px solid #555;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
+.node{position:absolute;width:190px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
 .node:active{cursor:grabbing}
-.node .title{background:#3d3d3d;color:#fff;font-size:13px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.node .title{background:var(--nodeTitle);color:var(--text);font-size:13px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .node.king .title{background:#7a5a12}
-.node .body{padding:7px 10px;font-size:12px;color:#bbb}
+.node .body{padding:7px 10px;font-size:12px;color:var(--nodeText)}
 .port{position:absolute;width:11px;height:11px;border-radius:50%;background:#e8b64c;border:2px solid #111;top:50%;margin-top:-6px}
 .port.in{left:-7px}.port.out{right:-7px}
-#loading{position:fixed;inset:0;background:#0f0e0c;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;z-index:50}
-.spinner{width:44px;height:44px;border:4px solid #3a332a;border-top-color:#e8b64c;border-radius:50%;animation:spin 0.9s linear infinite}
+#loading{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;z-index:50}
+.spinner{width:44px;height:44px;border:4px solid #3a332a;border-top-color:var(--accent);border-radius:50%;animation:spin 0.9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 #modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:40;align-items:flex-end;justify-content:center}
-#sheet{background:#1b1915;color:#f2ead9;width:min(860px,100%);max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:22px;line-height:1.75}
-#sheet h1,#sheet h2{color:#e8b64c}
+#sheet{background:var(--panel);color:var(--text);width:min(860px,100%);max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:22px;line-height:1.75}
+#sheet h1,#sheet h2{color:var(--accent)}
 #close{position:sticky;top:0;float:right;background:#7a1f1f;color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
-.hint{padding:0 20px 10px;color:#b8ab90;font-size:13px}
+.hint{padding:0 20px 10px;color:var(--muted);font-size:13px}
 </style>
 <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body>
-<div id="loading"><div class="spinner"></div><div>डेटा लोड हो रहा है…</div><div id="loadmsg" style="color:#b8ab90;font-size:13px"></div></div>
+<button id="themeBtn" title="लाइट / डार्क थीम" aria-label="थीम बदलें">☀</button>
+<script>
+(function(){var b=document.getElementById('themeBtn');
+function set(light){document.body.classList.toggle('light',light);b.textContent=light?'☾':'☀';try{localStorage.setItem('theme',light?'light':'dark')}catch(e){}}
+var saved=null;try{saved=localStorage.getItem('theme')}catch(e){}
+set(saved==='light');
+b.onclick=function(){set(!document.body.classList.contains('light'));};})();
+</script>
+<div id="loading"><div class="spinner"></div><div>डेटा लोड हो रहा है…</div><div id="loadmsg" style="color:var(--muted);font-size:13px"></div></div>
 <header><h1>म्हारी पढ़ाई विशेष</h1><p>राजपूताना के शासकों का लगभग संपूर्ण विवरण</p></header>
 <section class="totals" id="totals"></section>
 <div class="controls">
@@ -120,7 +135,7 @@ function showByKey(key){
 }
 function showPerson(p){
   const gh='https://github.com/filewrap/mhari-padhai-vishesh/blob/main/data/dynasties/'+p.dynasty+'/persons/'+p.id+'.md';
-  $('bio').innerHTML='<p><a href="'+gh+'" target="_blank" rel="noopener" style="color:#e8b64c;font-weight:bold">Read in full — GitHub पर पूरी फ़ाइल खोलें ↗</a></p>'+marked.parse(p.body||'विवरण उपलब्ध नहीं');
+  $('bio').innerHTML='<p><a href="'+gh+'" target="_blank" rel="noopener" style="color:var(--accent);font-weight:bold">Read in full — GitHub पर पूरी फ़ाइल खोलें ↗</a></p>'+marked.parse(p.body||'विवरण उपलब्ध नहीं');
   $('modal').style.display='flex';
   $('sheet').scrollTop=0;
 }
