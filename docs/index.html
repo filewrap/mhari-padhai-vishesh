@@ -32,9 +32,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 .node.king .title{background:var(--nodeTitle);color:var(--text)}
 .node .body{padding:12px 14px;font-size:15px;color:var(--nodeText);line-height:1.55}
 .node .row{display:flex;gap:8px;align-items:center;background:rgba(0,0,0,.22);border-radius:6px;padding:4px 8px;margin:4px 0}.node .row span{color:var(--nodeText);opacity:.65;min-width:58px;font-size:13px}
-.node.great{border-color:var(--accent)}
-.node.great:before{content:'';position:absolute;left:10px;right:10px;bottom:-11px;height:22px;background:color-mix(in srgb,var(--accent) 55%,var(--node));border:1px solid var(--accent);border-radius:0 0 10px 10px;z-index:-1;transform:rotate(-1.2deg)}
-.node.great:after{content:'';position:absolute;left:20px;right:20px;bottom:-19px;height:22px;background:color-mix(in srgb,var(--accent) 30%,var(--node));border:1px solid var(--border);border-radius:0 0 10px 10px;z-index:-2;transform:rotate(1deg)}
+.node.great{border:2px solid var(--text)}
 .node.great .title{background:var(--nodeTitle);color:var(--text)}
 .port{position:absolute;width:11px;height:11px;border-radius:50%;background:#9a9a9a;border:2px solid #111;top:50%;margin-top:-6px}
 .port.in{left:-7px}.port.out{right:-7px}
@@ -391,6 +389,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 });
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 8.1</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 8.2</span></div>
 </body>
 </html>
