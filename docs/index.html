@@ -48,7 +48,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 .toolbar{position:absolute;z-index:20;display:flex;gap:4px;padding:6px;border-radius:14px;background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);box-shadow:0 8px 28px rgba(0,0,0,.35)}
 #toolsLeft{left:12px;top:12px;flex-direction:column}
 #toolsBottom{right:12px;bottom:12px;align-items:center}
-.tbtn{width:40px;height:40px;border:0;border-radius:10px;background:transparent;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .18s}
+.tbtn{width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .18s}
 .tbtn:hover{background:color-mix(in srgb,var(--accent) 22%,transparent);transform:translateY(-1px)}
 .tbtn.on{background:#555;color:#fff}
 .tbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -118,7 +118,7 @@ function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)history
       const kids=(children[id]||[]).filter(k=>nodes.some(n=>n.id===k));
       if(!kids.length){pos[id]={x:64+leafX*388,y:64+level*540};leafX++;return;}
       kids.forEach(k=>place(k,level+1));
-      const xs=kids.map(k=>pos[k].x);
+      const xs=kids.filter(k=>pos[k]).map(k=>pos[k].x);if(!xs.length){pos[id]={x:64+leafX*388,y:64+level*540};leafX++;return;}
       pos[id]={x:(Math.min(...xs)+Math.max(...xs))/2,y:64+level*540};
     }
     if(nodes.length)place(nodes[0].id,0);
@@ -225,7 +225,8 @@ function dynastyGraph(dyn){
     const m=byName[clean(p.mother)];
     if(m&&inDyn.has(m.id)&&m.id!==p.id)edges.push({id:i++,from:dyn+'/'+m.id,to:p.dynasty+'/'+p.id,label:'माता',dashes:true});
   });
-  draw(nodes,edges,showByKey);
+  const seenE=new Set();const dedup=edges.filter(e=>{const k=e.from+'>'+e.to;if(seenE.has(k))return false;seenE.add(k);return true;});
+  draw(nodes,dedup,showByKey);
 }
 function wholeGraph(){
   const nodes=D.dynasties.map(d=>({id:d.id,label:d.name_hi,html:'<div class="row"><span>व्यक्ति</span><div>'+d.person_count+'</div></div><div class="row"><span>विवरण</span><div>'+(d.detail_hi||'')+'</div></div><div class="row"><span>सबसे प्रतापी</span><div>'+(d.most_great_person||'')+'</div></div>'}));
@@ -299,8 +300,10 @@ $('tbAlign').onclick=()=>{if(!G||selected.size<2)return;const ids=[...selected].
 $('tbTidy').onclick=()=>{if(!G)return;const ids=(selected.size?[...selected]:G.nodes.map(n=>n.id)).filter(id=>!locked.has(id));
   ids.sort((a,b)=>G.pos[a].y-G.pos[b].y||G.pos[a].x-G.pos[b].x);
   const cols=Math.ceil(Math.sqrt(ids.length));
-  ids.forEach((id,i)=>{G.pos[id]={x:40+(i%cols)*430,y:30+Math.floor(i/cols)*285};
-    G.els[id].style.left=G.pos[id].x+'px';G.els[id].style.top=G.pos[id].y+'px';});
+  let ty=64;for(let r=0;r<ids.length;r+=cols){const row=ids.slice(r,r+cols);
+    const rh=Math.max(...row.map(id=>G.els[id].offsetHeight));
+    row.forEach((id,i)=>{G.pos[id]={x:64+i*388,y:ty,h:G.els[id].offsetHeight};
+      G.els[id].style.left=G.pos[id].x+'px';G.els[id].style.top=ty+'px';});ty+=rh+48;}
   G.wires();drawMinimap();};
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
   if(e.key==='v'||e.key==='V')setMode('select');if(e.key==='h'||e.key==='H')setMode('hand');
@@ -326,11 +329,11 @@ addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==
   g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);
 })();
 
-document.querySelectorAll('.tbtn').forEach(b=>{
+document.querySelectorAll('.tbtn').forEach(b=>{b.dataset.tip=b.title;b.removeAttribute('title');
   const show=()=>{const tip=$('tooltip'),g=$('graph').getBoundingClientRect(),r=b.getBoundingClientRect();
-    tip.textContent=b.title;tip.style.display='block';
+    tip.textContent=b.dataset.tip||b.title;tip.style.display='block';
     tip.style.left=Math.min(g.width-240,Math.max(8,r.left-g.left))+'px';
-    tip.style.top=(r.bottom-g.top+8)+'px';
+    tip.style.top=(b.closest('#toolsBottom')?(r.top-g.top-42):(r.bottom-g.top+8))+'px';
     clearTimeout(b._tt);b._tt=setTimeout(()=>tip.style.display='none',1500);};
   b.addEventListener('click',show);b.addEventListener('mouseenter',show);
 });
@@ -357,6 +360,6 @@ fetch('data.json').then(r=>r.json()).then(d=>{
 }).catch(e=>{
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 15.2</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 15.3</span></div>
 </body>
 </html>
