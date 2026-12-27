@@ -224,8 +224,7 @@ function cardAction(act,key){
     [['पिता',p.father],['माता',p.mother]].forEach(([role,nm])=>{
       const c=clean(nm);if(!c||c==='अज्ञात')return;
       const found=byName[c];
-      rel.push(found?{id:found.dynasty+'/'+found.id,label:found.name_hi+' ('+role+')',html:'<div class="row"><span>शासन</span><div>'+(found.reign_start||'?')+'–'+(found.reign_end||'?')+'</div></div>'}
-        :{id:'name/'+role+'/'+c,label:c+' ('+role+')',html:'<div class="row"><span>फ़ाइल</span><div>अलग फ़ाइल नहीं — नाम '+p.name_hi+' की फ़ाइल से</div></div>'});
+      if(found)rel.push({id:found.dynasty+'/'+found.id,label:found.name_hi+' ('+role+')',html:'<div class="row"><span>शासन</span><div>'+(found.reign_start||'?')+'–'+(found.reign_end||'?')+'</div></div>'});
     });
     const nodes=[...rel,{id:key,label:p.name_hi,html:'<div class="row"><span>शासन</span><div>'+(p.reign_start||'?')+'–'+(p.reign_end||'?')+'</div></div>'}];
     const edges=rel.map((x,i)=>({id:i,from:x.id,to:key,dashes:true}));
@@ -393,6 +392,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 });
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 9.2</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 9.3</span></div>
 </body>
 </html>
