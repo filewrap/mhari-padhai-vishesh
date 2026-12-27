@@ -71,6 +71,11 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #verPill .build{padding:2px 9px;border-radius:999px;background:#555;color:#fff;font-weight:700}
 
 #tooltip{position:absolute;z-index:30;max-width:230px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);border:1px solid var(--border);color:var(--text);font-size:13px;display:none;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+
+.node .actions{display:none;gap:6px;padding:8px 12px 12px}
+.node.sel .actions,.node:hover .actions{display:flex}
+.node .actions button{flex:1;padding:7px 4px;border-radius:8px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:13px;cursor:pointer;font-family:'Baloo 2',sans-serif}
+.node .actions button:hover{background:var(--nodeTitle)}
 </style>
 <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
@@ -111,7 +116,9 @@ function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear
   const els={};
   nodes.forEach(n=>{
     const el=document.createElement('div');el.className='node king'+(n.great?' great':'');
-    el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.html||n.title||'')+'</div>';
+    el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.html||n.title||'')+'</div><div class="actions"><button data-act="info">जानकारी</button><button data-act="family">माता-पिता</button><button data-act="forward">आगे का ग्राफ़</button></div>';
+    el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('pointerdown',ev=>ev.stopPropagation()));
+    el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('click',ev=>{ev.stopPropagation();cardAction(b.dataset.act,n.id);}));
     el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
     world.appendChild(el);els[n.id]=el;
     let sx,sy,moved;
@@ -207,6 +214,34 @@ function dynastyGraph(dyn){
 function wholeGraph(){
   const nodes=D.dynasties.map(d=>({id:d.id,label:d.name_hi+'\n'+d.person_count+' व्यक्ति',color:{background:'#e8b64c',border:'#7a1f1f'},size:18}));
   draw(nodes,[],dyn=>{ $('dynastySel').value=dyn; fillPersons(); dynastyGraph(dyn); });
+}
+
+function cardAction(act,key){
+  const [dyn,id]=key.split('/');const p=D.persons.find(x=>x.dynasty===dyn&&x.id===id);if(!p)return;
+  if(act==='info'){showPerson(p);return;}
+  const clean=s=>String(s||'').replace(/\s*\([^)]*\)/g,'').trim();
+  const byName={};D.persons.forEach(x=>{if(!byName[x.name_hi])byName[x.name_hi]=x;});
+  if(act==='family'){
+    const rel=[byName[clean(p.father)],byName[clean(p.mother)]].filter(Boolean);
+    if(!rel.length){alert('माता-पिता की अलग फ़ाइल नहीं है — नाम कार्ड में लिखा है।');return;}
+    const people=[...rel,p];
+    const nodes=people.map(x=>({id:x.dynasty+'/'+x.id,label:x.name_hi,html:'<div class="row"><span>शासन</span><div>'+(x.reign_start||'?')+'–'+(x.reign_end||'?')+'</div></div>'}));
+    const edges=rel.map((x,i)=>({id:i,from:x.dynasty+'/'+x.id,to:key,dashes:true}));
+    draw(nodes,edges,showByKey);fitView();return;
+  }
+  if(act==='forward'){
+    const seen=new Map([[p.id,p]]);let frontier=[p];
+    for(let gen=0;gen<6;gen++){const next=[];
+      frontier.forEach(x=>{[...(x.sons||[]),x.successor].forEach(nm=>{const y=byName[clean(nm)];
+        if(y&&y.dynasty===dyn&&!seen.has(y.id)){seen.set(y.id,y);next.push(y);}});});
+      frontier=next;if(!frontier.length)break;}
+    const people=[...seen.values()];
+    const nodes=people.map(x=>({id:x.dynasty+'/'+x.id,label:x.name_hi,html:'<div class="row"><span>शासन</span><div>'+(x.reign_start||'?')+'–'+(x.reign_end||'?')+'</div></div><div class="row"><span>पिता</span><div>'+clean(x.father)+'</div></div>'}));
+    const edges=[];let i=0;
+    people.forEach(x=>{[...(x.sons||[]),x.successor].forEach(nm=>{const y=byName[clean(nm)];
+      if(y&&seen.has(y.id))edges.push({id:i++,from:x.dynasty+'/'+x.id,to:y.dynasty+'/'+y.id,dashes:nm!==x.successor});});});
+    draw(nodes,edges,showByKey);fitView();return;
+  }
 }
 function showByKey(key){
   const [dyn,id]=key.split('/');const p=D.persons.find(x=>x.dynasty===dyn&&x.id===id);
@@ -356,6 +391,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 });
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 7.1</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 8</span></div>
 </body>
 </html>
