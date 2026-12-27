@@ -32,7 +32,9 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 .node.king .title{background:#7a5a12}
 .node .body{padding:12px 14px;font-size:15px;color:var(--nodeText);line-height:1.55}
 .node .row{display:flex;gap:8px}.node .row span{color:var(--muted);min-width:58px}
-.node.great{border-color:var(--accent);background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 26%,var(--node)),var(--node) 55%);box-shadow:0 0 0 1px var(--accent),0 14px 34px rgba(0,0,0,.55)}
+.node.great{border-color:var(--accent)}
+.node.great:before{content:'';position:absolute;left:10px;right:10px;bottom:-11px;height:22px;background:color-mix(in srgb,var(--accent) 55%,var(--node));border:1px solid var(--accent);border-radius:0 0 10px 10px;z-index:-1;transform:rotate(-1.2deg)}
+.node.great:after{content:'';position:absolute;left:20px;right:20px;bottom:-19px;height:22px;background:color-mix(in srgb,var(--accent) 30%,var(--node));border:1px solid var(--border);border-radius:0 0 10px 10px;z-index:-2;transform:rotate(1deg)}
 .node.great .title{background:linear-gradient(90deg,#8a5a00,#c9930a);color:#fff8e6}
 .port{position:absolute;width:11px;height:11px;border-radius:50%;background:#e8b64c;border:2px solid #111;top:50%;margin-top:-6px}
 .port.in{left:-7px}.port.out{right:-7px}
@@ -82,14 +84,12 @@ b.onclick=function(){set(!document.body.classList.contains('light'));};})();
 </script>
 <div id="loading"><div class="spinner"></div><div>डेटा लोड हो रहा है…</div><div id="loadmsg" style="color:var(--muted);font-size:13px"></div></div>
 <header><h1>म्हारी पढ़ाई विशेष</h1><p>राजपूताना के शासकों का लगभग संपूर्ण विवरण</p></header>
-<section class="totals" id="totals"></section>
 <div class="controls">
   <input id="search" type="search" placeholder="नाम खोजें…" size="22">
   <select id="dynastySel"></select>
   <select id="placeSel"></select>
   <select id="personSel"></select>
 </div>
-<div class="hint">बॉक्स खींचकर कहीं भी ले जाएँ — तार बॉक्स से जुड़े रहेंगे। खाली जगह खींचने से पूरा ग्राफ़ हिलेगा, पहिये/चुटकी से ज़ूम। बॉक्स पर क्लिक — पूरा विवरण।</div>
 <div id="graph" tabindex="0"><div class="toolbar" id="toolsLeft"><button class="tbtn" id="tbSelect" title="चुनें (V)"><svg viewBox="0 0 24 24"><path d="M6 3l14 8-6 2-3 6z"/></svg></button><button class="tbtn" id="tbHand" title="हाथ — केवल घुमाएँ (H)"><svg viewBox="0 0 24 24"><path d="M8 12V5a1.5 1.5 0 013 0v6V4a1.5 1.5 0 013 0v7V5a1.5 1.5 0 013 0v8a7 7 0 01-7 7h-1a7 7 0 01-6-4l-2-4a1.6 1.6 0 013-1l1 2"/></svg></button><button class="tbtn" id="tbSnap" title="ग्रिड स्नैप"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/><circle cx="12" cy="12" r="2"/></svg></button><button class="tbtn" id="tbAlign" title="चुने हुए एक सीध में"><svg viewBox="0 0 24 24"><path d="M5 3v18M9 7h10M9 12h7M9 17h12"/></svg></button><button class="tbtn" id="tbTidy" title="साफ़-सुथरा क्रम"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></button><button class="tbtn" id="tbLock" title="चुने हुए लॉक करें"><svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M9 11V8a3 3 0 016 0v3"/></svg></button><button class="tbtn" id="tbLinks" title="तार दिखाएँ/छिपाएँ"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1.5 1.5M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7L12 17.2"/></svg></button><button class="tbtn" id="tbReset" title="मूल क्रम वापस"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 111 6M4 16v-6h6"/></svg></button></div><div id="mapWrap" style="position:absolute;right:12px;top:12px;z-index:19"><canvas id="minimap" width="200" height="130" style="position:static;display:block"></canvas><div id="mapCount" style="font-size:12px;color:var(--muted);text-align:center;padding-top:4px"></div></div><div class="toolbar" id="toolsBottom"><button class="tbtn" id="tbMap" title="मिनीमैप"><svg viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></button><button class="tbtn" id="tbFit" title="पूरा ग्राफ़ फ़िट (.)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button class="tbtn" id="tbZoomOut" title="ज़ूम आउट"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><span id="zoomPct">100%</span><button class="tbtn" id="tbZoomIn" title="ज़ूम इन"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button class="tbtn" id="tbFull" title="फुलस्क्रीन / फोकस"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg></button></div><div id="selbox"></div><div id="world"><svg id="wires"></svg></div></div>
 <div id="modal"><div id="sheet"><button id="close">बंद करें</button><div id="bio"></div></div></div>
 <script>
@@ -272,7 +272,7 @@ addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==
 $('loadmsg').textContent='1,145 व्यक्ति-फ़ाइलों का डेटा आ रहा है';
 fetch('data.json').then(r=>r.json()).then(d=>{
   D=d;const t=d.totals;
-  $('totals').innerHTML=
+  if($('totals'))$('totals').innerHTML=
    '<div><b>'+t.span+'</b><span>इतिहास का विस्तार</span></div>'+
    '<div><b>'+t.years+'</b><span>कुल वर्ष</span></div>'+
    '<div><b>'+t.person_files+'</b><span>व्यक्ति-फ़ाइलें</span></div>'+
@@ -336,6 +336,6 @@ addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==
 })();
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 3</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 4</span></div>
 </body>
 </html>

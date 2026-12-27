@@ -6,3 +6,4 @@
 4. नीचे दाएँ छोटी nested version pill — v1.0 · Build 1; version ज़रूरत पर ही बढ़ेगा, उससे पहले सिर्फ build. [किया]
 5. कार्ड लंबाई-ऊंचाई-टेक्स्ट तीनों बड़े; ज़्यादा लोग हों तो कॉलम टूटकर नीचे/आगे; ऊपर छोटा मैप preview + स्क्रीन पर दिख रहे लोगों की संख्या; डिज़ाइन लॉक नहीं, घुमाते रहो. [किया, Build 2]
 6. दस अलग-अलग कार्ड डिज़ाइन (वेबसाइट से असंबंधित) — docs/designs.html [किया, Build 3]
+7. कार्ड डिज़ाइन ComfyUI ही, वर्तमान desktop size सब कार्डों में; highlight = नीचे छिपा stacked card, overlap/blue overlay नहीं; main screen से notes points हटाए. [किया, Build 4]
