@@ -8,3 +8,4 @@
 6. दस अलग-अलग कार्ड डिज़ाइन (वेबसाइट से असंबंधित) — docs/designs.html [किया, Build 3]
 7. कार्ड डिज़ाइन ComfyUI ही, वर्तमान desktop size सब कार्डों में; highlight = नीचे छिपा stacked card, overlap/blue overlay नहीं; main screen से notes points हटाए. [किया, Build 4]
 8. कार्ड असली ComfyUI grey — title bar grey, body grey, widget rows; gold/white हटाया; body rows दिखें. [किया, Build 5]
+9. Critic fixes: card rows render, grey both themes, spacing no overlap, port anchor, minimap count refresh. [किया, Build 6]
