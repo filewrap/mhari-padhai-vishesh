@@ -26,7 +26,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #graph{height:72vh;margin:0 20px 20px;background:var(--panel2);background-image:linear-gradient(rgba(128,128,128,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(128,128,128,.10) 1px,transparent 1px),radial-gradient(var(--dot) 1px,transparent 1px);background-size:110px 110px,110px 110px,22px 22px;border:1px solid var(--border);border-radius:12px;overflow:hidden;position:relative;touch-action:none}
 #world{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0}
 #wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-.node{position:absolute;width:340px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
+.node{position:absolute;width:420px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
 .node:active{cursor:grabbing}
 .node .title{background:var(--nodeTitle);color:var(--text);font-size:17px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .node.king .title{background:var(--nodeTitle);color:var(--text)}
@@ -138,7 +138,7 @@ function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear
     svg.setAttribute('width','6000');svg.setAttribute('height','6000');
     svg.innerHTML=edges.map(e=>{
       const a=pos[e.from],b=pos[e.to];if(!a||!b)return '';
-      const x1=a.x+340,y1=a.y+70,x2=b.x,y2=b.y+70,mx=Math.max(60,Math.abs(x2-x1)/2);
+      const x1=a.x+420,y1=a.y+70,x2=b.x,y2=b.y+70,mx=Math.max(60,Math.abs(x2-x1)/2);
       const col=e.dashes?'#8a8a8a':'#c8c8c8',w=e.dashes?2:3;
       return '<path d="M'+x1+' '+y1+' C '+(x1+mx)+' '+y1+', '+(x2-mx)+' '+y2+', '+x2+' '+y2+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" '+(e.dashes?'stroke-dasharray="7 5"':'')+'/>';
     }).join('');
@@ -193,10 +193,10 @@ function dynastyGraph(dyn){
   const clean=s=>String(s||'').replace(/\s*\([^)]*\)/g,'').trim();
   const FAMOUS=['महाराणा प्रताप','राणा सांगा','महाराणा कुंभा','अकबर प्रथम','पृथ्वीराज तृतीय','समुद्रगुप्त द्वितीय','अशोक','चंद्रगुप्त मौर्य','राजा मानसिंह प्रथम','मिर्ज़ा राजा जयसिंह प्रथम','राव जोधा','राव बीका','सवाई जयसिंह द्वितीय','महाराजा सूरजमल','शिवाजी','अलाउद्दीन खलजी','मुहम्मद गौरी','बाबर','औरंगज़ेब','हर्षवर्धन','भोज परमार','नागभट्ट द्वितीय','मिहिरभोज','रुद्रदामन प्रथम','कनिष्क प्रथम','मेनांडर प्रथम','महाराजा गंगासिंह','महाराणा फतेहसिंह'];
   const nodes=ps.map(p=>{
-    const yrs=(parseInt(p.reign_end)||0)-(parseInt(p.reign_start)||0);
+    const num=s=>{const m=String(s||'').match(/-?\d+/);return m?parseInt(m[0]):0;};const yrs=num(p.reign_end)-num(p.reign_start);
     const great=FAMOUS.includes(p.name_hi)||yrs>=35;
     const row=(k,v)=>v&&v!=='अज्ञात'?'<div class="row"><span>'+k+'</span><div>'+v+'</div></div>':'';
-    const html=row('शासन',(p.reign_start||'?')+'–'+(p.reign_end||'?')+(yrs>0?' ('+yrs+' वर्ष)':''))+row('राजधानी',p.capital_hi)+row('पिता',clean(p.father))+row('माता',clean(p.mother))+row('पत्नी',(p.spouse||[]).map(clean).join(', '));
+    const html=row('शासन',(p.reign_start||'?')+'–'+(p.reign_end||'?')+(yrs>0&&yrs<120?' ('+yrs+' वर्ष)':''))+row('राजधानी',p.capital_hi)+row('पिता',clean(p.father))+row('माता',clean(p.mother))+row('पत्नी',(p.spouse||[]).map(clean).join(', '));
     return {id:p.dynasty+'/'+p.id,label:p.name_hi,title:(p.reign_start||'?')+'–'+(p.reign_end||'?'),html,great};
   });
   const edges=[];let i=0;const inDyn=new Set(ps.map(p=>p.id));
@@ -391,6 +391,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 });
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 8</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 8.1</span></div>
 </body>
 </html>
