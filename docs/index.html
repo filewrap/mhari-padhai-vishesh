@@ -63,6 +63,10 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 @keyframes flow{to{stroke-dashoffset:-24}}
 #selbox{position:absolute;z-index:15;border:1.5px dashed var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);display:none;pointer-events:none;border-radius:4px}
 #graph:focus{outline:none}
+
+#verPill{position:fixed;right:14px;bottom:14px;z-index:55;display:flex;align-items:center;gap:6px;padding:4px 6px 4px 12px;border-radius:999px;background:color-mix(in srgb,var(--panel) 78%,transparent);backdrop-filter:blur(12px);border:1px solid var(--border);font-size:12px;color:var(--muted)}
+#verPill b{color:var(--text);font-family:'Baloo 2',sans-serif}
+#verPill .build{padding:2px 9px;border-radius:999px;background:var(--accent);color:#1a1405;font-weight:700}
 </style>
 <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
@@ -329,5 +333,6 @@ addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==
 })();
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
+<div id="verPill"><b>v1.0</b><span class="build">Build 1</span></div>
 </body>
 </html>
