@@ -26,7 +26,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #graph{height:72vh;margin:0 20px 20px;background:var(--panel2);background-image:linear-gradient(rgba(128,128,128,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(128,128,128,.10) 1px,transparent 1px),radial-gradient(var(--dot) 1px,transparent 1px);background-size:110px 110px,110px 110px,22px 22px;border:1px solid var(--border);border-radius:12px;overflow:hidden;position:relative;touch-action:none}
 #world{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0}
 #wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-.node{position:absolute;width:340px;min-height:340px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
+.node{position:absolute;width:340px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
 .node:active{cursor:grabbing}
 .node .title{background:var(--nodeTitle);color:var(--text);font-size:17px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .node.king .title{background:var(--nodeTitle);color:var(--text)}
@@ -95,14 +95,14 @@ b.onclick=function(){set(!document.body.classList.contains('light'));};})();
   <select id="placeSel"></select>
   <select id="personSel"></select>
 </div>
-<div id="graph" tabindex="0"><div class="toolbar" id="toolsLeft"><button class="tbtn" id="tbSelect" title="चुनें (V)"><svg viewBox="0 0 24 24"><path d="M6 3l14 8-6 2-3 6z"/></svg></button><button class="tbtn" id="tbHand" title="हाथ — केवल घुमाएँ (H)"><svg viewBox="0 0 24 24"><path d="M8 12V5a1.5 1.5 0 013 0v6V4a1.5 1.5 0 013 0v7V5a1.5 1.5 0 013 0v8a7 7 0 01-7 7h-1a7 7 0 01-6-4l-2-4a1.6 1.6 0 013-1l1 2"/></svg></button><button class="tbtn" id="tbSnap" title="ग्रिड स्नैप"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/><circle cx="12" cy="12" r="2"/></svg></button><button class="tbtn" id="tbAlign" title="चुने हुए एक सीध में"><svg viewBox="0 0 24 24"><path d="M5 3v18M9 7h10M9 12h7M9 17h12"/></svg></button><button class="tbtn" id="tbTidy" title="साफ़-सुथरा क्रम"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></button><button class="tbtn" id="tbLock" title="चुने हुए लॉक करें"><svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M9 11V8a3 3 0 016 0v3"/></svg></button><button class="tbtn" id="tbLinks" title="तार दिखाएँ/छिपाएँ"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1.5 1.5M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7L12 17.2"/></svg></button><button class="tbtn" id="tbReset" title="मूल क्रम वापस"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 111 6M4 16v-6h6"/></svg></button></div><div id="mapWrap" style="position:absolute;right:12px;top:12px;z-index:19"><canvas id="minimap" width="200" height="130" style="position:static;display:block"></canvas><div id="mapCount" style="font-size:12px;color:var(--muted);text-align:center;padding-top:4px"></div></div><div class="toolbar" id="toolsBottom"><button class="tbtn" id="tbMap" title="मिनीमैप"><svg viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></button><button class="tbtn" id="tbFit" title="पूरा ग्राफ़ फ़िट (.)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button class="tbtn" id="tbZoomOut" title="ज़ूम आउट"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><span id="zoomPct">100%</span><button class="tbtn" id="tbZoomIn" title="ज़ूम इन"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button class="tbtn" id="tbFull" title="फुलस्क्रीन / फोकस"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg></button></div><div id="selbox"></div><div id="tooltip"></div><div id="world"><svg id="wires"></svg></div></div>
+<div id="graph" tabindex="0"><div class="toolbar" id="toolsLeft"><button class="tbtn" id="tbBack" title="पीछे जाएँ"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="tbtn" id="tbSelect" title="चुनें (V)"><svg viewBox="0 0 24 24"><path d="M6 3l14 8-6 2-3 6z"/></svg></button><button class="tbtn" id="tbHand" title="हाथ — केवल घुमाएँ (H)"><svg viewBox="0 0 24 24"><path d="M8 12V5a1.5 1.5 0 013 0v6V4a1.5 1.5 0 013 0v7V5a1.5 1.5 0 013 0v8a7 7 0 01-7 7h-1a7 7 0 01-6-4l-2-4a1.6 1.6 0 013-1l1 2"/></svg></button><button class="tbtn" id="tbSnap" title="ग्रिड स्नैप"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/><circle cx="12" cy="12" r="2"/></svg></button><button class="tbtn" id="tbAlign" title="चुने हुए एक सीध में"><svg viewBox="0 0 24 24"><path d="M5 3v18M9 7h10M9 12h7M9 17h12"/></svg></button><button class="tbtn" id="tbTidy" title="साफ़-सुथरा क्रम"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></button><button class="tbtn" id="tbLock" title="चुने हुए लॉक करें"><svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M9 11V8a3 3 0 016 0v3"/></svg></button><button class="tbtn" id="tbLinks" title="तार दिखाएँ/छिपाएँ"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1.5 1.5M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7L12 17.2"/></svg></button><button class="tbtn" id="tbReset" title="मूल क्रम वापस"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 111 6M4 16v-6h6"/></svg></button></div><div id="mapWrap" style="position:absolute;right:12px;top:12px;z-index:19"><canvas id="minimap" width="200" height="130" style="position:static;display:block"></canvas><div id="mapCount" style="font-size:12px;color:var(--muted);text-align:center;padding-top:4px"></div></div><div class="toolbar" id="toolsBottom"><button class="tbtn" id="tbMap" title="मिनीमैप"><svg viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></button><button class="tbtn" id="tbFit" title="पूरा ग्राफ़ फ़िट (.)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button class="tbtn" id="tbZoomOut" title="ज़ूम आउट"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><span id="zoomPct">100%</span><button class="tbtn" id="tbZoomIn" title="ज़ूम इन"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button class="tbtn" id="tbFull" title="फुलस्क्रीन / फोकस"><svg viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg></button></div><div id="selbox"></div><div id="tooltip"></div><div id="world"><svg id="wires"></svg></div></div>
 <div id="modal"><div id="sheet"><button id="close">बंद करें</button><div id="bio"></div></div></div>
 <script>
 let D=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
-let view={x:20,y:20,k:1};let mode='select',snapOn=false,linksOn=true;let G=null,lastDraw=null;const selected=new Set(),locked=new Set();
-function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear();
+let view={x:20,y:20,k:1};let mode='select',snapOn=false,linksOn=true;let G=null,lastDraw=null;const historyStack=[];const selected=new Set(),locked=new Set();
+function draw(nodes,edges,onClick){if(lastDraw&&lastDraw[0]!==nodes)historyStack.push(lastDraw);lastDraw=[nodes,edges,onClick];selected.clear();
   const world=$('world'),svg=$('wires');
   world.querySelectorAll('.node').forEach(e=>e.remove());
   // generation columns by BFS
@@ -210,7 +210,7 @@ function dynastyGraph(dyn){
   draw(nodes,edges,showByKey);
 }
 function wholeGraph(){
-  const nodes=D.dynasties.map(d=>({id:d.id,label:d.name_hi+'\n'+d.person_count+' व्यक्ति',color:{background:'#e8b64c',border:'#7a1f1f'},size:18}));
+  const nodes=D.dynasties.map(d=>({id:d.id,label:d.name_hi,html:'<div class="row"><span>व्यक्ति</span><div>'+d.person_count+'</div></div><div class="row"><span>विवरण</span><div>'+(d.detail_hi||'विवरण तैयार हो रहा है')+'</div></div>'}));
   draw(nodes,[],dyn=>{ $('dynastySel').value=dyn; fillPersons(); dynastyGraph(dyn); });
 }
 
@@ -316,6 +316,7 @@ document.querySelectorAll('.tbtn').forEach(b=>{
     clearTimeout(b._tt);b._tt=setTimeout(()=>tip.style.display='none',2200);};
   b.addEventListener('click',show);b.addEventListener('mouseenter',show);
 });
+$('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='1,145 व्यक्ति-फ़ाइलों का डेटा आ रहा है';
 fetch('data.json').then(r=>r.json()).then(d=>{
   D=d;const t=d.totals;
@@ -390,8 +391,9 @@ document.querySelectorAll('.tbtn').forEach(b=>{
     clearTimeout(b._tt);b._tt=setTimeout(()=>tip.style.display='none',2200);};
   b.addEventListener('click',show);b.addEventListener('mouseenter',show);
 });
+$('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 9.4</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 10</span></div>
 </body>
 </html>

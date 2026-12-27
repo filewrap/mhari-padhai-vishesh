@@ -13,3 +13,4 @@
 11. Build 7 error fix = 7.1: dots/ports ठीक, minimap golden हटाया, header redesign, golden theme हटाकर charcoal/light-grey, background geometric tiny graph. [किया, Build 7.1]
 12. कार्ड focus/hover पर अंदर 3 button: जानकारी, माता-पिता, आगे का ग्राफ़ (उसी इंसान से शुरू). [किया, Build 8]
 13. Buttons round; माता-पिता graph file हो या न हो; card size 2x; zoom center से. [किया, Build 9]
+14. Back button; responsive card height; pre-screen dynasty card detail; instant detail हर file; subagent सारी files पढ़कर connections+detail, फिर graph rebuild. [चालू, Build 10]
