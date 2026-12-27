@@ -224,7 +224,7 @@ function dynastyGraph(dyn){
   draw(nodes,edges,showByKey);
 }
 function wholeGraph(){
-  const nodes=D.dynasties.map(d=>({id:d.id,label:d.name_hi,html:'<div class="row"><span>व्यक्ति</span><div>'+d.person_count+'</div></div><div class="row"><span>विवरण</span><div>'+(d.detail_hi||'विवरण तैयार हो रहा है')+'</div></div>'}));
+  const nodes=D.dynasties.map(d=>({id:d.id,label:d.name_hi,html:'<div class="row"><span>व्यक्ति</span><div>'+d.person_count+'</div></div><div class="row"><span>विवरण</span><div>'+(d.detail_hi||'')+'</div></div><div class="row"><span>सबसे प्रतापी</span><div>'+(d.most_great_person||'')+'</div></div>'}));
   draw(nodes,[],dyn=>{ $('dynastySel').value=dyn; fillPersons(); dynastyGraph(dyn); });
 }
 
@@ -408,6 +408,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 14.2</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 14.3</span></div>
 </body>
 </html>
