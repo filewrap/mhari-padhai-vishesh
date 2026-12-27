@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10 कार्ड डिज़ाइन</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+body{background:#191919;color:#eee;font-family:'Tiro Devanagari Hindi',serif;margin:0;padding:24px}
+h1{font-family:'Baloo 2';color:#e8b64c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px}
+.wrap>div:first-child{color:#999;font-size:13px;margin-bottom:8px;font-family:'Baloo 2'}
+.card{width:320px;min-height:190px;padding:18px;box-sizing:border-box}
+.card h2{margin:0 0 6px;font-family:'Baloo 2'}
+.row{display:flex;gap:8px;font-size:14px}.row span{opacity:.6;min-width:56px}
+/* 1 ComfyUI node */
+.d1{background:#2b2b2b;border:1px solid #555;border-radius:10px;position:relative}
+.d1 h2{background:#3d3d3d;margin:-18px -18px 12px;padding:10px 16px;border-radius:10px 10px 0 0;font-size:18px}
+.d1:before,.d1:after{content:'';position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:#e8b64c;border:2px solid #111}
+.d1:before{left:-8px}.d1:after{right:-8px}
+/* 2 Trading card */
+.d2{background:linear-gradient(160deg,#f6d365,#b8860b);color:#2a1c00;border-radius:18px;border:6px solid #fff3c4;box-shadow:0 16px 34px rgba(0,0,0,.6)}
+.d2 h2{font-size:24px}.d2 .pow{font-size:34px;font-family:'Baloo 2';text-align:right}
+/* 3 Museum plaque */
+.d3{background:#f4ecd8;color:#333;border:1px solid #c9b98a;box-shadow:inset 0 0 0 6px #f4ecd8,inset 0 0 0 7px #c9b98a}
+.d3 h2{letter-spacing:1px;text-transform:uppercase;font-size:19px;border-bottom:1px solid #c9b98a;padding-bottom:8px}
+/* 4 Manuscript */
+.d4{background:#e8d5a8;color:#4a2f14;border-radius:4px 18px 4px 18px;box-shadow:4px 6px 0 #8a6a35}
+.d4 h2{color:#7a1f1f}
+/* 5 Fort stone */
+.d5{background:linear-gradient(#6b5a44,#4c3f2f);color:#f2e4c8;border-top:14px solid #3a2f22;clip-path:polygon(0 4%,6% 4%,6% 0,14% 0,14% 4%,86% 4%,86% 0,94% 0,94% 4%,100% 4%,100% 100%,0 100%)}
+.d5 h2{margin-top:14px}
+/* 6 Glass */
+.d6{background:rgba(255,255,255,.08);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35);border-radius:22px;color:#fff}
+.d6 h2{color:#ffd97a}
+/* 7 Brutalist */
+.d7{background:#fff;color:#000;border:4px solid #000;box-shadow:10px 10px 0 #e8b64c;border-radius:0}
+.d7 h2{font-size:26px;text-transform:uppercase}
+/* 8 Swiss minimal */
+.d8{background:#fafafa;color:#111;border-radius:2px;border-left:10px solid #c00}
+.d8 h2{font-weight:800;letter-spacing:-.5px}
+/* 9 Royal seal */
+.d9{background:#3d0d12;color:#f2d492;border:2px solid #c9930a;border-radius:14px;position:relative}
+.d9:after{content:'मुहर';position:absolute;right:14px;bottom:12px;width:58px;height:58px;border:2px solid #c9930a;border-radius:50%;display:flex;align-items:center;justify-content:center;transform:rotate(-12deg);font-size:13px}
+/* 10 Blueprint */
+.d10{background:#123a6d;color:#cfe6ff;border:1px dashed #7db3e8;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:22px 22px}
+.d10 h2{color:#fff}
+</style></head><body>
+<h1>10 अलग-अलग कार्ड डिज़ाइन</h1>
+<p>हर कार्ड में वही जानकारी: नाम, शासन, राजधानी, पिता, माता।</p>
+<div class="grid" id="g"></div>
+<script>
+const names=['1 · ComfyUI नोड','2 · ट्रेडिंग कार्ड','3 · संग्रहालय पट्टिका','4 · पांडुलिपि','5 · दुर्ग पत्थर','6 · ग्लास','7 · ब्रूटलिस्ट','8 · स्विस मिनिमल','9 · राजसी मुहर','10 · ब्लूप्रिंट'];
+document.getElementById('g').innerHTML=names.map((n,i)=>`<div class="wrap"><div>${n}</div>
+<div class="card d${i+1}"><h2>महाराणा प्रताप</h2>
+<div class="row"><span>शासन</span><div>1572–1597 (25 वर्ष)</div></div>
+<div class="row"><span>राजधानी</span><div>गोगुंदा, फिर चावंड</div></div>
+<div class="row"><span>पिता</span><div>उदय सिंह द्वितीय</div></div>
+<div class="row"><span>माता</span><div>जयवंता बाई सोनगरा</div></div>
+${i===1?'<div class="pow">⚔ 97</div>':''}</div></div>`).join('');
+</script></body></html>
