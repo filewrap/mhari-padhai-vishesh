@@ -227,6 +227,26 @@ $('tbTidy').onclick=()=>{if(!G)return;const ids=(selected.size?[...selected]:G.n
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
   if(e.key==='v'||e.key==='V')setMode('select');if(e.key==='h'||e.key==='H')setMode('hand');
   if(e.key==='.')fitView();if(e.key==='+'||e.key==='=')zoomBy(1.25);if(e.key==='-')zoomBy(.8);});
+
+(function(){
+  const g=$('graph');const pts=new Map();let startDist=0,startK=1,startMid=null,startView=null;
+  g.addEventListener('pointerdown',ev=>{pts.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+    if(pts.size===2){const p=[...pts.values()];startDist=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);
+      startK=view.k;startMid={x:(p[0].x+p[1].x)/2,y:(p[0].y+p[1].y)/2};startView={...view};}});
+  g.addEventListener('pointermove',ev=>{if(!pts.has(ev.pointerId))return;pts.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+    if(pts.size===2&&startDist>0){const p=[...pts.values()];
+      const d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);
+      const mid={x:(p[0].x+p[1].x)/2,y:(p[0].y+p[1].y)/2};
+      const r=g.getBoundingClientRect();
+      const nk=Math.min(3,Math.max(.1,startK*d/startDist));
+      const mx=startMid.x-r.left,my=startMid.y-r.top;
+      view.k=nk;
+      view.x=(mid.x-r.left)-(mx-startView.x)*(nk/startK);
+      view.y=(mid.y-r.top)-(my-startView.y)*(nk/startK);
+      applyView();}});
+  const end=ev=>{pts.delete(ev.pointerId);if(pts.size<2)startDist=0;};
+  g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);
+})();
 $('loadmsg').textContent='1,145 व्यक्ति-फ़ाइलों का डेटा आ रहा है';
 fetch('data.json').then(r=>r.json()).then(d=>{
   D=d;const t=d.totals;
@@ -272,6 +292,26 @@ $('tbTidy').onclick=()=>{if(!G)return;const ids=(selected.size?[...selected]:G.n
 addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
   if(e.key==='v'||e.key==='V')setMode('select');if(e.key==='h'||e.key==='H')setMode('hand');
   if(e.key==='.')fitView();if(e.key==='+'||e.key==='=')zoomBy(1.25);if(e.key==='-')zoomBy(.8);});
+
+(function(){
+  const g=$('graph');const pts=new Map();let startDist=0,startK=1,startMid=null,startView=null;
+  g.addEventListener('pointerdown',ev=>{pts.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+    if(pts.size===2){const p=[...pts.values()];startDist=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);
+      startK=view.k;startMid={x:(p[0].x+p[1].x)/2,y:(p[0].y+p[1].y)/2};startView={...view};}});
+  g.addEventListener('pointermove',ev=>{if(!pts.has(ev.pointerId))return;pts.set(ev.pointerId,{x:ev.clientX,y:ev.clientY});
+    if(pts.size===2&&startDist>0){const p=[...pts.values()];
+      const d=Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y);
+      const mid={x:(p[0].x+p[1].x)/2,y:(p[0].y+p[1].y)/2};
+      const r=g.getBoundingClientRect();
+      const nk=Math.min(3,Math.max(.1,startK*d/startDist));
+      const mx=startMid.x-r.left,my=startMid.y-r.top;
+      view.k=nk;
+      view.x=(mid.x-r.left)-(mx-startView.x)*(nk/startK);
+      view.y=(mid.y-r.top)-(my-startView.y)*(nk/startK);
+      applyView();}});
+  const end=ev=>{pts.delete(ev.pointerId);if(pts.size<2)startDist=0;};
+  g.addEventListener('pointerup',end);g.addEventListener('pointercancel',end);
+})();
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
 </body>
