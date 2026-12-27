@@ -42,7 +42,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;z-index:40;align-items:flex-end;justify-content:center}
 #sheet{background:var(--panel);color:var(--text);width:min(860px,100%);max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:22px;line-height:1.75}
 #sheet h1,#sheet h2{color:var(--accent)}
-#close{position:sticky;top:0;float:right;background:#7a1f1f;color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+#close{position:sticky;top:0;float:right;background:#555;color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
 .hint{padding:0 20px 10px;color:var(--muted);font-size:13px}
 
 .toolbar{position:absolute;z-index:20;display:flex;gap:4px;padding:6px;border-radius:14px;background:color-mix(in srgb,var(--panel) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);box-shadow:0 8px 28px rgba(0,0,0,.35)}
@@ -70,7 +70,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 
 #tooltip{position:absolute;z-index:30;max-width:230px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);border:1px solid var(--border);color:var(--text);font-size:13px;display:none;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 
-.node .actions{display:none;gap:6px;padding:8px 12px 12px}
+.node .actions{display:flex;visibility:hidden;gap:6px;padding:8px 12px 12px}
 .node.sel .actions,.node:hover .actions{display:flex}
 .node .actions button{flex:1;padding:9px 4px;border-radius:999px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:13px;cursor:pointer;font-family:'Baloo 2',sans-serif}
 .node .actions button:hover{background:var(--nodeTitle)}
@@ -116,15 +116,15 @@ function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)history
     function place(id,level){
       if(seenT.has(id))return;seenT.add(id);
       const kids=(children[id]||[]).filter(k=>nodes.some(n=>n.id===k));
-      if(!kids.length){pos[id]={x:64+leafX*388,y:64+level*430};leafX++;return;}
+      if(!kids.length){pos[id]={x:64+leafX*388,y:64+level*540};leafX++;return;}
       kids.forEach(k=>place(k,level+1));
       const xs=kids.map(k=>pos[k].x);
-      pos[id]={x:(Math.min(...xs)+Math.max(...xs))/2,y:64+level*430};
+      pos[id]={x:(Math.min(...xs)+Math.max(...xs))/2,y:64+level*540};
     }
     if(nodes.length)place(nodes[0].id,0);
     nodes.forEach(n=>{if(!pos[n.id]){pos[n.id]={x:64+leafX*388,y:40};leafX++;}});
   }
-  if(!tree)nodes.forEach((n,i)=>{pos[n.id]={x:64+(i%4)*388,y:64+Math.floor(i/4)*400};});
+  if(!tree)nodes.forEach((n,i)=>{pos[n.id]={x:64+(i%4)*388,y:64+Math.floor(i/4)*540};});
   const els={};
   nodes.forEach(n=>{
     const el=document.createElement('div');el.className='node king'+(n.great?' great':'');
@@ -327,7 +327,7 @@ document.querySelectorAll('.tbtn').forEach(b=>{
     tip.textContent=b.title;tip.style.display='block';
     tip.style.left=Math.min(g.width-240,Math.max(8,r.left-g.left))+'px';
     tip.style.top=(r.bottom-g.top+8)+'px';
-    clearTimeout(b._tt);b._tt=setTimeout(()=>tip.style.display='none',2200);};
+    clearTimeout(b._tt);b._tt=setTimeout(()=>tip.style.display='none',1500);};
   b.addEventListener('click',show);b.addEventListener('mouseenter',show);
 });
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
@@ -402,12 +402,12 @@ document.querySelectorAll('.tbtn').forEach(b=>{
     tip.textContent=b.title;tip.style.display='block';
     tip.style.left=Math.min(g.width-240,Math.max(8,r.left-g.left))+'px';
     tip.style.top=(r.bottom-g.top+8)+'px';
-    clearTimeout(b._tt);b._tt=setTimeout(()=>tip.style.display='none',2200);};
+    clearTimeout(b._tt);b._tt=setTimeout(()=>tip.style.display='none',1500);};
   b.addEventListener('click',show);b.addEventListener('mouseenter',show);
 });
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 14.1</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 14.2</span></div>
 </body>
 </html>
