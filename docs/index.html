@@ -116,15 +116,15 @@ function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)history
     function place(id,level){
       if(seenT.has(id))return;seenT.add(id);
       const kids=(children[id]||[]).filter(k=>nodes.some(n=>n.id===k));
-      if(!kids.length){pos[id]={x:60+leafX*460,y:40+level*430};leafX++;return;}
+      if(!kids.length){pos[id]={x:60+leafX*400,y:40+level*380};leafX++;return;}
       kids.forEach(k=>place(k,level+1));
       const xs=kids.map(k=>pos[k].x);
-      pos[id]={x:(Math.min(...xs)+Math.max(...xs))/2,y:40+level*430};
+      pos[id]={x:(Math.min(...xs)+Math.max(...xs))/2,y:40+level*380};
     }
     if(nodes.length)place(nodes[0].id,0);
-    nodes.forEach(n=>{if(!pos[n.id]){pos[n.id]={x:60+leafX*460,y:40};leafX++;}});
+    nodes.forEach(n=>{if(!pos[n.id]){pos[n.id]={x:60+leafX*400,y:40};leafX++;}});
   }
-  if(!tree)nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;const idx=colCount[d]-1;const sub=Math.floor(idx/8),row=idx%8;pos[n.id]={x:40+(d*2+sub)*820,y:30+row*285};});
+  if(!tree)nodes.forEach((n,i)=>{pos[n.id]={x:40+(i%4)*400,y:40+Math.floor(i/4)*380};});
   const els={};
   nodes.forEach(n=>{
     const el=document.createElement('div');el.className='node king'+(n.great?' great':'');
@@ -408,6 +408,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 12</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 13</span></div>
 </body>
 </html>
