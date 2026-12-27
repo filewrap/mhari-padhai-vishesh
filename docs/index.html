@@ -70,8 +70,8 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 
 #tooltip{position:absolute;z-index:30;max-width:230px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);border:1px solid var(--border);color:var(--text);font-size:13px;display:none;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 
-.node .actions{display:flex;visibility:hidden;gap:6px;padding:8px 12px 12px}
-.node.sel .actions,.node:hover .actions{visibility:visible}
+.node .actions{display:flex;gap:6px;padding:8px 12px 12px}
+
 .node .actions button{flex:1;padding:9px 4px;border-radius:999px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:13px;cursor:pointer;font-family:'Baloo 2',sans-serif}
 .node .actions button:hover{background:var(--nodeTitle)}
 </style>
@@ -102,7 +102,7 @@ let D=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
 let view={x:20,y:20,k:1};let mode='select',snapOn=false,linksOn=true;let G=null,lastDraw=null;const historyStack=[];const selected=new Set(),locked=new Set();
-function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)historyStack.push(lastDraw);lastDraw=[nodes,edges,onClick];selected.clear();
+function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)historyStack.push(lastDraw);lastDraw=[nodes,edges,onClick,tree];selected.clear();
   const world=$('world'),svg=$('wires');
   world.querySelectorAll('.node').forEach(e=>e.remove());
   // generation columns by BFS
@@ -408,6 +408,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 14.4</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 14.5</span></div>
 </body>
 </html>
