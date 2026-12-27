@@ -7,3 +7,4 @@
 5. कार्ड लंबाई-ऊंचाई-टेक्स्ट तीनों बड़े; ज़्यादा लोग हों तो कॉलम टूटकर नीचे/आगे; ऊपर छोटा मैप preview + स्क्रीन पर दिख रहे लोगों की संख्या; डिज़ाइन लॉक नहीं, घुमाते रहो. [किया, Build 2]
 6. दस अलग-अलग कार्ड डिज़ाइन (वेबसाइट से असंबंधित) — docs/designs.html [किया, Build 3]
 7. कार्ड डिज़ाइन ComfyUI ही, वर्तमान desktop size सब कार्डों में; highlight = नीचे छिपा stacked card, overlap/blue overlay नहीं; main screen से notes points हटाए. [किया, Build 4]
+8. कार्ड असली ComfyUI grey — title bar grey, body grey, widget rows; gold/white हटाया; body rows दिखें. [किया, Build 5]

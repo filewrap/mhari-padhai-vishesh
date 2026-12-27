@@ -7,8 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#232323;--panel:#2b2b2b;--panel2:#1a1a1a;--text:#f2ead9;--muted:#b8ab90;--border:#444;--accent:#e8b64c;--node:#2b2b2b;--nodeTitle:#3d3d3d;--nodeText:#bbb;--dot:#333}
-body.light{--bg:#d9d9d9;--panel:#e6e6e6;--panel2:#cfcfcf;--text:#222;--muted:#555;--border:#aaa;--accent:#8a5a00;--node:#f0f0f0;--nodeTitle:#c9c9c9;--nodeText:#444;--dot:#b5b5b5}
+:root{--bg:#232323;--panel:#2b2b2b;--panel2:#1a1a1a;--text:#f2ead9;--muted:#b8ab90;--border:#444;--accent:#e8b64c;--node:#353535;--nodeTitle:#4a4a4a;--nodeText:#ddd;--dot:#333}
+body.light{--bg:#d9d9d9;--panel:#e6e6e6;--panel2:#cfcfcf;--text:#222;--muted:#555;--border:#aaa;--accent:#8a5a00;--node:#e2e2e2;--nodeTitle:#bdbdbd;--nodeText:#333;--dot:#b5b5b5}
 body{font-family:'Tiro Devanagari Hindi',serif}
 header h1,.node .title,.totals b{font-family:'Baloo 2','Tiro Devanagari Hindi',sans-serif}
 #themeBtn{position:fixed;top:14px;right:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--panel);color:var(--accent);font-size:20px;cursor:pointer}
@@ -29,13 +29,13 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 .node{position:absolute;width:340px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
 .node:active{cursor:grabbing}
 .node .title{background:var(--nodeTitle);color:var(--text);font-size:17px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.node.king .title{background:#7a5a12}
+.node.king .title{background:#4a4a4a;color:#fff}
 .node .body{padding:12px 14px;font-size:15px;color:var(--nodeText);line-height:1.55}
-.node .row{display:flex;gap:8px}.node .row span{color:var(--muted);min-width:58px}
+.node .row{display:flex;gap:8px;align-items:center;background:rgba(0,0,0,.22);border-radius:6px;padding:4px 8px;margin:4px 0}.node .row span{color:var(--nodeText);opacity:.65;min-width:58px;font-size:13px}
 .node.great{border-color:var(--accent)}
 .node.great:before{content:'';position:absolute;left:10px;right:10px;bottom:-11px;height:22px;background:color-mix(in srgb,var(--accent) 55%,var(--node));border:1px solid var(--accent);border-radius:0 0 10px 10px;z-index:-1;transform:rotate(-1.2deg)}
 .node.great:after{content:'';position:absolute;left:20px;right:20px;bottom:-19px;height:22px;background:color-mix(in srgb,var(--accent) 30%,var(--node));border:1px solid var(--border);border-radius:0 0 10px 10px;z-index:-2;transform:rotate(1deg)}
-.node.great .title{background:linear-gradient(90deg,#8a5a00,#c9930a);color:#fff8e6}
+.node.great .title{background:#5a5a5a;color:#fff}
 .port{position:absolute;width:11px;height:11px;border-radius:50%;background:#e8b64c;border:2px solid #111;top:50%;margin-top:-6px}
 .port.in{left:-7px}.port.out{right:-7px}
 #loading{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;z-index:50}
@@ -336,6 +336,6 @@ addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.target.tagName==
 })();
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 4</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 5</span></div>
 </body>
 </html>
