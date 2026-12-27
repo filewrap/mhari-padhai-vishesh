@@ -192,9 +192,9 @@ function dynastyGraph(dyn){
   const FAMOUS=['महाराणा प्रताप','राणा सांगा','महाराणा कुंभा','अकबर प्रथम','पृथ्वीराज तृतीय','समुद्रगुप्त द्वितीय','अशोक','चंद्रगुप्त मौर्य','राजा मानसिंह प्रथम','मिर्ज़ा राजा जयसिंह प्रथम','राव जोधा','राव बीका','सवाई जयसिंह द्वितीय','महाराजा सूरजमल','शिवाजी','अलाउद्दीन खलजी','मुहम्मद गौरी','बाबर','औरंगज़ेब','हर्षवर्धन','भोज परमार','नागभट्ट द्वितीय','मिहिरभोज','रुद्रदामन प्रथम','कनिष्क प्रथम','मेनांडर प्रथम','महाराजा गंगासिंह','महाराणा फतेहसिंह'];
   const nodes=ps.map(p=>{
     const num=s=>{const m=String(s||'').match(/-?\d+/);return m?parseInt(m[0]):0;};const yrs=num(p.reign_end)-num(p.reign_start);
-    const great=FAMOUS.includes(p.name_hi)||yrs>=35;
+    const great=p.great||FAMOUS.includes(p.name_hi)||yrs>=35;
     const row=(k,v)=>v&&v!=='अज्ञात'?'<div class="row"><span>'+k+'</span><div>'+v+'</div></div>':'';
-    const html=row('शासन',(p.reign_start||'?')+'–'+(p.reign_end||'?')+(yrs>0&&yrs<120?' ('+yrs+' वर्ष)':''))+row('राजधानी',p.capital_hi)+row('पिता',clean(p.father))+row('माता',clean(p.mother))+row('पत्नी',(p.spouse||[]).map(clean).join(', '));
+    const html=row('शासन',(p.reign_start||'?')+'–'+(p.reign_end||'?')+(yrs>0&&yrs<120?' ('+yrs+' वर्ष)':''))+row('राजधानी',p.capital_hi)+row('पिता',clean(p.father))+row('माता',clean(p.mother))+row('पत्नी',(p.spouse||[]).map(clean).join(', '))+row('विशेष',p.instant_detail_hi);
     return {id:p.dynasty+'/'+p.id,label:p.name_hi,title:(p.reign_start||'?')+'–'+(p.reign_end||'?'),html,great};
   });
   const edges=[];let i=0;const inDyn=new Set(ps.map(p=>p.id));
@@ -394,6 +394,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 10</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 11</span></div>
 </body>
 </html>
