@@ -13,7 +13,7 @@ body{font-family:'Tiro Devanagari Hindi',serif}
 header h1,.node .title,.totals b{font-family:'Baloo 2','Tiro Devanagari Hindi',sans-serif}
 #themeBtn{position:fixed;top:14px;right:16px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--panel);color:var(--accent);font-size:20px;cursor:pointer}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{font-family:system-ui,sans-serif;margin:0;background:var(--bg);color:var(--text)}
+body{font-family:'Tiro Devanagari Hindi',serif;margin:0;background:var(--bg);color:var(--text)}
 header{padding:22px 20px 14px;background-image:linear-gradient(rgba(128,128,128,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(128,128,128,.14) 1px,transparent 1px),radial-gradient(circle at 85% 20%,rgba(128,128,128,.25),transparent 180px);background-size:26px 26px,26px 26px,100% 100%;border-bottom:1px solid var(--border)}
 header h1{margin:0;font-size:32px;color:var(--text);letter-spacing:.5px}
 header p{margin:4px 0 0;color:var(--muted);font-size:14px}
@@ -71,7 +71,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #tooltip{position:absolute;z-index:30;max-width:230px;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);border:1px solid var(--border);color:var(--text);font-size:13px;display:none;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 
 .node .actions{display:flex;visibility:hidden;gap:6px;padding:8px 12px 12px}
-.node.sel .actions,.node:hover .actions{display:flex}
+.node.sel .actions,.node:hover .actions{visibility:visible}
 .node .actions button{flex:1;padding:9px 4px;border-radius:999px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:13px;cursor:pointer;font-family:'Baloo 2',sans-serif}
 .node .actions button:hover{background:var(--nodeTitle)}
 </style>
@@ -150,7 +150,7 @@ function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)history
     svg.setAttribute('width','20000');svg.setAttribute('height','20000');
     svg.innerHTML=edges.map(e=>{
       const a=pos[e.from],b=pos[e.to];if(!a||!b)return '';
-      const x1=a.x+340,y1=a.y+70,x2=b.x,y2=b.y+70,mx=Math.max(60,Math.abs(x2-x1)/2);
+      const x1=a.x+340,y1=a.y+(a.h||350)/2,x2=b.x,y2=b.y+(b.h||350)/2,mx=Math.max(15,0.25*Math.hypot(x2-x1,y2-y1));
       const col=e.dashes?'#8a8a8a':'#c8c8c8',w=e.dashes?2:3;
       return '<path d="M'+x1+' '+y1+' C '+(x1+mx)+' '+y1+', '+(x2-mx)+' '+y2+', '+x2+' '+y2+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" '+(e.dashes?'stroke-dasharray="7 5"':'')+'/>';
     }).join('');
@@ -408,6 +408,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 14.3</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 14.4</span></div>
 </body>
 </html>
