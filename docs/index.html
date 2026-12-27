@@ -128,7 +128,7 @@ function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)history
   const els={};
   nodes.forEach(n=>{
     const el=document.createElement('div');el.className='node king'+(n.great?' great':'');
-    el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.html||n.title||'')+'</div><div class="actions"><button data-act="info">जानकारी</button><button data-act="family">माता-पिता</button><button data-act="forward">एक इंसान का पेड़</button></div>';
+    el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.html||n.title||'')+'</div><div class="actions"><button data-act="info">जानकारी</button><button data-act="family">माता-पिता</button><button data-act="forward">वंश-वृक्ष</button></div>';
     el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('pointerdown',ev=>ev.stopPropagation()));
     el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('click',ev=>{ev.stopPropagation();cardAction(b.dataset.act,n.id);}));
     el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
@@ -408,6 +408,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 11.1</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 11.2</span></div>
 </body>
 </html>
