@@ -187,7 +187,7 @@ function drawMinimap(){const c=$('minimap');if(!c||c.style.display==='none'||!G)
 })();
 function dynastyGraph(dyn){
   const ps=D.persons.filter(p=>p.dynasty===dyn);
-  const byName={};D.persons.forEach(p=>{if(!byName[p.name_hi])byName[p.name_hi]=p;});
+  const byName={};D.persons.forEach(p=>{const c=p.name_hi.replace(/\s*\([^)]*\)/g,'').trim();if(!byName[p.name_hi])byName[p.name_hi]=p;if(!byName[c])byName[c]=p;});
   const clean=s=>String(s||'').replace(/\s*\([^)]*\)/g,'').trim();
   const FAMOUS=['महाराणा प्रताप','राणा सांगा','महाराणा कुंभा','अकबर प्रथम','पृथ्वीराज तृतीय','समुद्रगुप्त द्वितीय','अशोक','चंद्रगुप्त मौर्य','राजा मानसिंह प्रथम','मिर्ज़ा राजा जयसिंह प्रथम','राव जोधा','राव बीका','सवाई जयसिंह द्वितीय','महाराजा सूरजमल','शिवाजी','अलाउद्दीन खलजी','मुहम्मद गौरी','बाबर','औरंगज़ेब','हर्षवर्धन','भोज परमार','नागभट्ट द्वितीय','मिहिरभोज','रुद्रदामन प्रथम','कनिष्क प्रथम','मेनांडर प्रथम','महाराजा गंगासिंह','महाराणा फतेहसिंह'];
   const nodes=ps.map(p=>{
@@ -218,7 +218,7 @@ function cardAction(act,key){
   const [dyn,id]=key.split('/');const p=D.persons.find(x=>x.dynasty===dyn&&x.id===id);if(!p)return;
   if(act==='info'){showPerson(p);return;}
   const clean=s=>String(s||'').replace(/\s*\([^)]*\)/g,'').trim();
-  const byName={};D.persons.forEach(x=>{if(!byName[x.name_hi])byName[x.name_hi]=x;});
+  const byName={};D.persons.forEach(x=>{const c=x.name_hi.replace(/\s*\([^)]*\)/g,'').trim();if(!byName[x.name_hi])byName[x.name_hi]=x;if(!byName[c])byName[c]=x;});
   if(act==='family'){
     const rel=[];
     [['पिता',p.father],['माता',p.mother]].forEach(([role,nm])=>{
@@ -393,6 +393,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 });
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 9.1</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 9.2</span></div>
 </body>
 </html>
