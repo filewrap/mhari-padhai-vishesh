@@ -26,7 +26,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #graph{height:72vh;margin:0 20px 20px;background:var(--panel2);background-image:linear-gradient(rgba(128,128,128,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(128,128,128,.10) 1px,transparent 1px),radial-gradient(var(--dot) 1px,transparent 1px);background-size:110px 110px,110px 110px,22px 22px;border:1px solid var(--border);border-radius:12px;overflow:hidden;position:relative;touch-action:none}
 #world{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0}
 #wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-.node{position:absolute;width:420px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
+.node{position:absolute;width:680px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
 .node:active{cursor:grabbing}
 .node .title{background:var(--nodeTitle);color:var(--text);font-size:17px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .node.king .title{background:var(--nodeTitle);color:var(--text)}
@@ -72,7 +72,7 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 
 .node .actions{display:none;gap:6px;padding:8px 12px 12px}
 .node.sel .actions,.node:hover .actions{display:flex}
-.node .actions button{flex:1;padding:7px 4px;border-radius:8px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:13px;cursor:pointer;font-family:'Baloo 2',sans-serif}
+.node .actions button{flex:1;padding:9px 4px;border-radius:999px;border:1px solid var(--border);background:var(--panel);color:var(--text);font-size:13px;cursor:pointer;font-family:'Baloo 2',sans-serif}
 .node .actions button:hover{background:var(--nodeTitle)}
 </style>
 <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
@@ -110,7 +110,7 @@ function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear
   for(let pass=0;pass<40;pass++){let ch=false;edges.forEach(e=>{if(depth[e.to]<=depth[e.from]){depth[e.to]=depth[e.from]+1;ch=true;}});if(!ch)break;}
   const colCount={};
   const pos={};
-  nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;const idx=colCount[d]-1;const sub=Math.floor(idx/8),row=idx%8;pos[n.id]={x:40+(d*2+sub)*430,y:30+row*285};});
+  nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;const idx=colCount[d]-1;const sub=Math.floor(idx/8),row=idx%8;pos[n.id]={x:40+(d*2+sub)*760,y:30+row*285};});
   const els={};
   nodes.forEach(n=>{
     const el=document.createElement('div');el.className='node king'+(n.great?' great':'');
@@ -136,7 +136,7 @@ function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear
     svg.setAttribute('width','6000');svg.setAttribute('height','6000');
     svg.innerHTML=edges.map(e=>{
       const a=pos[e.from],b=pos[e.to];if(!a||!b)return '';
-      const x1=a.x+420,y1=a.y+70,x2=b.x,y2=b.y+70,mx=Math.max(60,Math.abs(x2-x1)/2);
+      const x1=a.x+680,y1=a.y+70,x2=b.x,y2=b.y+70,mx=Math.max(60,Math.abs(x2-x1)/2);
       const col=e.dashes?'#8a8a8a':'#c8c8c8',w=e.dashes?2:3;
       return '<path d="M'+x1+' '+y1+' C '+(x1+mx)+' '+y1+', '+(x2-mx)+' '+y2+', '+x2+' '+y2+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" '+(e.dashes?'stroke-dasharray="7 5"':'')+'/>';
     }).join('');
@@ -220,11 +220,15 @@ function cardAction(act,key){
   const clean=s=>String(s||'').replace(/\s*\([^)]*\)/g,'').trim();
   const byName={};D.persons.forEach(x=>{if(!byName[x.name_hi])byName[x.name_hi]=x;});
   if(act==='family'){
-    const rel=[byName[clean(p.father)],byName[clean(p.mother)]].filter(Boolean);
-    if(!rel.length){alert('माता-पिता की अलग फ़ाइल नहीं है — नाम कार्ड में लिखा है।');return;}
-    const people=[...rel,p];
-    const nodes=people.map(x=>({id:x.dynasty+'/'+x.id,label:x.name_hi,html:'<div class="row"><span>शासन</span><div>'+(x.reign_start||'?')+'–'+(x.reign_end||'?')+'</div></div>'}));
-    const edges=rel.map((x,i)=>({id:i,from:x.dynasty+'/'+x.id,to:key,dashes:true}));
+    const rel=[];
+    [['पिता',p.father],['माता',p.mother]].forEach(([role,nm])=>{
+      const c=clean(nm);if(!c||c==='अज्ञात')return;
+      const found=byName[c];
+      rel.push(found?{id:found.dynasty+'/'+found.id,label:found.name_hi+' ('+role+')',html:'<div class="row"><span>शासन</span><div>'+(found.reign_start||'?')+'–'+(found.reign_end||'?')+'</div></div>'}
+        :{id:'name/'+role+'/'+c,label:c+' ('+role+')',html:'<div class="row"><span>फ़ाइल</span><div>अलग फ़ाइल नहीं — नाम '+p.name_hi+' की फ़ाइल से</div></div>'});
+    });
+    const nodes=[...rel,{id:key,label:p.name_hi,html:'<div class="row"><span>शासन</span><div>'+(p.reign_start||'?')+'–'+(p.reign_end||'?')+'</div></div>'}];
+    const edges=rel.map((x,i)=>({id:i,from:x.id,to:key,dashes:true}));
     draw(nodes,edges,showByKey);fitView();return;
   }
   if(act==='forward'){
@@ -389,6 +393,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 });
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 8.2</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 9</span></div>
 </body>
 </html>
