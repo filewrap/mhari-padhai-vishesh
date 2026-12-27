@@ -102,7 +102,7 @@ let D=null;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s||'').replace(/["\[\]{}()|]/g,'');
 let view={x:20,y:20,k:1};let mode='select',snapOn=false,linksOn=true;let G=null,lastDraw=null;const historyStack=[];const selected=new Set(),locked=new Set();
-function draw(nodes,edges,onClick){if(lastDraw&&lastDraw[0]!==nodes)historyStack.push(lastDraw);lastDraw=[nodes,edges,onClick];selected.clear();
+function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)historyStack.push(lastDraw);lastDraw=[nodes,edges,onClick];selected.clear();
   const world=$('world'),svg=$('wires');
   world.querySelectorAll('.node').forEach(e=>e.remove());
   // generation columns by BFS
@@ -110,11 +110,25 @@ function draw(nodes,edges,onClick){if(lastDraw&&lastDraw[0]!==nodes)historyStack
   for(let pass=0;pass<40;pass++){let ch=false;edges.forEach(e=>{if(depth[e.to]<=depth[e.from]){depth[e.to]=depth[e.from]+1;ch=true;}});if(!ch)break;}
   const colCount={};
   const pos={};
-  nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;const idx=colCount[d]-1;const sub=Math.floor(idx/8),row=idx%8;pos[n.id]={x:40+(d*2+sub)*760,y:30+row*285};});
+  if(tree){
+    const children={};edges.forEach(e=>{(children[e.from]=children[e.from]||[]).push(e.to);});
+    let leafX=0;const seenT=new Set();
+    function place(id,level){
+      if(seenT.has(id))return;seenT.add(id);
+      const kids=(children[id]||[]).filter(k=>nodes.some(n=>n.id===k));
+      if(!kids.length){pos[id]={x:60+leafX*430,y:40+level*330};leafX++;return;}
+      kids.forEach(k=>place(k,level+1));
+      const xs=kids.map(k=>pos[k].x);
+      pos[id]={x:(Math.min(...xs)+Math.max(...xs))/2,y:40+level*330};
+    }
+    if(nodes.length)place(nodes[0].id,0);
+    nodes.forEach(n=>{if(!pos[n.id]){pos[n.id]={x:60+leafX*430,y:40};leafX++;}});
+  }
+  if(!tree)nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;const idx=colCount[d]-1;const sub=Math.floor(idx/8),row=idx%8;pos[n.id]={x:40+(d*2+sub)*760,y:30+row*285};});
   const els={};
   nodes.forEach(n=>{
     const el=document.createElement('div');el.className='node king'+(n.great?' great':'');
-    el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.html||n.title||'')+'</div><div class="actions"><button data-act="info">जानकारी</button><button data-act="family">माता-पिता</button><button data-act="forward">आगे का ग्राफ़</button></div>';
+    el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.html||n.title||'')+'</div><div class="actions"><button data-act="info">जानकारी</button><button data-act="family">माता-पिता</button><button data-act="forward">एक इंसान का पेड़</button></div>';
     el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('pointerdown',ev=>ev.stopPropagation()));
     el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('click',ev=>{ev.stopPropagation();cardAction(b.dataset.act,n.id);}));
     el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
@@ -241,7 +255,7 @@ function cardAction(act,key){
     const edges=[];let i=0;
     people.forEach(x=>{[...(x.sons||[]),x.successor].forEach(nm=>{const y=byName[clean(nm)];
       if(y&&seen.has(y.id))edges.push({id:i++,from:x.dynasty+'/'+x.id,to:y.dynasty+'/'+y.id,dashes:nm!==x.successor});});});
-    draw(nodes,edges,showByKey);view.k=1;view.x=60;view.y=60;applyView();return;
+    draw(nodes,edges,showByKey,true);view.k=1;view.x=60;view.y=40;applyView();return;
   }
 }
 function showByKey(key){
@@ -394,6 +408,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 11</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 11.1</span></div>
 </body>
 </html>
