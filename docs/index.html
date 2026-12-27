@@ -131,7 +131,7 @@ function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)history
     el.innerHTML='<div class="port in"></div><span class="portLabel inL">पिता</span><div class="port out"></div><span class="portLabel outL">पुत्र</span><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.html||n.title||'')+'</div><div class="actions"><button data-act="info">जानकारी</button><button data-act="family">माता-पिता</button><button data-act="forward">वंश-वृक्ष</button></div>';
     el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('pointerdown',ev=>ev.stopPropagation()));
     el.querySelectorAll('.actions button').forEach(b=>b.addEventListener('click',ev=>{ev.stopPropagation();cardAction(b.dataset.act,n.id);}));
-    el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
+    if(!n.id.includes('/')){el.querySelector('.actions').style.display='none';el.querySelectorAll('.port,.portLabel').forEach(e=>e.style.display='none');}el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
     world.appendChild(el);els[n.id]=el;
     let sx,sy,moved;
     el.addEventListener('pointerdown',ev=>{ev.stopPropagation();if(mode==='hand')return;
@@ -142,7 +142,7 @@ function draw(nodes,edges,onClick,tree){if(lastDraw&&lastDraw[0]!==nodes)history
       const mv=e2=>{let dx=(e2.clientX-sx)/view.k,dy=(e2.clientY-sy)/view.k;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;
         Object.keys(starts).forEach(id=>{let nx=starts[id].x+dx,ny=starts[id].y+dy;
           if(snapOn){nx=Math.round(nx/22)*22;ny=Math.round(ny/22)*22;}
-          pos[id]={x:nx,y:ny};els[id].style.left=nx+'px';els[id].style.top=ny+'px';});wires();drawMinimap();};
+          pos[id]={x:nx,y:ny,h:pos[id].h};els[id].style.left=nx+'px';els[id].style.top=ny+'px';});wires();drawMinimap();};
       const up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);if(!moved&&onClick)onClick(n.id);};
       addEventListener('pointermove',mv);addEventListener('pointerup',up);});
   });
@@ -412,6 +412,6 @@ document.querySelectorAll('.tbtn').forEach(b=>{
 $('tbBack').onclick=()=>{const prev=historyStack.pop();if(prev){lastDraw=null;draw(...prev);}};
 $('loadmsg').textContent='डेटा लोड नहीं हुआ — पेज फिर से खोलें।';});
 </script>
-<div id="verPill"><b>v1.0</b><span class="build">Build 15</span></div>
+<div id="verPill"><b>v1.0</b><span class="build">Build 15.1</span></div>
 </body>
 </html>
