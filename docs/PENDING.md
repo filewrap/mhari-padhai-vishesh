@@ -10,3 +10,4 @@
 8. कार्ड असली ComfyUI grey — title bar grey, body grey, widget rows; gold/white हटाया; body rows दिखें. [किया, Build 5]
 9. Critic fixes: card rows render, grey both themes, spacing no overlap, port anchor, minimap count refresh. [किया, Build 6]
 10. Mini toolbar tooltip click/hover पर text; blue overlay/tap highlight हटाया. [किया, Build 7]
+11. Build 7 error fix = 7.1: dots/ports ठीक, minimap golden हटाया, header redesign, golden theme हटाकर charcoal/light-grey, background geometric tiny graph. [किया, Build 7.1]
