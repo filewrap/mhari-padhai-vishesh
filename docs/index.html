@@ -26,11 +26,14 @@ select,input{padding:10px;border:1px solid var(--border);border-radius:8px;font-
 #graph{height:72vh;margin:0 20px 20px;background:var(--panel2);background-image:radial-gradient(var(--dot) 1px,transparent 1px);background-size:22px 22px;border:1px solid var(--border);border-radius:12px;overflow:hidden;position:relative;touch-action:none}
 #world{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0}
 #wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
-.node{position:absolute;width:190px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
+.node{position:absolute;width:280px;background:var(--node);border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.55);cursor:grab;user-select:none}
 .node:active{cursor:grabbing}
 .node .title{background:var(--nodeTitle);color:var(--text);font-size:13px;font-weight:600;padding:7px 10px;border-radius:8px 8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .node.king .title{background:#7a5a12}
-.node .body{padding:7px 10px;font-size:12px;color:var(--nodeText)}
+.node .body{padding:9px 12px;font-size:13px;color:var(--nodeText);line-height:1.55}
+.node .row{display:flex;gap:8px}.node .row span{color:var(--muted);min-width:58px}
+.node.great{border-color:var(--accent);background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 26%,var(--node)),var(--node) 55%);box-shadow:0 0 0 1px var(--accent),0 14px 34px rgba(0,0,0,.55)}
+.node.great .title{background:linear-gradient(90deg,#8a5a00,#c9930a);color:#fff8e6}
 .port{position:absolute;width:11px;height:11px;border-radius:50%;background:#e8b64c;border:2px solid #111;top:50%;margin-top:-6px}
 .port.in{left:-7px}.port.out{right:-7px}
 #loading{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;z-index:50}
@@ -98,10 +101,10 @@ function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear
   for(let pass=0;pass<40;pass++){let ch=false;edges.forEach(e=>{if(depth[e.to]<=depth[e.from]){depth[e.to]=depth[e.from]+1;ch=true;}});if(!ch)break;}
   const colCount={};
   const pos={};
-  nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;pos[n.id]={x:40+d*260,y:30+(colCount[d]-1)*110};});
+  nodes.forEach(n=>{const d=Math.min(depth[n.id],30);colCount[d]=(colCount[d]||0)+1;pos[n.id]={x:40+d*370,y:30+(colCount[d]-1)*175};});
   const els={};
   nodes.forEach(n=>{
-    const el=document.createElement('div');el.className='node king';
+    const el=document.createElement('div');el.className='node king'+(n.great?' great':'');
     el.innerHTML='<div class="port in"></div><div class="port out"></div><div class="title">'+n.label.replace(/\n/g,' ')+'</div><div class="body">'+(n.title||'')+'</div>';
     el.style.left=pos[n.id].x+'px';el.style.top=pos[n.id].y+'px';
     world.appendChild(el);els[n.id]=el;
@@ -122,7 +125,7 @@ function draw(nodes,edges,onClick){lastDraw=[nodes,edges,onClick];selected.clear
     svg.setAttribute('width','6000');svg.setAttribute('height','6000');
     svg.innerHTML=edges.map(e=>{
       const a=pos[e.from],b=pos[e.to];if(!a||!b)return '';
-      const x1=a.x+190,y1=a.y+34,x2=b.x,y2=b.y+34,mx=Math.max(60,Math.abs(x2-x1)/2);
+      const x1=a.x+280,y1=a.y+34,x2=b.x,y2=b.y+34,mx=Math.max(60,Math.abs(x2-x1)/2);
       const col=e.dashes?'#8a7a55':'#e8b64c',w=e.dashes?2:3;
       return '<path d="M'+x1+' '+y1+' C '+(x1+mx)+' '+y1+', '+(x2-mx)+' '+y2+', '+x2+' '+y2+'" fill="none" stroke="'+col+'" stroke-width="'+w+'" '+(e.dashes?'stroke-dasharray="7 5"':'')+'/>';
     }).join('');
@@ -170,13 +173,25 @@ function drawMinimap(){const c=$('minimap');if(!c||c.style.display==='none'||!G)
 })();
 function dynastyGraph(dyn){
   const ps=D.persons.filter(p=>p.dynasty===dyn);
-  const byName={};ps.forEach(p=>byName[p.name_hi]=p);
-  const nodes=ps.map(p=>({id:p.dynasty+'/'+p.id,label:p.name_hi,title:(p.reign_start||'?')+'–'+(p.reign_end||'?'),
-    color:{background:'#e8b64c',border:'#7a1f1f',highlight:{background:'#ffd97a',border:'#7a1f1f'}},size:14}));
-  const edges=[];let i=0;
+  const byName={};D.persons.forEach(p=>{if(!byName[p.name_hi])byName[p.name_hi]=p;});
+  const clean=s=>String(s||'').replace(/\s*\([^)]*\)/g,'').trim();
+  const FAMOUS=['महाराणा प्रताप','राणा सांगा','महाराणा कुंभा','अकबर प्रथम','पृथ्वीराज तृतीय','समुद्रगुप्त द्वितीय','अशोक','चंद्रगुप्त मौर्य','राजा मानसिंह प्रथम','मिर्ज़ा राजा जयसिंह प्रथम','राव जोधा','राव बीका','सवाई जयसिंह द्वितीय','महाराजा सूरजमल','शिवाजी','अलाउद्दीन खलजी','मुहम्मद गौरी','बाबर','औरंगज़ेब','हर्षवर्धन','भोज परमार','नागभट्ट द्वितीय','मिहिरभोज','रुद्रदामन प्रथम','कनिष्क प्रथम','मेनांडर प्रथम','महाराजा गंगासिंह','महाराणा फतेहसिंह'];
+  const nodes=ps.map(p=>{
+    const yrs=(parseInt(p.reign_end)||0)-(parseInt(p.reign_start)||0);
+    const great=FAMOUS.includes(p.name_hi)||yrs>=35;
+    const row=(k,v)=>v&&v!=='अज्ञात'?'<div class="row"><span>'+k+'</span><div>'+v+'</div></div>':'';
+    const html=row('शासन',(p.reign_start||'?')+'–'+(p.reign_end||'?')+(yrs>0?' ('+yrs+' वर्ष)':''))+row('राजधानी',p.capital_hi)+row('पिता',clean(p.father))+row('माता',clean(p.mother))+row('पत्नी',(p.spouse||[]).map(clean).join(', '));
+    return {id:p.dynasty+'/'+p.id,label:p.name_hi,title:(p.reign_start||'?')+'–'+(p.reign_end||'?'),html,great};
+  });
+  const edges=[];let i=0;const inDyn=new Set(ps.map(p=>p.id));
   ps.forEach(p=>{
-    if(p.successor&&byName[p.successor])edges.push({id:i++,from:p.dynasty+'/'+p.id,to:dyn+'/'+byName[p.successor].id,label:'उत्तराधिकारी',width:2,color:{color:'#e8b64c'}});
-    (p.sons||[]).forEach(s=>{if(byName[s])edges.push({id:i++,from:p.dynasty+'/'+p.id,to:dyn+'/'+byName[s].id,label:'पुत्र — राजा बना',dashes:true});});
+    const suc=byName[clean(p.successor)];
+    if(suc&&inDyn.has(suc.id))edges.push({id:i++,from:p.dynasty+'/'+p.id,to:dyn+'/'+suc.id,label:'उत्तराधिकारी'});
+    (p.sons||[]).forEach(s=>{const sp=byName[clean(s)];if(sp&&inDyn.has(sp.id))edges.push({id:i++,from:p.dynasty+'/'+p.id,to:dyn+'/'+sp.id,label:'पुत्र',dashes:true});});
+    const f=byName[clean(p.father)];
+    if(f&&inDyn.has(f.id)&&f.id!==p.id)edges.push({id:i++,from:dyn+'/'+f.id,to:p.dynasty+'/'+p.id,label:'पिता',dashes:true});
+    const m=byName[clean(p.mother)];
+    if(m&&inDyn.has(m.id)&&m.id!==p.id)edges.push({id:i++,from:dyn+'/'+m.id,to:p.dynasty+'/'+p.id,label:'माता',dashes:true});
   });
   draw(nodes,edges,showByKey);
 }
